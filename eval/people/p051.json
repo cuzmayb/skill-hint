@@ -1,0 +1,258 @@
+{
+ "who": "한국사 연구자. 사료 번역과 연표 정리, 선행연구 목록 만들기",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, footnotes, tables, tracked changes, and tables of contents. Use when the user wants a formatted Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and extract text or tables from PDF files, and fill PDF forms. Use for any task involving .pdf files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with layouts, speaker notes, and images."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting, filters, and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report with a source list and confidence notes."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Convert references between citation styles (Chicago, APA, MLA, Harvard) and BibTeX/RIS. Cleans up inconsistent bibliographies and flags missing fields."
+  },
+  {
+   "name": "bibliography-builder",
+   "desc": "Build an annotated bibliography or literature list from a topic or a set of seed papers, grouped by theme with one-line summaries."
+  },
+  {
+   "name": "research-desk:verify-references",
+   "desc": "Check that each cited paper actually exists by matching title, authors, and year against OpenAlex and arXiv. Flags hallucinated or mismatched citations."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Survey prior work on a research question and write a structured review of schools of thought, debates, and gaps in the field."
+  },
+  {
+   "name": "academic-translation",
+   "desc": "Translate scholarly prose between English, Korean, Japanese, and Chinese while preserving technical terms, footnotes, and argument structure."
+  },
+  {
+   "name": "classical-chinese-translator",
+   "desc": "한문 원문(실록, 일기, 문집, 고문서)을 끊어 읽고 현대 한국어로 번역하며, 어려운 어휘와 전고를 주석으로 설명한다."
+  },
+  {
+   "name": "sillok-lookup",
+   "desc": "조선왕조실록, 승정원일기, 고려사 등 사료 원문을 찾아 해당 기사의 날짜, 권수, 출처를 정리한다."
+  },
+  {
+   "name": "timeline-builder",
+   "desc": "Turn a list of events and dates into a chronological timeline table with era, source, and notes. Handles overlapping and uncertain dates."
+  },
+  {
+   "name": "era-date-converter",
+   "desc": "연호, 간지, 왕력(재위년)을 서력으로 환산하고 음력-양력 변환을 한다. 예: 세종 5년 3월 → 1423년."
+  },
+  {
+   "name": "primary-source-annotator",
+   "desc": "Annotate historical documents with context, author background, provenance, and reliability notes for each passage."
+  },
+  {
+   "name": "kci-paper-finder",
+   "desc": "KCI, RISS, DBpia 등 국내 학술 데이터베이스에서 논문을 찾고 서지 정보를 정리한다."
+  },
+  {
+   "name": "zotero-sync",
+   "desc": "Organize reference-manager libraries: dedupe entries, fix metadata, tag by topic, and export collections as BibTeX or CSV."
+  },
+  {
+   "name": "paper-summarizer",
+   "desc": "Summarize academic papers into research question, method, sources used, argument, and conclusion, in a consistent note format."
+  },
+  {
+   "name": "korean-academic-writing",
+   "desc": "학술 논문 문체로 한국어 글을 다듬는다. 각주 형식, 문장 호응, 번역투 제거, 투고 규정에 맞춘 체재 점검."
+  },
+  {
+   "name": "abstract-writer",
+   "desc": "Write and refine abstracts and keywords for journal submissions in Korean and English."
+  },
+  {
+   "name": "map-maker",
+   "desc": "Produce historical and geographic maps from place names and coordinates, with period boundaries and route overlays."
+  },
+  {
+   "name": "ocr-cleanup",
+   "desc": "Clean up OCR output from scanned books and documents: fix broken lines, hanja misreads, and hyphenation. Works on Korean and Chinese-character text."
+  },
+  {
+   "name": "lecture-notes",
+   "desc": "Turn research notes into lecture outlines, slide scripts, and handouts for undergraduate courses."
+  },
+  {
+   "name": "obsidian-notes",
+   "desc": "Organize research notes into linked Markdown notes with tags, backlinks, and a source index."
+  },
+  {
+   "name": "genealogy-table",
+   "desc": "족보, 호적, 가계 기록에서 인물 관계를 정리해 계보표와 인물 색인을 만든다."
+  },
+  {
+   "name": "grant-proposal",
+   "desc": "Draft research grant proposals with aims, methodology, timeline, and budget sections following funder templates."
+  },
+  {
+   "name": "peer-review-response",
+   "desc": "Draft point-by-point responses to reviewer comments and track revisions made to a manuscript."
+  }
+ ],
+ "cases": [
+  {
+   "q": "세종실록 5년 3월 기사 원문 좀 찾아줘. 날짜랑 권수까지 같이",
+   "want": [
+    "sillok-lookup"
+   ]
+  },
+  {
+   "q": "이 한문 일기 번역해줘. 끊어 읽기랑 주석도 달아서\n余自昨夕聞賊船二十餘隻泊於前洋",
+   "want": [
+    "classical-chinese-translator"
+   ]
+  },
+  {
+   "q": "선조 25년 4월이면 서력으로 몇 년 몇 월이야? 음력 날짜도 양력으로 바꿔서 알려줘",
+   "want": [
+    "era-date-converter"
+   ]
+  },
+  {
+   "q": "임진왜란 전후 사건 20개 정도를 시간순으로 표로 정리하려는데 날짜가 불확실한 것도 섞여 있어",
+   "want": [
+    "timeline-builder"
+   ]
+  },
+  {
+   "q": "조선 후기 환곡 연구 선행연구 목록 만들어줘. 주제별로 묶어서",
+   "want": [
+    "bibliography-builder",
+    "kci-paper-finder",
+    "literature-review"
+   ]
+  },
+  {
+   "q": "각주에 있는 참고문헌 30개가 다 실제로 있는 논문인지 확인해줘",
+   "want": [
+    "research-desk:verify-references"
+   ]
+  },
+  {
+   "q": "스캔한 문집 텍스트인데 한자가 다 깨지고 줄바꿈이 엉망이야. 정리 좀",
+   "want": [
+    "ocr-cleanup"
+   ]
+  },
+  {
+   "q": "이 PDF 논문에서 각주만 뽑아서 한 줄씩 나열해줄래",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "RISS랑 KCI에서 '속오군' 관련 논문 나온 거 서지정보 정리해줘",
+   "want": [
+    "kci-paper-finder"
+   ]
+  },
+  {
+   "q": "논문 초록 영어로 번역해야 하는데 키워드까지 같이 부탁",
+   "want": [
+    "abstract-writer",
+    "academic-translation"
+   ]
+  },
+  {
+   "q": "각주를 시카고 스타일로 통일해야 하는데 지금 제각각이라 손볼 데가 많아요",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "학회 투고 규정에 맞게 체재 좀 점검해주세요. 번역투 문장도 같이 잡아주시고요",
+   "want": [
+    "korean-academic-writing"
+   ]
+  },
+  {
+   "q": "고려 말 권문세족의 정치적 성격에 대해 학계 논쟁이 어떻게 흘러왔는지 정리해줘",
+   "want": [
+    "literature-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이 호적대장에서 인물들 관계를 뽑아서 계보표로 만들고 싶어",
+   "want": [
+    "genealogy-table"
+   ]
+  },
+  {
+   "q": "발표 슬라이드 만들어야 해. 학부 수업용 조선 건국 과정 강의 15장",
+   "want": [
+    "pptx",
+    "lecture-notes"
+   ]
+  },
+  {
+   "q": "연표를 엑셀로 만들어서 시기별로 필터 걸 수 있게 해줘",
+   "want": [
+    "xlsx",
+    "timeline-builder"
+   ]
+  },
+  {
+   "q": "논문 심사평 3개 왔는데 항목별로 답변서 초안 써줘",
+   "want": [
+    "peer-review-response"
+   ]
+  },
+  {
+   "q": "이 사료 한 대목이 누가 언제 쓴 건지랑 믿을 만한지까지 해설 붙여줘",
+   "want": [
+    "primary-source-annotator"
+   ]
+  },
+  {
+   "q": "Zotero에 중복으로 들어간 항목이 너무 많아서 정리하고 BibTeX로 내보내고 싶어",
+   "want": [
+    "zotero-sync"
+   ]
+  },
+  {
+   "q": "연구 노트를 옵시디언에 링크 걸어서 정리해줘. 태그도 같이",
+   "want": [
+    "obsidian-notes"
+   ]
+  },
+  {
+   "nothing_placeholder": "",
+   "q": "병자호란 때 인조가 삼전도에서 항복한 게 1637년 맞지?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 학회 발표 끝났다. 진짜 긴장했네",
+  "점심 뭐 먹을까 고민 중인데 추천해줘",
+  "조선시대 한양 인구가 대략 얼마였어?",
+  "요즘 논문 쓰느라 잠을 못 자서 머리가 안 돌아가네",
+  "연구실 에어컨이 계속 꺼지는데 어디에 문의하면 되지",
+  "이번 학기 수업 시간표 확인했어. 월요일 오전이 비어 있더라",
+  "사료 읽다 보면 눈이 너무 피곤한데 좋은 방법 있어?",
+  "세종대왕이 한글 만든 거 말고 다른 업적 뭐 있는지 간단히 알려줘",
+  "방금 PDF 파일이 열리질 않는데 컴퓨터 문제인가",
+  "연표 좋아하는 사람들은 왜 그렇게 숫자에 집착할까 ㅋㅋ"
+ ]
+}

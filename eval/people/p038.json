@@ -1,0 +1,258 @@
+{
+ "who": "로스쿨 2학년. 판례 정리와 변호사시험 대비 사례 문제 풀이",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, tracked changes, and comments. Use when the user wants to produce or modify a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and annotate PDF files. Use when working with PDF documents such as court opinions, lecture handouts, or scanned materials."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes, and charts. Use for study group presentations or moot court slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, pivot tables, and charts. Use for tracking scores, schedules, and tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a topic and produce a cited report. Use for in-depth investigation of legal issues, doctrine history, or comparative law."
+  },
+  {
+   "name": "case-brief",
+   "desc": "Summarize a court decision into a structured case brief: facts, issue, holding, reasoning, and significance. Works for Supreme Court and appellate opinions."
+  },
+  {
+   "name": "판례-요약",
+   "desc": "대법원 판결문을 사실관계, 쟁점, 판시사항, 판결요지, 평석 순서로 정리한다. 판례 암기용 카드와 요약표도 만들어 준다."
+  },
+  {
+   "name": "사례형-답안작성",
+   "desc": "변호사시험 사례형 문제를 사실관계 분석, 쟁점 도출, 법리 설시, 사안 포섭, 결론의 순서로 풀어 답안 초안을 작성한다. 법적 삼단논법 구조를 지킨다."
+  },
+  {
+   "name": "issue-spotting",
+   "desc": "Identify all legal issues hidden in a fact pattern for bar exam style hypotheticals. Lists each issue with the relevant statute and the competing arguments."
+  },
+  {
+   "name": "statute-lookup",
+   "desc": "Find and quote the exact text of Korean statutes and enforcement decrees by article number, with related provisions and recent amendments."
+  },
+  {
+   "name": "민법-쟁점정리",
+   "desc": "민법 총칙, 물권, 채권, 친족상속 각 분야의 주요 쟁점과 학설 대립, 판례 입장을 표로 정리한다."
+  },
+  {
+   "name": "criminal-law-outline",
+   "desc": "Build outlines of criminal law doctrine: elements of offenses, justifications, excuses, and participation, with leading Supreme Court cases."
+  },
+  {
+   "name": "constitutional-law-notes",
+   "desc": "Organize constitutional law material including basic rights, review standards, and Constitutional Court decisions into study notes."
+  },
+  {
+   "name": "civil-procedure-flowchart",
+   "desc": "Draw flowcharts and timelines for civil and criminal procedure stages, deadlines, and appeal routes. Outputs diagrams for review."
+  },
+  {
+   "name": "flashcards",
+   "desc": "Generate spaced-repetition flashcards from notes or text, exported to Anki or CSV. Good for memorizing definitions, elements, and case holdings."
+  },
+  {
+   "name": "study-planner",
+   "desc": "Plan a study schedule backward from an exam date, allocating subjects by weight and weakness, and adjust it as progress changes."
+  },
+  {
+   "name": "기록형-연습",
+   "desc": "변호사시험 기록형 문제의 소장, 답변서, 변론요지서, 검토의견서 작성을 연습하도록 돕는다. 요건사실 정리와 서식 구성을 점검한다."
+  },
+  {
+   "name": "mock-exam-grader",
+   "desc": "Grade a written practice answer against a model answer or rubric, point out missing issues, weak reasoning, and give a score estimate."
+  },
+  {
+   "name": "legal-writing-polish",
+   "desc": "Edit legal prose for clarity, concision, and consistent terminology while keeping the logical structure of the argument intact."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify and format citations to court decisions, statutes, and academic articles in Korean legal citation style."
+  },
+  {
+   "name": "commercial-law-notes",
+   "desc": "Summarize commercial law topics such as corporate law, bills and checks, and insurance, with key cases and exam points."
+  },
+  {
+   "name": "notion-notes",
+   "desc": "Save, organize, and search study notes in Notion databases, with tags by subject and date."
+  },
+  {
+   "name": "summarize-lecture",
+   "desc": "Turn a lecture transcript or recording notes into a clean outline with key points and open questions."
+  },
+  {
+   "name": "행정법-정리",
+   "desc": "행정행위, 행정소송, 국가배상 등 행정법 주요 논점을 판례 중심으로 정리하고 소송유형별 요건을 비교한다."
+  },
+  {
+   "name": "mindmap",
+   "desc": "Create mind maps and concept diagrams from a topic or a text, useful for linking doctrines and cross-subject issues."
+  },
+  {
+   "name": "google-calendar-sync",
+   "desc": "Add exam dates, study blocks, and deadlines to Google Calendar and set reminders."
+  }
+ ],
+ "cases": [
+  {
+   "q": "오늘 받은 대법원 2023다xxxx 판결문 PDF인데 사실관계랑 쟁점 판시사항 위주로 정리해줘",
+   "want": [
+    "판례-요약",
+    "case-brief",
+    "pdf"
+   ]
+  },
+  {
+   "q": "이 사례 문제 좀 풀어보자. 갑이 을한테 시계를 빌려줬는데 을이 병한테 팔아버렸고 병은 갑 물건인 줄 몰랐대. 답안 구조로 써줘",
+   "want": [
+    "사례형-답안작성",
+    "issue-spotting"
+   ]
+  },
+  {
+   "q": "이 사안에서 숨은 쟁점이 몇 개나 있는지 빠뜨린 것 없이 뽑아줘",
+   "want": [
+    "issue-spotting",
+    "사례형-답안작성"
+   ]
+  },
+  {
+   "q": "형법 공동정범이랑 교사범 구별 기준 판례 중심으로 개요 만들어줘",
+   "want": [
+    "criminal-law-outline"
+   ]
+  },
+  {
+   "q": "민법 제548조 해제의 효과 조문 원문이랑 같이 봐야 할 조항 알려줘",
+   "want": [
+    "statute-lookup"
+   ]
+  },
+  {
+   "q": "변시까지 6개월 남았는데 과목별로 어떻게 공부할지 계획 좀 짜줘. 공법이 제일 약해",
+   "want": [
+    "study-planner"
+   ]
+  },
+  {
+   "q": "방금 쓴 답안 채점해줘. 모범답안이랑 비교해서 빠진 쟁점 알려주고",
+   "want": [
+    "mock-exam-grader"
+   ]
+  },
+  {
+   "q": "선택적 기록형 소장 쓰는 연습하고 싶은데 요건사실부터 같이 잡아줘",
+   "want": [
+    "기록형-연습"
+   ]
+  },
+  {
+   "q": "헌법재판소 과잉금지원칙 심사 단계별로 정리된 노트 필요해",
+   "want": [
+    "constitutional-law-notes"
+   ]
+  },
+  {
+   "q": "항소 상고 기간이랑 절차 흐름을 한눈에 볼 수 있게 그림으로 그려줘",
+   "want": [
+    "civil-procedure-flowchart",
+    "mindmap"
+   ]
+  },
+  {
+   "q": "이 판례 핵심 holding들 외우게 암기카드로 만들어서 앙ki에 넣을 수 있게 해줘",
+   "want": [
+    "flashcards",
+    "판례-요약"
+   ]
+  },
+  {
+   "q": "행정소송 종류별로 원고적격 대상 제소기간 비교표 만들어줘",
+   "want": [
+    "행정법-정리",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "내 답안 문장이 너무 길고 용어가 오락가락한데 다듬어줘",
+   "want": [
+    "legal-writing-polish"
+   ]
+  },
+  {
+   "q": "각주에 쓴 판례 인용 형식이 맞는지 확인해줘",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "주주총회 결의 하자 소송 쟁점 정리해줘. 상법 쪽이야",
+   "want": [
+    "commercial-law-notes"
+   ]
+  },
+  {
+   "q": "스터디에서 발표할 판례 평석 자료를 슬라이드로 만들어줘",
+   "want": [
+    "pptx",
+    "판례-요약"
+   ]
+  },
+  {
+   "q": "수업 녹취 풀어놓은 텍스트인데 목차 식으로 요점 정리해줘",
+   "want": [
+    "summarize-lecture"
+   ]
+  },
+  {
+   "q": "변시 5일 전체 일정이랑 시험 전날까지 복습 블록을 내 캘린더에 넣어줘",
+   "want": [
+    "google-calendar-sync",
+    "study-planner"
+   ]
+  },
+  {
+   "q": "이중양도 배임죄 성립 여부를 둘러싼 최근 판례 흐름과 학설을 여러 자료 찾아서 보고서로 써줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "채권자취소권 학설 대립이랑 판례 태도를 한 장 표로 보고 싶어",
+   "want": [
+    "민법-쟁점정리"
+   ]
+  },
+  {
+   "q": "공부한 내용을 노션에 과목별로 쌓아두고 싶은데 어떻게 정리해둘까",
+   "want": [
+    "notion-notes"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 도서관 자리 없어서 카페 왔어 ㅠㅠ",
+  "점심 뭐 먹을까 학식 말고",
+  "내일 변호사시험 접수 마감이 언제였지?",
+  "교수님이 과제 요약해오라고 하셨는데 너무 귀찮다",
+  "나 요즘 사례형 점수가 안 올라서 멘붕이야",
+  "민법 교수님 연구실 몇 호인지 알아?",
+  "노트북 배터리가 너무 빨리 닳는데 왜 그럴까",
+  "로스쿨 선배가 판례 외우는 건 포기하라는데 진짜일까",
+  "오늘 스터디 끝나고 맥주 한잔 할래?",
+  "엑셀 말고 아이패드로 필기하는 게 더 나을까?"
+ ]
+}

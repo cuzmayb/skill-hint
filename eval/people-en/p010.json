@@ -1,0 +1,285 @@
+{
+ "who": "Application security engineer in Austin; uses Claude to triage scanner findings, review pull requests for vulnerabilities and write remediation guidance",
+ "skills": [
+  {
+   "name": "semgrep-triage",
+   "desc": "Triage Semgrep findings by reading the flagged code, checking reachability and data flow, and labeling each as true positive, false positive or needs-review. Produces a short rationale per finding."
+  },
+  {
+   "name": "sarif-parser",
+   "desc": "Parse and summarize SARIF files from SAST tools such as CodeQL, Semgrep and Snyk Code. Groups results by rule, severity and file, and dedupes repeated findings."
+  },
+  {
+   "name": "codeql-queries",
+   "desc": "Write, debug and run CodeQL queries and query packs for custom taint-tracking and variant analysis. Explains results and suggests sharper predicates."
+  },
+  {
+   "name": "sca-dependency-audit",
+   "desc": "Review software composition analysis output (npm audit, pip-audit, Dependabot, Trivy) and decide which vulnerable dependencies are actually exploitable in this codebase. Recommends upgrade paths."
+  },
+  {
+   "name": "cve-lookup",
+   "desc": "Look up CVE details, affected versions, CVSS vectors, EPSS scores and known exploitation status from NVD, GitHub advisories and CISA KEV."
+  },
+  {
+   "name": "cvss-scorer",
+   "desc": "Calculate and justify CVSS v3.1 and v4.0 base scores from a vulnerability description. Shows the vector string and metric-by-metric reasoning."
+  },
+  {
+   "name": "threat-modeling",
+   "desc": "Build STRIDE or PASTA threat models from architecture descriptions, diagrams or design docs. Outputs data flow diagrams, trust boundaries, threats and mitigations."
+  },
+  {
+   "name": "owasp-code-review",
+   "desc": "Review code changes against the OWASP Top 10 and ASVS: injection, broken access control, SSRF, deserialization, crypto misuse, auth flaws. Cites file and line with a suggested fix."
+  },
+  {
+   "name": "secrets-scanner",
+   "desc": "Find hardcoded credentials, API keys and tokens in code and git history using gitleaks and trufflehog rules. Helps rotate and purge leaked secrets."
+  },
+  {
+   "name": "iac-security-review",
+   "desc": "Review Terraform, CloudFormation, Kubernetes manifests and Dockerfiles for misconfigurations such as public buckets, wildcard IAM, privileged containers and missing network policies."
+  },
+  {
+   "name": "remediation-writer",
+   "desc": "Write developer-facing remediation guidance for a vulnerability: root cause, vulnerable code snippet, secure fix in the project's language, and how to verify. Tuned for tickets in Jira or GitHub issues."
+  },
+  {
+   "name": "pentest-report",
+   "desc": "Draft penetration test and security assessment reports with executive summary, findings tables, evidence, risk ratings and retest notes."
+  },
+  {
+   "name": "burp-analysis",
+   "desc": "Analyze Burp Suite and ZAP exports, HTTP request and response pairs, and DAST scan results to confirm web vulnerabilities such as XSS, IDOR and CSRF."
+  },
+  {
+   "name": "jwt-oauth-auditor",
+   "desc": "Audit authentication implementations: JWT validation, OAuth 2.0 and OIDC flows, session handling, redirect URI checks and PKCE usage."
+  },
+  {
+   "name": "sbom-generator",
+   "desc": "Generate and inspect CycloneDX and SPDX SBOMs, check licenses and map components to known vulnerabilities."
+  },
+  {
+   "name": "github-actions-hardening",
+   "desc": "Audit GitHub Actions workflows for script injection, unpinned actions, overly broad GITHUB_TOKEN permissions and secrets exposure in CI."
+  },
+  {
+   "name": "gh-pr-review",
+   "desc": "Fetch a GitHub pull request, read the diff and comments, and write inline review comments. Works with the gh CLI."
+  },
+  {
+   "name": "security-policy-docs",
+   "desc": "Draft security standards, secure coding guidelines, SLAs for vulnerability management and exception request templates."
+  },
+  {
+   "name": "regex-sanity",
+   "desc": "Test regular expressions for ReDoS and catastrophic backtracking, and propose safe rewrites."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a topic, gather sources, cross-check claims and produce a cited report."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, comments and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and summarize PDF files, including forms and tables."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create PowerPoint slide decks from an outline or notes, with layouts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Build and analyze Excel spreadsheets with formulas, pivot tables and charts."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Render Mermaid flowcharts, sequence diagrams and architecture diagrams from text descriptions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got 214 findings out of semgrep on the payments service, need to figure out which are real before standup",
+   "want": [
+    "semgrep-triage",
+    "sarif-parser"
+   ]
+  },
+  {
+   "q": "here's the sarif from codeql nightly, can you group by rule and tell me what's new vs last week",
+   "want": [
+    "sarif-parser"
+   ]
+  },
+  {
+   "q": "can you check this PR for anything nasty? it touches the file upload handler and adds a new endpoint",
+   "want": [
+    "owasp-code-review",
+    "gh-pr-review",
+    "security-review"
+   ]
+  },
+  {
+   "q": "write up a ticket for the dev team on the sqli in /api/orders, they use sequelize, needs to be something they can actually act on",
+   "want": [
+    "remediation-writer"
+   ]
+  },
+  {
+   "q": "is CVE-2024-3094 actually in the wild or just hype",
+   "want": [
+    "cve-lookup"
+   ]
+  },
+  {
+   "q": "need a score for this: unauth attacker can read other users' invoices by changing an id in the url, no user interaction",
+   "want": [
+    "cvss-scorer"
+   ]
+  },
+  {
+   "q": "npm audit is showing 37 highs and the devs are freaking out. which ones do we actually care about",
+   "want": [
+    "sca-dependency-audit"
+   ]
+  },
+  {
+   "q": "we're launching a new customer-facing billing api next quarter, i need to work out what could go wrong with it before design review",
+   "want": [
+    "threat-modeling"
+   ]
+  },
+  {
+   "q": "someone committed an aws key to the repo 3 weeks ago, what do i do",
+   "want": [
+    "secrets-scanner"
+   ]
+  },
+  {
+   "q": "look over this terraform, i think the s3 module is too open",
+   "want": [
+    "iac-security-review"
+   ]
+  },
+  {
+   "q": "here's the burp history for the login flow, does the reset token look guessable?",
+   "want": [
+    "burp-analysis"
+   ]
+  },
+  {
+   "q": "can you check how we validate the id_token and whether the redirect_uri handling is sane",
+   "want": [
+    "jwt-oauth-auditor",
+    "owasp-code-review"
+   ]
+  },
+  {
+   "q": "our workflow uses pull_request_target and checks out the PR head, is that as bad as i think",
+   "want": [
+    "github-actions-hardening"
+   ]
+  },
+  {
+   "q": "this regex /(a+)+$/ is in our input validator, someone flagged it. fix?",
+   "want": [
+    "regex-sanity"
+   ]
+  },
+  {
+   "q": "customer wants an SBOM for release 4.2, can you produce one and flag any gpl stuff",
+   "want": [
+    "sbom-generator"
+   ]
+  },
+  {
+   "q": "make me a pivot of open vulns by team and age bucket from this export",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write a custom query that finds user input reaching our internal exec wrapper in java",
+   "want": [
+    "codeql-queries"
+   ]
+  },
+  {
+   "q": "turn these findings into the exec summary and findings table for the q4 assessment report",
+   "want": [
+    "pentest-report",
+    "docx"
+   ]
+  },
+  {
+   "q": "i need a 10 slide deck for eng all-hands on why we're moving to mandatory sast gating",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "draft our vuln management SLA, criticals 7 days, highs 30, and an exception process",
+   "want": [
+    "security-policy-docs",
+    "docx"
+   ]
+  },
+  {
+   "nothing": true,
+   "q": "whats the difference between a pen test and a vuln scan, my manager asked me in slack"
+  },
+  {
+   "nothing": true,
+   "q": "ugh the scanner was down all morning, so nothing to triage lol"
+  },
+  {
+   "nothing": true,
+   "q": "remind me what port ssh runs on"
+  },
+  {
+   "nothing": true,
+   "q": "thanks, that makes sense"
+  },
+  {
+   "nothing": true,
+   "q": "my pull request count this month is embarrassing, only 3 reviewed"
+  },
+  {
+   "nothing": true,
+   "q": "how do you pronounce kubernetes properly"
+  },
+  {
+   "nothing": true,
+   "q": "i have a dependency on the infra team before i can start, just waiting"
+  },
+  {
+   "nothing": true,
+   "q": "is austin getting that cold snap this weekend"
+  },
+  {
+   "nothing": true,
+   "q": "what does the acronym EPSS stand for again"
+  },
+  {
+   "nothing": true,
+   "q": "we have a remediation meeting at 3 and i'm already tired"
+  }
+ ],
+ "nothing": [
+  "whats the difference between a pen test and a vuln scan, my manager asked me in slack",
+  "ugh the scanner was down all morning, so nothing to triage lol",
+  "remind me what port ssh runs on",
+  "thanks, that makes sense",
+  "my pull request count this month is embarrassing, only 3 reviewed",
+  "how do you pronounce kubernetes properly",
+  "i have a dependency on the infra team before i can start, just waiting",
+  "is austin getting that cold snap this weekend",
+  "what does the acronym EPSS stand for again",
+  "we have a remediation meeting at 3 and i'm already tired"
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "who": "반도체 공정 엔지니어 6년차. 불량 데이터 분석과 장비 매뉴얼 해석",
+ "skills": [
+  {
+   "name": "pdf",
+   "desc": "Extract text, tables and figures from PDF files, merge or split pages, and fill forms. Use when the user needs to read or manipulate a PDF document."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets with formulas, formatting, charts and pivot-style summaries. Use for any .xlsx or .csv tabular work."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes and consistent styles. Use for reports, memos and formal documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and modify PowerPoint presentations with layouts, charts and speaker notes. Use when the task involves slide decks."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research with citation tracking and produce a structured report with findings and open questions."
+  },
+  {
+   "name": "spc-control-chart",
+   "desc": "공정 데이터로 X-bar/R, I-MR, p-chart 등 관리도를 그리고 Western Electric 규칙으로 이상 신호를 판정한다. Cp/Cpk 공정능력 계산 포함."
+  },
+  {
+   "name": "yield-analysis",
+   "desc": "Analyze wafer yield by lot, wafer, die and bin. Computes yield loss pareto, compares splits and flags systematic vs random defect contributions."
+  },
+  {
+   "name": "wafer-map-pattern",
+   "desc": "Classify wafer map failure patterns (edge ring, center, scratch, donut, cluster) from die-level pass/fail coordinates and suggest likely process origins."
+  },
+  {
+   "name": "defect-pareto",
+   "desc": "불량 유형별 파레토 차트와 누적 비율을 만들고 상위 불량 모드를 우선순위로 정리한다. 기간별, 장비별 비교 지원."
+  },
+  {
+   "name": "root-cause-8d",
+   "desc": "Guide an 8D or fishbone root cause investigation for a process excursion: containment, 5-why, verification and corrective action write-up."
+  },
+  {
+   "name": "doe-planner",
+   "desc": "Design and analyze experiments (full/fractional factorial, response surface) for process optimization. Outputs run tables, ANOVA and main-effect plots."
+  },
+  {
+   "name": "equipment-manual-reader",
+   "desc": "장비 매뉴얼(PM 절차, 알람 코드, 인터락, 파라미터 설명)을 읽고 필요한 절차와 주의사항을 요약한다. 영문 원본 매뉴얼 번역 포함."
+  },
+  {
+   "name": "alarm-code-lookup",
+   "desc": "Look up equipment alarm and error codes in vendor manuals and logs, explain probable causes and the recommended recovery steps."
+  },
+  {
+   "name": "fdc-trace-analysis",
+   "desc": "Analyze fault detection and classification (FDC) sensor traces such as pressure, RF power, temperature and gas flow. Detects drift, step changes and chamber-to-chamber mismatch."
+  },
+  {
+   "name": "chamber-matching",
+   "desc": "챔버 간 매칭 분석. 동일 레시피에서 장비/챔버별 CD, 두께, 식각률 차이를 통계 검정으로 비교하고 보정 방향을 제안한다."
+  },
+  {
+   "name": "recipe-diff",
+   "desc": "Compare two process recipes step by step and highlight changed parameters, ranges and sequencing differences, with a risk note for each change."
+  },
+  {
+   "name": "metrology-data-cleaner",
+   "desc": "CD-SEM, ellipsometer, 막두께 측정 데이터의 이상치 제거, 단위 정리, 사이트 매핑을 수행하고 분석용 테이블로 정리한다."
+  },
+  {
+   "name": "stat-hypothesis-test",
+   "desc": "Choose and run t-test, ANOVA, Mann-Whitney, chi-square and correlation tests on process data, reporting p-values, effect sizes and assumptions checks."
+  },
+  {
+   "name": "data-analysis:sql-query",
+   "desc": "Write and optimize SQL for MES and yield databases: lot history joins, window functions, and aggregation over wafer-level tables."
+  },
+  {
+   "name": "python-data-notebook",
+   "desc": "Build pandas/matplotlib analysis notebooks for tabular engineering data: load, clean, plot and summarize with reproducible cells."
+  },
+  {
+   "name": "excursion-report",
+   "desc": "공정 이상(excursion) 발생 시 일시, 영향 lot, 조치 내용, 재발 방지 대책을 정해진 양식의 보고서로 작성한다."
+  },
+  {
+   "name": "failure-analysis-planner",
+   "desc": "Plan physical failure analysis (FA) flow: electrical fault isolation, cross-section SEM/TEM, EDX and suggest ordering to avoid destroying evidence."
+  },
+  {
+   "name": "paper-summarizer",
+   "desc": "논문이나 기술 자료를 읽고 핵심 방법, 결과, 한계를 요약한다. 식각, 증착, 리소그래피 관련 학술 논문 정리에 적합."
+  },
+  {
+   "name": "process-integration-notes",
+   "desc": "Explain how upstream and downstream steps (litho, etch, CMP, deposition, implant) interact, and trace which step could cause a given defect signature."
+  },
+  {
+   "name": "translate-technical",
+   "desc": "Translate technical documents between Korean and English while preserving terminology, units and table structure."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "회의 내용을 안건, 결정 사항, 담당자별 액션 아이템으로 정리한다."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft concise professional emails, including escalation notes to vendors and cross-team requests, in Korean or English."
+  },
+  {
+   "name": "shift-handover",
+   "desc": "교대 인수인계 노트 작성. 설비 상태, 진행 중 lot, 보류 사항, 다음 근무조가 할 일을 간결하게 정리한다."
+  },
+  {
+   "name": "pm-schedule-tracker",
+   "desc": "Track preventive maintenance cycles for tools, consumable lifetimes (focus ring, o-ring, pump) and upcoming PM windows, and flag overdue items."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 주 lot별 수율 엑셀 올렸는데 어느 split에서 빠졌는지 좀 봐줘",
+   "want": [
+    "yield-analysis"
+   ]
+  },
+  {
+   "q": "웨이퍼맵 보니까 가장자리에 링 모양으로 fail 몰려있는데 이거 어느 스텝 문제일 가능성 커?",
+   "want": [
+    "wafer-map-pattern",
+    "process-integration-notes"
+   ]
+  },
+  {
+   "q": "PVD 챔버 알람 E-2037 뜨는데 매뉴얼에서 이거 어떻게 복구하라는지 찾아줘",
+   "want": [
+    "alarm-code-lookup",
+    "equipment-manual-reader"
+   ]
+  },
+  {
+   "q": "벤더에서 받은 영문 PM 매뉴얼 120페이지짜리인데 진공 펌프 교체 절차만 정리해줄 수 있어요?",
+   "want": [
+    "equipment-manual-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "식각 장비 A, B 챔버 CD가 계속 2nm 차이나는데 통계적으로 유의한지 확인하고 싶다",
+   "want": [
+    "chamber-matching",
+    "stat-hypothesis-test"
+   ]
+  },
+  {
+   "q": "어제 새벽에 RF reflected power 튀었던 로그 csv 있는데 drift인지 스파이크인지 보자",
+   "want": [
+    "fdc-trace-analysis"
+   ]
+  },
+  {
+   "q": "지난달 불량 모드별로 건수 정리해서 상위 몇 개가 전체의 80% 차지하는지 그려줘",
+   "want": [
+    "defect-pareto"
+   ]
+  },
+  {
+   "q": "두께 데이터 cpk 1.33 안 나오는데 관리도부터 그려볼래요",
+   "want": [
+    "spc-control-chart"
+   ]
+  },
+  {
+   "q": "레시피 v12랑 v13 뭐가 바뀐 건지 스텝별로 비교해줘",
+   "want": [
+    "recipe-diff"
+   ]
+  },
+  {
+   "q": "particle 늘어난 건에 대해 팀장님께 올릴 이상 보고서 양식으로 써야 하는데 초안 좀",
+   "want": [
+    "excursion-report",
+    "docx"
+   ]
+  },
+  {
+   "q": "게이트 산화막 두께 변동 원인 찾으려고 온도, 가스비, 압력 3인자로 실험 계획 짜고 싶음",
+   "want": [
+    "doe-planner"
+   ]
+  },
+  {
+   "q": "MES에서 lot history랑 측정 결과 조인해서 장비별 평균 뽑는 쿼리 짜줘",
+   "want": [
+    "data-analysis:sql-query"
+   ]
+  },
+  {
+   "q": "CD-SEM 측정 데이터에 이상한 값 섞여 있어서 정리 먼저 해야 돼",
+   "want": [
+    "metrology-data-cleaner"
+   ]
+  },
+  {
+   "q": "야간조한테 넘길 노트 써야 하는데 3번 장비 PM 보류됐고 lot 두 개 hold 중이야",
+   "want": [
+    "shift-handover"
+   ]
+  },
+  {
+   "q": "포커스 링 교체 주기 지난 장비 있나 확인해줘",
+   "want": [
+    "pm-schedule-tracker"
+   ]
+  },
+  {
+   "q": "CMP 이후에 스크래치 생기는 거 FA 어떻게 진행하는 게 좋을까? 단면 먼저 자르면 되나",
+   "want": [
+    "failure-analysis-planner"
+   ]
+  },
+  {
+   "q": "ALD 관련 최근 논문 몇 편 읽고 한계점 위주로 정리해줘",
+   "want": [
+    "paper-summarizer",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이 불량 원인 분석 5-why랑 피시본으로 정리해서 8D 형식 맞춰야 해",
+   "want": [
+    "root-cause-8d"
+   ]
+  },
+  {
+   "q": "장비 업체한테 보낼 메일 써줘. 알람 반복되는데 부품 교체 일정 빨리 알려달라고",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "분석 결과 내일 부서 회의에서 발표해야 해서 슬라이드 10장 정도로 만들어줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "아까 회의 내용 녹취 텍스트 붙여줄게 액션아이템만 뽑아줘",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까 구내식당 질렸다",
+   "want": []
+  },
+  {
+   "q": "실리콘 웨이퍼 직경 300mm 표준 두께가 얼마였지?",
+   "want": []
+  },
+  {
+   "q": "오늘 야근이라 컨디션 별로임 ㅠㅠ",
+   "want": []
+  },
+  {
+   "q": "엑셀 단축키 중에 행 삽입하는 거 뭐였더라",
+   "want": []
+  },
+  {
+   "q": "이번 분기 수율 목표는 달성했다고 들었어. 팀 분위기 좋더라",
+   "want": []
+  },
+  {
+   "q": "PM 끝나고 챔버 열려 있는데 청소 시간 얼마나 걸리는지 선배한테 물어봐야겠다",
+   "want": []
+  },
+  {
+   "q": "논문 쓰는 후배가 있는데 걔 요즘 많이 힘들어하더라",
+   "want": []
+  },
+  {
+   "q": "영어 매뉴얼 보다가 눈 아파서 잠깐 쉰다",
+   "want": []
+  },
+  {
+   "q": "파레토 법칙이 원래 이탈리아 경제학자 이름에서 온 거 맞아?",
+   "want": []
+  },
+  {
+   "q": "내일 장비 업체 미팅이 몇 시인지 기억 안 나네",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을까 구내식당 질렸다",
+  "실리콘 웨이퍼 직경 300mm 표준 두께가 얼마였지?",
+  "오늘 야근이라 컨디션 별로임 ㅠㅠ",
+  "엑셀 단축키 중에 행 삽입하는 거 뭐였더라",
+  "이번 분기 수율 목표는 달성했다고 들었어. 팀 분위기 좋더라",
+  "PM 끝나고 챔버 열려 있는데 청소 시간 얼마나 걸리는지 선배한테 물어봐야겠다",
+  "논문 쓰는 후배가 있는데 걔 요즘 많이 힘들어하더라",
+  "영어 매뉴얼 보다가 눈 아파서 잠깐 쉰다",
+  "파레토 법칙이 원래 이탈리아 경제학자 이름에서 온 거 맞아?",
+  "내일 장비 업체 미팅이 몇 시인지 기억 안 나네"
+ ]
+}

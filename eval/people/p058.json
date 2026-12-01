@@ -1,0 +1,264 @@
+{
+ "who": "고등학교 수학 교사 8년차. 문제 변형 출제와 풀이 해설지 제작",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, equations, and tracked changes. Use when producing or modifying .docx files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and extract text or tables from PDF files. Use for any PDF handling task."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with layouts, images, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and charts. Use for any .xlsx or .csv work."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report with findings and sources."
+  },
+  {
+   "name": "hwpx",
+   "desc": "한글(HWP/HWPX) 문서를 읽고 수정하며 표와 수식이 포함된 문서를 생성합니다. 학교 공문이나 시험지 양식 작업에 사용합니다."
+  },
+  {
+   "name": "latex-math",
+   "desc": "Write and typeset mathematical expressions and documents in LaTeX, including equations, aligned derivations, and theorem environments."
+  },
+  {
+   "name": "math-problem-variant",
+   "desc": "Generate variations of an existing math problem by changing numbers, conditions, or structure while keeping the same concept and difficulty."
+  },
+  {
+   "name": "step-by-step-solution",
+   "desc": "Write detailed worked solutions for math problems with clear reasoning at each step, suitable for student-facing answer keys."
+  },
+  {
+   "name": "exam-blueprint",
+   "desc": "시험 출제 이원목적분류표(이원분류표)를 작성합니다. 성취기준, 문항 유형, 난이도, 배점 분포를 표로 정리합니다."
+  },
+  {
+   "name": "answer-checker",
+   "desc": "Verify answers to math problems by solving independently and cross-checking with symbolic computation. Flags problems with multiple valid answers or ambiguity."
+  },
+  {
+   "name": "geogebra-figure",
+   "desc": "Create geometry and function graph figures from descriptions, producing GeoGebra commands or SVG for exam and worksheet use."
+  },
+  {
+   "name": "svg-diagram",
+   "desc": "Draw clean SVG diagrams, graphs, and illustrations from a text description."
+  },
+  {
+   "name": "python-sympy",
+   "desc": "Use SymPy in Python to solve equations, simplify expressions, compute limits, derivatives, integrals, and verify algebraic results."
+  },
+  {
+   "name": "rubric-builder",
+   "desc": "Build scoring rubrics and partial-credit criteria for open-ended or constructed-response questions, with grading guidelines."
+  },
+  {
+   "name": "worksheet-maker",
+   "desc": "Create printable student worksheets and practice sets with grouped problems, answer space, and an answer key page."
+  },
+  {
+   "name": "curriculum-standards",
+   "desc": "2022 개정 교육과정 수학과 성취기준과 내용 체계를 조회하고 문항·수업을 성취기준에 매핑합니다."
+  },
+  {
+   "name": "lesson-plan",
+   "desc": "Draft lesson plans and teaching-learning process plans with objectives, activities, timing, and assessment."
+  },
+  {
+   "name": "student-feedback",
+   "desc": "Write personalized, constructive feedback comments for students based on their performance and work, including 학교생활기록부 교과세부능력특기사항 style entries."
+  },
+  {
+   "name": "gradebook-analysis",
+   "desc": "Analyze exam score data: item difficulty, discrimination index, score distribution, and reliability. Produces tables and charts for post-exam review."
+  },
+  {
+   "name": "ocr-handwriting",
+   "desc": "Extract text and math from scanned images or photos of handwritten and printed pages, including problem sheets."
+  },
+  {
+   "name": "image-to-latex",
+   "desc": "Convert screenshots or photos of math formulas and problems into editable LaTeX code."
+  },
+  {
+   "name": "proofread",
+   "desc": "문장 교정과 맞춤법 검사를 수행합니다. 안내문, 가정통신문, 해설지 문구를 다듬을 때 사용합니다."
+  },
+  {
+   "name": "email-writer",
+   "desc": "Draft professional emails and messages to parents, colleagues, and administrators in a polite tone."
+  },
+  {
+   "name": "quiz-generator",
+   "desc": "Generate multiple-choice, short-answer, and true/false quizzes from source material, with distractors and explanations."
+  },
+  {
+   "name": "formula-sheet",
+   "desc": "Compile concise formula summaries and concept cheat sheets for a unit, formatted for printing."
+  },
+  {
+   "name": "gdrive-organizer",
+   "desc": "Organize and search files in Google Drive, rename in bulk, and sort exam materials into folders by year and unit."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 문제 숫자만 바꿔서 비슷한 유형으로 3개 만들어줘. 난이도는 비슷하게",
+   "want": [
+    "math-problem-variant"
+   ]
+  },
+  {
+   "q": "다음 주 2학기 중간고사 출제해야 하는데 성취기준별로 문항 몇 개씩 넣을지 표 좀 짜줘",
+   "want": [
+    "exam-blueprint",
+    "curriculum-standards"
+   ]
+  },
+  {
+   "q": "이 킬러 문항 풀이를 학생들한테 나눠줄 해설지용으로 자세하게 써주세요",
+   "want": [
+    "step-by-step-solution"
+   ]
+  },
+  {
+   "q": "사진 찍은 기출 문제 이미지인데 이거 수식 그대로 텍스트로 옮겨줄 수 있어?",
+   "want": [
+    "image-to-latex",
+    "ocr-handwriting"
+   ]
+  },
+  {
+   "q": "이차함수 그래프랑 접선 그림 시험지에 넣을 건데 깔끔하게 그려줘",
+   "want": [
+    "geogebra-figure",
+    "svg-diagram"
+   ]
+  },
+  {
+   "q": "내가 만든 문제 정답이 진짜 하나만 나오는지 검산 부탁드립니다",
+   "want": [
+    "answer-checker",
+    "python-sympy"
+   ]
+  },
+  {
+   "q": "서술형 3번 부분점수 어떻게 줄지 채점 기준 만들어야 돼",
+   "want": [
+    "rubric-builder"
+   ]
+  },
+  {
+   "q": "시험 끝났는데 학생들 점수 엑셀로 있거든, 어떤 문항이 변별력 없었는지 보고싶어",
+   "want": [
+    "gradebook-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "시험지 한글 파일로 만들어야 하는데 수식 들어간 양식 편집해줘",
+   "want": [
+    "hwpx"
+   ]
+  },
+  {
+   "q": "삼각함수 단원 학생들 연습문제 프린트물 한 장짜리로 정답지까지 만들어줘요",
+   "want": [
+    "worksheet-maker"
+   ]
+  },
+  {
+   "q": "수열 단원 공식 정리본 시험 전날 나눠줄 거라 A4 한 장에 정리해줘",
+   "want": [
+    "formula-sheet"
+   ]
+  },
+  {
+   "q": "학부모님께 중간고사 점수 관련해서 문의 답장 보내야 하는데 정중하게 써줘",
+   "want": [
+    "email-writer"
+   ]
+  },
+  {
+   "q": "수행평가 안내문 오타 없는지 한번 봐줘",
+   "want": [
+    "proofread"
+   ]
+  },
+  {
+   "q": "생기부에 쓸 세특 내용 이 학생 탐구 보고서 보고 써줘",
+   "want": [
+    "student-feedback"
+   ]
+  },
+  {
+   "q": "내일 수업 지도안 짜야 되는데 도입 전개 정리 순서로 부탁해",
+   "want": [
+    "lesson-plan"
+   ]
+  },
+  {
+   "q": "이 문제 극한값 계산 맞는지 코드로 확인해줘",
+   "want": [
+    "python-sympy",
+    "answer-checker"
+   ]
+  },
+  {
+   "q": "$\\int_0^1 x^2 dx$ 같은 수식 넣어서 워드 문서로 해설지 뽑아줘",
+   "want": [
+    "docx",
+    "latex-math"
+   ]
+  },
+  {
+   "q": "이 문제가 2022 개정 교육과정 어느 성취기준에 해당하는지 알려줘",
+   "want": [
+    "curriculum-standards"
+   ]
+  },
+  {
+   "q": "작년 시험지랑 자료들 드라이브에 연도별 단원별로 폴더 정리하고 싶어",
+   "want": [
+    "gdrive-organizer"
+   ]
+  },
+  {
+   "q": "최근 수능 수학 출제 경향 분석한 자료 좀 찾아서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "스캔한 PDF 기출 모음에서 확률과 통계 문제만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "오늘 3교시 수업하다 목이 너무 아프네",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 3교시 수업하다 목이 너무 아프네",
+  "점심 뭐 먹을까 학교 근처에 괜찮은 데 있어?",
+  "피보나치 수열 이름은 누가 붙인 거야?",
+  "애들이 문제 푸는 속도가 갈수록 느려지는 것 같아서 걱정이야",
+  "파이가 무리수라는 건 언제 증명됐어?",
+  "이번 학기 시험 끝나니까 좀 살 것 같다 ㅎㅎ",
+  "교무회의 몇 시에 시작하더라 기억나?",
+  "요즘 학생들 집중력이 예전만 못한 듯. 해설지 안 읽고 답만 보더라고",
+  "내일 날씨 추우면 겉옷 뭐 입고 갈까",
+  "변형 문제집 사려고 했는데 요즘 어느 출판사가 인기야?"
+ ]
+}

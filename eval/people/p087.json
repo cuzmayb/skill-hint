@@ -1,0 +1,247 @@
+{
+ "who": "부동산 투자자 40대 직장인. 등기부등본 읽기와 수익률 계산",
+ "skills": [
+  {
+   "name": "deed-registry-reader",
+   "desc": "Parse 등기부등본 (Korean property registry) PDFs and summarize 표제부, 갑구, 을구, with focus on ownership changes, 근저당, 가압류, 가처분 and 전세권. Flags risky entries for buyers."
+  },
+  {
+   "name": "권리분석",
+   "desc": "등기부등본과 임대차 현황을 바탕으로 말소기준권리를 찾고, 소멸·인수되는 권리와 대항력 있는 임차인을 정리합니다. 경매·공매 물건 분석에 사용."
+  },
+  {
+   "name": "yield-calculator",
+   "desc": "Compute rental yield for real estate: gross yield, net yield after tax and vacancy, cap rate, cash-on-cash return, and leveraged ROE. Accepts loan amount, interest rate, and deposit."
+  },
+  {
+   "name": "loan-simulator",
+   "desc": "Simulate mortgage repayment schedules (원리금균등, 원금균등, 만기일시) and compare DSR/LTV limits across scenarios. Outputs monthly payment and total interest."
+  },
+  {
+   "name": "acquisition-tax-calc",
+   "desc": "취득세, 양도소득세, 종합부동산세 계산기. 다주택 중과, 조정대상지역, 보유기간별 장기보유특별공제를 반영해 세후 수익을 추정합니다."
+  },
+  {
+   "name": "real-estate-comps",
+   "desc": "Find and compare recent transaction prices (실거래가) and asking prices for nearby apartments or offices. Builds a comp table with price per pyeong and trend."
+  },
+  {
+   "name": "auction-bid-planner",
+   "desc": "Plan court auction bids: estimate 낙찰가율, 명도 cost, repair budget, and the maximum bid that keeps target return. Includes scenario table."
+  },
+  {
+   "name": "lease-contract-review",
+   "desc": "전월세 계약서와 특약사항을 검토해 보증금 반환 위험, 확정일자, 전입신고, 전세보증보험 가입 가능 여부를 점검합니다."
+  },
+  {
+   "name": "neighborhood-research",
+   "desc": "Research a neighborhood's investment outlook: supply pipeline, redevelopment plans, transit, schools, and vacancy. Cites sources and dates."
+  },
+  {
+   "name": "portfolio-tracker",
+   "desc": "Track a multi-property portfolio in a spreadsheet: purchase price, current value, loan balance, monthly rent, and cash flow with summary dashboard."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research that plans queries, reads sources, cross-checks claims, and writes a cited report on a given topic."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read, and edit Excel spreadsheets with formulas, formatting, charts, and pivot-style summaries."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and fill PDF files, including forms and scanned documents with OCR."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes, and templates."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts, and speaker notes."
+  },
+  {
+   "name": "브리핑-메모",
+   "desc": "투자 검토 내용을 A4 한 장짜리 의사결정 메모로 정리합니다. 물건 개요, 수익성, 리스크, 결론 순서로 작성."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn rough notes or transcripts from calls with brokers, lawyers, or tax accountants into structured minutes with action items."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft concise professional emails and replies, such as to brokers, property managers, tenants, or banks, in Korean or English."
+  },
+  {
+   "name": "tax-law-lookup",
+   "desc": "세법·부동산 관련 법령과 최신 개정 사항을 조회하고 조문 번호와 함께 요약합니다. 임대사업자 등록, 비과세 요건 등."
+  },
+  {
+   "name": "repair-estimate",
+   "desc": "Estimate renovation and repair costs for a unit by scope (도배, 장판, 욕실, 샷시) and compare against expected rent uplift."
+  },
+  {
+   "name": "rent-roll-analyzer",
+   "desc": "Analyze rent rolls and tenant ledgers: arrears, lease expiry timeline, turnover risk, and rent vs. market gap."
+  },
+  {
+   "name": "cashflow-forecast",
+   "desc": "Build 10-year cash flow projections for a property with rent growth, vacancy, interest rate changes, and exit sale scenarios; outputs IRR and NPV."
+  },
+  {
+   "name": "daily-schedule",
+   "desc": "직장 일정과 임장, 계약, 잔금일을 한 캘린더에 정리하고 마감 전 알림 일정을 제안합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 등기부등본 pdf 좀 봐줘. 을구에 근저당이 몇 개 있는지랑 위험한 거 있는지 알려줘",
+   "want": [
+    "deed-registry-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "갑구에 가압류 걸려있는 물건인데 이거 사도 되는지 모르겠어",
+   "want": [
+    "deed-registry-reader",
+    "권리분석"
+   ]
+  },
+  {
+   "q": "매매가 4억2천, 보증금 5천에 월세 130, 대출 2억 4.2%면 실투자금 대비 수익률 얼마나 나와?",
+   "want": [
+    "yield-calculator"
+   ]
+  },
+  {
+   "q": "대출 3억을 30년 원리금균등으로 받으면 월 상환액이랑 총이자 얼마야",
+   "want": [
+    "loan-simulator"
+   ]
+  },
+  {
+   "q": "DSR 걸려서 대출이 얼마나 나올지 모르겠어. 연봉 8천이고 기존 신용대출 있음",
+   "want": [
+    "loan-simulator"
+   ]
+  },
+  {
+   "q": "작년에 산 집 3년 보유하다 팔면 양도세 얼마 나오는지 계산해줘. 2주택이고 조정지역임",
+   "want": [
+    "acquisition-tax-calc"
+   ]
+  },
+  {
+   "q": "경매 물건 감정가 3억 2천인데 말소기준권리가 뭔지 찾아주고 인수하는 권리 있는지 봐줘",
+   "want": [
+    "권리분석",
+    "deed-registry-reader"
+   ]
+  },
+  {
+   "q": "이 단지 최근 6개월 실거래가 뽑아서 평당 가격 비교표 만들어줘",
+   "want": [
+    "real-estate-comps",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이번 경매 낙찰가율 85%로 보면 얼마까지 입찰해야 목표 수익 나오는지 계산 부탁",
+   "want": [
+    "auction-bid-planner",
+    "yield-calculator"
+   ]
+  },
+  {
+   "q": "세입자가 보낸 계약서 초안인데 특약이 좀 이상한 것 같아. 보증금 떼일 위험 없는지 확인해줘",
+   "want": [
+    "lease-contract-review"
+   ]
+  },
+  {
+   "q": "집 사기 전에 그 동네 앞으로 입주물량 많은지, 재개발 얘기는 있는지 조사해줘",
+   "want": [
+    "neighborhood-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "내가 가진 집 네 채 현황 한눈에 보는 엑셀 하나 만들어줘. 대출 잔액이랑 월 현금흐름 보이게",
+   "want": [
+    "portfolio-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이 투자 건 상사한테 보고하듯이 한 장으로 정리해줘. 수익성이랑 리스크 위주로",
+   "want": [
+    "브리핑-메모",
+    "docx"
+   ]
+  },
+  {
+   "q": "방금 중개사랑 통화한 내용인데 정리 좀 해줘: 급매 가능성 있고 매도자가 5월까지 잔금 원함, 하자 하나 있다고 함",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "중개사님한테 가격 조정 가능한지 정중하게 물어보는 문자나 메일 써줘",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "임대사업자 등록하면 종부세 합산배제 되는 요건이 지금도 유지돼?",
+   "want": [
+    "tax-law-lookup"
+   ]
+  },
+  {
+   "q": "욕실이랑 도배 장판 올수리 하면 대충 얼마 들고, 월세 올릴 수 있는 만큼 돌아와?",
+   "want": [
+    "repair-estimate"
+   ]
+  },
+  {
+   "q": "월세 밀린 세입자가 있는지 이번 달 입금 내역 보고 만기 임박한 집이랑 같이 정리해줘",
+   "want": [
+    "rent-roll-analyzer",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "10년 보유 가정하고 금리 오르는 경우까지 넣어서 IRR 뽑아줘",
+   "want": [
+    "cashflow-forecast",
+    "yield-calculator"
+   ]
+  },
+  {
+   "q": "다음 주 임장이랑 잔금일이 회사 출장이랑 겹치는데 일정 좀 조정해서 정리해줘",
+   "want": [
+    "daily-schedule"
+   ]
+  },
+  {
+   "q": "이거 3분마다 실거래가 새로 올라왔나 확인해서 알려주는 걸로 돌려줘",
+   "want": [
+    "loop"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을지 추천해줘",
+  "퇴근하고 한강 러닝 하려는데 날씨 어때?",
+  "코스피 오늘 왜 이렇게 빠졌냐",
+  "대출 이자 때문에 요즘 스트레스 받는다 ㅠㅠ",
+  "수익률이라는 단어 영어로 뭐라고 해?",
+  "부동산 관련 유튜브 채널 뭐 볼만한 거 있어?",
+  "pdf 파일 열 때 비번 걸려있으면 보통 어떻게 푸는 거야? 그냥 궁금해서",
+  "월세 받는 거 말고 투자 취미로 할 만한 거 뭐 있을까",
+  "어제 계약서 쓰고 와서 피곤하다 오늘은 좀 쉴래",
+  "주말에 아이랑 어디 가면 좋을까"
+ ]
+}

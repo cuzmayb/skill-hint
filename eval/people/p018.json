@@ -1,0 +1,261 @@
+{
+ "who": "제품 디자이너(가전), 대기업 8년차. 디자인 리서치 요약과 특허 선행 조사",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, tracked changes, and comments. Use when producing reports, memos, or formatted written deliverables."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split pages, fill forms, and inspect document structure. Use for any task involving PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations: slide layouts, speaker notes, images, and consistent templates. Use when the user needs a deck or slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts, and pivot-style summaries. Use for tabular data, comparison matrices, and cleanup of .xlsx/.csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and return a structured, cited report with findings, open questions, and source quality notes."
+  },
+  {
+   "name": "patent-prior-art-search",
+   "desc": "Search patent databases (KIPRIS, Google Patents, Espacenet, USPTO) for prior art relevant to an invention disclosure. Builds keyword and CPC/IPC class queries, ranks hits by claim overlap, and lists the closest references."
+  },
+  {
+   "name": "patent-claim-chart",
+   "desc": "Compare a product feature or draft claim against a patent's independent and dependent claims element by element, producing a claim chart table with overlap and gap notes for FTO or invalidity review."
+  },
+  {
+   "name": "fto-risk-review",
+   "desc": "가전 제품 출시 전 특허 침해 위험(FTO)을 검토합니다. 경쟁사 등록특허의 청구항 범위와 우리 설계안을 비교해 위험도와 회피설계 방향을 정리합니다."
+  },
+  {
+   "name": "design-patent-search",
+   "desc": "의장(디자인) 등록 조사 도구. 한국 의장, 미국 design patent, EU 등록디자인(RCD)에서 형상이 유사한 등록을 찾고 물품 분류(로카르노)별로 정리합니다."
+  },
+  {
+   "name": "invention-disclosure",
+   "desc": "Draft an invention disclosure form (IDF) from rough notes: problem, prior solutions, proposed mechanism, advantages, and variants. Formatted for in-house patent team intake."
+  },
+  {
+   "name": "design-research-synthesis",
+   "desc": "Synthesize user research data (interview transcripts, field notes, survey results) into themes, insights, and design implications. Produces affinity clusters and a short readout."
+  },
+  {
+   "name": "interview-guide",
+   "desc": "Create semi-structured user interview guides and screeners for contextual inquiry, home visits, and usability sessions. Includes warm-up, probing questions, and consent script."
+  },
+  {
+   "name": "persona-journey-map",
+   "desc": "Build personas and customer journey maps from research findings, with touchpoints, pain points, emotions, and opportunity areas."
+  },
+  {
+   "name": "리서치-요약",
+   "desc": "인터뷰 녹취, 설문, 현장 관찰 메모를 읽고 핵심 인사이트와 근거 발언을 정리한 한 장짜리 요약을 만듭니다. 디자인 팀 공유용 톤으로 작성합니다."
+  },
+  {
+   "name": "competitive-teardown",
+   "desc": "Analyze competitor products: features, materials, CMF, price positioning, and review sentiment. Outputs a side-by-side benchmark table and a short takeaway list."
+  },
+  {
+   "name": "cmf-spec-sheet",
+   "desc": "Write CMF (color, material, finish) specification sheets for consumer products, with Pantone/RAL references, process notes, and supplier-ready tables."
+  },
+  {
+   "name": "design-brief",
+   "desc": "Turn a product concept into a design brief: target user, use scenarios, constraints, key requirements, success criteria, and reference images list."
+  },
+  {
+   "name": "design-review-notes",
+   "desc": "Capture and organize feedback from design review meetings into action items by owner and deadline, grouped by form, UX, manufacturing, and cost."
+  },
+  {
+   "name": "review-mining",
+   "desc": "Scrape and analyze online product reviews (Amazon, Coupang, Danawa) to extract recurring complaints, praised features, and unmet needs for appliances and consumer goods."
+  },
+  {
+   "name": "trend-report",
+   "desc": "Compile a market and design trend report from public sources: trade shows (IFA, CES, Milan), design awards, and industry press, with image-ready captions."
+  },
+  {
+   "name": "figma-handoff",
+   "desc": "Prepare Figma frames for engineering and manufacturing handoff: naming, spec annotations, export presets, and component documentation."
+  },
+  {
+   "name": "ergonomics-check",
+   "desc": "Check product dimensions and interaction points against anthropometric data (reach, grip, height percentiles) and flag usability risks for household appliances."
+  },
+  {
+   "name": "design-spec-translation",
+   "desc": "디자인 사양서와 특허 문서를 한영·영한으로 번역합니다. 제품 용어와 청구항 문체를 유지하고 용어집을 일관되게 적용합니다."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "회의 녹취나 메모에서 결정 사항, 액션 아이템, 담당자, 기한을 뽑아 간결한 회의록으로 정리합니다."
+  },
+  {
+   "name": "exec-summary",
+   "desc": "Condense long reports or decks into a one-page executive summary with key numbers, decisions needed, and risks, tuned for senior management."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails to suppliers, internal stakeholders, and patent attorneys, matching the requested tone and language."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify academic and patent citations: check that titles, authors, years, and publication or patent numbers match real records, and flag mismatches."
+  },
+  {
+   "name": "image-moodboard",
+   "desc": "Assemble reference images and keywords into a mood board layout with palette extraction and short caption notes, exportable to slides."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 세탁기 사용자 인터뷰 녹취 12개 있는데 핵심만 뽑아서 팀에 공유할 한 장 요약 만들어줘",
+   "want": [
+    "리서치-요약",
+    "design-research-synthesis"
+   ]
+  },
+  {
+   "q": "신제품 핸들 구조 아이디어 냈는데 이거랑 비슷한 특허 있는지 먼저 찾아봐야 해. KIPRIS부터 훑어줄래?",
+   "want": [
+    "patent-prior-art-search"
+   ]
+  },
+  {
+   "q": "다음 주에 현장 방문 가서 주부들 부엌 쓰는 거 관찰해야 되는데 뭘 물어봐야 할지 질문지 좀 짜줘",
+   "want": [
+    "interview-guide"
+   ]
+  },
+  {
+   "q": "LG 신형 공기청정기랑 우리 모델 소재, 가격대, 리뷰 반응 나란히 비교표로 만들어줘요",
+   "want": [
+    "competitive-teardown",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "쿠팡에 올라온 로봇청소기 후기 수백 개 있는데 사람들이 제일 불만인 게 뭔지 알고 싶어",
+   "want": [
+    "review-mining"
+   ]
+  },
+  {
+   "q": "경쟁사 특허 청구항 1항이랑 우리 도어 힌지 설계가 어디까지 겹치는지 요소별로 대조해줘",
+   "want": [
+    "patent-claim-chart",
+    "fto-risk-review"
+   ]
+  },
+  {
+   "q": "이거 출시 전에 침해 걸릴 가능성 있는지 봐야 하는데 회피설계 방향도 같이 좀 생각해줘",
+   "want": [
+    "fto-risk-review"
+   ]
+  },
+  {
+   "q": "어제 디자인 리뷰 회의 녹취 풀어놨어. 누가 뭐 해야 하는지만 정리해줘",
+   "want": [
+    "design-review-notes",
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "팀장님한테 올릴 건데 40쪽짜리 리서치 보고서를 한 페이지로 줄여야 돼요. 숫자랑 결정할 것만 남기고",
+   "want": [
+    "exec-summary"
+   ]
+  },
+  {
+   "q": "이 전자레인지 외관 형상이랑 비슷한 의장 등록 있는지 한국이랑 미국에서 찾아줘",
+   "want": [
+    "design-patent-search"
+   ]
+  },
+  {
+   "q": "새 제품 발표용으로 슬라이드 15장 만들어야 하는데 리서치 결과 위주로 구성해줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "손잡이 지름 32mm인데 여성 사용자 손 크기로 봤을 때 쥐기 괜찮은지 확인해줄 수 있어?",
+   "want": [
+    "ergonomics-check"
+   ]
+  },
+  {
+   "q": "공급업체에 무광 샴페인 골드 마감 사양 보내야 해서 색상이랑 후처리 공정 적은 시트 만들어줘",
+   "want": [
+    "cmf-spec-sheet"
+   ]
+  },
+  {
+   "q": "아이디어 메모 대충 적어놨는데 사내 특허팀에 넘길 발명신고서 양식으로 바꿔줘",
+   "want": [
+    "invention-disclosure"
+   ]
+  },
+  {
+   "q": "밀라노 가전 전시랑 IFA 올해 디자인 흐름 정리해서 이미지 넣을 캡션까지 써줘",
+   "want": [
+    "trend-report"
+   ]
+  },
+  {
+   "q": "이 특허 명세서 영어로 돼 있는데 한글로 청구항 문체 살려서 번역해줘",
+   "want": [
+    "design-spec-translation"
+   ]
+  },
+  {
+   "q": "맞벌이 신혼부부가 식기세척기 쓰는 하루 흐름을 그려서 어디서 불편한지 보여주고 싶어",
+   "want": [
+    "persona-journey-map"
+   ]
+  },
+  {
+   "q": "논문 참고문헌 목록에 적은 특허번호랑 저자가 진짜 맞는지 확인해줘",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "스탠드형 에어컨 콘셉트 시작하려는데 타깃, 사용 상황, 제약 조건 정리한 브리프 초안 잡아줘",
+   "want": [
+    "design-brief"
+   ]
+  },
+  {
+   "q": "소형 가전 시장에서 요즘 구독형 서비스가 어떻게 가고 있는지 출처 달아서 조사해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "공급사에서 온 견적 엑셀 단가 컬럼 합계랑 증감률 수식 넣고 서식 정리해줘",
+   "want": [
+    "xlsx"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을지 모르겠다 회사 앞에 새로 생긴 데 가볼까",
+  "특허 사무소에서 아직 연락이 없네. 주말 지나야 오려나",
+  "8년차인데 요즘 번아웃 온 것 같아서 좀 쉬고 싶다",
+  "프레젠테이션 울렁증 있는 사람은 보통 어떻게 극복해?",
+  "Pantone이 처음 만들어진 게 몇 년도였지?",
+  "어제 회의가 너무 길어서 머리가 아프다",
+  "엑셀 단축키 중에 셀 병합하는 거 뭐였더라 그냥 궁금해서",
+  "냉장고 문 열어두면 전기가 얼마나 나가는지 상식적으로 알려줘",
+  "오늘 날씨 추운데 출근하기 싫다 ㅋㅋ",
+  "리서치 쪽으로 이직하면 연봉이 좀 내려갈까? 그냥 잡담이야"
+ ]
+}

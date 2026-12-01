@@ -1,0 +1,295 @@
+{
+ "who": "Pastor of a mid-sized church in Tennessee; uses Claude to outline sermons from passages, write newsletters and organise small group guides",
+ "skills": [
+  {
+   "name": "sermon-outline",
+   "desc": "Builds a structured sermon outline from a Bible passage, with a big idea, main points, transitions, illustrations and an application section. Supports expository, topical and narrative preaching formats."
+  },
+  {
+   "name": "exegesis-helper",
+   "desc": "Walks through a passage with historical context, original-language notes (Greek/Hebrew), literary genre, cross-references and commentary summaries. Use for study before writing a message."
+  },
+  {
+   "name": "scripture-lookup",
+   "desc": "Quickly finds verses by reference or keyword across translations (ESV, NIV, KJV, NASB, CSB) and returns the text with parallel versions on request."
+  },
+  {
+   "name": "church-newsletter",
+   "desc": "Drafts weekly or monthly church newsletters with pastor's note, upcoming events, prayer requests, volunteer calls and announcements, in a warm tone for a congregation."
+  },
+  {
+   "name": "small-group-guide",
+   "desc": "Creates discussion guides for small groups or Sunday school classes, with icebreakers, observation, interpretation and application questions, and a closing prayer."
+  },
+  {
+   "name": "bulletin-builder",
+   "desc": "Lays out Sunday worship bulletins with order of service, scripture readings, announcements and giving info, ready to print or post."
+  },
+  {
+   "name": "liturgy-prayers",
+   "desc": "Writes pastoral prayers, call to worship, benedictions, communion and baptism liturgies, and responsive readings suited to the church calendar."
+  },
+  {
+   "name": "pastoral-care-notes",
+   "desc": "Helps draft sensitive notes, cards and follow-up messages for members who are grieving, sick, newly visiting or going through a hard season. Keeps a gentle, personal tone."
+  },
+  {
+   "name": "funeral-wedding-service",
+   "desc": "Plans funeral, memorial and wedding services: order of service, meditation outline, scripture suggestions and a script for the officiant."
+  },
+  {
+   "name": "church-calendar",
+   "desc": "Plans the liturgical and ministry calendar: Advent, Lent, Easter, special services, sermon series scheduling and volunteer rotas."
+  },
+  {
+   "name": "sermon-series-planner",
+   "desc": "Plans multi-week sermon series with themes, passage sequencing, series titles, graphics briefs and small group tie-ins."
+  },
+  {
+   "name": "church-social-posts",
+   "desc": "Writes short posts and captions for the church's Facebook and Instagram, event announcements and service reminders."
+  },
+  {
+   "name": "volunteer-scheduler",
+   "desc": "Builds and balances volunteer schedules for nursery, greeters, tech, ushers and kids ministry, flagging gaps and conflicts."
+  },
+  {
+   "name": "budget-report",
+   "desc": "Summarises church finances for the finance committee and congregational meetings: offerings, expenses vs budget and year-end giving statements."
+  },
+  {
+   "name": "grant-writing",
+   "desc": "Drafts grant applications and donor letters for church missions, benevolence funds and building projects, with clear needs statements and budgets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-step web research on a topic and returns a sourced report with citations. Good for background on history, theology, culture or community questions."
+  },
+  {
+   "name": "docx",
+   "desc": "Creates and edits Word documents with headings, tables, lists and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Reads, fills, merges and generates PDF files, including forms and printable handouts."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds PowerPoint presentations with slide layouts, images and speaker notes. Handy for sermon slides and congregational meetings."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Creates and analyses Excel spreadsheets with formulas, charts and pivot tables, e.g. attendance and giving trends."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Drafts and polishes emails in a chosen tone, such as replies to congregants, staff updates and volunteer requests."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turns rough notes or transcripts from elder, deacon or staff meetings into minutes with decisions and action items."
+  },
+  {
+   "name": "proofread",
+   "desc": "Checks writing for spelling, grammar, clarity and consistent style, and suggests tighter phrasing without changing the voice."
+  },
+  {
+   "name": "church-history-brief",
+   "desc": "Summarises church history, denominational background and creeds or confessions for teaching, membership classes and new believer resources."
+  },
+  {
+   "name": "youth-ministry-planner",
+   "desc": "Plans youth group lessons, games, retreats and events for middle and high school students, with parent communication drafts."
+  },
+  {
+   "name": "membership-class",
+   "desc": "Creates curriculum and handouts for new member classes, covering beliefs, ministries, expectations and next steps."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you outline a sermon on Romans 8:1-17 for this sunday, expository, about 30 min",
+   "want": [
+    "sermon-outline",
+    "exegesis-helper"
+   ]
+  },
+  {
+   "q": "I'm preaching on the prodigal son in two weeks, need three points and a good illustration for the older brother part",
+   "want": [
+    "sermon-outline"
+   ]
+  },
+  {
+   "q": "what does 'katakrima' really mean in Romans 8:1 and how do the commentaries handle it",
+   "want": [
+    "exegesis-helper"
+   ]
+  },
+  {
+   "q": "write the december newsletter, include the christmas eve candlelight service at 6pm, the toy drive, and prayer requests for the Hendersons and Mr. Cole",
+   "want": [
+    "church-newsletter"
+   ]
+  },
+  {
+   "q": "need a discussion guide for our wednesday small group on Philippians 4, about 45 mins with some icebreakers",
+   "want": [
+    "small-group-guide"
+   ]
+  },
+  {
+   "q": "one of our elders just lost his wife. help me write a card to him",
+   "want": [
+    "pastoral-care-notes"
+   ]
+  },
+  {
+   "q": "please plan out an advent series, 4 weeks, theme of waiting, and tell me which passages fit",
+   "want": [
+    "sermon-series-planner",
+    "church-calendar"
+   ]
+  },
+  {
+   "q": "put together this sunday's order of service with the readings from Isaiah 9 and Luke 2",
+   "want": [
+    "bulletin-builder"
+   ]
+  },
+  {
+   "q": "i need a pastoral prayer for the Sunday after the school shooting in the news",
+   "want": [
+    "liturgy-prayers"
+   ]
+  },
+  {
+   "q": "We have a funeral Saturday for a 92 year old member, WWII vet. can you draft the service and a short meditation",
+   "want": [
+    "funeral-wedding-service"
+   ]
+  },
+  {
+   "q": "nursery is short 3 people for the next 4 sundays, can you rework the rota so no one serves more than twice",
+   "want": [
+    "volunteer-scheduler"
+   ]
+  },
+  {
+   "q": "turn these elder meeting notes into minutes, i just typed what i remembered",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "here's attendance for the last 52 weeks, whats the trend and which months dip",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "make slides for the congregational meeting about the roof repair, 8 slides or so",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "write an instagram caption for the youth lock-in this friday night",
+   "want": [
+    "church-social-posts",
+    "youth-ministry-planner"
+   ]
+  },
+  {
+   "q": "can you look into how other churches our size in the south handle a second service vs going multi-site, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "draft a letter asking for donations to our benevolence fund before year end, mention the tornado families",
+   "want": [
+    "grant-writing",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "look over my newsletter intro and clean up grammar, dont change how it sounds",
+   "want": [
+    "proofread"
+   ]
+  },
+  {
+   "q": "Need a 4 week curriculum for people wanting to join the church, covering what we believe and how to get involved",
+   "want": [
+    "membership-class"
+   ]
+  },
+  {
+   "q": "summarize the council of nicaea and the nicene creed in a page we can hand to the new believers class",
+   "want": [
+    "church-history-brief",
+    "membership-class"
+   ]
+  },
+  {
+   "q": "ok finance committee wants offerings vs budget for q3, here's the spreadsheet",
+   "want": [
+    "budget-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what time does sunrise happen in nashville on christmas eve",
+   "want": []
+  },
+  {
+   "q": "how many chapters are in the book of psalms again",
+   "want": []
+  },
+  {
+   "q": "thanks, that was helpful. the newsletter went out fine",
+   "want": []
+  },
+  {
+   "q": "my sermon prep this week is a mess, kids were sick all week lol",
+   "want": []
+  },
+  {
+   "q": "whats a good name for a golden retriever puppy, my daughter wants one",
+   "want": []
+  },
+  {
+   "q": "is the pdf you made earlier still in my downloads folder?",
+   "want": []
+  },
+  {
+   "q": "what's the weather like in Franklin tomorrow, we have the outdoor group picnic",
+   "want": []
+  },
+  {
+   "q": "can you explain what a pivot is in basketball, my son plays",
+   "want": []
+  },
+  {
+   "q": "i had a long call with the elders yesterday and im wiped out",
+   "want": []
+  },
+  {
+   "q": "whats the capital of Israel according to most countries, i keep forgetting what the debate is",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what time does sunrise happen in nashville on christmas eve",
+  "how many chapters are in the book of psalms again",
+  "thanks, that was helpful. the newsletter went out fine",
+  "my sermon prep this week is a mess, kids were sick all week lol",
+  "whats a good name for a golden retriever puppy, my daughter wants one",
+  "is the pdf you made earlier still in my downloads folder?",
+  "what's the weather like in Franklin tomorrow, we have the outdoor group picnic",
+  "can you explain what a pivot is in basketball, my son plays",
+  "i had a long call with the elders yesterday and im wiped out",
+  "whats the capital of Israel according to most countries, i keep forgetting what the debate is"
+ ]
+}

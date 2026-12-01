@@ -1,0 +1,254 @@
+{
+ "who": "Aspiring screenwriter in Los Angeles working a day job as a production assistant; uses Claude for beat sheets, dialogue punch-ups and coverage-style feedback",
+ "skills": [
+  {
+   "name": "beat-sheet",
+   "desc": "Builds beat sheets for features and pilots using Save the Cat, Hero's Journey, or custom act structures. Maps inciting incident, midpoint, all-is-lost and finale beats to page counts."
+  },
+  {
+   "name": "dialogue-polish",
+   "desc": "Punches up dialogue by tightening lines, sharpening subtext, and giving each character a distinct voice. Flags on-the-nose exposition and offers alternate takes."
+  },
+  {
+   "name": "script-coverage",
+   "desc": "Writes studio-style script coverage with logline, synopsis, comments, and a Pass/Consider/Recommend grade. Useful for practicing reader reports on your own or others' scripts."
+  },
+  {
+   "name": "logline-writer",
+   "desc": "Drafts and tests loglines and one-sentence pitches, checking for protagonist, goal, stakes, and irony. Generates multiple variants to compare."
+  },
+  {
+   "name": "screenplay-format",
+   "desc": "Formats scripts to industry standard: sluglines, action, parentheticals, transitions, and dual dialogue. Converts pasted prose or Fountain text into properly formatted screenplay pages."
+  },
+  {
+   "name": "fountain-export",
+   "desc": "Converts Fountain markup to PDF, Final Draft FDX, or plain text. Handles title pages, scene numbering, and page-count checks."
+  },
+  {
+   "name": "character-bible",
+   "desc": "Creates character profiles with backstory, wants versus needs, flaws, voice notes, and relationship maps. Keeps traits consistent across drafts."
+  },
+  {
+   "name": "pilot-outline",
+   "desc": "Outlines TV pilots and series arcs, including teaser, act breaks, cold open, A/B/C stories, and season-long mystery. Suggests episode tags and cliffhangers."
+  },
+  {
+   "name": "series-bible",
+   "desc": "Assembles a TV series bible with world, tone, character summaries, season arcs, and sample episode loglines for pitching to producers."
+  },
+  {
+   "name": "pitch-deck",
+   "desc": "Builds a pitch deck or look book for a film or series, with logline, tone images, characters, comps, and why-now. Outputs slide-ready content."
+  },
+  {
+   "name": "comps-research",
+   "desc": "Finds comparable films and shows for a pitch, with release years, budgets, box office and streaming performance. Helps pick recent, relevant comps."
+  },
+  {
+   "name": "contest-tracker",
+   "desc": "Tracks screenwriting contests and fellowships (Nicholl, Austin, Black List, Page Awards) with deadlines, fees, and category fit. Builds a submission calendar."
+  },
+  {
+   "name": "query-letter",
+   "desc": "Drafts query emails and cover letters to managers, agents, and producers. Keeps them short, personalized, and free of cliches."
+  },
+  {
+   "name": "call-sheet",
+   "desc": "Creates and updates call sheets with crew call times, locations, cast, scene lists, weather, and nearest hospital. Formats for quick PDF distribution."
+  },
+  {
+   "name": "production-schedule",
+   "desc": "Breaks down scripts into scenes and builds shooting schedules, stripboards, and day-out-of-days. Flags company moves and night-to-day turnarounds."
+  },
+  {
+   "name": "budget-sheet",
+   "desc": "Builds low-budget film budgets and petty cash trackers in spreadsheets, with above-the-line, below-the-line, fringes, and contingency."
+  },
+  {
+   "name": "table-read-notes",
+   "desc": "Turns notes from a table read into an organized rewrite list, grouped by character, scene, and page. Separates must-fix from nice-to-have."
+  },
+  {
+   "name": "rewrite-planner",
+   "desc": "Plans a rewrite pass from feedback notes, prioritizing structural fixes, then scene-level fixes, then line polish. Creates a checklist with page targets."
+  },
+  {
+   "name": "scene-analyzer",
+   "desc": "Analyzes a single scene for goal, conflict, turn, and exit value. Suggests cuts, where to enter late and leave early."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research and produces a cited report. Good for historical, legal, or technical background on a story setting."
+  },
+  {
+   "name": "docx",
+   "desc": "Creates and edits Word documents, including tracked changes, comments, headers, and tables."
+  },
+  {
+   "name": "pdf",
+   "desc": "Reads, extracts text from, merges, and splits PDF files. Fills forms and checks page counts."
+  },
+  {
+   "name": "pptx",
+   "desc": "Creates and edits PowerPoint presentations with layouts, speaker notes, and images."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Creates and edits Excel spreadsheets with formulas, formatting, and charts."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Writes professional emails with the right tone for the situation, from quick replies to follow-ups and polite nudges."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turns meeting transcripts or rough notes into summaries with action items, decisions, and owners."
+  },
+  {
+   "name": "time-planner",
+   "desc": "Plans a work week around a day job, blocking writing sessions, deadlines, and errands. Builds realistic daily schedules."
+  }
+ ],
+ "cases": [
+  {
+   "q": "ok so my pilot is a cold open then 4 acts and i keep losing the B story after act 2. can you lay out where each story should land",
+   "want": [
+    "pilot-outline",
+    "beat-sheet"
+   ]
+  },
+  {
+   "q": "need a save the cat beat sheet for my heist comedy, 110 pages, midpoint is the fake-out win",
+   "want": [
+    "beat-sheet"
+   ]
+  },
+  {
+   "q": "this scene is two people talking about their feelings and it's so on the nose. make it sound like actual humans",
+   "want": [
+    "dialogue-polish",
+    "scene-analyzer"
+   ]
+  },
+  {
+   "q": "can you give me coverage on my script like a studio reader would? pass/consider/recommend",
+   "want": [
+    "script-coverage"
+   ]
+  },
+  {
+   "q": "i have like 4 versions of the logline and they all feel flat. help me find the irony",
+   "want": [
+    "logline-writer"
+   ]
+  },
+  {
+   "q": "i pasted my scene as plain text, can you make it look like a real screenplay with sluglines and everything",
+   "want": [
+    "screenplay-format"
+   ]
+  },
+  {
+   "q": "my script is in fountain and i need a pdf with a title page to send to a manager tonight",
+   "want": [
+    "fountain-export"
+   ]
+  },
+  {
+   "q": "my lead is supposed to want approval but need to forgive her dad. build me out a profile so i stop contradicting myself",
+   "want": [
+    "character-bible"
+   ]
+  },
+  {
+   "q": "need to write an email to a manager who said she'd read my script if i followed up in a month. its been a month",
+   "want": [
+    "query-letter",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "which contests close in the next two months and are worth the fee for a half-hour dramedy",
+   "want": [
+    "contest-tracker"
+   ]
+  },
+  {
+   "q": "need to put together a deck for my pilot, producer friend wants something visual w tone and comps",
+   "want": [
+    "pitch-deck",
+    "series-bible"
+   ]
+  },
+  {
+   "q": "what are some recent comps for a grounded sci-fi about grief that actually made money",
+   "want": [
+    "comps-research"
+   ]
+  },
+  {
+   "q": "my boss needs tomorrow's call sheet updated, location changed to the warehouse in vernon and call time moved up an hour",
+   "want": [
+    "call-sheet"
+   ]
+  },
+  {
+   "q": "can you break down this 90 page script into a shooting schedule, we have 12 days and a couple of night scenes",
+   "want": [
+    "production-schedule"
+   ]
+  },
+  {
+   "q": "petty cash is a mess. set up a sheet where i can log receipts per day and see totals vs what we were given",
+   "want": [
+    "budget-sheet",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "we did a table read last night, here are my scribbled notes. turn them into something i can actually work from",
+   "want": [
+    "table-read-notes",
+    "rewrite-planner"
+   ]
+  },
+  {
+   "q": "got notes from three friends and they contradict each other, help me decide what to fix first in draft 3",
+   "want": [
+    "rewrite-planner"
+   ]
+  },
+  {
+   "q": "my script is set during the 1992 riots in LA and i need to get the timeline and neighborhoods right, can you dig into it",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "i work 7am to 7pm on set most days, how do i fit in writing 10 pages a week",
+   "want": [
+    "time-planner"
+   ]
+  },
+  {
+   "q": "here's the pdf of my friend's script, what did you think of the first 20 pages",
+   "want": [
+    "pdf",
+    "script-coverage"
+   ]
+  }
+ ],
+ "nothing": [
+  "lol the wrap party was insane last night i'm so tired",
+  "what year did the writers guild strike end",
+  "is it normal to feel like my dialogue is never good enough",
+  "thanks that worked",
+  "what time does the nicholl application open again, just curious from memory",
+  "random but how do you pronounce 'sluglines'",
+  "my boss said to grab coffee for the crew, what's a good order for 40 people",
+  "i saw a movie last night with a great third act, just thinking about it",
+  "whats the difference between a manager and an agent",
+  "feeling kinda burned out after the long shoot week"
+ ]
+}

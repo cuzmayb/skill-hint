@@ -1,0 +1,305 @@
+{
+ "who": "Solo indie hacker in Melbourne shipping a Next.js SaaS; uses Claude for everything from schema design to landing page copy and support replies",
+ "skills": [
+  {
+   "name": "nextjs-app-router",
+   "desc": "Best practices for building Next.js apps with the App Router: server components, route handlers, server actions, caching and streaming. Use when writing or refactoring pages, layouts and data fetching."
+  },
+  {
+   "name": "react-best-practices",
+   "desc": "Guidelines for writing performant, idiomatic React and Next.js code, including hooks, memoization, suspense boundaries and bundle size. Use when reviewing or optimizing components."
+  },
+  {
+   "name": "prisma-schema-design",
+   "desc": "Design and evolve Prisma schemas for Postgres: relations, indexes, enums, soft deletes and safe migrations. Use when modelling data or planning a schema change."
+  },
+  {
+   "name": "postgres-optimization",
+   "desc": "Diagnose slow Postgres queries with EXPLAIN ANALYZE, add the right indexes, and tune connection pooling. Use for query performance and database scaling questions."
+  },
+  {
+   "name": "stripe-billing",
+   "desc": "Implement Stripe subscriptions, checkout, customer portal, webhooks, proration and trials in a SaaS app. Use when wiring up payments, plans or handling failed payments and dunning."
+  },
+  {
+   "name": "auth-patterns",
+   "desc": "Implement authentication and authorization with NextAuth/Auth.js, Clerk or Supabase Auth, including sessions, OAuth providers, magic links and role checks."
+  },
+  {
+   "name": "tailwind-ui",
+   "desc": "Build clean, responsive interfaces with Tailwind CSS and shadcn/ui components. Covers layout, dark mode, forms and accessible design tokens."
+  },
+  {
+   "name": "frontend-design",
+   "desc": "Create distinctive, production-grade frontend interfaces with high design quality. Use when building landing pages, dashboards or components that should not look generic."
+  },
+  {
+   "name": "landing-page-copy",
+   "desc": "Write high-converting landing page copy: headlines, subheads, benefit bullets, social proof and CTAs. Use for hero sections, pricing page text and A/B test variants."
+  },
+  {
+   "name": "copywriting",
+   "desc": "Write and edit marketing copy for websites, emails and product announcements. Focuses on clarity, benefits over features and a consistent voice."
+  },
+  {
+   "name": "seo-audit",
+   "desc": "Audit a site for technical and on-page SEO: metadata, sitemaps, structured data, Core Web Vitals and keyword targeting. Use when traffic is flat or before launching new pages."
+  },
+  {
+   "name": "customer-support-replies",
+   "desc": "Draft empathetic, accurate support replies and macros for SaaS customers, including bug reports, refunds, billing questions and feature requests."
+  },
+  {
+   "name": "email-sequences",
+   "desc": "Plan and write onboarding, trial-expiry and win-back email sequences with timing, subject lines and segmentation for SaaS products."
+  },
+  {
+   "name": "playwright-testing",
+   "desc": "Write and debug end-to-end tests with Playwright, including auth state, fixtures, network mocking and CI setup."
+  },
+  {
+   "name": "vitest-unit-tests",
+   "desc": "Write fast unit and integration tests with Vitest and Testing Library for TypeScript and React code, including mocks and coverage."
+  },
+  {
+   "name": "vercel-deploy",
+   "desc": "Deploy and configure Next.js apps on Vercel: environment variables, preview deployments, edge functions, cron jobs and domains."
+  },
+  {
+   "name": "systematic-debugging",
+   "desc": "Structured approach to bugs and test failures: reproduce, isolate, form hypotheses and verify the root cause before changing code."
+  },
+  {
+   "name": "saas-pricing-strategy",
+   "desc": "Help choose SaaS pricing models, tiers and price points, including freemium vs trial, annual discounts and usage-based billing."
+  },
+  {
+   "name": "product-analytics",
+   "desc": "Set up and interpret product analytics with PostHog or Plausible: events, funnels, retention and activation metrics for early-stage SaaS."
+  },
+  {
+   "name": "gdpr-privacy",
+   "desc": "Draft privacy policies, terms of service and cookie notices, and review data handling for GDPR, CCPA and Australian Privacy Act compliance."
+  },
+  {
+   "name": "au-business-admin",
+   "desc": "Guidance on Australian sole trader and company admin: ABN, GST, BAS, invoicing and R&D tax incentive basics. General information, not legal advice."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including headings, tables, tracked changes and templates."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDFs, merge or split files, fill forms and generate new PDFs."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts; clean and analyze tabular data."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations, including layouts, speaker notes and images. Use for pitch decks and demo slides."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for competitor analysis, market sizing and technology comparisons."
+  },
+  {
+   "name": "competitor-analysis",
+   "desc": "Analyze competing products: features, pricing, positioning and reviews, and summarize gaps and opportunities for an indie product."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Manage branches, commits, rebases and pull requests cleanly, write good commit messages and resolve merge conflicts."
+  },
+  {
+   "name": "api-design",
+   "desc": "Design REST and tRPC APIs with consistent naming, validation via Zod, pagination, error formats and versioning."
+  }
+ ],
+ "cases": [
+  {
+   "q": "customers keep getting charged again after they cancel, i think the webhook for subscription deleted isnt firing properly",
+   "want": [
+    "stripe-billing",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "this dashboard query takes like 4 seconds once the table hits 200k rows, where do i even start",
+   "want": [
+    "postgres-optimization"
+   ]
+  },
+  {
+   "q": "need to add a teams feature, users belong to multiple orgs with roles. how should i model that",
+   "want": [
+    "prisma-schema-design"
+   ]
+  },
+  {
+   "q": "write me a hero headline and subhead for my invoice reminder tool, target is freelancers who hate chasing payments",
+   "want": [
+    "landing-page-copy",
+    "copywriting"
+   ]
+  },
+  {
+   "q": "someone emailed asking for a refund 3 weeks after renewing, wrote a polite reply?",
+   "want": [
+    "customer-support-replies"
+   ]
+  },
+  {
+   "q": "should i do 14 day free trial or just a free tier with limits? currently at $19/mo flat",
+   "want": [
+    "saas-pricing-strategy"
+   ]
+  },
+  {
+   "q": "my lighthouse score tanked after i added the chat widget, LCP is 4.1s",
+   "want": [
+    "react-best-practices",
+    "seo-audit"
+   ]
+  },
+  {
+   "q": "can you do a deep dive on whats out there for invoicing tools for freelancers in AU and how they price",
+   "want": [
+    "deep-research",
+    "competitor-analysis"
+   ]
+  },
+  {
+   "q": "turn this csv of last quarter's signups and churn into something i can chart and send to my accountant",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need to know if i have to register for GST yet, made about 70k AUD this fin year",
+   "want": [
+    "au-business-admin"
+   ]
+  },
+  {
+   "q": "here's the supplier contract pdf, pull out the termination clauses and notice periods",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "write a privacy policy for my app, it stores emails and uses posthog, customers in EU and AU",
+   "want": [
+    "gdpr-privacy"
+   ]
+  },
+  {
+   "q": "e2e test keeps flaking on the login redirect in CI but passes locally",
+   "want": [
+    "playwright-testing",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "set up a trial-ending email series, 3 emails, day 10, 13 and 14",
+   "want": [
+    "email-sequences"
+   ]
+  },
+  {
+   "q": "how do i protect these /dashboard routes so only logged in users with an active sub can get in using middleware",
+   "want": [
+    "auth-patterns",
+    "nextjs-app-router",
+    "stripe-billing"
+   ]
+  },
+  {
+   "q": "make a 8 slide pitch deck for a micro acquisition listing, mrr 3.2k, churn 2%",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "can you check this branch for anything dumb before i merge, mostly the new billing code",
+   "want": [
+    "code-review",
+    "security-review"
+   ]
+  },
+  {
+   "q": "my cron job on vercel runs twice sometimes and sends duplicate digest emails",
+   "want": [
+    "vercel-deploy",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "funnel shows 40% drop between signup and first project created, what events should i be tracking to figure out why",
+   "want": [
+    "product-analytics"
+   ]
+  },
+  {
+   "q": "the pricing page looks super generic, redo it so it feels like a real product and not a template",
+   "want": [
+    "frontend-design",
+    "tailwind-ui"
+   ]
+  },
+  {
+   "q": "whats the capital of tasmania",
+   "want": []
+  },
+  {
+   "q": "ugh monday again, finally shipped the settings page last night",
+   "want": []
+  },
+  {
+   "q": "whats the difference between a left join and an inner join, always forget",
+   "want": []
+  },
+  {
+   "q": "do you think i should take a week off, been grinding on this saas for months",
+   "want": []
+  },
+  {
+   "q": "how many days until christmas",
+   "want": []
+  },
+  {
+   "q": "my stripe payout landed finally, 3 days late lol",
+   "want": []
+  },
+  {
+   "q": "the support inbox is empty for once, feels weird",
+   "want": []
+  },
+  {
+   "q": "what does idempotent mean again in plain english",
+   "want": []
+  },
+  {
+   "q": "reading a good article about seo for fun, did you know google changed how it ranks stuff again",
+   "want": []
+  },
+  {
+   "q": "just upgraded to the latest react, no issues so far",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the capital of tasmania",
+  "ugh monday again, finally shipped the settings page last night",
+  "whats the difference between a left join and an inner join, always forget",
+  "do you think i should take a week off, been grinding on this saas for months",
+  "how many days until christmas",
+  "my stripe payout landed finally, 3 days late lol",
+  "the support inbox is empty for once, feels weird",
+  "what does idempotent mean again in plain english",
+  "reading a good article about seo for fun, did you know google changed how it ranks stuff again",
+  "just upgraded to the latest react, no issues so far"
+ ]
+}

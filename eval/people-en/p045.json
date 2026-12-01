@@ -1,0 +1,277 @@
+{
+ "who": "Community pharmacist in Auckland-trained, now working in Brisbane; uses Claude to check interaction questions and write counselling scripts",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, tracked changes and templates. Use when the user wants a Word file produced or modified."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split and fill PDF files, and extract text and tables. Use when working with PDF documents such as leaflets, guidelines and forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes and images. Use for decks, in-service talks and training slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets with formulas, pivots and charts. Use for stock lists, rosters, price comparisons and any tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source research investigation and produce a cited report. Use for literature questions that need many sources compared."
+  },
+  {
+   "name": "pharm:drug-interaction-check",
+   "desc": "Screen a medication list for drug-drug, drug-food and drug-disease interactions and rate severity with a suggested management action. Use for polypharmacy and new-script checks."
+  },
+  {
+   "name": "pharm:counselling-script",
+   "desc": "Write plain-language patient counselling scripts for a medicine: how to take it, common side effects, red flags and when to see a GP. Adjustable reading level."
+  },
+  {
+   "name": "pharm:renal-dose-adjust",
+   "desc": "Calculate creatinine clearance (Cockcroft-Gault) and suggest dose adjustments for renally cleared drugs, with source guideline noted."
+  },
+  {
+   "name": "pharm:pbs-lookup",
+   "desc": "Look up Australian PBS listings, authority requirements, restrictions, streamlined codes and brand premiums for a medicine."
+  },
+  {
+   "name": "pharm:nz-pharmac-compare",
+   "desc": "Compare NZ Pharmac subsidy status and Special Authority criteria with Australian PBS listing, useful for patients who have moved across the Tasman."
+  },
+  {
+   "name": "pharm:schedule-8-register",
+   "desc": "Help maintain controlled drug (Schedule 8) records in Queensland: running balance checks, reconciliation templates and legal record requirements."
+  },
+  {
+   "name": "pharm:clinical-intervention-log",
+   "desc": "Record a pharmacist intervention with problem, action, outcome and time spent, formatted for QCPP and funded-service claims."
+  },
+  {
+   "name": "pharm:cmi-leaflet-reader",
+   "desc": "Summarise Consumer Medicine Information and product information documents into key points for pharmacists."
+  },
+  {
+   "name": "pharm:minor-ailments-triage",
+   "desc": "Walk through a structured triage (WWHAM, ASMETHOD) for over-the-counter requests and decide between treat, refer or escalate."
+  },
+  {
+   "name": "pharm:vaccine-schedule",
+   "desc": "Answer questions on the Australian Immunisation Handbook schedule, catch-up rules, pharmacist-administered vaccine eligibility and Queensland protocols."
+  },
+  {
+   "name": "pharm:dose-calc-paeds",
+   "desc": "Weight-based paediatric dose calculations with maximum daily dose checks and suitable liquid concentrations."
+  },
+  {
+   "name": "pharm:dispensing-label-check",
+   "desc": "Review draft dispensing label wording and cautionary advisory label numbers against the prescription."
+  },
+  {
+   "name": "pharm:medication-review-hmr",
+   "desc": "Structure a Home Medicines Review or residential medication review report with identified medication-related problems and recommendations to the GP."
+  },
+  {
+   "name": "pharm:pharmacy-guild-claims",
+   "desc": "Help with Community Pharmacy Agreement program claims, eligibility and documentation such as MedsCheck-style services and staged supply."
+  },
+  {
+   "name": "literature-search",
+   "desc": "Search PubMed and other databases for clinical studies on a question, appraise quality and summarise findings with citations."
+  },
+  {
+   "name": "pubmed-citation-check",
+   "desc": "Verify that references exist and match their stated authors, year and journal. Use before quoting studies."
+  },
+  {
+   "name": "email-draft",
+   "desc": "Draft professional emails and letters with a chosen tone, such as a letter to a GP or a message to a wholesaler."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn rough notes or transcripts into structured minutes with action items and owners."
+  },
+  {
+   "name": "staff-roster-planner",
+   "desc": "Build and balance weekly staff rosters for a pharmacy, handling leave, penalty rates and pharmacist-on-duty cover."
+  },
+  {
+   "name": "poster-design",
+   "desc": "Design simple A4 and A3 posters and shelf-talkers for flu season, health awareness weeks and in-store promotions."
+  },
+  {
+   "name": "translate-patient-info",
+   "desc": "Translate and simplify health information into other languages and plain English with attention to medical accuracy."
+  },
+  {
+   "name": "study-notes",
+   "desc": "Create flashcards and revision summaries for exams and CPD topics, such as the Australian registration or the NZ-to-AU transition."
+  },
+  {
+   "name": "cpd-record",
+   "desc": "Log continuing professional development activities, reflections and learning plans for AHPRA annual renewal."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a 78yo on warfarin, just started on clarithromycin for a chest infection, how worried should i be",
+   "want": [
+    "pharm:drug-interaction-check"
+   ]
+  },
+  {
+   "q": "can you write me a counselling script for starting metformin, patient is 55, newly diagnosed, english is her 2nd language so keep it simple",
+   "want": [
+    "pharm:counselling-script",
+    "translate-patient-info"
+   ]
+  },
+  {
+   "q": "pt is 84, 52kg, creat 130. is apixaban ok at normal dose or does it need reducing",
+   "want": [
+    "pharm:renal-dose-adjust"
+   ]
+  },
+  {
+   "q": "whats the authority requirement for dapagliflozin on the PBS for heart failure",
+   "want": [
+    "pharm:pbs-lookup"
+   ]
+  },
+  {
+   "q": "customer just moved from nz, was getting free ezetimibe through pharmac with SA, will it be subsidised here?",
+   "want": [
+    "pharm:nz-pharmac-compare",
+    "pharm:pbs-lookup"
+   ]
+  },
+  {
+   "q": "my CD balance for oxycodone 5mg is off by 2 caps, how do I work out where the discrepancy came from and what do i have to record",
+   "want": [
+    "pharm:schedule-8-register"
+   ]
+  },
+  {
+   "q": "i spent 15 mins talking a lady out of doubling up on her paracetamol and cold and flu tabs, need to write that up properly",
+   "want": [
+    "pharm:clinical-intervention-log"
+   ]
+  },
+  {
+   "q": "summarise the attached CMI for this new biologic in a few bullet points for me",
+   "want": [
+    "pharm:cmi-leaflet-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "guy at the counter wants something for a cough that's been going on 3 weeks, smoker, what questions should i be asking",
+   "want": [
+    "pharm:minor-ailments-triage"
+   ]
+  },
+  {
+   "q": "can i give shingrix to a 52yo with prior chickenpox in qld pharmacy or does it need a script",
+   "want": [
+    "pharm:vaccine-schedule"
+   ]
+  },
+  {
+   "q": "child is 14kg, needs amoxicillin for otitis media, which strength liquid and how many ml bd",
+   "want": [
+    "pharm:dose-calc-paeds"
+   ]
+  },
+  {
+   "q": "can you check this label: take ONE tablet TWICE a day with food, I used advisory label 21 but not sure",
+   "want": [
+    "pharm:dispensing-label-check"
+   ]
+  },
+  {
+   "q": "GP asked me to do an HMR for a 79yo on 14 meds, help me set up the report structure",
+   "want": [
+    "pharm:medication-review-hmr"
+   ]
+  },
+  {
+   "q": "need to put together a talk for the staff on new flu vax season, 10 slides",
+   "want": [
+    "pptx",
+    "pharm:vaccine-schedule"
+   ]
+  },
+  {
+   "q": "is there actually good evidence that PPIs long term cause fractures? need a proper review with refs",
+   "want": [
+    "deep-research",
+    "literature-search"
+   ]
+  },
+  {
+   "q": "AHPRA renewal is coming up and i havent logged anything since march, help me get my hours sorted",
+   "want": [
+    "cpd-record"
+   ]
+  },
+  {
+   "q": "write a letter to dr patel about the QT prolonging combo on mr nguyen's script, polite but clear",
+   "want": [
+    "email-draft",
+    "docx"
+   ]
+  },
+  {
+   "q": "need a roster for next fortnight, 2 pharmacists, 3 dispensary techs, Sat open til 4",
+   "want": [
+    "staff-roster-planner",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "can you double check these 6 refs i pulled out of a paper are real",
+   "want": [
+    "pubmed-citation-check"
+   ]
+  },
+  {
+   "q": "make an A3 poster for our asthma awareness week thing, big and bright",
+   "want": [
+    "poster-design"
+   ]
+  },
+  {
+   "q": "doing the exams to get my head around the aussie scheduling and legislation, quiz me",
+   "want": [
+    "study-notes"
+   ]
+  },
+  {
+   "q": "can you list a med list: quetiapine, citalopram, ondansetron, and tramadol - anything dodgy together?",
+   "want": [
+    "pharm:drug-interaction-check"
+   ]
+  },
+  {
+   "q": "boss wants a summary of the meeting we just had about the new dose admin aid service, here's my messy notes",
+   "want": [
+    "meeting-notes",
+    "pharm:pharmacy-guild-claims"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the weather like in brisbane this arvo",
+  "ugh long day, three scripts all with illegible handwriting",
+  "how do you say thank you in maori again",
+  "my label printer jammed again, lol",
+  "whats the capital of queensland, forgot lol",
+  "remind me what year the CMI thing started being mandatory? just curious",
+  "the roster at my old nz pharmacy was way better than here honestly",
+  "is it ok if i just chat for a sec, had a rough interaction with a customer today, pun not intended",
+  "does vegemite count as a health food haha",
+  "my daughter has a poster project for school and i have no idea what to do, any ideas for a theme"
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "who": "Architect at a mid-size practice in Vancouver; uses Claude to summarise building codes, write design statements and planning submissions",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents with headings, tables, tracked changes and comments. Use for reports, letters and submission documents."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and annotate PDF files. Handles scanned drawings and forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, images and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, charts and pivot tables. Good for area schedules and cost tracking."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use when you need thorough background on a question."
+  },
+  {
+   "name": "bc-building-code",
+   "desc": "Look up and summarise provisions of the British Columbia Building Code, including Part 3 and Part 9 requirements for egress, fire separation, accessibility and energy. Cites article numbers."
+  },
+  {
+   "name": "vancouver-bylaw-lookup",
+   "desc": "Find and summarise City of Vancouver zoning and development bylaws, including district schedules, FSR, height, setbacks and parking requirements for a given site or zone."
+  },
+  {
+   "name": "rezoning-application",
+   "desc": "Draft rezoning and development permit application content: rationale reports, policy compliance tables and public benefit statements for municipal planning submissions."
+  },
+  {
+   "name": "design-rationale-writer",
+   "desc": "Write design statements and design rationale documents explaining massing, materials, site response and urban design for planning panels and urban design review."
+  },
+  {
+   "name": "zoning-compliance-checker",
+   "desc": "Check a proposed building against zoning parameters: floor space ratio, site coverage, height, setbacks and parking counts. Produces a pass/fail compliance table."
+  },
+  {
+   "name": "code-compliance-matrix",
+   "desc": "Build a building code compliance matrix by occupancy and construction type, mapping each requirement to its code article and a design response."
+  },
+  {
+   "name": "energy-step-code",
+   "desc": "Explain BC Energy Step Code and Zero Carbon Step Code requirements, airtightness and thermal targets, and help structure energy modelling compliance summaries."
+  },
+  {
+   "name": "spec-writer",
+   "desc": "Draft architectural specification sections in MasterFormat/CSI style, with products, execution and quality assurance clauses."
+  },
+  {
+   "name": "rfi-response",
+   "desc": "Draft responses to contractor RFIs and site instructions, referencing drawing numbers and spec sections in a clear, contractual tone."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn meeting notes or transcripts into formatted minutes with attendees, decisions and action items with owners."
+  },
+  {
+   "name": "client-proposal",
+   "desc": "Write fee proposals and scope-of-services documents for architectural commissions, with phases, deliverables, exclusions and assumptions."
+  },
+  {
+   "name": "project-schedule",
+   "desc": "Plan project timelines and milestones for design and permit phases, and produce simple Gantt-style schedules."
+  },
+  {
+   "name": "cost-estimator",
+   "desc": "Produce order-of-magnitude construction cost estimates by area and building type, with contingencies and allowances."
+  },
+  {
+   "name": "area-calculator",
+   "desc": "Calculate gross floor area, net area, efficiency ratios and unit mix from room schedules, following local measurement rules."
+  },
+  {
+   "name": "accessibility-review",
+   "desc": "Review designs for barrier-free access: ramps, door clearances, washrooms, elevators and path of travel, citing BC Building Code and CSA B651."
+  },
+  {
+   "name": "heritage-assessment",
+   "desc": "Draft statements of significance and heritage impact statements for conservation work, following Canada's Standards and Guidelines."
+  },
+  {
+   "name": "sustainability-narrative",
+   "desc": "Write sustainability strategy narratives for submissions, covering embodied carbon, passive design, LEED and Passive House approaches."
+  },
+  {
+   "name": "precedent-research",
+   "desc": "Research architectural precedents and case studies for a building type, summarising key projects with design lessons and sources."
+  },
+  {
+   "name": "image-captioner",
+   "desc": "Write concise captions and alt text for renders, diagrams and site photos used in reports and presentations."
+  },
+  {
+   "name": "email-polish",
+   "desc": "Rewrite emails to be clear and professional, adjusting tone for clients, consultants, city staff or contractors."
+  },
+  {
+   "name": "tender-review",
+   "desc": "Compare contractor bids and tender submissions, flag exclusions and qualifications, and prepare a bid leveling summary."
+  }
+ ],
+ "cases": [
+  {
+   "q": "whats the min clear width for an exit corridor in a Part 3 building, group C",
+   "want": [
+    "bc-building-code"
+   ]
+  },
+  {
+   "q": "can you summarise the egress requirements for a 6 storey wood frame residential in BC, article numbers pls",
+   "want": [
+    "bc-building-code"
+   ]
+  },
+  {
+   "q": "got a lot at 1234 West 4th, zone RM-3A — how tall can we go and what are the setbacks",
+   "want": [
+    "vancouver-bylaw-lookup"
+   ]
+  },
+  {
+   "q": "need to write up why the building steps back at level 5 and how the cladding responds to the neighbouring heritage house for urban design panel",
+   "want": [
+    "design-rationale-writer"
+   ]
+  },
+  {
+   "q": "draft the policy compliance section for our rezoning app, we're going from RS-1 to a 4 storey townhouse form",
+   "want": [
+    "rezoning-application",
+    "vancouver-bylaw-lookup"
+   ]
+  },
+  {
+   "q": "here are the numbers: site area 5,400 sf, proposed GFA 8,900 sf, 3 stalls. does it work under the zoning?",
+   "want": [
+    "zoning-compliance-checker"
+   ]
+  },
+  {
+   "q": "make me a table of every code requirement by occupancy for the mixed use podium and tower, with our response to each",
+   "want": [
+    "code-compliance-matrix",
+    "bc-building-code"
+   ]
+  },
+  {
+   "q": "what step do we need to hit for a Part 3 building in Vancouver and what airtightness target comes with it",
+   "want": [
+    "energy-step-code"
+   ]
+  },
+  {
+   "q": "write the 07 21 00 insulation section for the spec, thermal batt and exterior continuous",
+   "want": [
+    "spec-writer"
+   ]
+  },
+  {
+   "q": "contractor is asking whether the slab edge detail on A-501 can be changed to a thermal break, help me reply",
+   "want": [
+    "rfi-response"
+   ]
+  },
+  {
+   "q": "here's my scribbled notes from the coordination call with the structural and mech guys, can you tidy into something i can send round",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "prospective client wants a fee for a 12 unit infill. put together a proposal with phases and what's excluded",
+   "want": [
+    "client-proposal"
+   ]
+  },
+  {
+   "q": "we need to be at permit by end of march, work backwards and give me a rough timeline",
+   "want": [
+    "project-schedule"
+   ]
+  },
+  {
+   "q": "rough budget for a 30,000 sf concrete office building in the lower mainland?",
+   "want": [
+    "cost-estimator"
+   ]
+  },
+  {
+   "q": "total up the net and gross from this room schedule and tell me the efficiency",
+   "want": [
+    "area-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "is the washroom layout on level 2 ok for wheelchair turning and door swings?",
+   "want": [
+    "accessibility-review"
+   ]
+  },
+  {
+   "q": "the 1912 brick building on Hastings is on the register, need a write up on what makes it significant and the effect of our addition",
+   "want": [
+    "heritage-assessment"
+   ]
+  },
+  {
+   "q": "got three bids back for the framing package, can you line them up and show where they differ on scope",
+   "want": [
+    "tender-review",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "pull together the key points of this 120 page planning bylaw pdf into a 2 page brief",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "can you put together a 10 slide deck for the community open house, mostly images and big headlines",
+   "want": [
+    "pptx"
+   ]
+  }
+ ],
+ "nothing": [
+  "morning! long day of drawings ahead",
+  "is the planning counter at city hall open on fridays?",
+  "what time is it in Vienna right now",
+  "i think the model is getting too heavy, revit keeps crashing",
+  "just got back from site, rain all day lol",
+  "what's a good name for a small cafe, we are doing the interior",
+  "how do you spell fenestration",
+  "the client keeps changing their mind about the lobby",
+  "thanks, that was helpful",
+  "i need a coffee before the design review"
+ ]
+}

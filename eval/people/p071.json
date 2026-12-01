@@ -1,0 +1,251 @@
+{
+ "who": "에세이 작가 40대. 초고 퇴고와 출판사 제안서 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word (.docx) documents with tracked changes, comments, headings and styles. Use when producing or revising manuscripts, proposals, or formal documents."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split them, and fill forms. Use when a PDF needs to be read, summarized, or manipulated."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and images. Use for slide decks and pitch presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and charts. Use for tracking data, schedules, and budgets in tabular form."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research with source gathering and cited synthesis. Use when a topic needs thorough investigation across many sources."
+  },
+  {
+   "name": "korean-proofread",
+   "desc": "한국어 원고의 맞춤법, 띄어쓰기, 문장부호, 어색한 문장을 교정합니다. 에세이나 산문 초고를 다듬을 때 사용합니다."
+  },
+  {
+   "name": "line-edit",
+   "desc": "Sentence-level editing for prose: tighten wording, vary rhythm, cut redundancy, and flag clichés while preserving the author's voice."
+  },
+  {
+   "name": "developmental-edit",
+   "desc": "Structural feedback on a manuscript: chapter order, pacing, argument arc, and what to cut or expand. Use for big-picture revision of a draft."
+  },
+  {
+   "name": "essay-structure",
+   "desc": "Analyze and restructure personal essays: opening hooks, turning points, scene vs. reflection balance, and endings."
+  },
+  {
+   "name": "book-proposal",
+   "desc": "Draft a publisher-ready book proposal: overview, target readers, comparable titles, marketing plan, chapter outline, and sample chapters."
+  },
+  {
+   "name": "출판사-투고문",
+   "desc": "출판사 투고용 이메일과 기획서를 작성합니다. 기획 의도, 독자층, 경쟁 도서, 저자 소개, 목차 구성을 포함합니다."
+  },
+  {
+   "name": "comp-titles",
+   "desc": "Find and compare similar published books to position a manuscript in the market, with publication year, publisher, and angle."
+  },
+  {
+   "name": "author-bio",
+   "desc": "Write short, medium, and long author bios in third person for proposals, book jackets, and event pages."
+  },
+  {
+   "name": "title-brainstorm",
+   "desc": "Generate and rank candidate book titles, subtitles, and chapter headings with different tones and lengths."
+  },
+  {
+   "name": "citation-check",
+   "desc": "Verify quotations, attributions, dates, and factual claims in nonfiction writing against sources."
+  },
+  {
+   "name": "reader-persona",
+   "desc": "Build target reader profiles for a book: demographics, reading habits, pain points, and where they discover books."
+  },
+  {
+   "name": "query-letter",
+   "desc": "Write a concise query letter to literary agents or editors: hook paragraph, book summary, credentials, and closing."
+  },
+  {
+   "name": "chapter-outline",
+   "desc": "목차와 장별 개요를 설계합니다. 분량 배분, 장 간 흐름, 각 장의 핵심 메시지를 정리합니다."
+  },
+  {
+   "name": "word-count-tracker",
+   "desc": "Track manuscript word counts per chapter and daily writing progress against a deadline, producing a simple schedule."
+  },
+  {
+   "name": "revision-diff",
+   "desc": "Compare two versions of a draft and summarize what changed: cuts, additions, and reordered passages."
+  },
+  {
+   "name": "essay-memory-notes",
+   "desc": "Organize memoir and essay source material: timelines, people, places, and recurring motifs, so scattered notes become usable scenes."
+  },
+  {
+   "name": "publisher-research",
+   "desc": "Research Korean and international publishers: imprints, recent titles, acquisition focus, and submission guidelines."
+  },
+  {
+   "name": "contract-review",
+   "desc": "Review publishing contracts and flag clauses on royalties, rights, advances, exclusivity, and termination in plain language."
+  },
+  {
+   "name": "newsletter-draft",
+   "desc": "Draft and schedule author newsletters and Substack posts, with subject lines and a consistent voice."
+  },
+  {
+   "name": "social-copy",
+   "desc": "인스타그램, 블로그, 뉴스레터용 도서 홍보 문구와 발췌문 카드 문구를 작성합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 초고 맞춤법이랑 띄어쓰기 좀 봐줄래요? 한글 파일에서 복붙했어요.",
+   "want": [
+    "korean-proofread"
+   ]
+  },
+  {
+   "q": "세 번째 꼭지가 너무 늘어지는 느낌인데 문장 좀 쳐내고 리듬 살려주세요",
+   "want": [
+    "line-edit"
+   ]
+  },
+  {
+   "q": "원고 전체 흐름을 한번 봐주세요. 1부 2부 순서가 맞는지, 어디를 덜어내야 할지 모르겠어요",
+   "want": [
+    "developmental-edit",
+    "chapter-outline"
+   ]
+  },
+  {
+   "q": "출판사에 보낼 기획서 초안 써야 하는데 어디서부터 시작해야 할지 모르겠네요",
+   "want": [
+    "book-proposal",
+    "출판사-투고문"
+   ]
+  },
+  {
+   "q": "이 책이랑 비슷한 결로 최근 5년 안에 나온 에세이집 몇 권만 찾아줘",
+   "want": [
+    "comp-titles",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "프로필 소개 3줄짜리랑 10줄짜리 두 버전으로 써줘. 지금 쓰는 건 너무 딱딱해서",
+   "want": [
+    "author-bio"
+   ]
+  },
+  {
+   "q": "제목이 영 안 떠올라요. 부제까지 포함해서 후보 열 개만 뽑아봐요",
+   "want": [
+    "title-brainstorm"
+   ]
+  },
+  {
+   "q": "인용한 문장이 진짜 그 사람이 한 말이 맞는지 확인하고 싶어요. 연도도 헷갈리고",
+   "want": [
+    "citation-check"
+   ]
+  },
+  {
+   "q": "이 책을 누가 읽을까 생각해보면 30대 후반 직장인 여성인데, 그 사람들이 책을 어디서 알게 되는지 정리해줘",
+   "want": [
+    "reader-persona"
+   ]
+  },
+  {
+   "q": "어제 쓴 버전이랑 오늘 고친 버전 뭐가 달라졌는지 한눈에 보고 싶어",
+   "want": [
+    "revision-diff"
+   ]
+  },
+  {
+   "q": "마감이 석 달 남았는데 하루에 얼마나 써야 하는지 계산해서 표로 만들어줘",
+   "want": [
+    "word-count-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이 계약서 인세 조항이랑 2차 저작권 부분이 불리한 건 아닌지 쉬운 말로 설명해줘요",
+   "want": [
+    "contract-review"
+   ]
+  },
+  {
+   "q": "문학동네나 위즈덤하우스 같은 데는 요즘 어떤 에세이를 주로 내는지 알고 싶어요",
+   "want": [
+    "publisher-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "엄마 얘기 쓴 메모가 여기저기 흩어져 있는데 연도별로 정리해서 장면으로 쓸 만한 걸 골라줘",
+   "want": [
+    "essay-memory-notes"
+   ]
+  },
+  {
+   "q": "첫 문장이 약한 것 같아요. 도입부 훅이랑 마무리 어떻게 바꿀지 같이 봐줘",
+   "want": [
+    "essay-structure"
+   ]
+  },
+  {
+   "q": "편집자님께 보낼 투고 메일 본문만 따로 써주세요. 정중하고 짧게요",
+   "want": [
+    "출판사-투고문",
+    "query-letter"
+   ]
+  },
+  {
+   "q": "목차를 12꼭지로 잡았는데 분량 배분이 괜찮은지 봐주세요",
+   "want": [
+    "chapter-outline"
+   ]
+  },
+  {
+   "q": "이 PDF 계약서 스캔본에서 텍스트 좀 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "제안서를 워드 파일로 만들어서 수정 내역이 남게 해줘요",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "책 나오면 인스타에 올릴 홍보 문구랑 발췌문 카드 문구 써줘",
+   "want": [
+    "social-copy"
+   ]
+  },
+  {
+   "q": "구독자들한테 보낼 이번 달 소식 메일 초안 좀 잡아줘요",
+   "want": [
+    "newsletter-draft"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 퇴고하다가 진이 다 빠졌어요 ㅠㅠ",
+  "점심 뭐 먹을지 추천 좀 해줘",
+  "인세가 보통 몇 퍼센트인지 그냥 궁금해서 물어봐요. 일반적인 수치만 알려줘",
+  "서울국제도서전은 올해 몇 월에 열려?",
+  "'어쭙잖다'가 정확히 무슨 뜻이에요?",
+  "어제 목차 얘기하다가 친구랑 싸울 뻔했어요 ㅋㅋ",
+  "한강 작가 노벨상 받은 해가 언제였죠",
+  "제안서 마감이 코앞인데 커피나 한잔 해야겠다",
+  "카페에서 글 쓰면 집중 잘 되는데 이상하죠?",
+  "이번 주말엔 그냥 아무것도 안 쓰고 쉬려고요"
+ ]
+}

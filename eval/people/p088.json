@@ -1,0 +1,258 @@
+{
+ "who": "동네 카페 사장 30대. 메뉴 설명, 인스타 게시글, 원가 계산",
+ "skills": [
+  {
+   "name": "menu-description-writer",
+   "desc": "Write appealing menu item descriptions for cafes and restaurants: flavor notes, ingredients, allergens, and short taglines. Supports Korean and English menu boards."
+  },
+  {
+   "name": "instagram-caption-writer",
+   "desc": "Draft Instagram captions, hashtag sets, and carousel copy for small businesses. Matches brand tone and suggests posting times."
+  },
+  {
+   "name": "카페-인스타-콘텐츠",
+   "desc": "카페 인스타그램 게시글과 릴스 문구를 작성합니다. 신메뉴 소개, 이벤트 공지, 해시태그 추천까지 한 번에 도와줍니다."
+  },
+  {
+   "name": "recipe-cost-calculator",
+   "desc": "Calculate per-serving recipe cost from ingredient prices and yields. Outputs cost breakdown and suggested menu price at a target margin."
+  },
+  {
+   "name": "원가-마진-계산",
+   "desc": "메뉴별 재료 원가율과 마진을 계산하고, 목표 원가율에 맞는 판매가를 제안합니다. 로스율과 부자재 포함 계산 지원."
+  },
+  {
+   "name": "inventory-tracker",
+   "desc": "Track cafe inventory of beans, milk, syrups, and packaging. Flags low stock and suggests reorder quantities."
+  },
+  {
+   "name": "pricing-strategy",
+   "desc": "Analyze menu pricing against competitors and cost structure. Recommends price points, bundles, and promotions."
+  },
+  {
+   "name": "seasonal-menu-planner",
+   "desc": "Plan seasonal drink and dessert menus with ingredient sourcing ideas, launch timeline, and promotion angles."
+  },
+  {
+   "name": "coffee-bean-guide",
+   "desc": "Reference for coffee origins, roast levels, extraction ratios, and tasting notes. Helps write cupping descriptions and pick blends."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, edit, and analyze Excel spreadsheets with formulas, formatting, and charts. Use for any .xlsx or .csv work."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, and styles. Use for contracts, notices, and reports in .docx."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, and fill PDF files. Use when the task involves a .pdf document."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, images, and speaker notes."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Good for market and competitor investigation."
+  },
+  {
+   "name": "상권-경쟁-분석",
+   "desc": "동네 상권과 주변 경쟁 카페를 조사해 가격대, 메뉴, 리뷰 특징을 비교 정리합니다."
+  },
+  {
+   "name": "review-reply-writer",
+   "desc": "Write polite, on-brand replies to customer reviews on Naver, Google, and Instagram, including handling complaints."
+  },
+  {
+   "name": "brand-voice",
+   "desc": "Define and apply a consistent brand voice across menu copy, social posts, and signage. Builds a tone guide from sample text."
+  },
+  {
+   "name": "canva-poster-design",
+   "desc": "Create posters, menu boards, and social images in Canva from a short brief, using brand colors and fonts."
+  },
+  {
+   "name": "event-promo-planner",
+   "desc": "Plan in-store events and promotions such as opening anniversaries, stamp campaigns, and collab pop-ups, with a checklist and schedule."
+  },
+  {
+   "name": "스탬프-쿠폰-설계",
+   "desc": "단골 적립 쿠폰과 스탬프 제도를 설계하고, 할인율이 마진에 미치는 영향을 계산합니다."
+  },
+  {
+   "name": "staff-schedule-builder",
+   "desc": "Build weekly shift schedules for part-time staff with availability, labor-cost estimates, and coverage checks."
+  },
+  {
+   "name": "daily-sales-report",
+   "desc": "Summarize daily and weekly sales from POS exports: best sellers, hourly traffic, and average ticket."
+  },
+  {
+   "name": "tax-bookkeeping-helper",
+   "desc": "Organize receipts and expenses for small business bookkeeping, VAT basics, and monthly summaries."
+  },
+  {
+   "name": "korean-proofreader",
+   "desc": "한국어 문장의 맞춤법, 띄어쓰기, 어색한 표현을 교정하고 더 자연스러운 문장으로 다듬습니다."
+  },
+  {
+   "name": "translate-menu",
+   "desc": "Translate cafe menus and signage between Korean, English, Japanese, and Chinese while keeping drink names and tone natural."
+  },
+  {
+   "name": "image-prompt-crafter",
+   "desc": "Write detailed prompts for AI image generation of food and drink photos with lighting, angle, and styling cues."
+  }
+ ],
+ "cases": [
+  {
+   "q": "신메뉴로 흑임자 라떼 내려고 하는데 메뉴판에 들어갈 설명 두세 줄만 써줘",
+   "want": [
+    "menu-description-writer"
+   ]
+  },
+  {
+   "q": "딸기 시즌 끝나가는데 겨울엔 뭘 내야 손님들이 좋아할까? 재료 구하기 쉬운 걸로",
+   "want": [
+    "seasonal-menu-planner"
+   ]
+  },
+  {
+   "q": "바닐라라떼 한 잔 원가가 대충 얼마쯤 나오는지 같이 계산해보자. 원두 20g에 우유 200ml, 시럽 15ml",
+   "want": [
+    "recipe-cost-calculator",
+    "원가-마진-계산"
+   ]
+  },
+  {
+   "q": "오늘 오픈 3주년이라 인스타에 올릴 글 써야 되는데 감성적으로 부탁드려요",
+   "want": [
+    "카페-인스타-콘텐츠",
+    "instagram-caption-writer"
+   ]
+  },
+  {
+   "q": "아메리카노 4500원인데 우리 동네 다른 집들은 얼마씩 받는지 알아봐줄래?",
+   "want": [
+    "상권-경쟁-분석",
+    "deep-research",
+    "pricing-strategy"
+   ]
+  },
+  {
+   "q": "원가율 30%로 맞추려면 이 케이크 얼마에 팔아야 돼?",
+   "want": [
+    "원가-마진-계산",
+    "recipe-cost-calculator",
+    "pricing-strategy"
+   ]
+  },
+  {
+   "q": "네이버 리뷰에 커피가 너무 시다고 별점 2개 달렸어 ㅠㅠ 뭐라고 답글 달지",
+   "want": [
+    "review-reply-writer"
+   ]
+  },
+  {
+   "q": "POS에서 뽑은 지난달 매출 파일인데 어떤 메뉴가 제일 많이 나갔는지 정리해줘",
+   "want": [
+    "daily-sales-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "알바 세 명 시간표 짜야 돼. 주말엔 두 명 필요하고 민수는 화목 못 나와",
+   "want": [
+    "staff-schedule-builder"
+   ]
+  },
+  {
+   "q": "단골 손님들한테 도장 10개 찍으면 한 잔 주는 거 하면 우리가 손해일까?",
+   "want": [
+    "스탬프-쿠폰-설계",
+    "pricing-strategy"
+   ]
+  },
+  {
+   "q": "메뉴판을 영어로도 만들어야 하는데 외국인 손님이 늘어서요",
+   "want": [
+    "translate-menu"
+   ]
+  },
+  {
+   "q": "이번 주 영수증 모아놨는데 부가세 신고 때 뭐부터 정리해야 해?",
+   "want": [
+    "tax-bookkeeping-helper"
+   ]
+  },
+  {
+   "q": "크리스마스 이벤트 포스터 만들고 싶어요. 빨강 초록 말고 좀 차분한 톤으로",
+   "want": [
+    "canva-poster-design"
+   ]
+  },
+  {
+   "q": "에티오피아 예가체프 산미가 어떤 느낌인지 손님한테 설명할 말 좀 알려줘",
+   "want": [
+    "coffee-bean-guide",
+    "menu-description-writer"
+   ]
+  },
+  {
+   "q": "우유랑 시럽 남은 양 적어놨는데 이번 주에 주문 얼마나 넣어야 할지 봐줘",
+   "want": [
+    "inventory-tracker"
+   ]
+  },
+  {
+   "q": "이 문장 좀 어색한데 고쳐줘. '저희 카페는 항상 고객님들의 행복을 위하여 노력하고 있사옵니다'",
+   "want": [
+    "korean-proofreader"
+   ]
+  },
+  {
+   "q": "사장님 말투가 좀 따뜻하고 장난기 있는 편인데 인스타랑 메뉴판이랑 다 그 느낌으로 통일하고 싶어",
+   "want": [
+    "brand-voice"
+   ]
+  },
+  {
+   "q": "거래처에서 보낸 견적서 PDF에서 원두 단가만 뽑아줄 수 있어?",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "건물주한테 임대료 조정 요청하는 공문 워드로 하나 써줘",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "디저트 사진 AI로 뽑아보고 싶은데 어떻게 프롬프트 쓰면 예쁘게 나와?",
+   "want": [
+    "image-prompt-crafter"
+   ]
+  },
+  {
+   "q": "다음 달 은행 대출 상담 가는데 우리 카페 현황 발표자료 같은 거 만들어야 돼",
+   "want": [
+    "pptx"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 비 와서 그런지 손님이 하나도 없네",
+  "내일 날씨 어때? 영하로 내려가나",
+  "원두 로스팅 온도가 보통 몇 도쯤이야?",
+  "에스프레소 머신 청소하다가 손 데였어 아 진짜",
+  "일본어로 '감사합니다' 어떻게 써?",
+  "요즘 카페 창업 하는 사람들 진짜 많은 것 같지 않아?",
+  "우리 가게 인스타 팔로워가 어느새 2천 명 넘었더라",
+  "월요일은 왜 이렇게 길게 느껴질까",
+  "스타벅스 본사는 어느 나라 회사야?",
+  "점심 뭐 먹을지 모르겠다 추천 좀"
+ ]
+}

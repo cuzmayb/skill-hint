@@ -1,0 +1,298 @@
+{
+ "who": "경제학 박사과정. 계량경제 코드(Stata, Python) 디버깅과 논문 문헌 정리",
+ "skills": [
+  {
+   "name": "stata-debug",
+   "desc": "Debug Stata do-files: read error codes (r(111), r(198), r(2000)), fix merge mismatches, factor-variable syntax, and local/global macro scoping. Produces a minimal reproducible snippet before suggesting a fix."
+  },
+  {
+   "name": "stata-to-python",
+   "desc": "Translate Stata do-files into Python with pandas, statsmodels, linearmodels and pyfixest. Maps reghdfe, xtreg, collapse, reshape and egen to their equivalents and checks that coefficients match."
+  },
+  {
+   "name": "python-econometrics",
+   "desc": "Run and troubleshoot regressions in Python: OLS, IV, panel fixed effects, clustered and robust standard errors with statsmodels, linearmodels and pyfixest."
+  },
+  {
+   "name": "pandas-data-cleaning",
+   "desc": "Clean and merge messy panel datasets in pandas: duplicate keys, missing values, string ID normalization, wide-to-long reshapes and unit-of-observation checks."
+  },
+  {
+   "name": "did-event-study",
+   "desc": "Set up difference-in-differences and event-study designs, including staggered adoption estimators (Callaway-Sant'Anna, Sun-Abraham, de Chaisemartin-D'Haultfoeuille), pre-trend tests and event-time plots."
+  },
+  {
+   "name": "iv-2sls-diagnostics",
+   "desc": "Diagnose instrumental variable specifications: first-stage F, weak-instrument robust inference, overidentification tests, and wording for the exclusion restriction."
+  },
+  {
+   "name": "rd-design",
+   "desc": "Regression discontinuity workflow with rdrobust: bandwidth selection, density manipulation tests, covariate balance, and RD plots in Stata or Python."
+  },
+  {
+   "name": "regression-table-export",
+   "desc": "Export regression results to LaTeX or Word tables with esttab, outreg2, modelsummary and stargazer. Handles multi-column layouts, significance stars, notes and fixed-effect indicator rows."
+  },
+  {
+   "name": "latex-paper",
+   "desc": "Write and fix LaTeX manuscripts: compile errors, table and figure placement, journal templates, beamer slides and cross-reference problems."
+  },
+  {
+   "name": "bibtex-manager",
+   "desc": "Maintain .bib files: remove duplicate entries, normalize citation keys, author names and journal abbreviations, and find citations missing from the bibliography."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Build a structured literature review: collect papers on a topic, group them by theme and identification strategy, and draft a synthesis table with gaps in the literature."
+  },
+  {
+   "name": "paper-summary",
+   "desc": "Summarize an academic paper into research question, data, identification strategy, main results and limitations. Works on PDFs or pasted text."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research with citations. Use for open-ended questions that need many searches, comparison of sources and a written report."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and reformat Word documents (.docx): templates, headings, tables, tracked changes and form-style applications."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and annotate PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx): slide layout, speaker notes, templates and figure placement."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create and edit Excel workbooks (.xlsx): multiple sheets, formulas, formatting and conversion to CSV."
+  },
+  {
+   "name": "논문-초록-교정",
+   "desc": "영어 논문의 초록과 서론을 학술 문체로 교정한다. 어색한 표현, 문법 오류, 모호한 주장 문장을 고치고 수정 이유를 짧게 설명한다."
+  },
+  {
+   "name": "참고문헌-정리",
+   "desc": "참고문헌 목록을 APA, Chicago 또는 저널별 양식에 맞게 정리하고 본문 인용과 목록이 서로 맞는지 점검한다."
+  },
+  {
+   "name": "세미나-발표-준비",
+   "desc": "세미나, 워크숍, 학회 발표의 슬라이드 구성과 시간 배분을 잡고 예상 질문과 답변 초안을 만든다."
+  },
+  {
+   "name": "계량-결과-해석",
+   "desc": "회귀 결과표를 보고 계수의 크기, 유의성, 경제적 의미를 해석하고 결과 섹션 문단 초안을 한국어와 영어로 쓴다."
+  },
+  {
+   "name": "referee-response",
+   "desc": "Draft point-by-point response letters to referee reports and plan the matching manuscript revisions, including how to push back politely."
+  },
+  {
+   "name": "replication-package",
+   "desc": "Prepare a replication package for journal data editors: folder structure, master do-file or run script, README, data availability statement and a clean-run check."
+  },
+  {
+   "name": "robustness-checks",
+   "desc": "Plan robustness and placebo tests for empirical papers: alternative specifications, sample restrictions, outcome definitions, permutation tests and sensitivity to unobservables."
+  },
+  {
+   "name": "research-desk:reference-lookup",
+   "desc": "Verify citations against OpenAlex and arXiv. Checks whether a reference exists, resolves DOIs to clean metadata and lists papers citing or cited by a given paper."
+  },
+  {
+   "name": "jupyter-notebook",
+   "desc": "Create and debug Jupyter notebooks: kernel and environment problems, cell ordering errors, converting notebooks to scripts or PDF."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Use git for research code: branch and commit habits, undoing mistakes, resolving merge conflicts, and keeping data files out of the repository."
+  },
+  {
+   "name": "matplotlib-figures",
+   "desc": "Make publication-quality figures with matplotlib and seaborn: coefficient plots, binned scatters, event-study plots, consistent fonts and export at journal resolution."
+  }
+ ],
+ "cases": [
+  {
+   "q": "do파일 돌리는데 merge m:1 하다가 id가 master에서 unique하지 않다고 뜨는데 왜 이러지",
+   "want": [
+    "stata-debug"
+   ]
+  },
+  {
+   "q": "처치 시점이 주마다 다 달라서 TWFE 쓰면 안 된다고 하시는데 그럼 어떻게 추정해야 돼요?",
+   "want": [
+    "did-event-study"
+   ]
+  },
+  {
+   "q": "첫 단계 F값이 6밖에 안 나오는데 이 도구변수 그냥 써도 되나요",
+   "want": [
+    "iv-2sls-diagnostics"
+   ]
+  },
+  {
+   "q": "Stata에서 돌린 reghdfe 결과를 파이썬으로 똑같이 재현해야 하는데 계수가 살짝 달라",
+   "want": [
+    "stata-to-python",
+    "python-econometrics"
+   ]
+  },
+  {
+   "q": "저널에서 데이터랑 코드 정리해서 올리라는데 뭐부터 해야 해요?",
+   "want": [
+    "replication-package"
+   ]
+  },
+  {
+   "q": "리뷰어 2가 샘플 선택에 결과가 민감한 것 같다고 하는데 어떤 분석 추가해야 할까",
+   "want": [
+    "robustness-checks",
+    "referee-response"
+   ]
+  },
+  {
+   "q": "관련 논문 스무 편 읽어야 하는데 주제별로 묶어서 표로 정리하고 싶어",
+   "want": [
+    "literature-review"
+   ]
+  },
+  {
+   "q": "이 pdf 논문 핵심만 다섯 줄로 알려줘",
+   "want": [
+    "paper-summary",
+    "pdf"
+   ]
+  },
+  {
+   "q": "다음주 목요일 워크숍에서 15분 발표하는데 구성 좀 같이 짜줘",
+   "want": [
+    "세미나-발표-준비",
+    "pptx"
+   ]
+  },
+  {
+   "q": "표 3에 계수가 0.034인데 이게 경제적으로 큰 건지 모르겠어",
+   "want": [
+    "계량-결과-해석"
+   ]
+  },
+  {
+   "q": "bib 파일에 같은 논문이 키만 다르게 세 번씩 들어가 있어서 정리해야 돼",
+   "want": [
+    "bibtex-manager"
+   ]
+  },
+  {
+   "q": "인용한 논문들이 진짜 있는 건지 확인해줘. AI가 만든 가짜가 섞인 거 같아서",
+   "want": [
+    "research-desk:reference-lookup"
+   ]
+  },
+  {
+   "q": "초록 영어가 너무 어색한데 봐줄 수 있어?",
+   "want": [
+    "논문-초록-교정"
+   ]
+  },
+  {
+   "q": "회귀 결과를 논문에 들어갈 표 모양으로 바로 뽑고 싶어요",
+   "want": [
+    "regression-table-export"
+   ]
+  },
+  {
+   "q": "RDD 그림 그리고 bandwidth 정해야 하는데 어디서부터 해야 할지 모르겠네",
+   "want": [
+    "rd-design"
+   ]
+  },
+  {
+   "q": "통계청에서 받은 파일에 시트가 열두 개인데 하나로 합쳐서 패널 만들어야 해",
+   "want": [
+    "xlsx",
+    "pandas-data-cleaning"
+   ]
+  },
+  {
+   "q": "지도교수님이랑 다음주에 볼 건데, 이 주제 최근 연구 동향 깊게 좀 조사해줘",
+   "want": [
+    "deep-research",
+    "literature-review"
+   ]
+  },
+  {
+   "q": "coefficient plot 논문용으로 깔끔하게 그려줘",
+   "want": [
+    "matplotlib-figures",
+    "dataviz"
+   ]
+  },
+  {
+   "q": "tex 컴파일하면 Undefined control sequence 뜨는데 어디가 문제야?",
+   "want": [
+    "latex-paper"
+   ]
+  },
+  {
+   "q": "학회 참가 신청서 워드 양식에 맞춰서 내용 채워야 돼",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "오늘 stata 라이선스 갱신 메일 왔는데 귀찮다 나중에 하자",
+   "want": []
+  },
+  {
+   "q": "논문 쓰다 머리 아파서 점심 뭐 먹을지 모르겠어",
+   "want": []
+  },
+  {
+   "q": "파이썬 3.12 언제 나온 거였지?",
+   "want": []
+  },
+  {
+   "q": "고정효과랑 확률효과 차이가 뭐였더라 개념만 짧게 알려줘",
+   "want": []
+  },
+  {
+   "q": "어제 세미나 발표 너무 떨려서 망한 것 같아 ㅠㅠ",
+   "want": []
+  },
+  {
+   "q": "reference 줄 때마다 교수님이 늦게 주셔서 짜증나",
+   "want": []
+  },
+  {
+   "q": "한국은행 기준금리 지금 몇 퍼센트야?",
+   "want": []
+  },
+  {
+   "q": "do파일 이름은 그냥 01_clean.do 이런 식으로 계속 써왔어, 참고로 말해둠",
+   "want": []
+  },
+  {
+   "q": "git이 무슨 단어의 약자였지?",
+   "want": []
+  },
+  {
+   "q": "우리 학교 도서관 오늘 몇 시까지 열어?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 stata 라이선스 갱신 메일 왔는데 귀찮다 나중에 하자",
+  "논문 쓰다 머리 아파서 점심 뭐 먹을지 모르겠어",
+  "파이썬 3.12 언제 나온 거였지?",
+  "고정효과랑 확률효과 차이가 뭐였더라 개념만 짧게 알려줘",
+  "어제 세미나 발표 너무 떨려서 망한 것 같아 ㅠㅠ",
+  "reference 줄 때마다 교수님이 늦게 주셔서 짜증나",
+  "한국은행 기준금리 지금 몇 퍼센트야?",
+  "do파일 이름은 그냥 01_clean.do 이런 식으로 계속 써왔어, 참고로 말해둠",
+  "git이 무슨 단어의 약자였지?",
+  "우리 학교 도서관 오늘 몇 시까지 열어?"
+ ]
+}

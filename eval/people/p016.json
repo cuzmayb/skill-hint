@@ -1,0 +1,279 @@
+{
+ "who": "UI/UX 디자이너 5년차, 이커머스 앱. 사용자 인터뷰 정리와 카피 다듬기에 사용",
+ "skills": [
+  {
+   "name": "user-interview-synthesis",
+   "desc": "Turn raw user interview transcripts and notes into themes, pain points, quotes, and insight statements. Supports affinity mapping and JTBD framing."
+  },
+  {
+   "name": "ux-copy-polish",
+   "desc": "Refine microcopy for buttons, empty states, error messages, and onboarding. Checks tone, length, and consistency against a voice guide."
+  },
+  {
+   "name": "한글-카피-다듬기",
+   "desc": "한국어 UI 문구와 마케팅 카피를 자연스럽고 간결하게 다듬습니다. 번역투, 중복 표현, 존댓말 톤 불일치를 잡아줍니다."
+  },
+  {
+   "name": "design:user-research",
+   "desc": "Plan and run user research: write screeners, discussion guides, and recruit criteria for usability tests and interviews."
+  },
+  {
+   "name": "design:design-critique",
+   "desc": "Give structured feedback on a design covering hierarchy, usability, visual consistency, and accessibility."
+  },
+  {
+   "name": "design:accessibility-review",
+   "desc": "Audit screens against WCAG 2.2: contrast, touch target size, focus order, and screen reader labels."
+  },
+  {
+   "name": "design:handoff-spec",
+   "desc": "Generate developer handoff specs from a design: spacing, states, tokens, and edge cases."
+  },
+  {
+   "name": "usability-test-report",
+   "desc": "Summarize usability test sessions into a report with task success rates, severity-rated issues, and recommendations."
+  },
+  {
+   "name": "persona-builder",
+   "desc": "Build data-backed personas and empathy maps from interview and survey findings."
+  },
+  {
+   "name": "journey-map",
+   "desc": "Create customer journey maps with stages, touchpoints, emotions, and opportunity areas for e-commerce flows."
+  },
+  {
+   "name": "ab-test-analyzer",
+   "desc": "Analyze A/B test results for conversion experiments: significance, lift, sample size, and a plain-language readout."
+  },
+  {
+   "name": "이커머스-전환율-진단",
+   "desc": "상품 상세, 장바구니, 결제 퍼널의 이탈 구간을 진단하고 개선 가설을 제안합니다."
+  },
+  {
+   "name": "survey-analysis",
+   "desc": "Clean and analyze survey responses, including open-ended answers coded into categories, with charts and summary stats."
+  },
+  {
+   "name": "design-system-docs",
+   "desc": "Write component documentation for a design system: usage guidelines, do/don't examples, props, and token references."
+  },
+  {
+   "name": "app-store-listing-copy",
+   "desc": "Write and localize app store titles, subtitles, descriptions, and release notes within character limits."
+  },
+  {
+   "name": "competitor-teardown",
+   "desc": "Analyze competitor apps and flows: screenshot walkthroughs, feature comparison tables, and UX pattern notes."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents with headings, tables, comments, and tracked changes."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations from outlines or notes, with layouts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create, and edit Excel spreadsheets with formulas, formatting, and charts."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDFs, merge or split files, and fill forms."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report with sources and a summary of findings."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into minutes with decisions, action items, and owners."
+  },
+  {
+   "name": "stakeholder-update",
+   "desc": "Draft concise status updates and design review summaries for PMs, engineers, and leadership."
+  },
+  {
+   "name": "프로토타입-리뷰-정리",
+   "desc": "디자인 리뷰나 프로토타입 테스트에서 나온 피드백을 항목별로 분류하고 우선순위를 매겨 정리합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "인터뷰 8개 녹취록 돌려놨는데 비슷한 얘기끼리 묶어서 큰 주제 몇 개로 뽑아줄 수 있어?",
+   "want": [
+    "user-interview-synthesis"
+   ]
+  },
+  {
+   "q": "장바구니에 담고 결제 안 하고 나가는 사람이 너무 많아서 왜 그런지 가설 좀 세워봐야 돼요",
+   "want": [
+    "이커머스-전환율-진단"
+   ]
+  },
+  {
+   "q": "이 에러 문구 '결제에 실패하였습니다. 다시 시도하여 주시기 바랍니다' 좀 부드럽게 바꿔줘",
+   "want": [
+    "ux-copy-polish",
+    "한글-카피-다듬기"
+   ]
+  },
+  {
+   "q": "다음 주 사용성 테스트 하는데 참가자 모집 조건이랑 질문지 초안 짜줘",
+   "want": [
+    "design:user-research"
+   ]
+  },
+  {
+   "q": "개발팀한테 넘길 건데 이 화면 상태별로 간격이랑 토큰 정리해서 문서로 만들어줘",
+   "want": [
+    "design:handoff-spec"
+   ]
+  },
+  {
+   "q": "온보딩 3번째 화면에서 버튼 글자 대비가 약한 것 같은데 접근성 기준 맞는지 봐줘",
+   "want": [
+    "design:accessibility-review"
+   ]
+  },
+  {
+   "q": "A안이랑 B안 결제버튼 테스트 결과 나왔는데 이거 유의미한 건지 모르겠어",
+   "want": [
+    "ab-test-analyzer"
+   ]
+  },
+  {
+   "q": "설문 주관식 답변 400개쯤 되는데 카테고리로 분류해서 비율 보고 싶어요",
+   "want": [
+    "survey-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "인터뷰에서 나온 20대 여성 쇼핑 패턴으로 대표 유저 프로필 하나 만들어줘",
+   "want": [
+    "persona-builder"
+   ]
+  },
+  {
+   "q": "쿠팡이랑 무신사 앱에서 상품 찾는 흐름이 어떻게 다른지 비교해보고 싶어",
+   "want": [
+    "competitor-teardown",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이번 디자인 리뷰에서 나온 코멘트 중구난방인데 우선순위 매겨서 정리 좀",
+   "want": [
+    "프로토타입-리뷰-정리"
+   ]
+  },
+  {
+   "q": "고객이 앱 설치부터 첫 구매까지 어떤 감정으로 가는지 한 장으로 그려보자",
+   "want": [
+    "journey-map"
+   ]
+  },
+  {
+   "q": "이 시안 위계나 일관성 면에서 어디가 약한지 냉정하게 평가해줘",
+   "want": [
+    "design:design-critique"
+   ]
+  },
+  {
+   "q": "버튼 컴포넌트 사용 가이드 쓰는 중인데 do/don't 예시 문장 같이 만들어줘",
+   "want": [
+    "design-system-docs"
+   ]
+  },
+  {
+   "q": "오늘 팀 미팅 녹음 풀어놨어. 결정된 거랑 누가 뭐 하기로 했는지만 뽑아줘",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "PM님께 이번 주 디자인 진행상황 슬랙에 올릴 건데 짧게 써줘",
+   "want": [
+    "stakeholder-update"
+   ]
+  },
+  {
+   "q": "리서치 결과를 발표용으로 슬라이드 10장 정도로 만들어줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "첨부한 PDF 리포트에서 표만 뽑아서 엑셀로 옮겨줄래?",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "앱스토어 업데이트 노트 쓰는데 글자 수 제한 맞춰서 영어로도 같이 부탁",
+   "want": [
+    "app-store-listing-copy"
+   ]
+  },
+  {
+   "q": "한국 모바일 쇼핑에서 간편결제 선호도 변화 트렌드 출처 달아서 조사해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을지 모르겠다 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "피그마 요즘 왜 이렇게 느려지지",
+   "want": []
+  },
+  {
+   "q": "오늘 인터뷰 끝나고 너무 피곤해요",
+   "want": []
+  },
+  {
+   "q": "버튼 radius 보통 몇 px 쓰는 게 일반적이야?",
+   "want": []
+  },
+  {
+   "q": "아 어제 사용성 테스트 하다가 참가자가 폰 떨어뜨림 ㅋㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "결제 쪽 담당 개발자분 이름이 뭐였더라",
+   "want": []
+  },
+  {
+   "q": "나 내일 연차라서 리뷰는 모레로 미뤄야겠다",
+   "want": []
+  },
+  {
+   "q": "한국어 존댓말이랑 반말 영어로 뭐라고 해?",
+   "want": []
+  },
+  {
+   "q": "엑셀 단축키 중에 행 삭제하는 거 뭐였지",
+   "want": []
+  },
+  {
+   "q": "회의가 너무 길어져서 머리 아프네",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을지 모르겠다 ㅋㅋ",
+  "피그마 요즘 왜 이렇게 느려지지",
+  "오늘 인터뷰 끝나고 너무 피곤해요",
+  "버튼 radius 보통 몇 px 쓰는 게 일반적이야?",
+  "아 어제 사용성 테스트 하다가 참가자가 폰 떨어뜨림 ㅋㅋㅋ",
+  "결제 쪽 담당 개발자분 이름이 뭐였더라",
+  "나 내일 연차라서 리뷰는 모레로 미뤄야겠다",
+  "한국어 존댓말이랑 반말 영어로 뭐라고 해?",
+  "엑셀 단축키 중에 행 삭제하는 거 뭐였지",
+  "회의가 너무 길어져서 머리 아프네"
+ ]
+}

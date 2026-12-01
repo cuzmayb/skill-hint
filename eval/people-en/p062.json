@@ -1,0 +1,264 @@
+{
+ "who": "Second-year computer science undergraduate in Kolkata; uses Claude to understand algorithms, debug assignments and prepare for coding interviews",
+ "skills": [
+  {
+   "name": "algo-explainer",
+   "desc": "Explains algorithms and data structures step by step with dry runs on small inputs, complexity analysis, and intuition for why they work. Covers sorting, graphs, DP, trees, greedy and divide and conquer."
+  },
+  {
+   "name": "dsa-patterns",
+   "desc": "Maps coding problems to common patterns such as two pointers, sliding window, binary search on answer, monotonic stack, and backtracking. Helps pick an approach before writing code."
+  },
+  {
+   "name": "leetcode-coach",
+   "desc": "Coaches through LeetCode and similar practice problems with graded hints instead of full solutions. Tracks topics practiced and suggests the next problem by difficulty."
+  },
+  {
+   "name": "interview-prep",
+   "desc": "Runs mock technical interviews for software internships and entry-level roles. Gives feedback on communication, edge cases, and time and space complexity."
+  },
+  {
+   "name": "dynamic-programming-helper",
+   "desc": "Guides through defining DP states, transitions, base cases, and space optimisation. Converts recursion with memoization to bottom-up tables."
+  },
+  {
+   "name": "complexity-analyzer",
+   "desc": "Works out time and space complexity of code and recurrences, including the master theorem and amortized analysis. Flags hidden costs like string concatenation in loops."
+  },
+  {
+   "name": "debug-assistant",
+   "desc": "Systematic debugging for student programs in C, C++, Java and Python. Reads error messages, compiler output and stack traces, then narrows down the faulty line with minimal repro steps."
+  },
+  {
+   "name": "superpowers:systematic-debugging",
+   "desc": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes. Forms hypotheses and verifies them one at a time."
+  },
+  {
+   "name": "cpp-stl-guide",
+   "desc": "Reference and examples for the C++ standard template library: vectors, maps, sets, priority queues, iterators and algorithms. Useful for competitive programming style code."
+  },
+  {
+   "name": "python-tutor",
+   "desc": "Explains Python concepts, idioms and standard library usage for learners. Reviews short scripts for style and common beginner mistakes."
+  },
+  {
+   "name": "java-oop-helper",
+   "desc": "Helps with Java object oriented assignments: classes, inheritance, interfaces, generics, collections and exceptions. Explains compile errors in plain words."
+  },
+  {
+   "name": "os-concepts",
+   "desc": "Explains operating system topics such as process scheduling, deadlocks, semaphores, paging and virtual memory, and file systems, with worked numerical examples."
+  },
+  {
+   "name": "dbms-sql-helper",
+   "desc": "Helps with database coursework: ER diagrams, normalization to 3NF and BCNF, relational algebra, and writing and optimizing SQL queries."
+  },
+  {
+   "name": "computer-networks-notes",
+   "desc": "Summarises networking topics like the OSI and TCP/IP models, subnetting, routing protocols, TCP congestion control and HTTP. Includes subnetting practice questions."
+  },
+  {
+   "name": "discrete-math-solver",
+   "desc": "Step by step help with discrete mathematics: logic, proofs by induction, combinatorics, recurrence relations, graph theory and modular arithmetic."
+  },
+  {
+   "name": "git-github-basics",
+   "desc": "Guides students through git workflows: commits, branches, merges, resolving conflicts, pull requests and fixing mistakes safely."
+  },
+  {
+   "name": "latex-assignments",
+   "desc": "Writes and fixes LaTeX documents for assignments and lab reports, including algorithms, pseudocode blocks, tables and equations."
+  },
+  {
+   "name": "study-planner",
+   "desc": "Builds exam and placement preparation schedules from a syllabus and available days. Uses spaced repetition and weekly revision slots."
+  },
+  {
+   "name": "flashcards",
+   "desc": "Turns notes or topics into Q&A flashcards and short quizzes for revision. Exports to Anki-compatible CSV."
+  },
+  {
+   "name": "resume-builder",
+   "desc": "Creates and improves one-page resumes for students, with project bullets, skills sections and ATS-friendly formatting."
+  },
+  {
+   "name": "project-ideas",
+   "desc": "Suggests and scopes software projects for portfolios and college submissions, with a tech stack, milestones and a README outline."
+  },
+  {
+   "name": "web-dev-starter",
+   "desc": "Helps beginners build small web apps with HTML, CSS, JavaScript, React and Node. Explains routing, fetch and basic REST APIs."
+  },
+  {
+   "name": "ml-basics",
+   "desc": "Introduces machine learning concepts and sklearn code: regression, classification, overfitting, train/test split and evaluation metrics, with small worked notebooks."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including headings, tables, tracked changes and formatting. Use for reports and assignment write-ups."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use when the task involves a PDF document such as lecture slides or question papers."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with layouts, speaker notes and images. Useful for seminar and project presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting and charts. Handles cleaning CSV data and summary tables."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and produces a cited report. Use for surveys, comparisons and literature-style reading lists."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you explain how dijkstra works with a small example, i keep getting confused why it fails with negative edges",
+   "want": [
+    "algo-explainer"
+   ]
+  },
+  {
+   "q": "given an array and k, find the longest subarray with sum <= k. no idea which approach to use here",
+   "want": [
+    "dsa-patterns",
+    "leetcode-coach"
+   ]
+  },
+  {
+   "q": "my c++ code gives segmentation fault only when n > 1000, here's the code",
+   "want": [
+    "debug-assistant",
+    "superpowers:systematic-debugging"
+   ]
+  },
+  {
+   "q": "whats the time complexity of this recursive function T(n) = 2T(n/2) + n log n",
+   "want": [
+    "complexity-analyzer"
+   ]
+  },
+  {
+   "q": "i have a google online assessment next week for internship. can you take my mock interview, ask me a medium question",
+   "want": [
+    "interview-prep"
+   ]
+  },
+  {
+   "q": "coin change problem, i know its dp but i cant figure out the state and transition",
+   "want": [
+    "dynamic-programming-helper"
+   ]
+  },
+  {
+   "q": "explain round robin vs priority scheduling and solve this gantt chart question for avg waiting time",
+   "want": [
+    "os-concepts"
+   ]
+  },
+  {
+   "q": "convert this table to 3NF, there are partial dependencies i think",
+   "want": [
+    "dbms-sql-helper"
+   ]
+  },
+  {
+   "q": "given 192.168.10.0/24 divide it into 4 subnets and tell me the ranges",
+   "want": [
+    "computer-networks-notes"
+   ]
+  },
+  {
+   "q": "prove by induction that 1+2+...+n = n(n+1)/2 and also the sum of cubes one",
+   "want": [
+    "discrete-math-solver"
+   ]
+  },
+  {
+   "q": "i accidentally committed to main instead of my branch and pushed, how do i undo it without breaking my teammates stuff",
+   "want": [
+    "git-github-basics"
+   ]
+  },
+  {
+   "q": "my semester exams start in 3 weeks, 6 subjects, and placements prep also. make me a schedule",
+   "want": [
+    "study-planner"
+   ]
+  },
+  {
+   "q": "make me 20 quick questions from these dbms notes to revise before tomorrow",
+   "want": [
+    "flashcards"
+   ]
+  },
+  {
+   "q": "need to make a one page resume for summer internship applications, i only have 2 projects",
+   "want": [
+    "resume-builder"
+   ]
+  },
+  {
+   "q": "java assignment says create abstract class Shape with subclasses but im getting 'cannot instantiate' error",
+   "want": [
+    "java-oop-helper",
+    "debug-assistant"
+   ]
+  },
+  {
+   "q": "this is the question paper, can you pull out all the questions on trees from it",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "need to give a 10 min seminar on consensus algorithms next week, can you make slides",
+   "want": [
+    "pptx",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "my lab record has to be in word format with the output tables, help me put these experiments together",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "what are all the ways people compare transformer vs rnn for text, find some good papers and summarise",
+   "want": [
+    "deep-research",
+    "ml-basics"
+   ]
+  },
+  {
+   "q": "how does the cleanup of this code look, any way to make it shorter and cleaner?",
+   "want": [
+    "simplify",
+    "python-tutor"
+   ]
+  },
+  {
+   "q": "should i use bfs or dfs for the word ladder problem? my teammate says either works",
+   "want": [
+    "dsa-patterns",
+    "algo-explainer"
+   ]
+  }
+ ],
+ "nothing": [
+  "ugh my wifi keeps dropping in the hostel, so annoying",
+  "what's the capital of australia",
+  "thanks that makes sense now",
+  "i have my operating systems exam tomorrow and i'm so nervous lol",
+  "which is better for a laptop, 8gb or 16gb ram?",
+  "my friend got a placement at tcs today, feeling a bit low honestly",
+  "how many days are there between 14 march and 2 june",
+  "i was reading about the history of the internet, arpanet is kinda cool",
+  "just finished my python assignment, finally",
+  "can you recommend a good biryani place near salt lake"
+ ]
+}

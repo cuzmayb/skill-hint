@@ -1,0 +1,259 @@
+{
+ "who": "제조업체 구매 담당 7년차. 견적 비교표, 협력사 메일, 납기 관리",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with formatting, tables, headers, and tracked changes. Use when the user needs a formal letter, report, or template as a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split pages, and fill forms. Use when working with PDF contracts, quotations, or specifications."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts, and speaker notes. Use for slide decks and internal briefings."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, conditional formatting, and charts. Use for data cleanup, calculations, and tabular reports."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that produces a cited report. Use for market scans, supplier background checks, and technology comparisons."
+  },
+  {
+   "name": "quote-comparison",
+   "desc": "Build a side-by-side supplier quotation comparison table normalizing unit price, MOQ, payment terms, lead time, and tooling cost, and highlight the lowest total landed cost."
+  },
+  {
+   "name": "견적-비교표",
+   "desc": "여러 협력사의 견적서를 받아 단가, 납기, 결제조건, 운송비를 한 표로 정리하고 총소요비용(TCO) 기준으로 순위를 매깁니다."
+  },
+  {
+   "name": "supplier-email-drafter",
+   "desc": "Draft professional emails to suppliers in English or Korean: RFQ requests, price negotiation, delay inquiries, and follow-ups. Adjusts tone to the relationship stage."
+  },
+  {
+   "name": "협력사-메일-작성",
+   "desc": "협력사에 보내는 업무 메일 초안을 작성합니다. 견적 요청, 납기 독촉, 단가 인하 협상, 불량 클레임 메일을 정중한 비즈니스 어투로 씁니다."
+  },
+  {
+   "name": "delivery-tracker",
+   "desc": "Track purchase order delivery dates, flag late or at-risk shipments, and generate an expedite list sorted by urgency and production impact."
+  },
+  {
+   "name": "po-management",
+   "desc": "Create and manage purchase orders: PO numbering, line items, delivery schedules, partial receipts, and open-PO status reports."
+  },
+  {
+   "name": "rfq-builder",
+   "desc": "Generate request-for-quotation packages with specifications, quantities, delivery requirements, evaluation criteria, and a supplier response template."
+  },
+  {
+   "name": "supplier-scorecard",
+   "desc": "Evaluate suppliers on quality, on-time delivery, price competitiveness, and responsiveness. Produces a periodic scorecard and ranking."
+  },
+  {
+   "name": "협력사-평가",
+   "desc": "협력사 정기 평가표를 만듭니다. 품질, 납기 준수율, 가격 경쟁력, 대응 속도를 점수화하고 등급을 부여합니다."
+  },
+  {
+   "name": "negotiation-prep",
+   "desc": "Prepare for price and contract negotiations: BATNA, target and walk-away prices, concession plan, and talking points based on cost breakdown."
+  },
+  {
+   "name": "cost-breakdown",
+   "desc": "Analyze a part's should-cost: material, processing, labor, overhead, and margin. Helps challenge supplier price increases with evidence."
+  },
+  {
+   "name": "contract-review",
+   "desc": "Review supply and purchase agreements for risky clauses: liability, penalties for late delivery, price adjustment, warranty, and termination terms."
+  },
+  {
+   "name": "incoterms-guide",
+   "desc": "Explain Incoterms (FOB, CIF, DDP, EXW) and who bears cost and risk at each point. Useful for import purchasing and freight quotes."
+  },
+  {
+   "name": "inventory-planning",
+   "desc": "Calculate safety stock, reorder points, and EOQ from usage history and lead times. Suggests order quantities to avoid shortages and excess."
+  },
+  {
+   "name": "mrp-helper",
+   "desc": "Turn production plans and BOMs into material requirement lists with order timing, netting against on-hand stock and open POs."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "한국어와 영어 비즈니스 문서 번역. 기술 사양서, 계약서, 메일의 전문 용어를 일관되게 번역하고 어투를 맞춥니다."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn meeting notes or transcripts into structured minutes with decisions, action items, owners, and due dates."
+  },
+  {
+   "name": "weekly-report",
+   "desc": "Compile a weekly purchasing status report: orders placed, savings achieved, open issues, and upcoming deliveries, ready to send to management."
+  },
+  {
+   "name": "cost-saving-report",
+   "desc": "Quantify and report cost reduction results (VE, supplier switch, renegotiation) versus baseline, with annualized savings and a summary chart."
+  },
+  {
+   "name": "quality-claim-handler",
+   "desc": "Handle defective-parts claims: document the defect, compute claim cost, draft a corrective action request (8D) to the supplier, and track closure."
+  },
+  {
+   "name": "market-price-watch",
+   "desc": "Research raw material price trends (steel, copper, resin, aluminum) and exchange rates to support timing and price negotiation decisions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "A사, B사, C사 견적서 세 개 받았는데 한 장으로 비교해줘. 납기랑 운송비까지 넣어서",
+   "want": [
+    "견적-비교표",
+    "quote-comparison"
+   ]
+  },
+  {
+   "q": "이 부품 중국 업체가 단가 12% 올려달라는데 원가 구조가 어떻게 되는지 같이 따져볼 수 있을까요",
+   "want": [
+    "cost-breakdown",
+    "negotiation-prep"
+   ]
+  },
+  {
+   "q": "어제 약속한 납기가 이틀 지났는데 아직 소식이 없어요. 부드럽게 재촉하는 메일 써줘",
+   "want": [
+    "협력사-메일-작성",
+    "supplier-email-drafter"
+   ]
+  },
+  {
+   "q": "이번 주 입고 예정 PO 중에 생산에 영향 줄 만한 거 위험한 순서로 뽑아줘",
+   "want": [
+    "delivery-tracker"
+   ]
+  },
+  {
+   "q": "신규 금형 업체 3곳에 견적 요청 보내야 하는데 사양서랑 평가 기준 포함해서 패키지 만들어줘",
+   "want": [
+    "rfq-builder"
+   ]
+  },
+  {
+   "q": "상반기 협력사 평가 시즌이라 품질이랑 납기 준수율 점수 매겨서 등급 나눠야 해",
+   "want": [
+    "협력사-평가",
+    "supplier-scorecard"
+   ]
+  },
+  {
+   "q": "FOB 부산이랑 CIF 상하이 중에 우리가 뭘 더 부담하게 되는지 헷갈려",
+   "want": [
+    "incoterms-guide"
+   ]
+  },
+  {
+   "q": "이 공급계약서에 납기 지연 시 페널티 조항이 우리한테 불리한 건 아닌지 봐줘",
+   "want": [
+    "contract-review"
+   ]
+  },
+  {
+   "q": "월 사용량 평균 800개에 리드타임 3주인데 안전재고 얼마로 잡아야 돼?",
+   "want": [
+    "inventory-planning"
+   ]
+  },
+  {
+   "q": "다음 달 생산계획 BOM 기준으로 발주해야 할 자재 목록이랑 시점 뽑아줘",
+   "want": [
+    "mrp-helper"
+   ]
+  },
+  {
+   "q": "올해 단가 협상으로 절감한 금액을 연간으로 환산해서 팀장님 보고용으로 정리해야 해요",
+   "want": [
+    "cost-saving-report",
+    "pptx",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "불량 로트 들어왔는데 협력사한테 8D 보내야 하고 클레임 금액도 계산해야 돼",
+   "want": [
+    "quality-claim-handler"
+   ]
+  },
+  {
+   "q": "알루미늄 시세가 요즘 어떤지 조사해서 발주 타이밍 잡는 데 참고하고 싶어",
+   "want": [
+    "market-price-watch",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이 PDF 견적서에서 품목별 단가 표만 엑셀로 뽑아줄 수 있어?",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "Please translate this spec sheet into Korean, keep technical terms consistent",
+   "want": [
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "방금 끝난 협력사 미팅 녹취 정리해서 누가 뭘 언제까지 하는지 뽑아줘",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "금요일 팀 보고용으로 이번 주 발주 현황이랑 이슈 정리한 주간보고 만들어야 해",
+   "want": [
+    "weekly-report",
+    "docx"
+   ]
+  },
+  {
+   "q": "내일 단가 인하 협상인데 우리가 어디까지 양보해도 되는지 전략 좀 짜줘",
+   "want": [
+    "negotiation-prep"
+   ]
+  },
+  {
+   "q": "신규 협력사 후보 회사 배경이랑 재무상태, 평판 좀 조사해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "발주서 번호 체계 만들고 분할 입고 관리되는 양식 하나 만들어줘",
+   "want": [
+    "po-management",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "견적 비교 결과를 임원 설명용 슬라이드 몇 장으로 만들어줘",
+   "want": [
+    "pptx"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까 고민이야",
+  "7년차인데 슬슬 이직 생각이 드네. 그냥 푸념이야",
+  "내일 납기 때문에 마음이 불안하다 ㅠㅠ",
+  "달러 환율 지금 얼마야?",
+  "협력사 사장님이 갑자기 골프 치자는데 어떻게 거절하지",
+  "엑셀 단축키 중에 행 삽입하는 거 뭐였더라",
+  "이번 달 단가 올라서 팀 분위기 좀 다운됐어",
+  "MOQ가 영어로 �の약자였지?",
+  "보고서 쓰다 보니 오늘 하루 다 갔네",
+  "한국 추석 연휴 언제까지야 올해"
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "who": "영한 출판번역가 15년차. 번역 초벌 비교와 용어 통일 표 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) including tracked changes, comments, headings, and tables. Use when the user wants to produce or modify a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and annotate PDF files. Use when working with PDF documents, including extracting text and tables."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, filters, and charts. Use when the user wants to build or analyze tabular data in .xlsx or .csv files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and images."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research with citations and produce a structured report. Use for in-depth investigation of a topic that needs many sources."
+  },
+  {
+   "name": "translation-diff",
+   "desc": "Compare two or more translation drafts of the same source text side by side, highlighting differences in word choice, sentence structure, omissions, and additions."
+  },
+  {
+   "name": "glossary-builder",
+   "desc": "Extract recurring terms and proper nouns from a manuscript and build a bilingual glossary table with preferred renderings, variants, and usage notes."
+  },
+  {
+   "name": "용어통일-점검",
+   "desc": "원고 전체에서 같은 원어가 서로 다른 역어로 번역된 곳을 찾아내 목록으로 보여주고, 통일안을 제안합니다. 용어집과 대조하는 기능도 포함합니다."
+  },
+  {
+   "name": "proofreader",
+   "desc": "Proofread prose for typos, spacing, punctuation, and grammar errors. Supports Korean and English text and reports each correction with its location."
+  },
+  {
+   "name": "한글맞춤법-교정",
+   "desc": "한국어 문장의 맞춤법, 띄어쓰기, 외래어 표기, 문장부호를 점검하고 수정 이유를 설명합니다. 출판용 원고 교정에 맞춰져 있습니다."
+  },
+  {
+   "name": "style-guide-check",
+   "desc": "Check a manuscript against a publisher's house style guide: numerals, quotation marks, italics, footnote format, transliteration of foreign names."
+  },
+  {
+   "name": "naturalness-review",
+   "desc": "Review translated Korean prose for translationese: awkward passive voice, overuse of pronouns, calqued syntax, and stiff phrasing. Suggests more natural alternatives."
+  },
+  {
+   "name": "source-check",
+   "desc": "Verify quotes, dates, statistics, and bibliographic details in a manuscript against primary sources and flag mismatches."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references and bibliographies in APA, MLA, Chicago, or Korean academic styles. Converts between citation styles."
+  },
+  {
+   "name": "footnote-manager",
+   "desc": "Track, renumber, and reconcile footnotes and endnotes across chapters of a long manuscript, and convert between footnote and endnote layouts."
+  },
+  {
+   "name": "chapter-summarizer",
+   "desc": "Summarize chapters or long sections of a book into short outlines, key arguments, and character or concept lists."
+  },
+  {
+   "name": "character-name-tracker",
+   "desc": "Keep a register of character names, titles, honorifics, and speech levels in fiction translation so that they remain consistent across chapters."
+  },
+  {
+   "name": "번역-견적서",
+   "desc": "원고 분량(원고지 매수, 단어 수)과 난이도로 번역료를 계산하고 출판사에 보낼 견적서와 일정표를 만듭니다."
+  },
+  {
+   "name": "contract-reviewer",
+   "desc": "Read publishing and freelance contracts and flag clauses on royalties, rights, deadlines, payment terms, and termination in plain language."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails to editors, authors, and agents in Korean or English with the right level of formality."
+  },
+  {
+   "name": "work-log",
+   "desc": "Keep a daily log of translation progress by chapter and page count, and estimate the remaining schedule against the deadline."
+  },
+  {
+   "name": "wordcount-stats",
+   "desc": "Count words, characters, and pages in source and target files, and compare the length ratio between original and translation by chapter."
+  },
+  {
+   "name": "term-lookup",
+   "desc": "Look up specialized terms in dictionaries, corpora, and parallel texts to find attested translations in a given field such as law, medicine, or philosophy."
+  },
+  {
+   "name": "deep-reader",
+   "desc": "Close-read a difficult passage of the source text: parse syntax, identify allusions and wordplay, and explain ambiguous readings before translating."
+  },
+  {
+   "name": "romanization-converter",
+   "desc": "Convert foreign names and place names to Korean according to the 외래어 표기법 and suggest standard forms."
+  },
+  {
+   "name": "book-blurb-writer",
+   "desc": "Write a translator's note, afterword, or back-cover copy for a translated book."
+  },
+  {
+   "name": "markdown-notes",
+   "desc": "Capture and organize working notes in Markdown, with links between notes and simple tagging."
+  }
+ ],
+ "cases": [
+  {
+   "q": "1장 초벌 두 개 있는데 같은 문단끼리 나란히 놓고 어디가 다른지 좀 보여줄래?",
+   "want": [
+    "translation-diff"
+   ]
+  },
+  {
+   "q": "A본이랑 B본 번역 비교해서 빠진 문장이나 더해진 부분 있는지 표시해줘",
+   "want": [
+    "translation-diff"
+   ]
+  },
+  {
+   "q": "이 책에서 자꾸 나오는 개념어들 뽑아서 영한 용어표 만들어줘. 선호 역어랑 변형도 칸 나눠서",
+   "want": [
+    "glossary-builder"
+   ]
+  },
+  {
+   "q": "원고 전체에서 'agency'를 어떤 데는 행위주체, 어떤 데는 행위성으로 옮겼거든. 흩어진 거 찾아서 하나로 맞춰야 해",
+   "want": [
+    "용어통일-점검",
+    "glossary-builder"
+   ]
+  },
+  {
+   "q": "용어집 엑셀로 정리해서 줄 맞추고 필터 걸어줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "번역투가 심한 것 같아. '~에 의해 ~되어진다' 같은 거 다 잡아서 자연스럽게 고쳐줄 수 있어?",
+   "want": [
+    "naturalness-review"
+   ]
+  },
+  {
+   "q": "교정지 넘기기 전에 띄어쓰기랑 맞춤법만 한번 훑어줘",
+   "want": [
+    "한글맞춤법-교정",
+    "proofreader"
+   ]
+  },
+  {
+   "q": "출판사 편집 지침에 숫자는 아라비아로, 따옴표는 겹낫표 쓰라는데 우리 원고가 그대로 돼 있는지 확인해줘",
+   "want": [
+    "style-guide-check"
+   ]
+  },
+  {
+   "q": "저자가 인용한 연도랑 통계가 맞는지 원문 찾아서 대조해주세요",
+   "want": [
+    "source-check"
+   ]
+  },
+  {
+   "q": "각주가 3장부터 번호가 꼬였어. 전체 다시 맞춰줘",
+   "want": [
+    "footnote-manager"
+   ]
+  },
+  {
+   "q": "참고문헌을 시카고 스타일로 통일해야 하는데 몇 개는 APA로 돼 있어요",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "이 소설에 인물이 서른 명쯤 나오는데 호칭이랑 말투가 장마다 흔들려. 정리표 좀",
+   "want": [
+    "character-name-tracker"
+   ]
+  },
+  {
+   "q": "독일 인명이랑 지명 한글 표기 외래어표기법대로 맞는지 봐줘. Schwarzenbach, Böblingen 이런 거",
+   "want": [
+    "romanization-converter"
+   ]
+  },
+  {
+   "q": "이 문장 도저히 구조가 안 잡혀. 관계절이 세 겹으로 들어가 있고 말장난도 있는 것 같은데 해석부터 같이 해보자",
+   "want": [
+    "deep-reader"
+   ]
+  },
+  {
+   "q": "철학 쪽 용어인데 기존 번역서에서 'Dasein'을 어떻게 옮겼는지 사례 좀 찾아줘",
+   "want": [
+    "term-lookup",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "원고 400매 정도, 난이도 중상이고 3월 말까지. 견적서 만들어서 편집자한테 보낼 수 있게 해줘",
+   "want": [
+    "번역-견적서"
+   ]
+  },
+  {
+   "q": "계약서 PDF 받았는데 인세랑 2차 저작권 쪽이 이상해 보여. 불리한 조항 있는지 읽어줘",
+   "want": [
+    "contract-reviewer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "오늘 12쪽 했고 마감까지 열흘 남았는데 이 속도면 되나? 기록해두고 계산해줘",
+   "want": [
+    "work-log"
+   ]
+  },
+  {
+   "q": "원문 대비 번역문 분량 비율이 장별로 어떻게 되는지 알고 싶어",
+   "want": [
+    "wordcount-stats"
+   ]
+  },
+  {
+   "q": "역자 후기 초안 써야 하는데 책 소개 쪽으로 뼈대만 잡아줘",
+   "want": [
+    "book-blurb-writer"
+   ]
+  },
+  {
+   "q": "편집자님께 마감 이틀 연장 부탁드리는 메일 정중하게 써줘",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "출판 번역 시장에서 최근 AI 초벌 활용이 어느 정도인지 자료 여러 군데서 찾아서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을지 모르겠다. 오늘 날씨 추우니까 국물 있는 거?",
+  "요즘 눈이 너무 피곤하네. 하루 종일 원고만 봐서 그런가",
+  "영국에서 'flat'이랑 'apartment' 차이가 뭐였지?",
+  "오늘 번역 진도 완전 망했다 ㅋㅋ 커피나 한 잔 해야지",
+  "2024년 노벨문학상 누가 받았지?",
+  "내일 편집자 미팅이 몇 시였더라, 기억이 안 나네",
+  "이 책 저자가 쓴 다른 책 제목이 뭐였는지 혹시 알아?",
+  "PDF 파일 열 때마다 맥북이 느려지는 건 왜 그런 걸까",
+  "용어가 너무 어려워서 머리 아프다... 그냥 오늘은 일찍 쉬어야겠어",
+  "엑셀 단축키 중에 셀 병합하는 거 뭐였지? 그냥 갑자기 생각나서"
+ ]
+}

@@ -1,0 +1,268 @@
+{
+ "who": "대학 교양 강사. 강의안, 퀴즈 문항, 과제 피드백 초안",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents (.docx) including tracked changes, comments, headings, and tables. Use when the user wants to produce or revise a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split, and annotate PDF files. Use for any task where a PDF is the input or the desired output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with layouts, speaker notes, and images. Use when creating slide decks or lecture slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and manipulate Excel spreadsheets with formulas, formatting, and charts. Use when working with tabular data like grade books or score sheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for literature surveys, background briefings, and fact-checked summaries."
+  },
+  {
+   "name": "lecture-planner",
+   "desc": "Design a semester syllabus or a single-session lesson plan with learning objectives, activities, timing, and assessment alignment. Supports backward design."
+  },
+  {
+   "name": "quiz-generator",
+   "desc": "Generate multiple-choice, true/false, and short-answer quiz items from source material, with answer keys and distractor rationales. Tags items by Bloom's taxonomy level."
+  },
+  {
+   "name": "rubric-builder",
+   "desc": "Create analytic and holistic grading rubrics with criteria, performance levels, and point weights for essays, presentations, and projects."
+  },
+  {
+   "name": "feedback-drafter",
+   "desc": "Draft constructive, specific written feedback on student assignments based on a rubric and the student's submission. Keeps tone encouraging and actionable."
+  },
+  {
+   "name": "과제-피드백-작성",
+   "desc": "학생 리포트나 과제물에 대한 피드백 초안을 작성합니다. 잘한 점, 보완할 점, 다음 단계 제안 순서로 정리하며 교수자의 말투에 맞춰 조정합니다."
+  },
+  {
+   "name": "exam-item-analysis",
+   "desc": "Analyze exam results to compute item difficulty, discrimination index, and distractor effectiveness, and flag items that should be revised."
+  },
+  {
+   "name": "문항-출제-도우미",
+   "desc": "교양 과목 중간·기말고사 문항을 출제하고 난이도와 정답 근거를 함께 정리합니다. 객관식, 단답형, 서술형 모두 지원합니다."
+  },
+  {
+   "name": "slide-notes-writer",
+   "desc": "Write speaker notes and talking points for each slide of a lecture deck, including transition sentences and suggested pauses for discussion."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references and in-text citations in APA 7, MLA 9, Chicago, or KCI-style Korean journals. Cleans up messy bibliographies."
+  },
+  {
+   "name": "reading-list-curator",
+   "desc": "Build annotated reading lists for a course, grouped by week or theme, with short summaries and estimated reading time for students."
+  },
+  {
+   "name": "plagiarism-check-helper",
+   "desc": "Compare student submissions against provided sources and flag suspiciously similar passages, producing a neutral summary for instructor review."
+  },
+  {
+   "name": "discussion-prompt-generator",
+   "desc": "Create open-ended discussion questions and in-class activity prompts from a reading or lecture topic, with follow-up probes for different levels."
+  },
+  {
+   "name": "syllabus-docx-formatter",
+   "desc": "Turn a draft course outline into a polished syllabus document with schedule table, grading policy, and academic integrity statement."
+  },
+  {
+   "name": "강의계획서-작성",
+   "desc": "대학 교양 강의계획서를 주차별 계획, 평가 비율, 수업 목표 형식으로 작성합니다. 학교 양식에 맞춰 항목을 채워 줍니다."
+  },
+  {
+   "name": "gradebook-calculator",
+   "desc": "Compute weighted course grades from attendance, midterm, final, and assignment scores in a spreadsheet, apply curves, and export a grade summary."
+  },
+  {
+   "name": "lms-announcement-writer",
+   "desc": "Draft short course announcements and emails to students for LMS posting, such as deadline reminders, exam notices, and schedule changes."
+  },
+  {
+   "name": "summarize-paper",
+   "desc": "Summarize an academic article into key claims, method, findings, and limitations, in plain language suitable for undergraduates."
+  },
+  {
+   "name": "plain-language-rewriter",
+   "desc": "Rewrite dense academic or technical text into simple language for general-education students while keeping accuracy."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate between Korean and English with attention to academic register and terminology consistency across a document."
+  },
+  {
+   "name": "flashcard-maker",
+   "desc": "Create study flashcards and review sheets from lecture notes or textbook chapters, exportable to CSV for Anki."
+  },
+  {
+   "name": "survey-designer",
+   "desc": "Design course evaluation and student feedback surveys with Likert items and open questions, and summarize responses."
+  },
+  {
+   "name": "image-slide-visuals",
+   "desc": "Generate simple diagrams, concept maps, and infographics to illustrate lecture slides."
+  },
+  {
+   "name": "email-reply-drafter",
+   "desc": "학생 문의 메일에 대한 답장 초안을 정중한 어조로 작성합니다. 성적 이의제기, 결석 사유, 면담 요청 등 상황별 문구를 제공합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "다음 학기 교양 '현대사회와 윤리' 15주차 강의안 틀 좀 잡아줘. 주차별 목표랑 활동까지",
+   "want": [
+    "lecture-planner",
+    "강의계획서-작성"
+   ]
+  },
+  {
+   "q": "3주차 강의 내용 가지고 객관식 10문제 만들어줘. 정답 해설도 같이",
+   "want": [
+    "quiz-generator",
+    "문항-출제-도우미"
+   ]
+  },
+  {
+   "q": "기말 문항 풀어본 결과 엑셀로 정리해놨는데 어떤 문제가 너무 쉬웠는지 보고 싶어",
+   "want": [
+    "exam-item-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "학생 리포트 40개 채점해야 하는데 기준표부터 먼저 만들고 싶네요",
+   "want": [
+    "rubric-builder"
+   ]
+  },
+  {
+   "q": "이 학생 과제 읽고 피드백 초안 써줘. 논지는 괜찮은데 근거가 약해",
+   "want": [
+    "feedback-drafter",
+    "과제-피드백-작성"
+   ]
+  },
+  {
+   "q": "출석 10 중간 30 기말 40 과제 20으로 성적 계산해야 해. 파일 첨부했어",
+   "want": [
+    "gradebook-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "강의 PPT 각 슬라이드마다 말할 내용 대본처럼 적어줄 수 있어?",
+   "want": [
+    "slide-notes-writer",
+    "pptx"
+   ]
+  },
+  {
+   "q": "학생들한테 다음 주 시험 범위 공지 올려야 하는데 문구 좀 다듬어줘",
+   "want": [
+    "lms-announcement-writer"
+   ]
+  },
+  {
+   "q": "어떤 학생이 성적 이의제기 메일을 보냈어요. 정중하게 거절하는 답장 써줘야 해요",
+   "want": [
+    "email-reply-drafter"
+   ]
+  },
+  {
+   "q": "이 논문 학부 1학년이 읽기엔 너무 어려워서 쉽게 풀어서 설명해주고 싶어",
+   "want": [
+    "plain-language-rewriter",
+    "summarize-paper"
+   ]
+  },
+  {
+   "q": "참고문헌 목록이 엉망인데 APA로 통일해줘",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "수업 시간에 토론 시키려는데 이 글 읽고 던질 만한 질문 몇 개 뽑아줘",
+   "want": [
+    "discussion-prompt-generator"
+   ]
+  },
+  {
+   "q": "강의평가용 설문 문항 만들어줘. 5점 척도랑 서술형 섞어서",
+   "want": [
+    "survey-designer"
+   ]
+  },
+  {
+   "q": "기후변화 주제로 이번 학기 읽힐 자료 목록 좀 짜야 하는데 주차별로 묶어서",
+   "want": [
+    "reading-list-curator",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "학생 보고서 두 개가 문장이 너무 비슷한데 베낀 건지 확인해보고 싶어",
+   "want": [
+    "plagiarism-check-helper"
+   ]
+  },
+  {
+   "q": "이 PDF 교재 3장 핵심만 뽑아서 시험 대비 암기 카드로 만들어줘",
+   "want": [
+    "flashcard-maker",
+    "pdf"
+   ]
+  },
+  {
+   "q": "강의계획서 초안을 학교 제출용 워드 파일로 깔끔하게 만들어줘",
+   "want": [
+    "syllabus-docx-formatter",
+    "docx"
+   ]
+  },
+  {
+   "q": "행동경제학 최근 연구 동향 조사해서 출처 달린 보고서로 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "영어 원문 abstract를 한국어로 번역하는데 용어 통일 좀 신경써줘",
+   "want": [
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "수업에서 쓸 개념도나 도식 이미지가 필요해. 인지부조화 설명용으로",
+   "want": [
+    "image-slide-visuals"
+   ]
+  },
+  {
+   "q": "5분짜리 퀴즈 서술형 하나랑 그걸 채점할 기준도 같이 만들어줘",
+   "want": [
+    "quiz-generator",
+    "rubric-builder"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 수업 끝나고 나니까 목이 너무 아프다 ㅠㅠ",
+  "아리스토텔레스는 몇 년도에 태어났어?",
+  "이번 학기는 학생들 분위기가 예전보다 조용한 편이네요",
+  "퀴즈쇼 같은 예능 요즘 뭐가 재밌어?",
+  "점심 뭐 먹을까 추천해줘",
+  "'피드백'이라는 단어 영어 발음이 어떻게 돼?",
+  "학생들이 과제를 내고 나면 마음이 홀가분해지는 건 나도 마찬가지야 ㅎㅎ",
+  "오늘 서울 날씨 어때?",
+  "강의실 마이크가 또 안 되네. 짜증난다",
+  "슬라이드 넘기는 리모컨 배터리 규격이 뭐였지?"
+ ]
+}

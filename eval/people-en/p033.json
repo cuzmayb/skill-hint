@@ -1,0 +1,262 @@
+{
+ "who": "Bookkeeper in Adelaide serving tradespeople on Xero; uses Claude to categorise odd transactions and write plain-English summaries for clients",
+ "skills": [
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets (.xlsx and .csv), including formulas, pivot-style summaries and formatting. Use when the user wants to build or clean a workbook or analyse tabular data."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents (.docx) with headings, tables, letterheads and tracked changes. Use for letters, reports and anything the user wants as a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and fill PDF files. Use when the user hands over a PDF such as a statement, invoice or form."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations from an outline or data. Use for slide decks, client presentations and meeting packs."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a question and return a sourced, cited report. Use for in-depth investigation of rules, rates, products or markets."
+  },
+  {
+   "name": "xero:bank-rec",
+   "desc": "Reconcile Xero bank feeds against statements and flag unmatched, duplicate or out-of-period transactions. Suggests matches and spots items stuck in the reconciliation queue."
+  },
+  {
+   "name": "xero:chart-of-accounts",
+   "desc": "Suggest account codes and tax rates for unusual transactions in a Xero chart of accounts. Helps decide between expense, asset, drawings and loan treatment."
+  },
+  {
+   "name": "xero:invoice-follow-up",
+   "desc": "Draft polite but firm payment reminders for overdue Xero invoices, tuned by how many days late. Produces email and SMS wording for tradie clients."
+  },
+  {
+   "name": "xero:report-export",
+   "desc": "Pull and tidy Xero reports such as profit and loss, balance sheet, aged receivables and GST summaries into clean tables ready to send."
+  },
+  {
+   "name": "bas-prep",
+   "desc": "Prepare Australian Business Activity Statements: work out GST collected and paid, PAYG withholding and instalments, and tick off labels like 1A, 1B, W1 and W2. Checks figures against the ledger before lodging."
+  },
+  {
+   "name": "gst-checker",
+   "desc": "Check GST treatment on purchases and sales under Australian rules, including input-taxed, GST-free and mixed-use items. Flags likely coding errors such as GST claimed on wages or fines."
+  },
+  {
+   "name": "payg-super",
+   "desc": "Calculate PAYG withholding and superannuation guarantee for employees and contractors, and check super due dates. Covers the Super Guarantee rate, quarterly deadlines and Single Touch Payroll issues."
+  },
+  {
+   "name": "client-summary",
+   "desc": "Turn financial figures into a plain-English summary a non-accountant can follow, with what changed, why, and what to do next. Written for small business owners, not for other accountants."
+  },
+  {
+   "name": "tradie-job-costing",
+   "desc": "Work out job profitability for trade businesses: materials, labour, subcontractors, vehicle costs and markup. Helps price quotes and explain why a job lost money."
+  },
+  {
+   "name": "ato-rules-lookup",
+   "desc": "Look up current ATO guidance on deductions, instant asset write-off, work vehicles, tools, home office and record-keeping. Cites the relevant ruling or fact sheet."
+  },
+  {
+   "name": "tax-deductions",
+   "desc": "Decide whether an expense is deductible for a sole trader or small company, including work clothes, tools, phone, vehicle logbooks and mixed private use. Gives a short reasoned answer."
+  },
+  {
+   "name": "receipt-ocr",
+   "desc": "Extract date, supplier, amount and GST from photos of receipts and supplier invoices, and output rows ready to enter in the books. Handles crumpled and handwritten receipts."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft clear, friendly business emails and replies in a chosen tone. Use for client queries, chasing missing records and explaining fees."
+  },
+  {
+   "name": "client-onboarding",
+   "desc": "Build onboarding checklists and request lists for new bookkeeping clients: Xero access, bank feeds, prior returns, ABN and super details. Produces a welcome email and document list."
+  },
+  {
+   "name": "csv-cleanup",
+   "desc": "Clean and normalise messy CSV exports and bank statement files: fix dates, split columns, remove duplicates and unify supplier names before import."
+  },
+  {
+   "name": "xero:csv-import",
+   "desc": "Format bank statement and transaction CSVs to match Xero's import templates, with correct date formats, amount columns and reference fields."
+  },
+  {
+   "name": "fee-quote",
+   "desc": "Draft fee quotes and engagement letters for bookkeeping work, with scope, monthly pricing and exclusions. Helps decide hourly versus fixed fee."
+  },
+  {
+   "name": "month-end-checklist",
+   "desc": "Step-by-step month-end close checklist for small business books: reconcile, clear suspense, check payroll liabilities, review aged debtors and lock the period."
+  },
+  {
+   "name": "sole-trader-vs-company",
+   "desc": "Explain the tax and admin differences between operating as a sole trader, partnership or Pty Ltd, and when switching structure makes sense. Plain-language comparison."
+  },
+  {
+   "name": "contractor-vs-employee",
+   "desc": "Assess whether a worker is an employee or independent contractor under Australian rules, including the results test and ABN issues, and what it means for super and PAYG."
+  },
+  {
+   "name": "budget-forecast",
+   "desc": "Build simple cash-flow forecasts and budgets for small businesses with seasonal income, including ATO payment and GST set-aside planning."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn call transcripts or rough notes into tidy minutes with decisions and follow-up actions. Good for client catch-ups."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you do the bas for dave's plumbing this quarter, gst figures are in xero",
+   "want": [
+    "bas-prep"
+   ]
+  },
+  {
+   "q": "client bought a ute for the business through the company, 62k, how should i code it and is gst claimable on the lot",
+   "want": [
+    "xero:chart-of-accounts",
+    "gst-checker",
+    "ato-rules-lookup"
+   ]
+  },
+  {
+   "q": "got a $4,300 deposit on the feed that matches nothing. no invoice, client says it might be a customer paying cash for a job. what do i do with it",
+   "want": [
+    "xero:bank-rec",
+    "xero:chart-of-accounts"
+   ]
+  },
+  {
+   "q": "write up this months numbers for my sparky client, he hates anything with jargon. profit was down 12% and he thinks the ato took it",
+   "want": [
+    "client-summary"
+   ]
+  },
+  {
+   "q": "he's 45 days overdue on 3 invoices, need something firm but not rude",
+   "want": [
+    "xero:invoice-follow-up",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "is a carpenter's steel cap boots and hi-vis shirts deductible or just the boots",
+   "want": [
+    "tax-deductions",
+    "ato-rules-lookup"
+   ]
+  },
+  {
+   "q": "I've got 40 photos of crumpled bunnings receipts from a client's glovebox, can you turn them into rows i can enter",
+   "want": [
+    "receipt-ocr"
+   ]
+  },
+  {
+   "q": "bank csv from CBA has dates as 1/2/26 and amounts in one column with minus for debits, xero keeps rejecting it",
+   "want": [
+    "xero:csv-import",
+    "csv-cleanup"
+   ]
+  },
+  {
+   "q": "new client starting monday, a tiling business, what do i need off him",
+   "want": [
+    "client-onboarding"
+   ]
+  },
+  {
+   "q": "he pays his offsider cash and says its a mate helping out. is that a problem",
+   "want": [
+    "contractor-vs-employee",
+    "payg-super"
+   ]
+  },
+  {
+   "q": "how much super do i owe for the quarter on 3 apprentices and when is it due",
+   "want": [
+    "payg-super"
+   ]
+  },
+  {
+   "q": "job cost this bathroom reno for my client, he reckons he lost money but i think he undercharged on labour",
+   "want": [
+    "tradie-job-costing"
+   ]
+  },
+  {
+   "q": "what's the current instant asset write off threshold",
+   "want": [
+    "ato-rules-lookup",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "put together the profit and loss and aged debtors for the last 6 months into something i can email",
+   "want": [
+    "xero:report-export",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "quote for a new client, about 60 transactions a month, payroll for 2 staff, bas quarterly. fixed monthly fee?",
+   "want": [
+    "fee-quote"
+   ]
+  },
+  {
+   "q": "is it worth my electrician client going to a pty ltd, he's making about 140k",
+   "want": [
+    "sole-trader-vs-company"
+   ]
+  },
+  {
+   "q": "summarise this pdf bank statement and pull out the transactions over $1000",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "going through the books at end of june, whats the order i should do things in",
+   "want": [
+    "month-end-checklist"
+   ]
+  },
+  {
+   "q": "my roofer client is quiet in winter, can we work out how much cash he needs to keep aside for gst and tax",
+   "want": [
+    "budget-forecast"
+   ]
+  },
+  {
+   "q": "tidy up my call notes from the meeting with the plumbers, just a list of what we agreed",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "i keep hitting 'unreconciled' on the same four transactions, they're from the wrong month",
+   "want": [
+    "xero:bank-rec"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that worked",
+  "what's the capital of south australia's neighbouring state again, forgot",
+  "ugh the xero feed is down again today, anyone else having this",
+  "i need coffee before the quarter end rush hits",
+  "how do you spell accommodation",
+  "my client sent me a nice email thanking me for the invoice, made my day",
+  "just finished a long day of reconciling, brain is mush",
+  "what time is it in perth right now",
+  "the quarterly bas deadline snuck up on me again this year lol",
+  "my daughter is starting uni next year and wants a laptop, any suggestions"
+ ]
+}

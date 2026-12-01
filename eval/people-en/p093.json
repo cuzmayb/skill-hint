@@ -1,0 +1,266 @@
+{
+ "who": "Film composer in London; uses Claude for cue sheets, licensing questions and drafting emails to directors",
+ "skills": [
+  {
+   "name": "cue-sheet-builder",
+   "desc": "Builds broadcast and film music cue sheets from a timecoded cue list, with titles, writers, publishers, PRO shares, usage type and durations. Exports in formats accepted by PRS for Music, PPL and distributors."
+  },
+  {
+   "name": "music-licensing:sync-license-drafter",
+   "desc": "Drafts synchronisation and master use licence terms for film and TV, covering territory, term, media, fees and credit. Flags common clauses to negotiate."
+  },
+  {
+   "name": "music-licensing:clearance-tracker",
+   "desc": "Tracks clearance status for samples, library tracks and pre-existing recordings across a production. Records rights holders, quotes, approvals and expiry dates."
+  },
+  {
+   "name": "royalty-statement-reconciler",
+   "desc": "Reconciles PRS, MCPS and publisher royalty statements against cue sheets and registered works. Highlights missing, underpaid or duplicated lines."
+  },
+  {
+   "name": "work-registration-helper",
+   "desc": "Prepares work registration submissions for PROs and collecting societies, including ISWC lookups, splits and writer IPI numbers. Checks for inconsistent metadata."
+  },
+  {
+   "name": "composer-contracts:commission-agreement-review",
+   "desc": "Reviews composer commission and package deal agreements, summarising fees, rights retained, buyout terms, reversion and delivery schedules. Highlights risky clauses."
+  },
+  {
+   "name": "spotting-notes",
+   "desc": "Turns director spotting session notes and timecodes into an organised cue list with intent, tempo, tone and hit points per cue. Keeps revision history by picture lock version."
+  },
+  {
+   "name": "director-email-drafter",
+   "desc": "Drafts clear, diplomatic emails to directors, producers and music supervisors about cue feedback, revisions, deadlines and delivery. Adjusts tone from warm to firm."
+  },
+  {
+   "name": "film-scoring-tempo-calc",
+   "desc": "Calculates tempo, bar numbers, click tracks and hit point positions from timecode and frame rate. Converts between SMPTE, bars and beats and handles 23.976 and 24 fps."
+  },
+  {
+   "name": "stem-delivery-checklist",
+   "desc": "Generates delivery checklists for stems, mixes and alt versions to dubbing mixers and post houses. Covers naming conventions, sample rate, bit depth, sync pops and print masters."
+  },
+  {
+   "name": "orchestration-notes",
+   "desc": "Helps plan instrumentation, ranges, divisi and doublings for orchestral and hybrid scores. Gives practical notes on player counts, session budgets and score preparation."
+  },
+  {
+   "name": "session-budget-planner",
+   "desc": "Builds recording session budgets covering orchestra, players, studio hire, engineers, contractors and union rates. Compares scenarios and totals against the package fee."
+  },
+  {
+   "name": "music-supervisor-brief-response",
+   "desc": "Responds to music supervisor briefs and pitch requests, suggesting references, writing short pitch text and organising demo submissions."
+  },
+  {
+   "name": "uk-music-copyright-guide",
+   "desc": "Explains UK and EU music copyright, performing rights, mechanical rights, moral rights and term of protection. Gives general information, not legal advice."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Creates invoices and fee schedules for composing work in GBP, with VAT, staged payments and PO numbers. Tracks what is outstanding."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and produces a cited summary. Good for background on companies, rights holders, festivals and industry rules."
+  },
+  {
+   "name": "docx",
+   "desc": "Creates and edits Word documents with headings, tables, tracked changes and comments. Use for contracts, letters and formatted reports."
+  },
+  {
+   "name": "pdf",
+   "desc": "Reads, extracts text from and fills PDF files. Handles forms, merging and splitting."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Creates and edits spreadsheets with formulas, formatting and charts. Use for budgets, tracking tables and data clean-up."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds slide decks with layouts, images and speaker notes. Use for pitch decks and presentations."
+  },
+  {
+   "name": "calendar-scheduler",
+   "desc": "Plans deadlines and milestone calendars from delivery dates, picture lock dates and session bookings. Flags clashes and tight turnarounds."
+  },
+  {
+   "name": "meeting-notes-summarizer",
+   "desc": "Summarises call and meeting transcripts into decisions, action items and follow-ups with owners and dates."
+  },
+  {
+   "name": "reference-track-analysis",
+   "desc": "Analyses a reference piece described by the user to break down its harmony, texture, tempo, instrumentation and structure. Useful for temp track matching."
+  },
+  {
+   "name": "festival-submission-tracker",
+   "desc": "Tracks film festival and awards submissions for scores, with deadlines, eligibility rules, fees and required materials."
+  },
+  {
+   "name": "bio-and-press-writer",
+   "desc": "Writes composer bios, press releases, website copy and award entries in a consistent professional voice. Adjusts length for different outlets."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got the spotting notes from sam for reel 3, can you turn them into a proper cue list. 3m4 to 3m9 and he wants the 3m6 much sparser",
+   "want": [
+    "spotting-notes"
+   ]
+  },
+  {
+   "q": "need to submit the cue sheet for episode 2 to PRS by friday, here's the cue list with durations and splits",
+   "want": [
+    "cue-sheet-builder",
+    "work-registration-helper"
+   ]
+  },
+  {
+   "q": "the director wants a harder ending on 5m2 but i think it'll kill the tension. how do i say that without sounding precious",
+   "want": [
+    "director-email-drafter"
+   ]
+  },
+  {
+   "q": "can i use a 30 second clip of a 1960s recording in my film trailer if the label is dead",
+   "want": [
+    "uk-music-copyright-guide",
+    "music-licensing:clearance-tracker"
+   ]
+  },
+  {
+   "q": "my mcps statement came in and i'm sure there's a cue missing from the BBC broadcast, can you check",
+   "want": [
+    "royalty-statement-reconciler"
+   ]
+  },
+  {
+   "q": "picture lock moved again. new cut is 24fps instead of 23.976, what does that do to my click for 2m3 at 92bpm",
+   "want": [
+    "film-scoring-tempo-calc"
+   ]
+  },
+  {
+   "q": "write up the licence for the production company to use my theme in the trailer, UK and Ireland, 2 years, all media",
+   "want": [
+    "music-licensing:sync-license-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "heres the package deal pdf from the producers, can you tell me whats dodgy before i sign",
+   "want": [
+    "composer-contracts:commission-agreement-review",
+    "pdf"
+   ]
+  },
+  {
+   "q": "what do i need to put on the stems for the dubbing stage, they keep sending me emails about it",
+   "want": [
+    "stem-delivery-checklist"
+   ]
+  },
+  {
+   "q": "40 piece strings, 6 brass at air lyndhurst for 2 days, what's that going to cost me roughly",
+   "want": [
+    "session-budget-planner"
+   ]
+  },
+  {
+   "q": "invoice for the second payment on the feature, 30% of 45k plus vat, PO is 88213",
+   "want": [
+    "invoice-generator"
+   ]
+  },
+  {
+   "q": "give me a timeline working back from the 14 march dub so i know when mockups, recording and mixing need to be done",
+   "want": [
+    "calendar-scheduler"
+   ]
+  },
+  {
+   "q": "can you find out who actually owns the publishing on this library track, label says one thing and the PRO database says another",
+   "want": [
+    "deep-research",
+    "music-licensing:clearance-tracker"
+   ]
+  },
+  {
+   "q": "the temp track is that cold shimmery thing from arrival, what's making it work harmonically so i can write something similar but not a rip",
+   "want": [
+    "reference-track-analysis"
+   ]
+  },
+  {
+   "q": "paste of my call with the music sup, can you pull out what i need to do next",
+   "want": [
+    "meeting-notes-summarizer"
+   ]
+  },
+  {
+   "q": "need a short bio for the bafta long list thing, 150 words, mention the two features and the doc",
+   "want": [
+    "bio-and-press-writer"
+   ]
+  },
+  {
+   "q": "which festivals can my score actually be entered for, it premiered at a festival already",
+   "want": [
+    "festival-submission-tracker",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "how do i split the 50% writer share between me and my additional composer, 70/30 on 12 cues",
+   "want": [
+    "cue-sheet-builder",
+    "work-registration-helper"
+   ]
+  },
+  {
+   "q": "put together a budget sheet for the whole score with the fee, orchestrator, copyist, players and my own cut",
+   "want": [
+    "session-budget-planner",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "music sup sent a brief for a thriller trailer, 90 sec, want dark and pulsing. can you help me reply and pitch something",
+   "want": [
+    "music-supervisor-brief-response"
+   ]
+  },
+  {
+   "q": "can you make a short deck to pitch myself for a period drama, 8 slides or so",
+   "want": [
+    "pptx",
+    "bio-and-press-writer"
+   ]
+  },
+  {
+   "q": "how many bars is 2m5 if it runs 1:12 at 104",
+   "want": [
+    "film-scoring-tempo-calc"
+   ]
+  },
+  {
+   "q": "i need to chase them for the cue 4m1 delivery notes, a polite nudge",
+   "want": [
+    "director-email-drafter"
+   ]
+  }
+ ],
+ "nothing": [
+  "whats the best way to get from camden to abbey road on a sunday",
+  "ugh, picture lock again. i am so tired of this film",
+  "is a viola or a cello better for a lonely sound? just curious what you think",
+  "what year did hans zimmer start working on dune",
+  "my studio monitors are making a weird hum, any idea what that could be",
+  "thanks, that email was perfect",
+  "can you explain what a leitmotif is in simple terms",
+  "i have the recording session on thursday, bit nervous",
+  "just had a good call with the director about the budget, feels like a good start",
+  "what's the difference between a pdf and a flac file, my head's gone blank"
+ ]
+}

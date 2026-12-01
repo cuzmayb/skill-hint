@@ -1,0 +1,304 @@
+{
+ "who": "Quality engineer at a pharmaceutical plant in New Jersey; uses Claude to draft deviation reports, SOP revisions and CAPA summaries",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents with tracked changes, comments, headers/footers, tables and numbered sections. Use when producing or revising .docx files such as reports, procedures and memos."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use when a task involves PDF documents or scanned forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, charts and images. Use for slide decks and briefing packages."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and manipulate Excel spreadsheets with formulas, pivot tables, conditional formatting and charts. Use for tabular data, trackers and calculations in .xlsx files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and return a cited, structured report. Use for investigating regulatory topics, technical questions or competitive landscapes in depth."
+  },
+  {
+   "name": "deviation-report-writer",
+   "desc": "Draft GMP deviation and nonconformance reports with event description, immediate containment, impact assessment, root cause section and classification (minor/major/critical). Follows a standard deviation record template."
+  },
+  {
+   "name": "capa-builder",
+   "desc": "Write corrective and preventive action plans from investigation findings, with problem statement, root cause linkage, action owners, due dates and effectiveness check criteria. Produces CAPA records and closure summaries."
+  },
+  {
+   "name": "sop-reviser",
+   "desc": "Revise standard operating procedures with a redline of changes, updated version history, change justification and impacted-document list. Keeps step numbering and cross references consistent."
+  },
+  {
+   "name": "root-cause-analysis",
+   "desc": "Guide root cause investigations using 5-Why, fishbone (Ishikawa), fault tree and is/is-not analysis. Helps separate direct cause from contributing factors and flag weak conclusions like 'operator error'."
+  },
+  {
+   "name": "change-control-assessor",
+   "desc": "Assess proposed changes to equipment, processes, materials or documents and draft change control records with risk evaluation, regulatory filing impact and validation requirements."
+  },
+  {
+   "name": "fda-regs-lookup",
+   "desc": "Find and explain relevant sections of 21 CFR Parts 11, 210, 211 and 820, plus FDA guidance documents. Quotes the specific citation and summarizes what it requires."
+  },
+  {
+   "name": "ich-guidelines",
+   "desc": "Reference ICH Q8, Q9, Q10, Q7 and Q12 guidelines for pharmaceutical development, quality risk management and quality systems. Maps a question to the applicable guideline section."
+  },
+  {
+   "name": "quality-risk-assessment",
+   "desc": "Perform ICH Q9 style risk assessments using FMEA, severity/occurrence/detection scoring and risk matrices. Generates risk tables with RPN and mitigation actions."
+  },
+  {
+   "name": "audit-readiness",
+   "desc": "Prepare for FDA, customer and internal GMP audits: build storyboards, mock-audit question lists, document pull lists and response templates for 483 observations."
+  },
+  {
+   "name": "form483-response",
+   "desc": "Draft responses to FDA Form 483 observations and warning letters, with commitment, root cause, corrective actions and timelines in the expected regulatory tone."
+  },
+  {
+   "name": "data-integrity-review",
+   "desc": "Check records and audit trails against ALCOA+ principles. Flags missing signatures, backdated entries, unexplained overwrites and gaps in electronic batch records."
+  },
+  {
+   "name": "batch-record-review",
+   "desc": "Review executed batch manufacturing records for completeness, calculation errors, out-of-range entries and missing second-person verification before QA release."
+  },
+  {
+   "name": "oos-investigation",
+   "desc": "Structure out-of-specification and out-of-trend lab result investigations: phase I lab check, phase II full investigation, retest/resample rules and disposition."
+  },
+  {
+   "name": "stability-data-analysis",
+   "desc": "Analyze stability study data, trend assay and degradant results, estimate shelf life by regression per ICH Q1E and summarize time points in report tables."
+  },
+  {
+   "name": "spc-trending",
+   "desc": "Statistical process control and trending of quality metrics: control charts, Cpk/Ppk, Western Electric rules and annual product quality review (APQR) data summaries."
+  },
+  {
+   "name": "validation-protocol",
+   "desc": "Draft IQ/OQ/PQ, cleaning validation and process validation protocols and summary reports with acceptance criteria, test steps and deviation tables."
+  },
+  {
+   "name": "supplier-quality",
+   "desc": "Manage supplier qualification: audit checklists, quality agreements, supplier scorecards and supplier corrective action requests (SCAR)."
+  },
+  {
+   "name": "training-matrix",
+   "desc": "Build and maintain training matrices and curricula mapping SOPs to job roles, with gap analysis and read-and-understand tracking."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into minutes with decisions, action items and owners. Good for cross-functional quality review board meetings."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Write clear professional emails and replies, adjusting tone for colleagues, management, suppliers or regulators."
+  },
+  {
+   "name": "gmail:inbox-triage",
+   "desc": "Summarize unread email, flag messages needing action and draft replies. Pulls threads from Gmail."
+  },
+  {
+   "name": "calendar-planner",
+   "desc": "Schedule meetings, find open time across attendees and block focus time on Google Calendar."
+  },
+  {
+   "name": "csv-cleanup",
+   "desc": "Clean and reshape messy CSV exports: fix date formats, split columns, dedupe rows and normalize lot numbers or product codes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need to write up a dev for last night, the mixer on line 3 tripped mid-blend and we lost about 40 kg of granulation. can you help me structure it",
+   "want": [
+    "deviation-report-writer"
+   ]
+  },
+  {
+   "q": "ok so the investigation concluded the root cause was a worn gasket on the filling needle. draft the CAPA with owners and an effectiveness check at 90 days",
+   "want": [
+    "capa-builder"
+   ]
+  },
+  {
+   "q": "SOP-QA-0142 needs a rev, we're adding a second person verification step for balance calibration. give me a redline and a change justification",
+   "want": [
+    "sop-reviser",
+    "docx"
+   ]
+  },
+  {
+   "q": "got a 483 with 4 observations, one is about incomplete investigation of failed sterility tests. how do i respond",
+   "want": [
+    "form483-response"
+   ]
+  },
+  {
+   "q": "what does 211.192 actually say about investigating unexplained discrepancies",
+   "want": [
+    "fda-regs-lookup"
+   ]
+  },
+  {
+   "q": "assay came back 93.1% on a 95-105 spec for lot 24-0871. walk me through what phase I should look like before we retest",
+   "want": [
+    "oos-investigation"
+   ]
+  },
+  {
+   "q": "do a fmea on the new vial capper, i have the failure modes in a list, need S O D scores and RPN",
+   "want": [
+    "quality-risk-assessment",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "our 5 whys keeps ending at 'operator didn't follow the procedure' and my manager hates that. help me dig deeper",
+   "want": [
+    "root-cause-analysis"
+   ]
+  },
+  {
+   "q": "customer audit is in 3 weeks. what should we have ready and can you make me a list of questions they'll probably ask",
+   "want": [
+    "audit-readiness"
+   ]
+  },
+  {
+   "q": "can you look over this executed batch record and tell me if anything is missing before it goes to QA for release",
+   "want": [
+    "batch-record-review"
+   ]
+  },
+  {
+   "q": "i have 36 months of stability data for impurity B, need to figure out if the shelf life still holds at 24 months",
+   "want": [
+    "stability-data-analysis"
+   ]
+  },
+  {
+   "q": "we want to swap the supplier for our stopper component. what do i need for the change control and does it need a filing",
+   "want": [
+    "change-control-assessor",
+    "supplier-quality"
+   ]
+  },
+  {
+   "q": "the audit trail on the HPLC shows a sample was reintegrated 6 times with no reason documented. is that a data integrity problem and how do i flag it",
+   "want": [
+    "data-integrity-review",
+    "fda-regs-lookup"
+   ]
+  },
+  {
+   "q": "need a control chart for fill weight across the last 30 batches, flag anything that breaks the rules",
+   "want": [
+    "spc-trending",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "turn this transcript from this morning's quality review board into minutes w/ action items",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "new hire in packaging starts monday, which SOPs does she need to be trained on before she can touch the line",
+   "want": [
+    "training-matrix"
+   ]
+  },
+  {
+   "q": "write the PQ protocol for the new autoclave cycle, 3 consecutive runs, with acceptance criteria",
+   "want": [
+    "validation-protocol",
+    "docx"
+   ]
+  },
+  {
+   "q": "i have a pdf of a vendor's cert of analysis scan, pull the lot number and the results table out of it",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "put together a 10 slide deck for the management review on our deviation trends this year",
+   "want": [
+    "pptx",
+    "spc-trending"
+   ]
+  },
+  {
+   "q": "what does ICH Q9(R1) say about subjectivity in risk scoring? looking for a citation i can put in the SOP",
+   "want": [
+    "ich-guidelines"
+   ]
+  },
+  {
+   "q": "find me what other pharma sites have published on handling repeat environmental monitoring excursions in grade B, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "what's the difference between a deviation and a nonconformance, my new coworker keeps mixing them up",
+   "want": []
+  },
+  {
+   "q": "ugh, three deviations closed this week and two more opened. long week",
+   "want": []
+  },
+  {
+   "q": "how many days do we have to close a major deviation again at our site, i forgot",
+   "want": []
+  },
+  {
+   "q": "can you explain what a validation master plan is in like two sentences",
+   "want": []
+  },
+  {
+   "q": "the lab fridge is making that noise again lol",
+   "want": []
+  },
+  {
+   "q": "i left the PDF on my desktop, will print it tomorrow",
+   "want": []
+  },
+  {
+   "q": "what time is it in Basel right now, i need to catch someone before they leave",
+   "want": []
+  },
+  {
+   "q": "does anyone actually read the email footers on those supplier newsletters",
+   "want": []
+  },
+  {
+   "q": "convert 25 degrees C to F, and what's 40 psi in bar",
+   "want": []
+  },
+  {
+   "q": "thanks, that worked. i'll look at the risk table again after lunch",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the difference between a deviation and a nonconformance, my new coworker keeps mixing them up",
+  "ugh, three deviations closed this week and two more opened. long week",
+  "how many days do we have to close a major deviation again at our site, i forgot",
+  "can you explain what a validation master plan is in like two sentences",
+  "the lab fridge is making that noise again lol",
+  "i left the PDF on my desktop, will print it tomorrow",
+  "what time is it in Basel right now, i need to catch someone before they leave",
+  "does anyone actually read the email footers on those supplier newsletters",
+  "convert 25 degrees C to F, and what's 40 psi in bar",
+  "thanks, that worked. i'll look at the risk table again after lunch"
+ ]
+}

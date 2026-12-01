@@ -1,0 +1,262 @@
+{
+ "who": "화학 연구원, 기업 부설연구소 11년차. 문헌 조사와 실험 결과 보고서 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents (.docx) including tracked changes, comments, headers/footers, and tables. Use when producing formal reports or editing existing Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and annotate PDF files. Use for pulling text and tables from papers, patents, and scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts, and speaker notes. Use when preparing slide decks for meetings and reviews."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and manipulate Excel spreadsheets with formulas, pivot tables, formatting, and charts. Use for data tables, calculations, and cleaning tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research with iterative searching, source verification, and a cited synthesis report. Use for broad topic investigations."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Systematic literature search and synthesis across scholarly databases. Builds a structured summary of prior work, methods, and gaps for a given topic."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Search PubMed and retrieve abstracts, MeSH terms, and citation metadata via the NCBI E-utilities API. Good for biomedical and toxicology literature."
+  },
+  {
+   "name": "arxiv-search",
+   "desc": "Search arXiv for preprints, download papers, and summarize abstracts by category (physics.chem-ph, cond-mat.mtrl-sci, etc.)."
+  },
+  {
+   "name": "논문-요약",
+   "desc": "학술 논문 PDF를 읽고 연구 목적, 방법, 주요 결과, 한계점을 구조화하여 한국어로 요약합니다. 영문 논문 정리에 사용합니다."
+  },
+  {
+   "name": "citation-manager",
+   "desc": "Format references and manage bibliographies in ACS, RSC, APA, and custom journal styles. Converts between BibTeX, RIS, and plain-text citations."
+  },
+  {
+   "name": "reference-verifier",
+   "desc": "Verify that cited references exist and match their metadata (authors, year, DOI) using OpenAlex and Crossref. Flags fabricated or mismatched citations."
+  },
+  {
+   "name": "scientific-writing",
+   "desc": "Draft and polish scientific manuscripts and technical reports in IMRaD structure, with attention to clarity, tense, and hedging."
+  },
+  {
+   "name": "실험보고서-작성",
+   "desc": "실험 목적, 방법, 결과, 고찰 구조로 사내 실험 보고서를 작성합니다. 측정 데이터와 표를 받아 보고서 초안을 만들고 표현을 다듬습니다."
+  },
+  {
+   "name": "data-analysis",
+   "desc": "Exploratory data analysis with pandas: summary statistics, outlier detection, curve fitting, and plots for experimental measurements."
+  },
+  {
+   "name": "statistical-testing",
+   "desc": "Run t-tests, ANOVA, regression, and nonparametric tests with assumption checks and effect sizes. Reports results in publication-ready form."
+  },
+  {
+   "name": "doe-planner",
+   "desc": "Design of experiments planning: factorial, response surface (CCD, Box-Behnken), and screening designs with run tables and analysis of main effects and interactions."
+  },
+  {
+   "name": "spectra-interpreter",
+   "desc": "Assist with interpreting NMR, IR, MS, and UV-Vis spectra. Proposes peak assignments and structure candidates from provided peak lists."
+  },
+  {
+   "name": "chromatography-method",
+   "desc": "Help develop and troubleshoot HPLC and GC methods: column selection, mobile phase gradients, peak tailing, resolution, and validation parameters."
+  },
+  {
+   "name": "rdkit-chem",
+   "desc": "Use RDKit to parse SMILES, compute molecular descriptors, draw structures, and run substructure and similarity searches."
+  },
+  {
+   "name": "reaction-planner",
+   "desc": "Suggest synthetic routes and retrosynthetic disconnections, estimate stoichiometry and yield, and list reagents and conditions for a target compound."
+  },
+  {
+   "name": "msds-safety-check",
+   "desc": "Look up hazard classes, GHS pictograms, handling, and storage requirements for chemicals. Summarizes SDS sections and incompatibilities for lab safety review."
+  },
+  {
+   "name": "patent-search",
+   "desc": "Search patent databases (KIPRIS, Google Patents, Espacenet) for prior art and summarize claims relevant to a given compound or process."
+  },
+  {
+   "name": "특허-동향-분석",
+   "desc": "특정 기술 분야의 특허 출원 동향, 주요 출원인, 청구항 범위를 정리하여 경쟁사 분석 보고서 형태로 제공합니다."
+  },
+  {
+   "name": "chart-maker",
+   "desc": "Generate clean scientific charts and figures with matplotlib: scatter, error bars, dual axes, and journal-style formatting exported as PNG or SVG."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into structured minutes with decisions, action items, and owners."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate technical text between Korean and English while preserving chemical nomenclature, units, and formal register."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails and replies for internal stakeholders and external collaborators, in a requested tone and length."
+  },
+  {
+   "name": "notion-sync",
+   "desc": "Read and write Notion pages and databases to keep experiment logs, project trackers, and lab notebooks organized."
+  },
+  {
+   "name": "web-fetch",
+   "desc": "Fetch and extract the content of web pages, supplier catalogs, and technical data sheets for further analysis."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 PDF 논문 3편 읽고 각각 실험조건이랑 결과만 표로 정리해줘",
+   "want": [
+    "pdf",
+    "논문-요약",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "고분자 분산제가 슬러리 점도에 미치는 영향에 대해 최근 5년치 연구 동향 좀 정리해줘",
+   "want": [
+    "literature-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "지난주 코팅 두께별 접착력 측정한 엑셀 있는데 보고서 초안 써줘. 목적/방법/결과/고찰 순서로",
+   "want": [
+    "실험보고서-작성",
+    "docx"
+   ]
+  },
+  {
+   "q": "요인이 4개인데 실험 횟수를 최소로 줄이고 싶어. 어떻게 설계하면 돼?",
+   "want": [
+    "doe-planner"
+   ]
+  },
+  {
+   "q": "HPLC에서 메인 피크 꼬리가 계속 끌리는데 원인이 뭘까요",
+   "want": [
+    "chromatography-method"
+   ]
+  },
+  {
+   "q": "reference 리스트 ACS 스타일로 바꿔줘. 지금 BibTeX로 되어 있어",
+   "want": [
+    "citation-manager"
+   ]
+  },
+  {
+   "q": "이 인용문헌들 진짜 있는 논문 맞는지 확인 좀 해줘. 저번에 존재하지 않는 거 들어갔던 적 있어서",
+   "want": [
+    "reference-verifier"
+   ]
+  },
+  {
+   "q": "1H NMR 피크가 7.2 (m, 5H), 4.1 (q, 2H), 2.3 (s, 3H), 1.2 (t, 3H) 인데 구조 뭐 같아?",
+   "want": [
+    "spectra-interpreter"
+   ]
+  },
+  {
+   "q": "이 시약 보관할 때 같이 두면 안 되는 물질 있는지 확인해줘. 과산화수소 쪽이야",
+   "want": [
+    "msds-safety-check"
+   ]
+  },
+  {
+   "q": "경쟁사가 최근에 낸 불소계 코팅 관련 특허 어떤 게 있는지 봐줘",
+   "want": [
+    "patent-search",
+    "특허-동향-분석"
+   ]
+  },
+  {
+   "q": "세 그룹 평균 비교하는데 정규성 안 나오면 뭘로 검정하는 게 맞나요? 데이터 붙여줄게요",
+   "want": [
+    "statistical-testing"
+   ]
+  },
+  {
+   "q": "금요일 팀장님 보고용으로 결과 슬라이드 5장짜리 만들어야 하는데 도와줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "온도에 따른 수율 그래프 논문용으로 깔끔하게 그려줘. 에러바 포함해서",
+   "want": [
+    "chart-maker"
+   ]
+  },
+  {
+   "q": "어제 회의 녹취 풀어놨는데 액션아이템만 뽑아줄래",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "이 SMILES로 분자량이랑 logP 계산해줘",
+   "want": [
+    "rdkit-chem"
+   ]
+  },
+  {
+   "q": "독성 쪽 논문 찾아야 하는데 PubMed에서 이 화합물 급성독성 관련된 것 위주로 검색해줘",
+   "want": [
+    "pubmed-search"
+   ]
+  },
+  {
+   "q": "영어 초록을 쓰는 중인데 문장이 너무 어색해서 좀 다듬어줘",
+   "want": [
+    "scientific-writing",
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "해외 공급사한테 샘플 요청하는 메일 써야 하는데 정중하게 영어로 부탁",
+   "want": [
+    "email-drafter",
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "실험 노트 노션에 오늘 날짜로 새 페이지 하나 만들어서 이 내용 기록해줘",
+   "want": [
+    "notion-sync"
+   ]
+  },
+  {
+   "q": "목표 화합물까지 2단계로 가는 합성 경로 후보 좀 뽑아줘. 출발물질은 아닐린 유도체",
+   "want": [
+    "reaction-planner"
+   ]
+  }
+ ],
+ "nothing": [
+  "아 오늘 점심 뭐 먹지. 구내식당 또 김치찌개래",
+  "11년차인데도 보고서 쓸 때마다 막막한 건 똑같네ㅋㅋ",
+  "그냥 궁금해서 그런데 아보가드로 수가 정확히 얼마였지?",
+  "방금 저 문헌 조사 끝났어. 일단 좀 쉴게",
+  "실험 결과가 영 안 나와서 기분이 별로야. 위로 좀",
+  "엑셀 단축키 중에 셀 병합이 뭐였는지 갑자기 기억이 안 나네",
+  "이번 주 보고서 마감이 목요일이라 야근각이다",
+  "PDF 파일 용량이 너무 커서 메일이 안 가는데 사내 메일 용량 제한이 보통 얼마야?",
+  "요즘 research 쪽에서 AI 얘기 많이 하던데 너는 어떻게 생각해?",
+  "연구소 옆에 새로 생긴 카페 괜찮더라. 추천할 만해"
+ ]
+}

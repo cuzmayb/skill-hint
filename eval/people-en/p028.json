@@ -1,0 +1,307 @@
+{
+ "who": "Enterprise account executive in New York selling cybersecurity software; uses Claude for call prep, mutual action plans and RFP answers",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including tracked changes, comments, tables and templates. Use when the user needs a .docx deliverable such as a proposal, memo or contract redline."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use for any task where a PDF is the input or the output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks with layouts, speaker notes and consistent branding. Use for customer presentations, QBR decks and exec briefings."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivots, formatting and charts. Use for pipeline trackers, quota models and pricing sheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a company, market or topic and return a cited report. Use when a quick search is not enough."
+  },
+  {
+   "name": "account-research",
+   "desc": "Build a one-page account brief covering company priorities, recent news, leadership, tech stack, financials and security incidents. Use before first meetings and territory planning."
+  },
+  {
+   "name": "call-prep",
+   "desc": "Prepare for a customer or prospect call with an agenda, discovery questions, stakeholder map, likely objections and desired next steps."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw call transcripts or rough notes into structured notes with attendees, pain points, decisions, risks and action items with owners."
+  },
+  {
+   "name": "mutual-action-plan",
+   "desc": "Draft a mutual action plan (MAP) with milestones, owners, dates and exit criteria working backward from the target close date. Covers security review, legal, procurement and POC steps."
+  },
+  {
+   "name": "rfp-response",
+   "desc": "Answer RFP, RFI and security questionnaire items using approved content, matching tone and length limits. Flags gaps that need SME or legal review."
+  },
+  {
+   "name": "security-questionnaire",
+   "desc": "Complete vendor security questionnaires such as SIG, CAIQ and custom spreadsheets, mapping answers to SOC 2, ISO 27001 and NIST controls."
+  },
+  {
+   "name": "meddpicc-qualification",
+   "desc": "Score an opportunity against MEDDPICC (metrics, economic buyer, decision criteria, paper process, champion, competition) and list the gaps to close."
+  },
+  {
+   "name": "deal-review",
+   "desc": "Prepare a deal inspection for forecast calls or manager reviews: stage, risks, next steps, close plan and ask for help."
+  },
+  {
+   "name": "pipeline-forecast",
+   "desc": "Analyze pipeline and forecast data, coverage ratios, slipped deals and commit versus upside. Use for weekly forecast submissions."
+  },
+  {
+   "name": "competitive-battlecard",
+   "desc": "Create or update battlecards comparing our product against competitors such as CrowdStrike, Palo Alto and Microsoft Defender, with landmines and trap-setting questions."
+  },
+  {
+   "name": "business-case",
+   "desc": "Build an ROI and TCO business case for a security purchase, including breach cost avoidance, tooling consolidation and analyst hours saved."
+  },
+  {
+   "name": "cold-outreach",
+   "desc": "Write personalized cold emails, LinkedIn messages and call openers for CISOs, security directors and IT leaders."
+  },
+  {
+   "name": "follow-up-email",
+   "desc": "Draft concise post-meeting follow-up emails with recap, agreed next steps and attachments, in the rep's voice."
+  },
+  {
+   "name": "proposal-writer",
+   "desc": "Write a customer-facing proposal or executive summary with scope, pricing options, outcomes and a clear call to action."
+  },
+  {
+   "name": "exec-briefing",
+   "desc": "Prepare an executive sponsor briefing or talk track for a CISO or CIO meeting, focused on risk, board concerns and business outcomes."
+  },
+  {
+   "name": "threat-landscape-brief",
+   "desc": "Summarize current threats, ransomware trends and relevant CVEs for a given industry, with talking points tied to the customer's exposure."
+  },
+  {
+   "name": "compliance-mapping",
+   "desc": "Map product capabilities to frameworks such as NIST CSF, PCI DSS, HIPAA, DORA, NYDFS 500 and SEC cyber disclosure rules."
+  },
+  {
+   "name": "contract-redline-review",
+   "desc": "Review MSA, DPA and order form redlines from customer legal, flag non-standard terms such as liability caps and data residency, and suggest fallback language."
+  },
+  {
+   "name": "pricing-quote-helper",
+   "desc": "Calculate quotes, multi-year discount scenarios and ramped deals, and check them against discount approval thresholds."
+  },
+  {
+   "name": "crm-update",
+   "desc": "Turn call notes into Salesforce-ready fields: next steps, stage rationale, close date, MEDDPICC entries and risk flags."
+  },
+  {
+   "name": "linkedin-research",
+   "desc": "Research a buyer's background, job history, posts and mutual connections to find talking points and warm intro paths."
+  },
+  {
+   "name": "customer-story-finder",
+   "desc": "Find relevant reference customers and case studies by industry, size and use case, and summarize the proof points."
+  },
+  {
+   "name": "poc-plan",
+   "desc": "Design a proof of concept or pilot plan with scope, success criteria, timeline, environment requirements and a readout template."
+  },
+  {
+   "name": "qbr-deck",
+   "desc": "Assemble a quarterly business review for existing customers with adoption metrics, value delivered, renewal risks and expansion ideas."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a call with the CISO at a regional bank thursday, first meeting. can you put together a prep sheet w/ questions i should ask",
+   "want": [
+    "call-prep",
+    "account-research"
+   ]
+  },
+  {
+   "q": "need a MAP for acme financial, they want to sign by dec 20 and we still have security review, legal and procurement",
+   "want": [
+    "mutual-action-plan"
+   ]
+  },
+  {
+   "q": "here's the transcript from my call w/ the VP infosec, pull out the pain points and who owns what next",
+   "want": [
+    "meeting-notes",
+    "crm-update"
+   ]
+  },
+  {
+   "q": "can you fill in section 4 of this RFP, the encryption at rest and key mgmt questions. use the same tone as our last response",
+   "want": [
+    "rfp-response"
+   ]
+  },
+  {
+   "q": "customer sent a 300 row SIG lite spreadsheet and wants it back by friday",
+   "want": [
+    "security-questionnaire",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what do i still not know about this deal? we have a champion but no idea who signs",
+   "want": [
+    "meddpicc-qualification",
+    "deal-review"
+   ]
+  },
+  {
+   "q": "my manager wants me to walk through the northeast pipeline tomorrow, what should i flag",
+   "want": [
+    "deal-review",
+    "pipeline-forecast"
+   ]
+  },
+  {
+   "q": "prospect is leaning towards crowdstrike. what do i say and what questions can i plant",
+   "want": [
+    "competitive-battlecard"
+   ]
+  },
+  {
+   "q": "cfo is asking why this is worth $480k a year, help me show the numbers",
+   "want": [
+    "business-case",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write something to a CISO at a healthcare system who just posted about a ransomware incident, short and not pushy",
+   "want": [
+    "cold-outreach",
+    "linkedin-research"
+   ]
+  },
+  {
+   "q": "quick recap email to the team after todays demo, they asked for pricing and the soc2 report",
+   "want": [
+    "follow-up-email"
+   ]
+  },
+  {
+   "q": "customer legal came back with an unlimited liability clause and data residency in the EU, what do we do",
+   "want": [
+    "contract-redline-review"
+   ]
+  },
+  {
+   "q": "can you turn this into a 10 slide exec deck for their board security committee",
+   "want": [
+    "pptx",
+    "exec-briefing"
+   ]
+  },
+  {
+   "q": "they are a NY insurer so NYDFS part 500 matters, how do our features line up",
+   "want": [
+    "compliance-mapping"
+   ]
+  },
+  {
+   "q": "3 year deal, ramped 40/70/100, they want 25% off, am i allowed to offer that",
+   "want": [
+    "pricing-quote-helper"
+   ]
+  },
+  {
+   "q": "read through this 40 page pdf from procurement and tell me what the requirements are",
+   "want": [
+    "pdf",
+    "rfp-response"
+   ]
+  },
+  {
+   "q": "who at this company would be a good intro path, i know the new CISO used to work at jpmorgan",
+   "want": [
+    "linkedin-research",
+    "account-research"
+   ]
+  },
+  {
+   "q": "customer wants to test us for 30 days in their environment. how should i scope it so we dont get stuck",
+   "want": [
+    "poc-plan"
+   ]
+  },
+  {
+   "q": "do a deep dive on this retailer, last 2 years of breaches, their cyber spend, who the new CIO is",
+   "want": [
+    "deep-research",
+    "account-research",
+    "threat-landscape-brief"
+   ]
+  },
+  {
+   "q": "renewal is in 90 days for our biggest account, need something to show them what theyve gotten out of us",
+   "want": [
+    "qbr-deck"
+   ]
+  },
+  {
+   "q": "ok so what was the first thing i asked you today",
+   "want": []
+  },
+  {
+   "q": "is the yankees game on tonight",
+   "want": []
+  },
+  {
+   "q": "ugh my pipeline is so thin this quarter lol",
+   "want": []
+  },
+  {
+   "q": "whats the capital of australia",
+   "want": []
+  },
+  {
+   "q": "i sent the proposal to the customer last week and they havent replied, kinda annoyed",
+   "want": []
+  },
+  {
+   "q": "how do you spell 'questionnaire' again",
+   "want": []
+  },
+  {
+   "q": "thanks, that call went great. the champion said she'd push the deal internally",
+   "want": []
+  },
+  {
+   "q": "what time is it in london when its 3pm in new york",
+   "want": []
+  },
+  {
+   "q": "thinking about taking friday off, the quarter is almost done and i need a break from all the forecast stuff",
+   "want": []
+  },
+  {
+   "q": "whats a good lunch spot near grand central",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "ugh my pipeline is so thin this quarter lol",
+  "i sent the proposal to the customer last week and they havent replied, kinda annoyed",
+  "thanks, that call went great. the champion said she'd push the deal internally",
+  "thinking about taking friday off, the quarter is almost done and i need a break from all the forecast stuff",
+  "how do you spell 'questionnaire' again",
+  "is the yankees game on tonight",
+  "whats the capital of australia",
+  "what time is it in london when its 3pm in new york",
+  "whats a good lunch spot near grand central",
+  "ok so what was the first thing i asked you today"
+ ]
+}

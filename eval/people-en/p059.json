@@ -1,0 +1,297 @@
+{
+ "who": "English teacher at a language school in Hanoi; uses Claude to write graded reading passages and conversation exercises",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, headers/footers, and tracked changes. Use when the user wants a Word file as output."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split, and fill PDF files. Use when the task involves a PDF document."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with layouts, images, speaker notes, and consistent styling."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting, charts, and multiple sheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report with a summary of findings."
+  },
+  {
+   "name": "esl-graded-reader",
+   "desc": "Write graded reading passages at a target CEFR level (A1-C1) with controlled vocabulary and sentence length, followed by comprehension questions and a glossary."
+  },
+  {
+   "name": "cefr-level-checker",
+   "desc": "Analyze a text and estimate its CEFR level by checking vocabulary frequency, sentence complexity, and grammar structures. Flags words above the target level."
+  },
+  {
+   "name": "vocab-list-builder",
+   "desc": "Extract key vocabulary from a text and build a word list with definitions, example sentences, part of speech, and pronunciation notes."
+  },
+  {
+   "name": "conversation-practice-generator",
+   "desc": "Create speaking exercises and role-play dialogues for pairs or small groups, with target phrases, useful language boxes, and follow-up questions."
+  },
+  {
+   "name": "lesson-plan-builder",
+   "desc": "Draft a structured lesson plan with warm-up, presentation, practice, production, and wrap-up stages, timings, and materials for a given language point."
+  },
+  {
+   "name": "grammar-exercise-maker",
+   "desc": "Generate grammar drills such as gap-fill, error correction, sentence transformation, and multiple choice, with an answer key."
+  },
+  {
+   "name": "quiz-generator",
+   "desc": "Turn any text or topic into quizzes and tests with mixed question types, scoring rubric, and answer key."
+  },
+  {
+   "name": "worksheet-formatter",
+   "desc": "Lay out classroom handouts and worksheets that are printer-friendly, with clear instructions, numbered tasks, and space for answers."
+  },
+  {
+   "name": "rubric-writer",
+   "desc": "Create assessment rubrics and marking criteria for speaking and writing tasks, aligned to IELTS or CEFR descriptors."
+  },
+  {
+   "name": "ielts-prep-coach",
+   "desc": "Generate IELTS practice tasks for Writing Task 1 and 2, Speaking parts 1-3, and Reading, with band-level feedback guidance."
+  },
+  {
+   "name": "student-feedback-writer",
+   "desc": "Write personalized progress comments and report-card feedback for students in a warm, professional tone, based on short teacher notes."
+  },
+  {
+   "name": "error-correction-marker",
+   "desc": "Review student writing, mark errors with a correction code (sp, gr, wo, p), and summarize the most common mistakes."
+  },
+  {
+   "name": "pronunciation-guide",
+   "desc": "Create pronunciation notes with IPA, minimal pairs, stress patterns, and tongue-twisters, with tips for Vietnamese learners."
+  },
+  {
+   "name": "vietnamese-translation",
+   "desc": "Translate between English and Vietnamese with natural phrasing, and explain differences in usage for teaching purposes."
+  },
+  {
+   "name": "text-simplifier",
+   "desc": "Rewrite a text at a lower reading level while keeping the meaning, and highlight what was changed."
+  },
+  {
+   "name": "flashcard-maker",
+   "desc": "Create printable or digital flashcards from a vocabulary list, with images prompts, example sentences, and a two-sided layout."
+  },
+  {
+   "name": "game-activity-ideas",
+   "desc": "Suggest classroom games and quick activities such as board games, card games, and communicative tasks for different ages and levels."
+  },
+  {
+   "name": "parent-communication",
+   "desc": "Draft polite messages and emails to parents and school management about class progress, schedules, and policies."
+  },
+  {
+   "name": "curriculum-mapper",
+   "desc": "Plan a course syllabus and scope-and-sequence across weeks, mapping skills, grammar, and vocabulary to a coursebook or CEFR level."
+  },
+  {
+   "name": "listening-script-writer",
+   "desc": "Write scripts for listening activities such as short dialogues, interviews, and announcements, with natural spoken features and comprehension tasks."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a 400 word reading about a day at a night market in hanoi, A2 level, with 6 comprehension questions",
+   "want": [
+    "esl-graded-reader"
+   ]
+  },
+  {
+   "q": "can you check if this text is actually B1 or if i went too hard on the vocab",
+   "want": [
+    "cefr-level-checker"
+   ]
+  },
+  {
+   "q": "my class of 12 year olds is bored of the same drills. what can we do in the last 10 mins of class that's fun",
+   "want": [
+    "game-activity-ideas"
+   ]
+  },
+  {
+   "q": "write a role play where two students book a hotel room, pre-intermediate, with phrases they can use",
+   "want": [
+    "conversation-practice-generator"
+   ]
+  },
+  {
+   "q": "make me a lesson plan for present perfect vs past simple, 60 min, B1 adults evening class",
+   "want": [
+    "lesson-plan-builder"
+   ]
+  },
+  {
+   "q": "here's a passage, pull out the 15 hardest words and give me definitions and example sentences",
+   "want": [
+    "vocab-list-builder"
+   ]
+  },
+  {
+   "q": "10 error correction sentences on articles with answer key pls",
+   "want": [
+    "grammar-exercise-maker"
+   ]
+  },
+  {
+   "q": "my students keep saying 'ship' when they mean 'sheep'. need something for the vowel thing",
+   "want": [
+    "pronunciation-guide"
+   ]
+  },
+  {
+   "q": "this reading is way too hard for my A1 group, can you make it easier but keep the story",
+   "want": [
+    "text-simplifier",
+    "esl-graded-reader"
+   ]
+  },
+  {
+   "q": "I have 25 essays from my IELTS class to mark, student wrote 'I am agree' again lol. mark these with the usual codes and tell me the top mistakes",
+   "want": [
+    "error-correction-marker"
+   ]
+  },
+  {
+   "q": "write end of term comments for Linh: good speaking, shy in groups, spelling needs work, always on time",
+   "want": [
+    "student-feedback-writer"
+   ]
+  },
+  {
+   "q": "need a marking scheme for the speaking test next friday, B2 level, 4 criteria",
+   "want": [
+    "rubric-writer"
+   ]
+  },
+  {
+   "q": "mrs Hoa emailed asking why her son moved down a class. can you help me reply politely",
+   "want": [
+    "parent-communication"
+   ]
+  },
+  {
+   "q": "put these 30 words onto flashcards i can print and cut out",
+   "want": [
+    "flashcard-maker"
+   ]
+  },
+  {
+   "q": "make a handout out of this exercise, it's a mess, fit it on one page",
+   "want": [
+    "worksheet-formatter",
+    "docx"
+   ]
+  },
+  {
+   "q": "how do you say 'it's up to you' in vietnamese in a way a student would actually understand",
+   "want": [
+    "vietnamese-translation"
+   ]
+  },
+  {
+   "q": "plan 12 weeks for a new KET course, 2 sessions a week, we use Prepare 2",
+   "want": [
+    "curriculum-mapper"
+   ]
+  },
+  {
+   "q": "I need a short dialogue between a customer and a waiter that i can read out for a listening task, with 5 questions",
+   "want": [
+    "listening-script-writer"
+   ]
+  },
+  {
+   "q": "find me recent research on whether graded readers help vocab acquisition, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "turn this unit into a 15 slide deck for tomorrow",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "what's the capital of laos again",
+   "want": []
+  },
+  {
+   "q": "ugh my morning class was a disaster today, half of them didn't show",
+   "want": []
+  },
+  {
+   "q": "is it 'fewer' or 'less' with uncountable nouns? my coworker and i were arguing",
+   "want": []
+  },
+  {
+   "q": "how many days until tet this year",
+   "want": []
+  },
+  {
+   "q": "the school wifi is down again, anyone else having this",
+   "want": []
+  },
+  {
+   "q": "thanks that was helpful, i'll try it tomorrow",
+   "want": []
+  },
+  {
+   "q": "what's a good name for my cat, she's grey and lazy",
+   "want": []
+  },
+  {
+   "q": "i read a really interesting article last night about how kids learn to read a second language",
+   "want": []
+  },
+  {
+   "q": "best pho place near hoan kiem?",
+   "want": []
+  },
+  {
+   "q": "i'm so tired of marking, my weekend is basically gone",
+   "want": []
+  },
+  {
+   "q": "can you remind me what year the vietnam war ended",
+   "want": []
+  },
+  {
+   "q": "my sister says my vocabulary in english is better than hers lol",
+   "want": []
+  },
+  {
+   "q": "new term starts monday and i haven't even looked at my schedule",
+   "want": []
+  },
+  {
+   "q": "what time is it in london right now",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the capital of laos again",
+  "ugh my morning class was a disaster today, half of them didn't show",
+  "is it 'fewer' or 'less' with uncountable nouns? my coworker and i were arguing",
+  "how many days until tet this year",
+  "the school wifi is down again, anyone else having this",
+  "thanks that was helpful, i'll try it tomorrow",
+  "what's a good name for my cat, she's grey and lazy",
+  "i read a really interesting article last night about how kids learn to read a second language",
+  "best pho place near hoan kiem?",
+  "i'm so tired of marking, my weekend is basically gone"
+ ]
+}

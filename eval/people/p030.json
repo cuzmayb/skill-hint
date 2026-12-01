@@ -1,0 +1,271 @@
+{
+ "who": "세무사 개인 사무소 운영 60대. 세법 개정 요약과 고객 상담 자료 정리",
+ "skills": [
+  {
+   "name": "tax-law-update-summary",
+   "desc": "Summarize annual tax law amendments (소득세법, 법인세법, 부가가치세법, 상속증여세법) into a before/after comparison with effective dates and affected taxpayer groups. Use when a new 세법 개정안 or enforcement decree is published."
+  },
+  {
+   "name": "세법개정-브리핑",
+   "desc": "국회·기재부 세법 개정안 발표 자료를 읽고 핵심 변경점, 시행 시기, 고객 유형별 영향을 한 장짜리 브리핑으로 정리합니다."
+  },
+  {
+   "name": "client-consultation-notes",
+   "desc": "Turn raw meeting notes or call memos with a tax client into a structured consultation record: issues raised, advice given, documents requested, follow-up deadlines."
+  },
+  {
+   "name": "상담일지-작성",
+   "desc": "고객 상담 내용을 날짜별 상담일지 형식으로 정리하고, 후속 조치와 필요 서류 목록을 만들어 줍니다."
+  },
+  {
+   "name": "income-tax-calculator",
+   "desc": "Estimate comprehensive income tax (종합소득세) from income categories, deductions and credits, and show the bracket-by-bracket calculation."
+  },
+  {
+   "name": "capital-gains-transfer-tax",
+   "desc": "Compute 양도소득세 for real estate and stock transfers, including holding-period rules, long-term deduction, and multi-home surcharge scenarios."
+  },
+  {
+   "name": "inheritance-gift-planner",
+   "desc": "Model 상속세 and 증여세 outcomes for family asset transfers, comparing gift timing, spousal deduction and 10-year aggregation rules."
+  },
+  {
+   "name": "vat-filing-helper",
+   "desc": "Organize sales and purchase invoices for 부가가치세 신고, flag non-deductible input tax, and prepare a period summary."
+  },
+  {
+   "name": "부가세-신고-체크리스트",
+   "desc": "부가가치세 확정·예정 신고 전에 빠뜨리기 쉬운 항목(매입세액 불공제, 대손세액공제 등)을 점검하는 체크리스트를 만듭니다."
+  },
+  {
+   "name": "corporate-tax-adjustment",
+   "desc": "Assist with 법인세 세무조정: reconcile book income to taxable income, list 손금불산입/익금산입 items, and draft the adjustment schedule."
+  },
+  {
+   "name": "year-end-settlement",
+   "desc": "Guide 연말정산 review for individual clients: dependents, medical, education, donation and card-spending deductions, with missing-document alerts."
+  },
+  {
+   "name": "tax-notice-response",
+   "desc": "Draft responses to 과세예고통지서, 세무조사 통지, or 고지서: explain the issue, suggest 이의신청/심판청구 grounds and deadlines."
+  },
+  {
+   "name": "세무조사-대응-메모",
+   "desc": "세무조사 사전통지를 받은 고객을 위해 준비 서류, 예상 쟁점, 대응 일정을 정리한 메모를 만듭니다."
+  },
+  {
+   "name": "tax-case-law-search",
+   "desc": "Search and summarize 조세심판원 결정례 and 대법원 판례 relevant to a tax question, with case numbers and holdings."
+  },
+  {
+   "name": "client-letter-writer",
+   "desc": "Write polite, plain-language letters and emails to clients explaining tax changes, deadlines, or required documents."
+  },
+  {
+   "name": "고객-안내문-작성",
+   "desc": "고객에게 보낼 세금 신고 일정, 서류 요청, 개정 사항 안내문을 쉬운 말로 작성합니다. 큰 글씨 인쇄용 레이아웃도 지원."
+  },
+  {
+   "name": "fee-invoice-tracker",
+   "desc": "Track 기장료 and 조정료 billing per client, record payments, and flag overdue accounts."
+  },
+  {
+   "name": "bookkeeping-ledger-review",
+   "desc": "Review a client's account ledger or trial balance for misclassified entries, missing receipts and unusual balances before filing."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a topic and produce a cited report with findings and open questions."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including tables of contents, headers, tracked changes and templates."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and fill PDF files, merge or split pages, and pull tables out of scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, charts and conditional formatting."
+  },
+  {
+   "name": "hwp-converter",
+   "desc": "한글(HWP/HWPX) 문서를 docx 또는 PDF로 변환하고, 서식을 최대한 유지하며 텍스트를 추출합니다."
+  },
+  {
+   "name": "meeting-summarizer",
+   "desc": "Summarize meeting transcripts or voice-memo text into key decisions, action items and owners."
+  },
+  {
+   "name": "seminar-slide-maker",
+   "desc": "Prepare slides for a tax seminar or client briefing session from an outline, with large readable fonts and simple charts."
+  },
+  {
+   "name": "gmail:draft-reply",
+   "desc": "Draft replies to client emails in Gmail, matching tone and quoting the relevant earlier message."
+  },
+  {
+   "name": "calendar:tax-deadlines",
+   "desc": "Add recurring tax filing deadlines (부가세, 종소세, 법인세, 원천세) to Google Calendar with reminders for each client."
+  }
+ ],
+ "cases": [
+  {
+   "q": "올해 세법 개정안 나온 거 핵심만 정리해줘. 우리 고객들한테 영향 있는 것 위주로.",
+   "want": [
+    "tax-law-update-summary",
+    "세법개정-브리핑"
+   ]
+  },
+  {
+   "q": "기재부에서 발표한 개정안 PDF 올려둘게. 시행령 바뀐 부분 전/후 비교표로 만들어줄래요",
+   "want": [
+    "tax-law-update-summary",
+    "pdf"
+   ]
+  },
+  {
+   "q": "어제 김사장님 상담한 내용 메모 붙여넣을게요. 정리 좀 해주세요.",
+   "want": [
+    "client-consultation-notes",
+    "상담일지-작성"
+   ]
+  },
+  {
+   "q": "집 두 채 중에 하나 팔면 세금이 얼마나 나오는지 계산 좀 해봐줘. 취득가 3억 양도가 7억, 8년 보유",
+   "want": [
+    "capital-gains-transfer-tax"
+   ]
+  },
+  {
+   "q": "아버님이 자녀 둘한테 나눠서 미리 주는 게 나은지 한꺼번에 상속으로 가는 게 나은지 비교해봐줘",
+   "want": [
+    "inheritance-gift-planner"
+   ]
+  },
+  {
+   "q": "고객이 국세청에서 우편 받았다는데 소명하라고 한대요. 어떻게 답변서 써야 하나",
+   "want": [
+    "tax-notice-response"
+   ]
+  },
+  {
+   "q": "조사 나온다고 연락받은 법인 고객이 있어요. 뭐부터 준비시켜야 하죠",
+   "want": [
+    "세무조사-대응-메모",
+    "tax-notice-response"
+   ]
+  },
+  {
+   "q": "비슷한 사안으로 조세심판원에서 인용된 사례 있는지 찾아봐줘",
+   "want": [
+    "tax-case-law-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이번에 바뀐 내용 어르신 고객들한테 편지로 보내려고 하는데 글씨 크고 쉽게 써줘",
+   "want": [
+    "고객-안내문-작성",
+    "client-letter-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "다음 달 세미나에서 쓸 자료 만들어야 하는데 개정 세법 5개만 뽑아서 발표자료로 해줘",
+   "want": [
+    "seminar-slide-maker",
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 한글 파일 워드로 바꿔줘야 하는데 표가 깨지네",
+   "want": [
+    "hwp-converter",
+    "docx"
+   ]
+  },
+  {
+   "q": "1월 신고 전에 놓치면 안 되는 거 점검표 하나 뽑아줘",
+   "want": [
+    "부가세-신고-체크리스트",
+    "vat-filing-helper"
+   ]
+  },
+  {
+   "q": "매출 매입 세금계산서 엑셀 정리해서 부가세 얼마 나오는지 보고 싶어요",
+   "want": [
+    "vat-filing-helper",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "작년 신고한 거랑 올해 총계정원장 훑어보고 이상한 계정 있나 봐줘",
+   "want": [
+    "bookkeeping-ledger-review",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "결산 끝났는데 장부상 이익에서 과세표준 맞추는 조정 항목 쭉 뽑아줘",
+   "want": [
+    "corporate-tax-adjustment"
+   ]
+  },
+  {
+   "q": "직장인 고객이 의료비 공제 받을 수 있는지 서류 뭐 필요한지 알려주고 목록으로 만들어줘",
+   "want": [
+    "year-end-settlement"
+   ]
+  },
+  {
+   "q": "기장료 밀린 거래처가 어디어디인지 보고 싶은데",
+   "want": [
+    "fee-invoice-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "박 대표가 보낸 메일에 답장 써줘. 서류 언제까지 보내라고 정중하게",
+   "want": [
+    "gmail:draft-reply",
+    "client-letter-writer"
+   ]
+  },
+  {
+   "q": "신고 기한들 달력에 매달 알림으로 넣어놔줘",
+   "want": [
+    "calendar:tax-deadlines"
+   ]
+  },
+  {
+   "q": "프리랜서 고객 소득 4천 정도면 종소세 대략 얼마인지 빠르게 계산해줘",
+   "want": [
+    "income-tax-calculator"
+   ]
+  },
+  {
+   "q": "오늘 직원회의 내용 녹음 풀어놓은 거 있는데 할 일만 뽑아줘",
+   "want": [
+    "meeting-summarizer"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 날씨 추운데 점심 뭐 먹을까",
+  "내일 오전에 병원 가야 해서 사무실 늦게 나가",
+  "금융소득 종합과세 기준이 2천만원 맞나? 그냥 확인만",
+  "요즘 눈이 침침해서 화면 글씨가 잘 안 보이네",
+  "직원이 그만둔다는데 마음이 좀 그렇다",
+  "세미나 갔다 왔는데 사람이 많더라",
+  "부가세 신고 끝나면 좀 쉬어야겠다",
+  "어제 상담 길게 해서 피곤하다",
+  "엑셀 단축키 중에 합계 내는 거 뭐였지",
+  "미국 대통령 선거는 몇 년마다 하지"
+ ]
+}

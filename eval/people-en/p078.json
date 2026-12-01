@@ -1,0 +1,289 @@
+{
+ "who": "Procurement officer at a Malaysian electronics firm in Penang; uses Claude to compare quotes, draft tenders and negotiate emails",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including tables, headings, tracked changes and templates. Use when drafting tenders, contracts, letters or reports as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and fill PDF files, including forms, tables and scanned pages. Use for supplier quotations, datasheets and signed documents delivered as PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes. Use for management reviews and sourcing strategy decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, pivot tables, charts and formatting. Use for data cleanup, cost models and tabular reports."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for market scans, supplier landscape and industry background."
+  },
+  {
+   "name": "procurement:quote-comparison",
+   "desc": "Compare supplier quotations side by side on unit price, MOQ, lead time, payment terms and incoterms, and flag hidden costs or missing line items."
+  },
+  {
+   "name": "procurement:rfq-drafter",
+   "desc": "Draft requests for quotation and tender documents with technical specs, evaluation criteria, submission rules and timelines."
+  },
+  {
+   "name": "procurement:tender-evaluation",
+   "desc": "Score bids against weighted criteria and produce an evaluation matrix with a recommendation memo for the award committee."
+  },
+  {
+   "name": "negotiation-email-coach",
+   "desc": "Write and refine negotiation emails to suppliers, with tone options, counter-offer wording and concession strategy. Good for price reduction and payment term requests."
+  },
+  {
+   "name": "supplier-risk-assessment",
+   "desc": "Assess supplier financial, geopolitical, quality and single-source risk and produce a risk register with mitigation actions."
+  },
+  {
+   "name": "tco-calculator",
+   "desc": "Build total cost of ownership models covering unit price, freight, duty, inventory carrying, quality cost and FX exposure over the contract term."
+  },
+  {
+   "name": "incoterms-guide",
+   "desc": "Explain Incoterms 2020 (EXW, FOB, CIF, DDP and others), who bears cost and risk at each point, and help choose the right term for a shipment."
+  },
+  {
+   "name": "malaysia-trade-compliance",
+   "desc": "Guidance on Malaysian customs, HS codes, SST, import permits, FTA origin rules (ATIGA, RCEP) and MIDA/MITI requirements for electronics imports."
+  },
+  {
+   "name": "bom-analyzer",
+   "desc": "Parse electronics bills of materials, find alternates and cross-references for components, spot EOL parts and group lines by commodity."
+  },
+  {
+   "name": "component-datasheet-reader",
+   "desc": "Extract key parameters from component datasheets such as voltage, package, tolerance and temperature range, and compare equivalent parts."
+  },
+  {
+   "name": "contract-review",
+   "desc": "Review supply agreements and NDAs for risky clauses, liability caps, termination, IP and warranty terms, and suggest redlines."
+  },
+  {
+   "name": "currency-fx-converter",
+   "desc": "Convert and compare prices across MYR, USD, CNY, SGD and TWD with a stated rate date, and show FX sensitivity on quotes."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn meeting notes or transcripts into structured minutes with decisions, action items and owners."
+  },
+  {
+   "name": "email-triage",
+   "desc": "Sort and summarize a pile of supplier emails by urgency, extract requests and deadlines, and draft short replies."
+  },
+  {
+   "name": "translate-business-chinese",
+   "desc": "Translate and polish business messages between English, Chinese and Bahasa Malaysia, keeping a suitable level of formality."
+  },
+  {
+   "name": "kpi-dashboard",
+   "desc": "Design procurement KPI reports such as savings, on-time delivery, PPV and supplier scorecards, with chart suggestions."
+  },
+  {
+   "name": "supplier-scorecard",
+   "desc": "Create periodic supplier performance scorecards from delivery, quality and responsiveness data and rank vendors."
+  },
+  {
+   "name": "po-tracker",
+   "desc": "Track purchase orders against delivery dates and invoices, flag late or short shipments and draft expediting notes."
+  },
+  {
+   "name": "cost-breakdown-analysis",
+   "desc": "Should-cost analysis that breaks a supplier price into material, labor, overhead and margin to support negotiation."
+  },
+  {
+   "name": "sustainability-compliance",
+   "desc": "Check suppliers and parts against RoHS, REACH, conflict minerals and ESG questionnaires and draft declarations requests."
+  },
+  {
+   "name": "proofread-writing",
+   "desc": "Proofread and tighten English text for grammar, clarity and tone without changing the meaning."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got 3 quotes for the 0402 resistors from shenzhen, taiwan and one local distributor, can you line them up and tell me who is actually cheapest after MOQ and lead time",
+   "want": [
+    "procurement:quote-comparison"
+   ]
+  },
+  {
+   "q": "need to put out a tender for SMT line spare parts, 12 month supply. can you draft the whole doc with evaluation criteria",
+   "want": [
+    "procurement:rfq-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "supplier says price is up 8% because of copper. help me reply, firm but not rude, i want to push back and ask for 3% max",
+   "want": [
+    "negotiation-email-coach"
+   ]
+  },
+  {
+   "q": "boss wants to know if we can trust this vendor in dongguan, they are our only source for the connectors",
+   "want": [
+    "supplier-risk-assessment"
+   ]
+  },
+  {
+   "q": "is it cheaper to ship FOB port klang or just take DDP from them? confused about who pays what",
+   "want": [
+    "incoterms-guide",
+    "tco-calculator"
+   ]
+  },
+  {
+   "q": "attached is the quotation from Murata as pdf, pull out the price table pls",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "what HS code do we use for importing these MLCC capacitors and do we need a permit",
+   "want": [
+    "malaysia-trade-compliance"
+   ]
+  },
+  {
+   "q": "this part is going EOL, find me alternates for the BOM lines in the attached sheet",
+   "want": [
+    "bom-analyzer",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "can you check if the supplier's data sheet voltage rating matches what we specified on the drawing",
+   "want": [
+    "component-datasheet-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "they sent a 40 page supply agreement, anything dangerous in there before I sign? especially liability and termination",
+   "want": [
+    "contract-review"
+   ]
+  },
+  {
+   "q": "quote is in USD but my budget is in ringgit, what is it in MYR and what if the rate moves 3%",
+   "want": [
+    "currency-fx-converter"
+   ]
+  },
+  {
+   "q": "meeting with the 3 bidders just finished, here are my messy notes, make them into something i can send to the team",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "i have 60 unread emails from suppliers, what needs answering today",
+   "want": [
+    "email-triage"
+   ]
+  },
+  {
+   "q": "please translate this to polite chinese for our supplier in shenzhen: we need to delay the PO by two weeks",
+   "want": [
+    "translate-business-chinese"
+   ]
+  },
+  {
+   "q": "make me a 10 slide deck for the quarterly sourcing review, savings and OTD",
+   "want": [
+    "pptx",
+    "kpi-dashboard"
+   ]
+  },
+  {
+   "q": "who are the top vendors by on time delivery this quarter, rank them from the data in this excel",
+   "want": [
+    "supplier-scorecard",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "the vendor wants RM 4.20 per pc but i think their material cost is way lower. how do i show what the price should be",
+   "want": [
+    "cost-breakdown-analysis"
+   ]
+  },
+  {
+   "q": "do all the parts in this list comply with RoHS and REACH? need a declaration from the supplier",
+   "want": [
+    "sustainability-compliance"
+   ]
+  },
+  {
+   "q": "research who are the main PCB makers in penang and johor and how they compare on capacity",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "which of my POs are late this week? the shipment from vietnam still hasn't arrived",
+   "want": [
+    "po-tracker"
+   ]
+  },
+  {
+   "q": "thanks, that worked well",
+   "want": []
+  },
+  {
+   "q": "what time is it in shenzhen when it is 3pm in penang",
+   "want": []
+  },
+  {
+   "q": "ugh my supplier keeps ghosting me today",
+   "want": []
+  },
+  {
+   "q": "whats the capital of taiwan haha asking for a quiz",
+   "want": []
+  },
+  {
+   "q": "i'm sending the tender to the committee tomorrow, just letting you know",
+   "want": []
+  },
+  {
+   "q": "how do you say thank you in bahasa",
+   "want": []
+  },
+  {
+   "q": "i opened the excel file but it was empty, weird",
+   "want": []
+  },
+  {
+   "q": "is the new year holiday in malaysia on a monday this time?",
+   "want": []
+  },
+  {
+   "q": "my boss said the contract meeting got moved to thursday",
+   "want": []
+  },
+  {
+   "q": "do you remember what MOQ stands for? blanking out",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "thanks, that worked well",
+  "what time is it in shenzhen when it is 3pm in penang",
+  "ugh my supplier keeps ghosting me today",
+  "whats the capital of taiwan haha asking for a quiz",
+  "i'm sending the tender to the committee tomorrow, just letting you know",
+  "how do you say thank you in bahasa",
+  "i opened the excel file but it was empty, weird",
+  "is the new year holiday in malaysia on a monday this time?",
+  "my boss said the contract meeting got moved to thursday",
+  "do you remember what MOQ stands for? blanking out"
+ ]
+}

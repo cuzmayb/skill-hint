@@ -1,0 +1,263 @@
+{
+ "who": "공인중개사 개업 10년차. 매물 소개글, 계약 특약 문구, 고객 문자",
+ "skills": [
+  {
+   "name": "listing-copywriter",
+   "desc": "Write compelling real estate listing descriptions for apartments, villas, offices and land. Highlights location, transit, school districts and renovation status in Naver Land and Zigbang style."
+  },
+  {
+   "name": "매물-소개글-작성",
+   "desc": "아파트·빌라·상가 매물 소개글을 네이버부동산, 직방, 다방 형식에 맞춰 작성합니다. 입지, 향, 층, 옵션 같은 장점을 과장 없이 정리합니다."
+  },
+  {
+   "name": "special-clause-drafter",
+   "desc": "Draft special terms (특약사항) for lease and sale contracts, such as repair responsibility, deposit return conditions, and move-in date adjustments. Produces clear, legally cautious wording."
+  },
+  {
+   "name": "계약서-특약-검토",
+   "desc": "매매·전세·월세 계약서의 특약 문구를 검토하고 분쟁 소지가 있는 표현을 찾아 수정안을 제시합니다."
+  },
+  {
+   "name": "client-sms-composer",
+   "desc": "Compose short, polite text messages to clients: viewing confirmations, price negotiation updates, contract schedule reminders, and follow-ups after showings."
+  },
+  {
+   "name": "고객-문자-응대",
+   "desc": "임대인, 임차인, 매수 희망자에게 보낼 문자와 카카오톡 메시지를 상황별로 작성합니다. 공손하지만 핵심만 짧게."
+  },
+  {
+   "name": "property-registry-analyzer",
+   "desc": "Analyze a Korean property registry (등기부등본) to summarize ownership, mortgages, seizures, and lease rights, and flag risks for deposit safety."
+  },
+  {
+   "name": "jeonse-risk-checker",
+   "desc": "Assess jeonse fraud risk by comparing deposit to market price, senior liens, and landlord tax arrears. Outputs a checklist and risk rating."
+  },
+  {
+   "name": "real-estate-tax-calculator",
+   "desc": "Estimate acquisition tax, capital gains tax, comprehensive real estate tax and brokerage fees for a given transaction. Cites the applicable rate tables."
+  },
+  {
+   "name": "중개보수-계산기",
+   "desc": "거래 금액과 거래 유형에 따라 법정 중개보수 상한 요율과 금액을 계산하고 부가세 포함 여부를 안내합니다."
+  },
+  {
+   "name": "market-comps-research",
+   "desc": "Gather recent comparable transactions and asking prices from public MOLIT data to support pricing recommendations for sellers and landlords."
+  },
+  {
+   "name": "viewing-schedule-planner",
+   "desc": "Plan efficient property viewing routes and time slots for multiple clients and listings, and generate a confirmation schedule."
+  },
+  {
+   "name": "blog-post-writer",
+   "desc": "Write SEO-friendly blog posts for Naver Blog and Instagram about neighborhoods, market trends and buying tips to attract local clients."
+  },
+  {
+   "name": "neighborhood-guide",
+   "desc": "Summarize a neighborhood's amenities, schools, commute times, redevelopment plans and living conditions for client briefings."
+  },
+  {
+   "name": "contract-checklist",
+   "desc": "Generate a step-by-step checklist for lease and sale closings: documents required, deposit schedule, ownership transfer, move-in inspection and address change."
+  },
+  {
+   "name": "legal-precedent-search",
+   "desc": "Search Korean court precedents and Housing Lease Protection Act provisions relevant to a dispute over deposits, repairs or contract termination."
+  },
+  {
+   "name": "email-reply-drafter",
+   "desc": "Draft professional replies to emails from landlords, banks, law offices and corporate clients, matching the requested tone."
+  },
+  {
+   "name": "photo-caption-tagger",
+   "desc": "Write captions and hashtags for property photos and rank which shots to use first in a listing."
+  },
+  {
+   "name": "customer-crm-notes",
+   "desc": "Organize client inquiry history, budget, preferred areas and follow-up dates into structured CRM notes."
+  },
+  {
+   "name": "관리비-정산-도우미",
+   "desc": "입주·퇴거 시 관리비, 장기수선충당금, 공과금 정산 금액을 계산하고 임대인과 임차인 몫으로 나눕니다."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including contracts, letters and reports. Supports tables, headers and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, fill forms, merge or split documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint decks for client presentations and market briefings with consistent layouts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets: listing inventories, commission ledgers, rent rolls and formulas."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a sourced report, useful for policy changes and regional market analysis."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate between Korean and English or Chinese for foreign clients, keeping real estate terms accurate."
+  }
+ ],
+ "cases": [
+  {
+   "q": "강남 쪽 투룸 빌라 올릴 건데 소개글 좀 써줘. 3층이고 남향, 작년에 올수리했고 지하철 도보 5분",
+   "want": [
+    "listing-copywriter",
+    "매물-소개글-작성"
+   ]
+  },
+  {
+   "q": "세입자가 보일러 고장나면 임차인이 고친다고 써달라는데 이거 특약에 어떻게 넣는 게 좋을까요",
+   "want": [
+    "special-clause-drafter",
+    "계약서-특약-검토"
+   ]
+  },
+  {
+   "q": "아래 특약 문구 문제 없는지 봐줘. 잔금일 전 근저당 설정 금지, 위반시 계약해지 및 계약금 배액배상",
+   "want": [
+    "계약서-특약-검토",
+    "special-clause-drafter"
+   ]
+  },
+  {
+   "q": "내일 3시 집 보기로 한 손님한테 문자 보내야 되는데 주소랑 주차 안내 포함해서 부드럽게 써줘요",
+   "want": [
+    "client-sms-composer",
+    "고객-문자-응대"
+   ]
+  },
+  {
+   "q": "집주인이 월세 올려달라고 하는데 세입자한테 어떻게 전달할지 카톡 문구 좀",
+   "want": [
+    "고객-문자-응대",
+    "client-sms-composer"
+   ]
+  },
+  {
+   "q": "이 등기부 좀 봐줘 근저당이 좀 많아 보이는데 전세 들어가도 되나",
+   "want": [
+    "property-registry-analyzer",
+    "jeonse-risk-checker"
+   ]
+  },
+  {
+   "q": "매매가 8억 5천이면 중개보수 얼마 받을 수 있지?",
+   "want": [
+    "중개보수-계산기",
+    "real-estate-tax-calculator"
+   ]
+  },
+  {
+   "q": "보증금 3억에 월세 70이면 수수료 계산 어떻게 돼",
+   "want": [
+    "중개보수-계산기"
+   ]
+  },
+  {
+   "q": "이 아파트 최근 실거래가 쭉 뽑아서 매도인한테 적정 호가 설명해야 돼",
+   "want": [
+    "market-comps-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "오늘 손님 네 팀 약속 있는데 동선 짜줘. 역삼, 대치, 도곡 순으로 돌 건데",
+   "want": [
+    "viewing-schedule-planner"
+   ]
+  },
+  {
+   "q": "신혼부부 손님한테 이 동네 학군이랑 출퇴근 어떤지 정리해서 보내려고",
+   "want": [
+    "neighborhood-guide"
+   ]
+  },
+  {
+   "q": "이번 주 잔금일인데 빠진 서류 없는지 체크리스트 뽑아줘",
+   "want": [
+    "contract-checklist"
+   ]
+  },
+  {
+   "q": "임차인이 계약 중간에 나가겠다는데 보증금 안 돌려주면 판례가 어떻게 돼 있어?",
+   "want": [
+    "legal-precedent-search"
+   ]
+  },
+  {
+   "q": "네이버 블로그에 올릴 글 쓰려고 하는데 요즘 대출 규제 때문에 매수 문의 줄었다는 내용으로",
+   "want": [
+    "blog-post-writer"
+   ]
+  },
+  {
+   "q": "이번 달 계약 건별 수수료 정리하는 표 만들어줘. 합계랑 부가세도 나오게",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이 PDF 계약서 스캔본에서 임대차 기간이랑 금액만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "퇴거 정산인데 관리비 미납 14만원이랑 장기수선충당금 남은 거 임대인한테 얼마 받아야 하는지",
+   "want": [
+    "관리비-정산-도우미"
+   ]
+  },
+  {
+   "q": "중국인 손님한테 보낼 계약 안내문 중국어로 바꿔줘",
+   "want": [
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "다음주 재건축 설명회용 슬라이드 10장 정도 만들어야 돼",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 손님 예산 5억에 신축 선호하고 애 둘이래. 오늘 상담 내용 기록 남겨놔야 되는데 정리 좀",
+   "want": [
+    "customer-crm-notes"
+   ]
+  },
+  {
+   "q": "배고프다 점심 뭐 먹지",
+   "want": []
+  },
+  {
+   "q": "요즘 장사 너무 안 되네 ㅠㅠ",
+   "want": []
+  },
+  {
+   "q": "오늘 날씨 어때?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "어제 손님이 소개글 읽어보고 전화 왔는데 반응 좋았어",
+  "계약 끝나고 나니까 속이 시원하다 ㅋㅋ 오늘은 일찍 퇴근할래",
+  "문자 답장이 너무 늦게 오는 손님은 어떻게 해야 할지 모르겠네",
+  "우리 사무실 근처에 새로 생긴 카페 괜찮더라",
+  "등기소 점심시간 몇 시부터인지 알아?",
+  "특약 많이 넣는다고 좋은 건 아니지 뭐, 그냥 혼잣말",
+  "엑셀 단축키 중에 셀 병합이 뭐였더라",
+  "오늘 방문한 집주인이 너무 깐깐해서 지쳤어",
+  "PDF 말고 종이로 받아야 한다고 하시는 분들 아직 많아요",
+  "한국 부동산 시장 역사에서 IMF 때 집값이 얼마나 떨어졌는지만 간단히 알려줘"
+ ]
+}

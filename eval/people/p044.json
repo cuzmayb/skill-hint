@@ -1,0 +1,250 @@
+{
+ "who": "의대 본과 3학년. 족보 정리, 질환 개념 요약, 실습 발표 준비",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, tracked changes, and comments. Use when the user wants to produce or modify a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split, and annotate PDF files. Use for any task involving PDF content or output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes, images, and charts. Use when creating or revising a slide deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and manipulate Excel spreadsheets with formulas, formatting, pivot-style summaries, and charts. Use for tabular data and calculations in .xlsx files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for literature surveys, comparisons, and questions that need many sources."
+  },
+  {
+   "name": "anki-cards",
+   "desc": "Generate Anki flashcards from notes, lecture slides, or textbook passages, with cloze deletion and Basic/Reversed card types. Exports to CSV or .apkg import format."
+  },
+  {
+   "name": "cloze-maker",
+   "desc": "빈칸(cloze) 문제를 자동으로 만들어 주는 스킬. 족보나 요약 노트에서 핵심 용어를 가려서 암기용 문제로 변환합니다."
+  },
+  {
+   "name": "exam-bank-organizer",
+   "desc": "족보 정리 스킬. 과목별·연도별로 흩어진 기출문제와 시험 후기를 문항 단위로 분류하고, 중복 문제와 출제 빈도를 표로 정리합니다."
+  },
+  {
+   "name": "mcq-generator",
+   "desc": "Generate USMLE-style and KMLE-style multiple choice questions with clinical vignettes, five options, and explanations for each distractor. Use for self-testing on a given topic."
+  },
+  {
+   "name": "disease-summary",
+   "desc": "Summarize a disease in a standard medical-school format: definition, epidemiology, etiology, pathophysiology, clinical features, diagnosis, treatment, and prognosis. Good for quick concept review."
+  },
+  {
+   "name": "pathophysiology-flowchart",
+   "desc": "Turn a disease mechanism into a step-by-step flowchart or Mermaid diagram showing cause, cascade, and clinical manifestation."
+  },
+  {
+   "name": "differential-diagnosis",
+   "desc": "Given a chief complaint or set of findings, list a ranked differential diagnosis with discriminating features, key tests, and red flags to rule out."
+  },
+  {
+   "name": "case-presentation",
+   "desc": "Structure a clinical case for a ward round or clerkship presentation: CC, HPI, PMH, ROS, PE, assessment, and plan in concise SOAP format."
+  },
+  {
+   "name": "clerkship-presentation-slides",
+   "desc": "실습 발표용 슬라이드를 만드는 스킬. 증례 발표, 저널 클럽, 컨퍼런스 형식에 맞춰 핵심만 담은 PPT 구성을 짜 줍니다."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Search PubMed and return titles, abstracts, journals, and PMIDs for a clinical question, with PICO-based query building."
+  },
+  {
+   "name": "journal-club-summary",
+   "desc": "Critically appraise a research paper: study design, population, outcomes, bias, statistics, and limitations, in a format suitable for journal club."
+  },
+  {
+   "name": "drug-reference",
+   "desc": "Look up drug mechanism, indication, dosage, adverse effects, contraindications, and interactions in a concise pharmacology table."
+  },
+  {
+   "name": "lab-value-interpreter",
+   "desc": "Interpret lab results (CBC, LFT, ABGA, electrolytes, cardiac markers) against reference ranges and suggest likely clinical meaning."
+  },
+  {
+   "name": "ecg-reading-guide",
+   "desc": "Step-by-step ECG interpretation guide: rate, rhythm, axis, intervals, ST-T changes, with common patterns such as MI, AF, and blocks."
+  },
+  {
+   "name": "anatomy-notes",
+   "desc": "해부학 내용을 부위별로 정리하는 스킬. 신경, 혈관, 근육의 주행·지배·기능을 표로 요약합니다."
+  },
+  {
+   "name": "study-planner",
+   "desc": "Build a study schedule working backward from exam dates, allocating subjects by weight and difficulty, with spaced-repetition review slots."
+  },
+  {
+   "name": "lecture-note-summarizer",
+   "desc": "Condense lecture slides or recorded-lecture transcripts into structured notes with headings, key points, and high-yield highlights."
+  },
+  {
+   "name": "ocr-scan-cleanup",
+   "desc": "Clean up OCR text from scanned or photographed exam handouts, fix broken line breaks and misread characters, and reformat into readable paragraphs."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references in Vancouver, AMA, or APA style from DOIs, PMIDs, or raw citations, and check for missing fields."
+  },
+  {
+   "name": "guideline-digest",
+   "desc": "Summarize clinical practice guidelines (e.g., ESC, AHA, KDIGO, 대한의학회 지침) into first-line treatment, thresholds, and algorithm steps."
+  }
+ ],
+ "cases": [
+  {
+   "q": "작년 내과 족보 사진 찍은 거 한 50장 있는데 글자가 다 깨져서 나와. 이거 읽을 수 있게 좀 고쳐줘",
+   "want": [
+    "ocr-scan-cleanup"
+   ]
+  },
+  {
+   "q": "소화기내과 족보 년도별로 모아놨는데 겹치는 문제 많아서 정리 좀 해줘. 자주 나오는 거 위주로",
+   "want": [
+    "exam-bank-organizer"
+   ]
+  },
+  {
+   "q": "심부전 개념 정리해줘. 정의부터 치료까지 시험 대비용으로",
+   "want": [
+    "disease-summary"
+   ]
+  },
+  {
+   "q": "내일 신장내과 시험인데 네프로틱 증후군이랑 네프라이틱 증후군 감별 한 번에 보게 정리해줘",
+   "want": [
+    "disease-summary",
+    "differential-diagnosis"
+   ]
+  },
+  {
+   "q": "RAAS 활성화되는 과정이 머리에 안 그려져서 그림으로 보고 싶어",
+   "want": [
+    "pathophysiology-flowchart"
+   ]
+  },
+  {
+   "q": "흉통으로 온 55세 남자 환자 감별해야 하는데 뭐부터 rule out 해야 돼?",
+   "want": [
+    "differential-diagnosis"
+   ]
+  },
+  {
+   "q": "다음 주 월요일 실습 때 입원 환자 케이스 발표해야 하는데 형식을 어떻게 잡아야 할지 모르겠어",
+   "want": [
+    "case-presentation"
+   ]
+  },
+  {
+   "q": "발표 ppt 20장짜리 만들어야 되는데 저널 클럽 형식이야. 논문은 이거야",
+   "want": [
+    "clerkship-presentation-slides",
+    "pptx",
+    "journal-club-summary"
+   ]
+  },
+  {
+   "q": "GLP-1 agonist랑 SGLT2 inhibitor 관련해서 최근 RCT 찾아줘",
+   "want": [
+    "pubmed-search"
+   ]
+  },
+  {
+   "q": "이 논문 bias 위험이랑 통계 방법 괜찮은지 같이 봐줄래?",
+   "want": [
+    "journal-club-summary"
+   ]
+  },
+  {
+   "q": "AST 320 ALT 410 ALP 140 빌리루빈 3.2 나왔는데 어떤 패턴이야?",
+   "want": [
+    "lab-value-interpreter"
+   ]
+  },
+  {
+   "q": "리듬 불규칙하고 P파 안 보이는데 이거 뭐부터 확인해야 돼 ECG에서",
+   "want": [
+    "ecg-reading-guide"
+   ]
+  },
+  {
+   "q": "와파린이랑 같이 먹으면 안 되는 약들 표로 쏴줘",
+   "want": [
+    "drug-reference"
+   ]
+  },
+  {
+   "q": "상지 신경 지배 근육이랑 손상됐을 때 증상 한눈에 보게 정리",
+   "want": [
+    "anatomy-notes"
+   ]
+  },
+  {
+   "q": "병리 요약본에서 중요한 용어만 가려서 외우기 좋게 바꿔줘",
+   "want": [
+    "cloze-maker",
+    "anki-cards"
+   ]
+  },
+  {
+   "q": "12월 20일에 종합평가 있고 과목이 8개인데 계획 짜줘",
+   "want": [
+    "study-planner"
+   ]
+  },
+  {
+   "q": "교수님 강의 녹음 풀텍스트 있는데 시험에 나올 만한 것만 뽑아줘",
+   "want": [
+    "lecture-note-summarizer"
+   ]
+  },
+  {
+   "q": "고혈압 가이드라인 최신 기준으로 1차 약제랑 목표 혈압 알려줘",
+   "want": [
+    "guideline-digest"
+   ]
+  },
+  {
+   "q": "발표 때 쓸 참고문헌 15개 반코마이신 스타일로 맞춰줘",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "내과 폴더 족보들 엑셀로 과목별 출제 횟수 집계표 만들어줘",
+   "want": [
+    "xlsx",
+    "exam-bank-organizer"
+   ]
+  },
+  {
+   "q": "이 PDF 족보 안에 있는 표만 따로 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 병원 실습 끝나고 너무 피곤하다 ㅠㅠ",
+  "학교 앞에 점심 먹을만한 곳 추천해줘",
+  "족보 얻으려고 선배한테 연락했는데 아직 답이 없네",
+  "내일 발표 떨려 죽겠다. 어떻게 마음 다잡지",
+  "ECG 기계 보고 레지던트 선생님이 계속 한숨 쉬시던데 왜 그러셨을까",
+  "의사 국시 올해 합격률이 몇 퍼센트였지?",
+  "요즘 약 먹으면 졸려서 수업 시간에 계속 졸아",
+  "슬라이드 넘기는 클리커 어디서 사는 게 좋아?",
+  "CBC 검사 비용 대략 얼마인지 알아?",
+  "오늘 날씨 어때? 우산 챙겨야 돼?"
+ ]
+}

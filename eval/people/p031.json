@@ -1,0 +1,287 @@
+{
+ "who": "증권사 리서치 애널리스트 5년차. 실적 보고서 요약과 업종 비교 표 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) with headings, tables, tracked changes and comments. Use when producing reports or memos as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use when a task involves PDF documents such as filings or reports."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes. Use for slide decks, pitch materials and briefing slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, formatting and charts. Use when working with .xlsx or .csv financial data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research across many sources and produce a cited synthesis. Use for investigating a company, industry or topic in depth."
+  },
+  {
+   "name": "earnings-summary",
+   "desc": "Summarize quarterly earnings releases and conference call transcripts into key takeaways: revenue, operating profit, margins, guidance changes and surprises vs consensus."
+  },
+  {
+   "name": "실적-서프라이즈-분석",
+   "desc": "분기 실적 발표 후 컨센서스 대비 어닝 서프라이즈/쇼크를 계산하고 영업이익, 매출, 순이익별로 원인을 정리합니다."
+  },
+  {
+   "name": "comps-table",
+   "desc": "Build comparable company (peer) valuation tables with PER, PBR, EV/EBITDA, ROE and growth metrics across a sector, with median and mean rows."
+  },
+  {
+   "name": "업종-비교표",
+   "desc": "동종업계 기업들의 시가총액, 매출 성장률, 영업이익률, 밸류에이션 지표를 한 표로 정리하고 업종 평균 대비 프리미엄/할인율을 계산합니다."
+  },
+  {
+   "name": "dart-filings",
+   "desc": "Fetch and parse Korean DART disclosures: business reports, quarterly reports, and audit reports. Extracts financial statements and footnotes for a given company."
+  },
+  {
+   "name": "financial-model",
+   "desc": "Build and update three-statement financial models and earnings forecasts with revenue drivers, margin assumptions and scenario analysis."
+  },
+  {
+   "name": "dcf-valuation",
+   "desc": "Construct discounted cash flow valuations with WACC, terminal growth and sensitivity tables to derive target prices."
+  },
+  {
+   "name": "target-price-memo",
+   "desc": "목표주가 산정 근거와 투자의견(매수/중립/매도) 변경 사유를 정리한 리포트 초안을 작성합니다. 밸류에이션 방법론과 리스크 요인 포함."
+  },
+  {
+   "name": "industry-report",
+   "desc": "Draft sector and industry outlook reports covering market size, demand drivers, competitive landscape, regulation and key risks."
+  },
+  {
+   "name": "consensus-tracker",
+   "desc": "Track analyst consensus estimates and revisions for revenue and EPS over time, flagging upward or downward estimate drift."
+  },
+  {
+   "name": "chart-maker",
+   "desc": "Generate publication-quality charts such as time series, bar charts, waterfall and scatter plots for research reports from tabular data."
+  },
+  {
+   "name": "translate-report",
+   "desc": "Translate financial research reports between Korean and English while preserving terminology, numbers and table formatting."
+  },
+  {
+   "name": "한국어-문체-교정",
+   "desc": "보고서 문장을 증권 리서치 톤으로 다듬고 맞춤법, 번역투, 과도한 수식어를 교정합니다."
+  },
+  {
+   "name": "macro-brief",
+   "desc": "Summarize macroeconomic data releases and central bank decisions (rates, CPI, FX, GDP) and their implications for equity sectors."
+  },
+  {
+   "name": "earnings-call-qa",
+   "desc": "Extract management Q&A highlights from earnings call transcripts, grouping analyst questions by topic and flagging evasive answers."
+  },
+  {
+   "name": "supply-chain-map",
+   "desc": "Map a company's suppliers, customers and competitors and show relationships for thematic or value-chain analysis."
+  },
+  {
+   "name": "email-draft",
+   "desc": "Draft concise professional emails and replies, including to institutional clients and sales traders."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw meeting or call notes into structured minutes with decisions and action items."
+  }
+ ],
+ "cases": [
+  {
+   "q": "삼성전자 3분기 실적 발표 나왔는데 핵심만 한 페이지로 정리해줘",
+   "want": [
+    "earnings-summary",
+    "실적-서프라이즈-분석"
+   ]
+  },
+  {
+   "q": "어제 LG에너지솔루션 영업이익이 컨센 대비 얼마나 빗나갔는지 계산해줘",
+   "want": [
+    "실적-서프라이즈-분석",
+    "consensus-tracker"
+   ]
+  },
+  {
+   "q": "2차전지 셀 업체 5곳 PER PBR EV/EBITDA 나란히 놓고 평균이랑 중앙값 넣어서 표 만들어줘",
+   "want": [
+    "comps-table",
+    "업종-비교표",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "반도체 업종 피어 그룹에서 우리 커버 종목이 할인 거래되는지 프리미엄인지 보고 싶어요",
+   "want": [
+    "업종-비교표",
+    "comps-table"
+   ]
+  },
+  {
+   "q": "이 사업보고서 주석에서 매출채권 충당금 변동 좀 뽑아줘",
+   "want": [
+    "dart-filings",
+    "pdf"
+   ]
+  },
+  {
+   "q": "현대차 감사보고서랑 분기보고서 재무제표 가져와서 연결 기준 영업이익률 추이 보여줘",
+   "want": [
+    "dart-filings"
+   ]
+  },
+  {
+   "q": "내년 영업이익 추정 모델 돌려보고 싶은데 ASP 올라가는 시나리오랑 내려가는 시나리오 둘 다 보고싶음",
+   "want": [
+    "financial-model"
+   ]
+  },
+  {
+   "q": "WACC 8.5에 영구성장률 2%면 적정주가 얼마 나와? 민감도 표도 같이",
+   "want": [
+    "dcf-valuation"
+   ]
+  },
+  {
+   "q": "투자의견 중립에서 매수로 올리려는데 근거 문단 초안 좀 써줘",
+   "want": [
+    "target-price-memo"
+   ]
+  },
+  {
+   "q": "방금 쓴 리포트 문장이 번역투 같고 너무 길어서 읽기 불편한데 고쳐줘",
+   "want": [
+    "한국어-문체-교정"
+   ]
+  },
+  {
+   "q": "이 영문 리서치 한국어로 옮겨줘. 숫자랑 표 그대로 유지",
+   "want": [
+    "translate-report"
+   ]
+  },
+  {
+   "q": "컨퍼런스콜 녹취록에서 경영진이 질문 피해간 부분만 골라줘",
+   "want": [
+    "earnings-call-qa"
+   ]
+  },
+  {
+   "q": "이번 FOMC 결과가 우리 커버 업종에 어떤 영향 줄지 간단히 메모",
+   "want": [
+    "macro-brief"
+   ]
+  },
+  {
+   "q": "조선 업종 중장기 전망 보고서 목차랑 초안 잡아줘",
+   "want": [
+    "industry-report",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "최근 6개월간 EPS 컨센 추이 그래프로 그려줘",
+   "want": [
+    "chart-maker",
+    "consensus-tracker"
+   ]
+  },
+  {
+   "q": "엔비디아 HBM 납품 구조를 협력사까지 한눈에 보고 싶어",
+   "want": [
+    "supply-chain-map",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "펀드매니저한테 이번주 탐방 일정 조율하는 메일 써줘",
+   "want": [
+    "email-draft"
+   ]
+  },
+  {
+   "q": "아침 회의 때 나온 내용 정리해서 할 일 뽑아줘",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "이거 PPT 10장으로 만들어서 내일 세일즈 미팅에 쓸 거야",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "신규 상장한 바이오 회사 경쟁사랑 시장 규모 좀 깊게 조사해줘",
+   "want": [
+    "deep-research",
+    "industry-report"
+   ]
+  },
+  {
+   "q": "내일 오전 7시 모닝미팅 전에 어제 실적 정리 알려주도록 예약해줘",
+   "want": [
+    "schedule"
+   ]
+  },
+  {
+   "q": "PER이 뭐였더라 다시 알려줘",
+   "want": []
+  },
+  {
+   "q": "오늘 점심 뭐 먹을까 추천해줘",
+   "want": []
+  },
+  {
+   "q": "어제 야근해서 너무 피곤하다 ㅠㅠ",
+   "want": []
+  },
+  {
+   "q": "코스피 지금 몇이야",
+   "want": []
+  },
+  {
+   "q": "이번 분기 가이던스 상향된 거 맞나? 기억이 안 나네",
+   "want": []
+  },
+  {
+   "q": "표 보기 좋게 만드는 거 말고 그냥 영어로 earnings call이 한국어로 뭐라고 해?",
+   "want": []
+  },
+  {
+   "q": "리서치센터 팀장님이 오늘 기분이 안 좋으시던데 어떡하지",
+   "want": []
+  },
+  {
+   "q": "밸류에이션이라는 단어 영어 철자 알려줘",
+   "want": []
+  },
+  {
+   "q": "주말에 한강 가서 러닝할까 하는데 날씨 어때",
+   "want": []
+  },
+  {
+   "q": "어제 본 영화 보고서 쓰듯이 평점 매기면 몇 점일까 ㅋㅋ",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "PER이 뭐였더라 다시 알려줘",
+  "오늘 점심 뭐 먹을까 추천해줘",
+  "어제 야근해서 너무 피곤하다 ㅠㅠ",
+  "코스피 지금 몇이야",
+  "이번 분기 가이던스 상향된 거 맞나? 기억이 안 나네",
+  "표 보기 좋게 만드는 거 말고 그냥 영어로 earnings call이 한국어로 뭐라고 해?",
+  "리서치센터 팀장님이 오늘 기분이 안 좋으시던데 어떡하지",
+  "밸류에이션이라는 단어 영어 철자 알려줘",
+  "주말에 한강 가서 러닝할까 하는데 날씨 어때",
+  "어제 본 영화 보고서 쓰듯이 평점 매기면 몇 점일까 ㅋㅋ"
+ ]
+}

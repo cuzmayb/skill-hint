@@ -1,0 +1,259 @@
+{
+ "who": "SRE/DevOps 엔지니어 10년차, 쿠버네티스와 Terraform. 인프라 코드 리뷰와 포스트모템 작성",
+ "skills": [
+  {
+   "name": "terraform-review",
+   "desc": "Review Terraform and OpenTofu code for state-safety, drift, module boundaries, provider pinning, and risky plan diffs (destroy/replace). Produces a severity-ranked findings list."
+  },
+  {
+   "name": "k8s-manifest-lint",
+   "desc": "Lint and review Kubernetes manifests and Helm charts: resource requests/limits, probes, securityContext, PodDisruptionBudget, and anti-affinity gaps."
+  },
+  {
+   "name": "helm-chart-author",
+   "desc": "Scaffold and refactor Helm charts with sane values.yaml structure, helpers, and schema validation."
+  },
+  {
+   "name": "kustomize-overlays",
+   "desc": "Organize Kustomize bases and overlays per environment, with patches and generators kept DRY."
+  },
+  {
+   "name": "postmortem-writer",
+   "desc": "Write blameless incident postmortems from a timeline and notes: summary, impact, root cause, contributing factors, detection, and action items with owners."
+  },
+  {
+   "name": "postmortem-5whys",
+   "desc": "장애 회고 때 5 Whys와 contributing factor 분석을 정리해 주는 스킬. 근본 원인과 재발 방지 항목을 구조화한다."
+  },
+  {
+   "name": "incident-timeline",
+   "desc": "Reconstruct an incident timeline from Slack logs, alert history, and deploy events into a minute-by-minute table."
+  },
+  {
+   "name": "runbook-author",
+   "desc": "Draft and update operational runbooks with preconditions, step-by-step commands, rollback, and verification checks."
+  },
+  {
+   "name": "slo-designer",
+   "desc": "Define SLIs, SLOs, and error budgets for a service, and write burn-rate alert rules in multi-window form."
+  },
+  {
+   "name": "promql-helper",
+   "desc": "Write and debug PromQL and Grafana queries, recording rules, and alert expressions. Explains cardinality problems."
+  },
+  {
+   "name": "datadog-monitor-tuner",
+   "desc": "Tune Datadog monitors to reduce alert noise: thresholds, no-data handling, composite monitors, and downtime scheduling."
+  },
+  {
+   "name": "argocd-gitops",
+   "desc": "ArgoCD 앱 구조, ApplicationSet, sync 정책, 롤백 전략을 점검하고 GitOps 저장소 레이아웃을 제안한다."
+  },
+  {
+   "name": "github-actions-ci",
+   "desc": "Write and debug GitHub Actions workflows: caching, matrix builds, reusable workflows, OIDC auth to cloud providers."
+  },
+  {
+   "name": "dockerfile-optimizer",
+   "desc": "Shrink and harden Dockerfiles: multi-stage builds, layer caching, non-root user, distroless base images."
+  },
+  {
+   "name": "iam-policy-audit",
+   "desc": "Audit AWS IAM policies and trust relationships for least privilege, wildcard actions, and cross-account risk."
+  },
+  {
+   "name": "cost-optimizer",
+   "desc": "Find cloud cost savings in AWS/GCP bills: idle resources, rightsizing, savings plans, and egress costs."
+  },
+  {
+   "name": "capacity-planner",
+   "desc": "Estimate capacity for clusters and services from usage trends; HPA/VPA settings and node pool sizing."
+  },
+  {
+   "name": "chaos-experiment",
+   "desc": "Design chaos engineering experiments with hypothesis, blast radius, abort conditions, and a game day plan."
+  },
+  {
+   "name": "oncall-handoff",
+   "desc": "온콜 인수인계 문서를 작성한다. 진행 중인 이슈, 알려진 알람, 최근 배포, 주의할 점을 요약."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents with tracked changes, comments, and formatting."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, tables, and metadata from PDF files, merge or split pages, and fill forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations, layouts, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, charts, and pivot-style summaries."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research with citations. Produces a structured report on a technical topic or vendor comparison."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Generate architecture, sequence, and flow diagrams in Mermaid from a description or code."
+  },
+  {
+   "name": "commit-message",
+   "desc": "Write clear conventional commit messages and PR descriptions from a diff."
+  },
+  {
+   "name": "tech-doc-ko",
+   "desc": "기술 문서와 ADR(Architecture Decision Record)을 한국어로 깔끔하게 작성하고 다듬는다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "방금 terraform plan 돌렸는데 RDS가 replace로 잡혀 있어. 이 diff 괜찮은지 봐줄래?",
+   "want": [
+    "terraform-review"
+   ]
+  },
+  {
+   "q": "어제 새벽 결제 API 장애 건 포스트모템 초안 좀 써줘. 타임라인은 아래에 붙일게",
+   "want": [
+    "postmortem-writer",
+    "incident-timeline"
+   ]
+  },
+  {
+   "q": "이 deployment yaml에 limits도 없고 probe도 없는데 prod에 올려도 되나?",
+   "want": [
+    "k8s-manifest-lint"
+   ]
+  },
+  {
+   "q": "장애 원인이 계속 표면적으로만 정리되는 느낌이야. 왜 그랬는지 파고들어서 재발 방지까지 정리해줘",
+   "want": [
+    "postmortem-5whys",
+    "postmortem-writer"
+   ]
+  },
+  {
+   "q": "슬랙이랑 알람 이력에서 어제 장애 흐름을 시간순으로 뽑아줘",
+   "want": [
+    "incident-timeline"
+   ]
+  },
+  {
+   "q": "CPU 알람이 하루에 수십 번 울려서 다들 무시하는 상황이야. 어떻게 정리하지?",
+   "want": [
+    "datadog-monitor-tuner",
+    "slo-designer"
+   ]
+  },
+  {
+   "q": "레이턴시 p99 기준으로 에러 버짓 소진 속도 보고 알람 거는 룰 만들어줘",
+   "want": [
+    "slo-designer",
+    "promql-helper"
+   ]
+  },
+  {
+   "q": "rate() 쓴 쿼리가 Grafana에서 자꾸 빈 값으로 나오는데 왜 그럴까",
+   "want": [
+    "promql-helper"
+   ]
+  },
+  {
+   "q": "ArgoCD에서 앱이 계속 OutOfSync로 뜨는데 sync 정책 한번 봐줘",
+   "want": [
+    "argocd-gitops"
+   ]
+  },
+  {
+   "q": "CI에서 빌드가 너무 느려. 매번 의존성 다시 받는 것 같은데",
+   "want": [
+    "github-actions-ci"
+   ]
+  },
+  {
+   "q": "이미지 크기가 1.2GB야. 줄일 방법 좀",
+   "want": [
+    "dockerfile-optimizer"
+   ]
+  },
+  {
+   "q": "이 role 정책에 Action이 * 로 되어 있는데 크로스 어카운트에서 쓰는 거라 좀 불안해",
+   "want": [
+    "iam-policy-audit"
+   ]
+  },
+  {
+   "q": "이번 달 AWS 청구서가 갑자기 30% 올랐어. 어디서 새는지 찾아줘",
+   "want": [
+    "cost-optimizer"
+   ]
+  },
+  {
+   "q": "다음 분기 트래픽 2배 예상인데 노드 몇 대 더 필요할지 계산해줘",
+   "want": [
+    "capacity-planner"
+   ]
+  },
+  {
+   "q": "금요일 게임데이에 AZ 하나 죽이는 시나리오로 해보려는데 계획서 짜줘",
+   "want": [
+    "chaos-experiment"
+   ]
+  },
+  {
+   "q": "내일부터 휴가라서 다음 온콜한테 넘길 문서가 필요해",
+   "want": [
+    "oncall-handoff"
+   ]
+  },
+  {
+   "q": "DB 페일오버 절차를 신입도 따라 할 수 있게 문서로 만들어줘",
+   "want": [
+    "runbook-author"
+   ]
+  },
+  {
+   "q": "이 PDF 벤더 SLA 문서에서 가용성 보상 조건만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "EKS에서 멀티 클러스터로 가는 구조 결정 기록을 ADR로 남기고 싶어",
+   "want": [
+    "tech-doc-ko",
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "서비스 메시 후보 세 개 비교해서 보고서 써줘. 출처 달아서",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "helm values에 환경별로 중복이 너무 많아서 정리해야 하는데 kustomize로 갈아탈까 고민이야",
+   "want": [
+    "kustomize-overlays",
+    "helm-chart-author"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 배포 끝났다. 이제 점심이나 먹자",
+  "kubectl get pods 에서 -o wide 하면 뭐 나와?",
+  "내일 회의가 몇 시였지?",
+  "SLA 99.9%면 한 달에 몇 분 다운타임 허용이야?",
+  "이번 주 온콜 너무 힘들었다 ㅠㅠ",
+  "terraform 이름의 유래가 뭐야?",
+  "postmortem이라는 단어가 원래 부검이라는 뜻이야?",
+  "docker 컨테이너랑 VM 차이를 한 줄로 말해줘",
+  "pdf 파일 열 때 비밀번호 걸려 있으면 보통 어떻게 해?",
+  "helm 3 나온 지 몇 년 됐지?"
+ ]
+}

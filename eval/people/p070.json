@@ -1,0 +1,292 @@
+{
+ "who": "광고 카피라이터 9년차. 슬로건 후보 다량 생성과 톤 조정",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including tracked changes, comments, headings and tables. Use when a deliverable or client brief needs to be a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, merge, split and annotate PDF files. Use when working with PDF briefs, contracts or reference decks."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and images. Use for pitch decks and creative presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create and edit Excel spreadsheets with formulas, formatting and charts. Use for data tables, trackers and lists with many rows."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research that searches many sources and produces a cited report. Use for market, competitor and trend investigations."
+  },
+  {
+   "name": "slogan-generator",
+   "desc": "Generate large batches of slogan and tagline candidates from a product brief, with variations by length, rhythm and wordplay. Use when you need many headline options quickly."
+  },
+  {
+   "name": "tone-adjuster",
+   "desc": "Rewrite copy in a different tone of voice (playful, premium, warm, sarcastic, minimal) while keeping the core message. Use for tone and manner adjustments of existing copy."
+  },
+  {
+   "name": "brand-voice-guide",
+   "desc": "Build and apply a brand voice and tone guideline: personality traits, do/don't examples, vocabulary lists. Use to keep copy consistent with a brand."
+  },
+  {
+   "name": "브리프-분석",
+   "desc": "광고주 오리엔테이션 자료와 브리프를 분석해 타깃, 핵심 메시지, 경쟁 구도, 제약사항을 정리합니다. 카피 작업 시작 전 방향 설정에 사용합니다."
+  },
+  {
+   "name": "headline-ab-test",
+   "desc": "Compare headline and copy variants, predict which will perform better and design an A/B test plan with hypotheses and metrics."
+  },
+  {
+   "name": "copy-critique",
+   "desc": "Give structured critique of ad copy: clarity, memorability, claim risk, rhythm and emotional pull. Suggests concrete line edits."
+  },
+  {
+   "name": "korean-spellcheck",
+   "desc": "한국어 맞춤법, 띄어쓰기, 외래어 표기를 점검하고 광고 문체에 맞게 교정합니다. 카피 최종 검수에 사용합니다."
+  },
+  {
+   "name": "ad-law-check",
+   "desc": "Check advertising copy against Korean advertising regulations (표시광고법, 의약품·식품 광고 심의 기준) and flag exaggerated or unsubstantiated claims."
+  },
+  {
+   "name": "naming-ideas",
+   "desc": "Brainstorm brand, product and campaign names with meaning, sound and trademark-risk notes. Good for naming sprints."
+  },
+  {
+   "name": "wordplay-lab",
+   "desc": "Develop puns, rhymes, alliteration and double meanings in Korean and English. Use for catchy hooks and jingle-like lines."
+  },
+  {
+   "name": "campaign-concept",
+   "desc": "Develop an integrated campaign concept with big idea, key visual direction, headline system and channel extensions."
+  },
+  {
+   "name": "competitor-ad-scan",
+   "desc": "Collect and summarize competitor advertising and slogans across TV, print, digital and OOH, then map positioning gaps."
+  },
+  {
+   "name": "social-copy-writer",
+   "desc": "Write social media captions, hashtags and short-form video scripts adapted to each platform's tone."
+  },
+  {
+   "name": "video-script-30s",
+   "desc": "15~60초 광고 영상 스크립트와 내레이션, 자막 카피를 시간 배분과 함께 작성합니다."
+  },
+  {
+   "name": "copy-archive",
+   "desc": "Organize past copy drafts, client feedback and final selections into a searchable archive with tags by brand and campaign."
+  },
+  {
+   "name": "client-feedback-summarizer",
+   "desc": "Turn messy client feedback emails and meeting notes into a clear list of change requests with priorities."
+  },
+  {
+   "name": "translate-localize",
+   "desc": "Translate and transcreate marketing copy between Korean and English, preserving nuance and brand voice instead of literal meaning."
+  },
+  {
+   "name": "presentation-pitch-script",
+   "desc": "Write a spoken script and storyline for pitching copy and campaign ideas to clients, with Q&A prep."
+  },
+  {
+   "name": "gmail-drafts",
+   "desc": "Draft and organize email replies in Gmail, such as sending copy options to clients or following up on feedback."
+  },
+  {
+   "name": "notion-workspace",
+   "desc": "Read and update Notion pages and databases, e.g. project trackers, idea boards and meeting notes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "새 음료 브랜드 슬로건 후보 50개만 뽑아줘. 짧은 것 위주로",
+   "want": [
+    "slogan-generator"
+   ]
+  },
+  {
+   "q": "이 카피 너무 딱딱한데 좀 더 능청스럽고 가볍게 바꿔줄 수 있어?",
+   "want": [
+    "tone-adjuster"
+   ]
+  },
+  {
+   "q": "클라이언트가 프리미엄 느낌으로 가자는데 지금 시안은 너무 친근해. 결을 좀 올려보자",
+   "want": [
+    "tone-adjuster",
+    "brand-voice-guide"
+   ]
+  },
+  {
+   "q": "오리엔 자료 받았는데 뭘 말하고 싶은 건지 정리 좀 해줘 (첨부 pdf)",
+   "want": [
+    "브리프-분석",
+    "pdf"
+   ]
+  },
+  {
+   "q": "어제 시안 보내고 광고주가 메일로 이것저것 수정 요청 보냈는데 한번 정리해줘",
+   "want": [
+    "client-feedback-summarizer"
+   ]
+  },
+  {
+   "q": "'지친 하루의 끝, 한 모금' 이 라인이랑 '오늘도 수고한 나에게' 중에 뭐가 더 반응 좋을까?",
+   "want": [
+    "headline-ab-test",
+    "copy-critique"
+   ]
+  },
+  {
+   "q": "이 문구 '국내 최초 100% 효과 보장' 이거 심의 걸릴 것 같은데 봐줄래",
+   "want": [
+    "ad-law-check"
+   ]
+  },
+  {
+   "q": "카피 최종본인데 띄어쓰기나 표기 틀린 데 없는지 확인 부탁드려요",
+   "want": [
+    "korean-spellcheck"
+   ]
+  },
+  {
+   "q": "신제품 이름 후보도 좀 필요해. 영어 느낌 나는 걸로 한 20개",
+   "want": [
+    "naming-ideas"
+   ]
+  },
+  {
+   "q": "'달콤'이랑 '단짠' 가지고 말장난 들어간 헤드라인 좀 만들어봐",
+   "want": [
+    "wordplay-lab",
+    "slogan-generator"
+   ]
+  },
+  {
+   "q": "경쟁사들이 요즘 어떤 얘기하면서 광고하는지 한번 훑어보고 싶어",
+   "want": [
+    "competitor-ad-scan",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이번 건 빅아이디어부터 다시 잡아야 할 것 같아. 키비주얼 방향까지 같이",
+   "want": [
+    "campaign-concept"
+   ]
+  },
+  {
+   "q": "인스타용으로 이 슬로건 풀어서 캡션 세 가지 버전 써줘",
+   "want": [
+    "social-copy-writer"
+   ]
+  },
+  {
+   "q": "30초짜리 라디오 말고 영상 광고 나레이션 써야 하는데 시간 맞춰서 도와줘",
+   "want": [
+    "video-script-30s"
+   ]
+  },
+  {
+   "q": "작년에 이 브랜드로 냈던 카피들 어디 있는지 찾기 힘들어서 한곳에 모아두고 싶어",
+   "want": [
+    "copy-archive",
+    "notion-workspace"
+   ]
+  },
+  {
+   "q": "이 카피 영어로 옮겨야 하는데 직역하면 맛이 안 살아서 걱정이야",
+   "want": [
+    "translate-localize"
+   ]
+  },
+  {
+   "q": "다음 주 PT 때 카피 설명할 멘트 짜야 해요. 질문 나올 만한 것도",
+   "want": [
+    "presentation-pitch-script"
+   ]
+  },
+  {
+   "q": "후보 200개 엑셀에 정리해서 점수 매길 칸이랑 같이 만들어줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "시안 3안을 발표용 장표로 만들어줘. 한 장에 한 안씩",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 브랜드 말투 규칙을 팀원들도 볼 수 있게 문서로 정리하고 싶어",
+   "want": [
+    "brand-voice-guide",
+    "docx"
+   ]
+  },
+  {
+   "q": "방금 만든 후보 중에 괜찮은 거 골라서 담당자한테 메일 초안 써줘",
+   "want": [
+    "gmail-drafts"
+   ]
+  },
+  {
+   "q": "오늘 점심 뭐 먹지",
+   "want": []
+  },
+  {
+   "q": "한국어에서 '어이없다'랑 '어처구니없다' 어원이 같은 거야?",
+   "want": []
+  },
+  {
+   "q": "아 오늘 슬로건 회의 너무 길었다 진짜 지친다",
+   "want": []
+  },
+  {
+   "q": "tagline 이라는 단어는 언제부터 광고에서 쓰였어?",
+   "want": []
+  },
+  {
+   "q": "주말에 볼만한 전시 하나 추천해줘",
+   "want": []
+  },
+  {
+   "q": "브리프 받고 나서 멘탈이 나갔어... 커피나 마시러 간다",
+   "want": []
+  },
+  {
+   "q": "영어로 'catchy'랑 'sticky' 뉘앙스 차이가 뭐야? 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "카피라이터 연봉 평균이 얼마쯤이야?",
+   "want": []
+  },
+  {
+   "q": "내일 클라이언트 미팅이 몇 시였더라, 기억이 안 나네",
+   "want": []
+  },
+  {
+   "q": "어제 본 영화 대사 중에 톤이 진짜 좋은 게 있었는데 이름이 생각 안 난다",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지",
+  "한국어에서 '어이없다'랑 '어처구니없다' 어원이 같은 거야?",
+  "아 오늘 슬로건 회의 너무 길었다 진짜 지친다",
+  "tagline 이라는 단어는 언제부터 광고에서 쓰였어?",
+  "주말에 볼만한 전시 하나 추천해줘",
+  "브리프 받고 나서 멘탈이 나갔어... 커피나 마시러 간다",
+  "영어로 'catchy'랑 'sticky' 뉘앙스 차이가 뭐야? 그냥 궁금해서",
+  "카피라이터 연봉 평균이 얼마쯤이야?",
+  "내일 클라이언트 미팅이 몇 시였더라, 기억이 안 나네",
+  "어제 본 영화 대사 중에 톤이 진짜 좋은 게 있었는데 이름이 생각 안 난다"
+ ]
+}

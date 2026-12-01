@@ -1,0 +1,277 @@
+{
+ "who": "공대 3학년(전기전자). 회로 과제 질문, 프로그래밍 과제, 인턴 지원서",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, and track changes. Use when producing reports, cover letters, or formatted text documents."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split, and fill PDF files. Use when the user mentions a PDF file or needs to pull content out of one."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and images. Use for slide decks and presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, charts, and pivot tables. Use for tabular data, calculations, and .xlsx/.csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report. Use for literature surveys, market scans, or any question that needs many sources."
+  },
+  {
+   "name": "circuit-analysis",
+   "desc": "Step-by-step analysis of linear circuits: KCL/KVL, node and mesh analysis, Thevenin/Norton equivalents, and RLC transient or AC steady-state response with phasors."
+  },
+  {
+   "name": "spice-sim",
+   "desc": "Write and debug SPICE netlists (ngspice, LTspice) for DC, AC, and transient simulations. Interprets convergence errors and plots waveforms."
+  },
+  {
+   "name": "회로-해석-도우미",
+   "desc": "전기회로 과제 풀이를 단계별로 도와줍니다. 키르히호프 법칙, 테브난 등가, 과도응답, 페이저 해석 등을 설명하고 계산 과정을 검산합니다."
+  },
+  {
+   "name": "signals-systems",
+   "desc": "Help with signals and systems problems: convolution, Fourier and Laplace transforms, Z-transform, sampling, and LTI system frequency response with Bode plots."
+  },
+  {
+   "name": "control-systems",
+   "desc": "Analyze feedback control systems: transfer functions, root locus, Bode and Nyquist stability, PID tuning, and state-space models using Python control or MATLAB."
+  },
+  {
+   "name": "digital-logic",
+   "desc": "Design and verify combinational and sequential logic: Karnaugh maps, FSM design, flip-flop timing, and Verilog/VHDL modules with testbenches."
+  },
+  {
+   "name": "verilog-lint",
+   "desc": "Review Verilog and SystemVerilog code for synthesis issues, latches, blocking vs non-blocking mistakes, and testbench coverage gaps."
+  },
+  {
+   "name": "embedded-c",
+   "desc": "Write and debug embedded C for microcontrollers (STM32, Arduino, AVR): GPIO, timers, interrupts, UART/SPI/I2C drivers, and register-level code."
+  },
+  {
+   "name": "python-debug",
+   "desc": "Debug Python scripts: read tracebacks, reproduce errors, inspect variables, and fix common numpy, pandas, and scipy mistakes."
+  },
+  {
+   "name": "cpp-assignment-helper",
+   "desc": "Help with C and C++ coursework: pointers, memory management, data structures, compile errors, and gdb/valgrind usage. Explains the cause rather than only giving the answer."
+  },
+  {
+   "name": "algorithm-practice",
+   "desc": "Explain and implement classic algorithms and data structures, analyze time complexity, and walk through coding-test style problems."
+  },
+  {
+   "name": "matlab-helper",
+   "desc": "Write MATLAB and Octave code for numerical computing, plotting, symbolic math, and Simulink-style system modeling in lab reports."
+  },
+  {
+   "name": "lab-report",
+   "desc": "Structure engineering lab reports: abstract, method, results, error analysis, and figure captions. Helps with measurement uncertainty and data tables."
+  },
+  {
+   "name": "latex-writer",
+   "desc": "Write LaTeX documents with equations, circuit diagrams (circuitikz), tables, and BibTeX bibliographies. Fixes compile errors."
+  },
+  {
+   "name": "인턴-지원서-작성",
+   "desc": "인턴 지원서와 자기소개서 작성을 돕습니다. 지원 동기, 직무 역량, 프로젝트 경험을 STAR 구조로 정리하고 글자 수 제한에 맞춰 다듬습니다."
+  },
+  {
+   "name": "resume-builder",
+   "desc": "Build and polish one-page resumes and CVs for engineering internships. Highlights projects, skills, and coursework with concise bullet points."
+  },
+  {
+   "name": "cover-letter",
+   "desc": "Draft tailored cover letters from a job posting and the user's background. Matches keywords from the posting and keeps a professional tone."
+  },
+  {
+   "name": "interview-prep",
+   "desc": "Prepare for technical and behavioral interviews: likely questions, answer outlines, and mock Q&A for engineering internships."
+  },
+  {
+   "name": "datasheet-reader",
+   "desc": "Extract key parameters from component datasheets (absolute max ratings, pin configuration, timing, typical circuits) and summarize them for selection."
+  },
+  {
+   "name": "pcb-design-review",
+   "desc": "Review PCB schematics and layout notes: decoupling, grounding, trace width, footprint checks, and EMI considerations for KiCad or Altium projects."
+  },
+  {
+   "name": "git-helper",
+   "desc": "Explain git workflows for student projects: branches, merge conflicts, undoing commits, and writing clear commit messages."
+  },
+  {
+   "name": "기술-번역",
+   "desc": "영어 전공 논문과 데이터시트, 매뉴얼을 한국어로 번역하고 전문 용어를 일관되게 정리합니다."
+  },
+  {
+   "name": "study-notes",
+   "desc": "Turn lecture slides and textbook chapters into concise study notes, formula sheets, and practice problems for exam preparation."
+  }
+ ],
+ "cases": [
+  {
+   "q": "테브난 등가회로로 바꿔서 R_L에 걸리는 전압 구해야 되는데 어디서부터 해야 할지 모르겠어요",
+   "want": [
+    "circuit-analysis",
+    "회로-해석-도우미"
+   ]
+  },
+  {
+   "q": "RLC 직렬회로에서 스텝 입력 넣었을 때 과도응답이 underdamped인지 어떻게 판단해?",
+   "want": [
+    "circuit-analysis",
+    "회로-해석-도우미"
+   ]
+  },
+  {
+   "q": "LTspice에서 AC sweep 돌렸는데 'singular matrix' 에러 떠. 뭐가 문제야?",
+   "want": [
+    "spice-sim"
+   ]
+  },
+  {
+   "q": "이 전달함수 극점이 s=-1, -2, -5인데 시스템 안정한지랑 스텝응답 대충 어떻게 생겼는지 봐줘",
+   "want": [
+    "control-systems",
+    "signals-systems"
+   ]
+  },
+  {
+   "q": "x[n]이랑 h[n] 콘볼루션 손으로 계산하는 거 같이 해줄 수 있어?",
+   "want": [
+    "signals-systems"
+   ]
+  },
+  {
+   "q": "always 블록에서 =랑 <= 섞어 쓰면 안 된다던데 내 코드 한번 봐줘",
+   "want": [
+    "verilog-lint",
+    "digital-logic"
+   ]
+  },
+  {
+   "q": "카르노맵으로 4변수 간소화했는데 맞는지 검산 부탁드려요",
+   "want": [
+    "digital-logic"
+   ]
+  },
+  {
+   "q": "STM32에서 타이머 인터럽트 걸어서 LED 500ms마다 깜빡이게 하고 싶어",
+   "want": [
+    "embedded-c"
+   ]
+  },
+  {
+   "q": "포인터 배열이랑 배열 포인터 차이가 헷갈려서 과제 코드가 계속 segfault 나요",
+   "want": [
+    "cpp-assignment-helper"
+   ]
+  },
+  {
+   "q": "이진 탐색 트리에서 삭제 구현하는데 자식 둘일 때 로직이 이해가 안 가",
+   "want": [
+    "algorithm-practice",
+    "cpp-assignment-helper"
+   ]
+  },
+  {
+   "q": "numpy 배열 shape 안 맞는다고 ValueError 나는데 traceback 보고 원인 좀 알려주세요",
+   "want": [
+    "python-debug"
+   ]
+  },
+  {
+   "q": "실험 데이터 오차 분석을 어떻게 써야 교수님이 좋아하실까",
+   "want": [
+    "lab-report"
+   ]
+  },
+  {
+   "q": "다음 주까지 인턴 지원서 내야 하는데 지원 동기 칸이 비어있어요. 프로젝트 경험으로 채워야 할 것 같은데",
+   "want": [
+    "인턴-지원서-작성",
+    "cover-letter",
+    "resume-builder"
+   ]
+  },
+  {
+   "q": "삼성 반도체 인턴 공고 붙여넣을게. 거기 맞춰서 영문 지원 메일 써줘",
+   "want": [
+    "cover-letter"
+   ]
+  },
+  {
+   "q": "면접에서 '왜 우리 회사냐' 나오면 어떻게 답해야 돼?",
+   "want": [
+    "interview-prep"
+   ]
+  },
+  {
+   "q": "이 LM358 pdf에서 입력 오프셋이랑 슬루율 값만 뽑아줘",
+   "want": [
+    "datasheet-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "전원부 레이아웃인데 바이패스 캡 위치가 IC에서 너무 멀리 있나 확인해줘",
+   "want": [
+    "pcb-design-review"
+   ]
+  },
+  {
+   "q": "merge하다가 conflict 났는데 그냥 둘 다 날려도 되나?",
+   "want": [
+    "git-helper"
+   ]
+  },
+  {
+   "q": "이 영어 논문 abstract 한국어로 자연스럽게 옮겨줘",
+   "want": [
+    "기술-번역"
+   ]
+  },
+  {
+   "q": "중간고사 범위 슬라이드 다 모아서 공식만 정리해주고 연습문제도 몇 개 내줘",
+   "want": [
+    "study-notes"
+   ]
+  },
+  {
+   "q": "공학수학 보고서에 수식이랑 회로도 넣어서 깔끔하게 PDF로 뽑고 싶은데 어떻게 하지",
+   "want": [
+    "latex-writer"
+   ]
+  },
+  {
+   "q": "오늘 학식 뭐 먹을까 고민이다",
+   "want": []
+  },
+  {
+   "q": "내일 회로이론 수업 몇 시였지?",
+   "want": []
+  },
+  {
+   "q": "기말 끝나면 뭐 하지 ㅋㅋ 벌써 지친다",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "옴의 법칙 만든 사람이 누구야?",
+  "어제 시뮬레이션 돌리다가 밤샜더니 너무 졸려",
+  "교수님이 이번 과제 난이도 낮다고 하셨는데 진짜일까",
+  "인턴 하면 월급 얼마나 받는지 아는 사람?",
+  "python이랑 C 중에 뭐가 더 인기 많아?",
+  "오늘 PDF 강의자료 또 안 올라왔네 짜증나",
+  "전기전자 전공이면 대학원 가는 비율이 높아?",
+  "키보드 새로 샀는데 타건감 괜찮다",
+  "아까 순서도 보다가 졸았음",
+  "데이터 관련 동아리 들어갈까 말까 고민이야"
+ ]
+}

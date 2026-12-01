@@ -1,0 +1,296 @@
+{
+ "who": "국문학 박사과정. 고전 텍스트 해석 토론, 학술지 투고 문장 교정",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and review Word documents with tracked changes, comments, headings, footnotes, and styles. Use when producing or revising .docx files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and annotate PDF files. Use when working with .pdf documents or scanned papers."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint slide decks with layouts, speaker notes, and images. Use for conference talks and lecture slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, tables, and charts. Use when organizing data in .xlsx or .csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report. Use for literature surveys and background investigation."
+  },
+  {
+   "name": "academic-editing",
+   "desc": "Proofread and polish scholarly prose for journal submission: clarity, concision, argument flow, and consistent register. Preserves the author's claims and terminology."
+  },
+  {
+   "name": "journal-submission-checker",
+   "desc": "Check a manuscript against a target journal's submission guidelines: word count, abstract length, keywords, anonymization, citation style, and cover letter requirements."
+  },
+  {
+   "name": "korean-proofreader",
+   "desc": "한국어 문장 교정 도우미. 맞춤법, 띄어쓰기, 문장 호응, 번역투와 피동 표현을 점검하고 논문 문체에 맞게 다듬어 줍니다."
+  },
+  {
+   "name": "논문-초록-작성",
+   "desc": "국문 및 영문 초록, 핵심어, 연구 목적·방법·결과 요약을 학술지 형식에 맞게 작성하고 다듬는 스킬입니다."
+  },
+  {
+   "name": "classical-text-annotator",
+   "desc": "Annotate classical East Asian and Korean texts: parse sentence structure, gloss archaic vocabulary, identify allusions, and compare variant readings across editions."
+  },
+  {
+   "name": "고전시가-해석",
+   "desc": "향가, 고려가요, 시조, 가사 등 고전시가 작품의 어석, 율격, 표현 기법, 작품 배경을 정리하고 해석 쟁점을 비교합니다."
+  },
+  {
+   "name": "hanja-reader",
+   "desc": "Read and translate Hanja and classical Chinese passages into modern Korean, with character-level glosses, readings, and 현토 punctuation."
+  },
+  {
+   "name": "citation-manager",
+   "desc": "Format footnotes and bibliographies in KCI-journal, Chicago, MLA, and APA styles. Convert between citation formats and detect missing or inconsistent entries."
+  },
+  {
+   "name": "reference-verifier",
+   "desc": "Verify that cited papers and books exist and that author, year, and journal details are correct, using bibliographic databases."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Collect and organize prior scholarship on a topic into a structured review: schools of thought, key debates, and gaps. Outputs a synthesized summary with a reading list."
+  },
+  {
+   "name": "논문-선행연구-정리",
+   "desc": "국내외 선행연구를 쟁점별로 분류하고 연구사 서술의 초안을 만들어 줍니다. 연구 공백을 찾는 데 쓰입니다."
+  },
+  {
+   "name": "seminar-discussion-prep",
+   "desc": "Prepare for a close-reading seminar: draft discussion questions, counterarguments, key passages, and a one-page handout for a text under discussion."
+  },
+  {
+   "name": "argument-mapper",
+   "desc": "Break an essay or paper into thesis, premises, and evidence, and diagram the logical structure to find weak links in the reasoning."
+  },
+  {
+   "name": "translation-review",
+   "desc": "Compare a translation against its source text, flag mistranslations and register shifts, and propose alternatives. Handles classical Chinese, Korean, English, and Japanese."
+  },
+  {
+   "name": "reviewer-response",
+   "desc": "Draft point-by-point responses to peer-review comments and revision letters, keeping a polite and precise scholarly tone."
+  },
+  {
+   "name": "conference-abstract",
+   "desc": "Write and tighten conference proposals and paper abstracts under a strict word limit, with a clear question, method, and contribution."
+  },
+  {
+   "name": "zotero-notes",
+   "desc": "Organize reading notes and highlights by source into a searchable note structure with tags, quotes, and page numbers."
+  },
+  {
+   "name": "thesis-outline",
+   "desc": "Plan the chapter structure of a dissertation, set section goals and word budgets, and track writing progress against a schedule."
+  },
+  {
+   "name": "obsidian-vault",
+   "desc": "Create and link notes in an Obsidian vault with wikilinks, tags, and daily notes. Use for personal knowledge management."
+  },
+  {
+   "name": "한국어-학술문체-점검",
+   "desc": "논문에서 쓰는 한국어 문체를 점검합니다. 구어체, 모호한 지시어, 과도한 수식, 주어 생략으로 인한 비문을 찾아 고칩니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 단락 투고용으로 좀 매끄럽게 다듬어줄 수 있어? 내용은 건드리지 말고 문장만",
+   "want": [
+    "academic-editing",
+    "korean-proofreader",
+    "한국어-학술문체-점검"
+   ]
+  },
+  {
+   "q": "『청구영언』 이 시조 종장 어석이 학자마다 다 다른데 쟁점별로 정리 좀 해줘",
+   "want": [
+    "고전시가-해석",
+    "classical-text-annotator"
+   ]
+  },
+  {
+   "q": "이 한문 원문 현토 달고 한글로 풀어줘 \"子曰 學而時習之 不亦說乎\"",
+   "want": [
+    "hanja-reader"
+   ]
+  },
+  {
+   "q": "내일 세미나인데 발표자가 읽어올 본문 가지고 토론 질문 한 열 개만 뽑아줘",
+   "want": [
+    "seminar-discussion-prep"
+   ]
+  },
+  {
+   "q": "심사자 2번이 개념어 정의가 불분명하다고 했는데 답변서를 어떻게 쓰지",
+   "want": [
+    "reviewer-response"
+   ]
+  },
+  {
+   "q": "학술지 규정에 각주 형식이 있는데 내 원고가 맞게 되어있는지 봐줘",
+   "want": [
+    "journal-submission-checker",
+    "citation-manager"
+   ]
+  },
+  {
+   "q": "참고문헌에 있는 논문들이 진짜 있는 건지 확인해줘. 연도가 좀 이상한 게 있어서",
+   "want": [
+    "reference-verifier"
+   ]
+  },
+  {
+   "q": "국문 초록 400자 이내로 줄여야 하는데 지금 700자야ㅠ",
+   "want": [
+    "논문-초록-작성",
+    "conference-abstract"
+   ]
+  },
+  {
+   "q": "이 글 논지가 약한 데가 어딘지 구조를 한번 쪼개서 보고 싶어",
+   "want": [
+    "argument-mapper"
+   ]
+  },
+  {
+   "q": "향가 '제망매가' 관련 최근 10년 연구 흐름 좀 모아서 정리해줘",
+   "want": [
+    "논문-선행연구-정리",
+    "literature-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "박사논문 3장 분량이 너무 불균형한데 장별로 목표 분량 다시 잡아보자",
+   "want": [
+    "thesis-outline"
+   ]
+  },
+  {
+   "q": "영어 초록 번역본이 원문 의미랑 맞는지 대조해줘",
+   "want": [
+    "translation-review"
+   ]
+  },
+  {
+   "q": "읽은 논문 메모들이 여기저기 흩어져 있어서 출처별로 모으고 싶어",
+   "want": [
+    "zotero-notes",
+    "obsidian-vault"
+   ]
+  },
+  {
+   "q": "학회 발표 ppt 15장으로 만들어야 돼, 구성부터 잡아줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 문장 '~라고 할 수 있다'가 너무 많이 나오는데 다른 표현 없을까",
+   "want": [
+    "한국어-학술문체-점검",
+    "korean-proofreader",
+    "academic-editing"
+   ]
+  },
+  {
+   "q": "사료마다 글자가 다른 부분 이본 비교해서 정리해줘",
+   "want": [
+    "classical-text-annotator"
+   ]
+  },
+  {
+   "q": "이 PDF 논문 3쪽부터 7쪽까지만 뽑아서 요약해줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "각주 다 시카고 스타일로 바꿔야 하는데 일일이 하기 싫다",
+   "want": [
+    "citation-manager"
+   ]
+  },
+  {
+   "q": "고려가요 쌍화점 율격이랑 표현기법 정리",
+   "want": [
+    "고전시가-해석"
+   ]
+  },
+  {
+   "q": "수업 발표 일정이랑 학생별 점수 표로 만들어줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "가사 작품에 나오는 고사 인용 출처 찾아서 주석 달고 싶어",
+   "want": [
+    "classical-text-annotator",
+    "hanja-reader"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을지 고민이야",
+   "want": []
+  },
+  {
+   "q": "오늘 도서관 몇 시까지 하지? 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "어제 밤새서 논문 썼더니 너무 피곤하다",
+   "want": []
+  },
+  {
+   "q": "조선 시대 시조가 몇 수 정도 전해지는지 알아?",
+   "want": []
+  },
+  {
+   "q": "지도교수님이 요즘 초록 얘기만 하셔서 스트레스야",
+   "want": []
+  },
+  {
+   "q": "한문 공부는 원래 이렇게 오래 걸리는 거야?",
+   "want": []
+  },
+  {
+   "q": "선행연구 안 읽고 그냥 자고 싶다 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "이번 학기 세미나 신청 마감이 언제더라",
+   "want": []
+  },
+  {
+   "q": "각주 번호 붙이는 거 너무 귀찮다는 얘기 들었어?",
+   "want": []
+  },
+  {
+   "q": "고마워 오늘도 수고했어",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을지 고민이야",
+  "오늘 도서관 몇 시까지 하지? 그냥 궁금해서",
+  "어제 밤새서 논문 썼더니 너무 피곤하다",
+  "조선 시대 시조가 몇 수 정도 전해지는지 알아?",
+  "지도교수님이 요즘 초록 얘기만 하셔서 스트레스야",
+  "한문 공부는 원래 이렇게 오래 걸리는 거야?",
+  "선행연구 안 읽고 그냥 자고 싶다 ㅋㅋ",
+  "이번 학기 세미나 신청 마감이 언제더라",
+  "각주 번호 붙이는 거 너무 귀찮다는 얘기 들었어?",
+  "고마워 오늘도 수고했어"
+ ]
+}

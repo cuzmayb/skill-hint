@@ -1,0 +1,259 @@
+{
+ "who": "CPA running a small tax practice in Ohio; uses Claude to explain IRS rules to clients, draft engagement letters and check spreadsheet formulas",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with tracked changes, headers, tables and styles. Use for engagement letters, client memos and any formatted Word deliverable."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, fill forms, merge, split and annotate PDF files. Use when working with IRS forms, client-provided statements or scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes. Use for client briefings and CPE training decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot tables and charts. Also audits formulas for broken references and errors."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Good for comparing authorities and summarizing guidance on complex questions."
+  },
+  {
+   "name": "tax-research",
+   "desc": "Research federal and state tax questions by locating relevant Code sections, regulations, revenue rulings and IRS guidance, then summarizing the authority with citations."
+  },
+  {
+   "name": "irs-notice-response",
+   "desc": "Analyze an IRS or state tax notice (CP2000, CP504, LT11, etc.), identify the issue and deadline, and draft a response letter with supporting exhibits list."
+  },
+  {
+   "name": "engagement-letter",
+   "desc": "Draft engagement letters and scope-of-services agreements for tax prep, bookkeeping and advisory clients, with fee terms, limits of liability and AICPA-aligned language."
+  },
+  {
+   "name": "client-explainer",
+   "desc": "Rewrite technical tax rules into plain-English explanations and short emails a non-accountant client can understand."
+  },
+  {
+   "name": "formula-auditor",
+   "desc": "Review spreadsheet formulas for errors, inconsistent ranges, hardcoded numbers and circular references, and suggest cleaner replacements."
+  },
+  {
+   "name": "schedule-c-review",
+   "desc": "Review a sole proprietor's Schedule C inputs for missing deductions, misclassified expenses, home office and vehicle issues, and audit risk flags."
+  },
+  {
+   "name": "estimated-tax-calculator",
+   "desc": "Compute quarterly estimated tax payments and safe-harbor amounts for federal and Ohio, including underpayment penalty checks."
+  },
+  {
+   "name": "depreciation-schedule",
+   "desc": "Build depreciation and amortization schedules covering MACRS, Section 179, bonus depreciation and Form 4562 inputs."
+  },
+  {
+   "name": "ohio-tax-guide",
+   "desc": "Reference for Ohio income tax, school district tax, municipal net profit tax, CAT and the pass-through entity election, with current rates and forms."
+  },
+  {
+   "name": "entity-selection",
+   "desc": "Compare sole prop, LLC, S corp and C corp for a client, modeling payroll, self-employment tax and QBI effects."
+  },
+  {
+   "name": "bookkeeping-cleanup",
+   "desc": "Reconcile and clean up QuickBooks or CSV bank exports: categorize transactions, flag duplicates and uncategorized items, and prepare a trial balance."
+  },
+  {
+   "name": "payroll-compliance",
+   "desc": "Guidance on payroll tax deposits, Forms 941, 940, W-2 and W-3 filing, reasonable compensation for S corp owners and worker classification."
+  },
+  {
+   "name": "client-intake-checklist",
+   "desc": "Generate tailored organizer and document checklists for new and returning tax clients based on their situation."
+  },
+  {
+   "name": "tax-law-updates",
+   "desc": "Summarize recent legislation, IRS announcements and inflation adjustments, and explain what changed for individual and small business filers."
+  },
+  {
+   "name": "deadline-tracker",
+   "desc": "Build a calendar of federal, Ohio and municipal filing and payment deadlines, including extensions, for a client list."
+  },
+  {
+   "name": "cpe-planner",
+   "desc": "Track CPE credit hours by category and Ohio Accountancy Board requirements and suggest courses to fill gaps."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional, polite emails to clients, with a tone adjustable from friendly to firm."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn call transcripts or rough notes into structured meeting summaries with action items and follow-ups."
+  },
+  {
+   "name": "rental-property-tax",
+   "desc": "Handle rental income and expense questions: passive loss limits, repairs versus improvements, basis, and Schedule E."
+  },
+  {
+   "name": "sales-tax-nexus",
+   "desc": "Assess sales tax nexus and registration obligations for small online sellers across states, with Ohio vendor license rules."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you draft an engagement letter for a new 1040 client, flat fee $450, also wants quarterly estimates help",
+   "want": [
+    "engagement-letter",
+    "docx"
+   ]
+  },
+  {
+   "q": "my client got a CP2000 saying they underreported 1099-B proceeds, what do i do and can you write the response",
+   "want": [
+    "irs-notice-response"
+   ]
+  },
+  {
+   "q": "this sheet total is off by like $1200 and i cant find why, formulas in column F look weird",
+   "want": [
+    "formula-auditor",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "explain the QBI deduction to a client who owns a landscaping biz, keep it simple she's not into numbers",
+   "want": [
+    "client-explainer",
+    "tax-research"
+   ]
+  },
+  {
+   "q": "what's the safe harbor for estimated payments if agi was over 150k last year",
+   "want": [
+    "estimated-tax-calculator",
+    "tax-research"
+   ]
+  },
+  {
+   "q": "client wants to know if they should become an S corp, they net about 140k from consulting",
+   "want": [
+    "entity-selection"
+   ]
+  },
+  {
+   "q": "need a checklist to send to my new clients so they stop emailing me random receipts in march",
+   "want": [
+    "client-intake-checklist"
+   ]
+  },
+  {
+   "q": "does ohio school district income tax apply to someone who lives in dublin but works in columbus",
+   "want": [
+    "ohio-tax-guide"
+   ]
+  },
+  {
+   "q": "I bought a $62k truck for the business in october, whats the best way to write it off",
+   "want": [
+    "depreciation-schedule",
+    "tax-research"
+   ]
+  },
+  {
+   "q": "put together a 20 min slide deck for my CPE talk on new 1099-K reporting rules",
+   "want": [
+    "pptx",
+    "tax-law-updates"
+   ]
+  },
+  {
+   "q": "export from quickbooks is a mess, lots of uncategorized stuff and dupes. clean it up before i start the return",
+   "want": [
+    "bookkeeping-cleanup",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what changed this year for small business filers? clients keep asking",
+   "want": [
+    "tax-law-updates",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "list all the due dates for my 12 s corp clients next year incl extensions",
+   "want": [
+    "deadline-tracker"
+   ]
+  },
+  {
+   "q": "i'm short on CPE hours for ohio, ethics especially. whats left to do before dec 31",
+   "want": [
+    "cpe-planner"
+   ]
+  },
+  {
+   "q": "his rental lost 18k and he makes 160k wages, how much can he actually deduct",
+   "want": [
+    "rental-property-tax",
+    "tax-research"
+   ]
+  },
+  {
+   "q": "write a firm but nice email to a client who hasnt sent his 1099s and its feb 20",
+   "want": [
+    "email-drafter",
+    "client-explainer"
+   ]
+  },
+  {
+   "q": "extract the numbers from this scanned bank statement pdf into a table",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "my S corp owner pays himself 30k, is that gonna get flagged",
+   "want": [
+    "payroll-compliance",
+    "tax-research"
+   ]
+  },
+  {
+   "q": "here are my notes from the call with the bakery owner, make it into a clean summary with to-dos",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "she sells on etsy and shopify to customers in like 15 states, do we have to worry about nexus",
+   "want": [
+    "sales-tax-nexus"
+   ]
+  },
+  {
+   "q": "how's it going today",
+   "nothing": true
+  },
+  {
+   "q": "what's the capital of ohio again, blanking",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "how's it going, long tax season already and its only january",
+  "what time zone is Columbus in",
+  "i need coffee. the last client call ran an hour over my meeting schedule",
+  "thanks that was helpful",
+  "how many days until april 15",
+  "my spreadsheet of lunch orders for the office is a total disaster lol, anyway whats a good place for sandwiches near the Short North",
+  "i'm tired of research, going to take a break for 20 min",
+  "can you recommend a good book about leadership for small firm owners",
+  "my kid's school has an email list that keeps spamming me, how do i unsubscribe from a mailing list in gmail",
+  "just wanted to say the new letter format looks good, my partner liked it"
+ ]
+}

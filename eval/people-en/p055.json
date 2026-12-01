@@ -1,0 +1,271 @@
+{
+ "who": "Climate scientist in Melbourne; uses Claude to wrangle NetCDF data in Python, draft methods sections and explain findings to journalists",
+ "skills": [
+  {
+   "name": "netcdf-xarray",
+   "desc": "Open, subset, resample and plot NetCDF, Zarr and GRIB datasets with xarray, dask and cftime. Handles CF conventions, time axes and lazy loading of large gridded files."
+  },
+  {
+   "name": "cmip6-analysis",
+   "desc": "Work with CMIP6 ensemble output: find models and members, regrid to a common grid, compute multi-model means and spread, and handle scenario (SSP) comparisons."
+  },
+  {
+   "name": "climate-indices",
+   "desc": "Compute standard climate indices such as ETCCDI extremes, SPI, SPEI, degree days and heatwave metrics from daily temperature and precipitation data."
+  },
+  {
+   "name": "anomaly-detrend",
+   "desc": "Calculate anomalies against a baseline climatology, remove seasonal cycle, detrend series and estimate linear trends with confidence intervals."
+  },
+  {
+   "name": "bias-correction",
+   "desc": "Apply quantile mapping and delta-change bias correction to climate model output against observations, and evaluate the result."
+  },
+  {
+   "name": "downscaling-helper",
+   "desc": "Statistical and dynamical downscaling workflows for regional climate projections, including grid matching and evaluation against station data."
+  },
+  {
+   "name": "enso-diagnostics",
+   "desc": "Compute ENSO, IOD and SAM indices, composite analyses and teleconnection maps from SST and pressure fields."
+  },
+  {
+   "name": "cartopy-maps",
+   "desc": "Make publication-ready geographic maps with cartopy and matplotlib: projections, coastlines, shaded contours, stippling for significance and shared colorbars."
+  },
+  {
+   "name": "matplotlib-figures",
+   "desc": "Produce clean, journal-style matplotlib figures with consistent fonts, colourblind-safe palettes, multi-panel layouts and vector export."
+  },
+  {
+   "name": "stats-tests",
+   "desc": "Run and interpret statistical tests: Mann-Kendall, bootstrap confidence intervals, field significance, FDR correction and autocorrelation-adjusted t-tests."
+  },
+  {
+   "name": "methods-writer",
+   "desc": "Draft the methods section of a scientific paper from code, notebooks and notes. Describes data, processing steps and statistics in clear past-tense prose."
+  },
+  {
+   "name": "paper-editor",
+   "desc": "Edit scientific manuscripts for clarity, concision and consistency. Tightens abstracts, checks claims against results, and keeps hedging language accurate."
+  },
+  {
+   "name": "science-comms",
+   "desc": "Explain scientific findings for journalists and the public: plain-language summaries, key-message boxes, quotable lines and likely tricky questions."
+  },
+  {
+   "name": "press-release",
+   "desc": "Write media releases and briefing notes for research results, with headline, lead, quotes, context and caveats."
+  },
+  {
+   "name": "reviewer-response",
+   "desc": "Draft point-by-point responses to peer reviewer comments, tracking each change made and where in the manuscript it appears."
+  },
+  {
+   "name": "grant-writer",
+   "desc": "Help write research grant applications such as ARC Discovery: aims, significance, approach, track record and budget justification."
+  },
+  {
+   "name": "latex-bibtex",
+   "desc": "Fix LaTeX compile errors, tidy BibTeX files, format citations for AGU, AMS and Copernicus templates, and manage Overleaf projects."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web and literature research that gathers sources, cross-checks them and produces a cited report."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Survey the academic literature on a topic, group papers by theme, summarise key results and point out gaps."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents with tracked changes, comments, headings and tables."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge and split PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and figures."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts; clean CSV and tabular data."
+  },
+  {
+   "name": "python-debugging",
+   "desc": "Diagnose Python errors, tracebacks, memory problems and slow code in scientific scripts and notebooks."
+  },
+  {
+   "name": "hpc-slurm",
+   "desc": "Write and debug SLURM job scripts for HPC clusters such as NCI Gadi, with module loads, array jobs and resource requests."
+  },
+  {
+   "name": "data-provenance",
+   "desc": "Document datasets: sources, versions, DOIs, licences and processing history, and generate data availability statements."
+  },
+  {
+   "name": "reproducible-env",
+   "desc": "Set up conda and pip environments, pin versions, write environment.yml files and containerise analysis code."
+  },
+  {
+   "name": "bom-data-access",
+   "desc": "Find and download Australian climate data from BoM, AGCD, NCI THREDDS and ERA5, with notes on file layout and variables."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a 40gb netcdf of daily tmax and xarray keeps running out of memory when i do the groupby, what should i be doing",
+   "want": [
+    "netcdf-xarray"
+   ]
+  },
+  {
+   "q": "can you compute TXx and the number of days above 35C for each year from this AGCD file",
+   "want": [
+    "climate-indices",
+    "netcdf-xarray"
+   ]
+  },
+  {
+   "q": "I need to regrid 12 CMIP6 models onto a common 1 degree grid before averaging, which ssp585 members should I use",
+   "want": [
+    "cmip6-analysis"
+   ]
+  },
+  {
+   "q": "write up the methods paragraph for how we did the quantile mapping, here's the notebook",
+   "want": [
+    "methods-writer",
+    "bias-correction"
+   ]
+  },
+  {
+   "q": "a journalist from the ABC is calling at 3 and wants to know if the heatwave is 'because of climate change'. give me three lines i can say",
+   "want": [
+    "science-comms"
+   ]
+  },
+  {
+   "q": "map of the trend in annual rainfall over southeast australia with stippling where p<0.05, robinson not needed, just plate carree",
+   "want": [
+    "cartopy-maps",
+    "stats-tests"
+   ]
+  },
+  {
+   "q": "reviewer 2 says our significance testing ignores autocorrelation. help me respond and fix it",
+   "want": [
+    "reviewer-response",
+    "stats-tests"
+   ]
+  },
+  {
+   "q": "my job on gadi keeps getting killed after 2 hours, here's the pbs script",
+   "want": [
+    "hpc-slurm"
+   ]
+  },
+  {
+   "q": "turn this results section into a 10 slide deck for the department seminar",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "calculate nino3.4 from the hadisst file and composite the DJF rainfall on el nino years",
+   "want": [
+    "enso-diagnostics",
+    "netcdf-xarray"
+   ]
+  },
+  {
+   "q": "what's been published on compound hot-dry extremes in australia since 2020? need a quick summary with refs",
+   "want": [
+    "literature-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "tidy up the abstract, it's 340 words and the journal wants 250",
+   "want": [
+    "paper-editor"
+   ]
+  },
+  {
+   "q": "my overleaf build fails with undefined control sequence in the AMS template",
+   "want": [
+    "latex-bibtex"
+   ]
+  },
+  {
+   "q": "i need to subtract the 1981-2010 climatology and get monthly anomalies, then trend with CI",
+   "want": [
+    "anomaly-detrend"
+   ]
+  },
+  {
+   "q": "write a media release for our new paper on marine heatwaves off tasmania, embargo till thursday",
+   "want": [
+    "press-release",
+    "science-comms"
+   ]
+  },
+  {
+   "q": "here's a pdf of the IPCC chapter, pull out the table of regional warming estimates",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "make a data availability statement listing ERA5, AGCD and the cmip6 models we used",
+   "want": [
+    "data-provenance"
+   ]
+  },
+  {
+   "q": "export these model comparison numbers to a spreadsheet with a bar chart",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "I want to make a conda env that'll let a collaborator rerun everything exactly",
+   "want": [
+    "reproducible-env"
+   ]
+  },
+  {
+   "q": "ARC discovery aims section is due friday, here are my rough notes on the project",
+   "want": [
+    "grant-writer"
+   ]
+  },
+  {
+   "q": "how long is a typical el nino event",
+   "nothing_marker": true,
+   "want": []
+  },
+  {
+   "q": "thanks that worked",
+   "want": []
+  },
+  {
+   "q": "whats the capital of the netherlands again",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "ok that plot looks fine, thanks",
+  "is it normal for the melbourne weather to swing 20 degrees in a day",
+  "i'm tired, been writing all day. any suggestions for lunch near the uni",
+  "my colleague said the ensemble mean is basically useless, thoughts? just curious",
+  "what year did the black summer fires start",
+  "just a heads up i'll be offline for the conference next week",
+  "funny, the journalist emailed me the same question twice",
+  "what does the abbreviation SSP stand for",
+  "i opened the file on my laptop and the data looked weird but then it fixed itself",
+  "remind me, is it 'data are' or 'data is'"
+ ]
+}

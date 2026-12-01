@@ -1,0 +1,256 @@
+{
+ "who": "Freelance copywriter in Cape Town writing for SaaS companies; uses Claude for headline options, tone matching and client brief intake",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with tracked changes, comments, headings and tables. Use when the user wants a Word file as input or output."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use when a task involves a PDF as input or deliverable."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks with layouts, speaker notes and images. Use when the user asks for slides or a presentation file."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use for tracking tables, budgets and CSV cleanup."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and return a cited report. Use for competitor analysis, market scans and fact-finding that needs sources."
+  },
+  {
+   "name": "copywriting:headline-generator",
+   "desc": "Generate many headline and subject line options across proven formulas such as curiosity, benefit, number and how-to. Returns ranked variants with a short rationale for each."
+  },
+  {
+   "name": "copywriting:landing-page-copy",
+   "desc": "Write full landing page copy for SaaS products: hero, problem, features, proof, pricing blurb and CTA. Follows a supplied brief and keeps each section scannable."
+  },
+  {
+   "name": "copywriting:cta-optimizer",
+   "desc": "Rewrite buttons and calls to action for clarity and urgency, offering several variants for A/B testing."
+  },
+  {
+   "name": "copywriting:ab-test-variants",
+   "desc": "Draft A/B and multivariate copy variants with a clear hypothesis for each, and suggest what metric to track."
+  },
+  {
+   "name": "brand-voice:tone-matcher",
+   "desc": "Analyse writing samples from a client and produce a voice profile, then rewrite new copy to match that tone of voice."
+  },
+  {
+   "name": "brand-voice:style-guide-builder",
+   "desc": "Build a short brand voice and style guide from existing materials, covering vocabulary, dos and don'ts, and example sentences."
+  },
+  {
+   "name": "client-brief-intake",
+   "desc": "Turn a messy client call note or questionnaire into a structured creative brief with goals, audience, key messages, constraints and open questions."
+  },
+  {
+   "name": "discovery-questionnaire",
+   "desc": "Produce a tailored list of questions to send a new client before a copy project, covering product, audience, competitors and success metrics."
+  },
+  {
+   "name": "seo-content-brief",
+   "desc": "Create SEO content briefs from a target keyword: search intent, headings outline, related terms and competing pages to beat."
+  },
+  {
+   "name": "blog-post-writer",
+   "desc": "Draft long-form blog posts and thought-leadership articles for B2B SaaS from an outline or brief, with a consistent voice."
+  },
+  {
+   "name": "email-sequence-writer",
+   "desc": "Write onboarding, nurture and trial-to-paid email sequences with subject lines, preview text and send timing."
+  },
+  {
+   "name": "case-study-builder",
+   "desc": "Turn customer interview notes into a structured case study with challenge, solution and results sections, and pull quotes."
+  },
+  {
+   "name": "competitor-messaging-audit",
+   "desc": "Compare positioning and messaging across competitor websites and summarise gaps, claims and tone differences."
+  },
+  {
+   "name": "copy-editor",
+   "desc": "Proofread and line-edit copy for grammar, clarity, passive voice and consistency, with a change list."
+  },
+  {
+   "name": "social-post-writer",
+   "desc": "Write LinkedIn and X posts from a blog post or announcement, with hooks and hashtag suggestions."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Create professional invoices and quotes for freelance work, with line items, VAT and payment terms, exported as PDF."
+  },
+  {
+   "name": "proposal-writer",
+   "desc": "Write project proposals and scopes of work for freelance clients, including deliverables, timeline and pricing options."
+  },
+  {
+   "name": "time-tracker",
+   "desc": "Log billable hours per client and project and summarise them by week or month for invoicing."
+  },
+  {
+   "name": "currency-converter",
+   "desc": "Convert amounts between currencies such as ZAR, USD, EUR and GBP using current rates, handy for pricing international clients."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Summarise call transcripts or rough notes into decisions, action items and follow-up emails."
+  },
+  {
+   "name": "readability-checker",
+   "desc": "Score copy for reading level and sentence length and suggest simpler wording for web audiences."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need 15 headline options for a b2b invoicing tool, the angle is saving finance teams time at month end",
+   "want": [
+    "copywriting:headline-generator"
+   ]
+  },
+  {
+   "q": "can you give me some subject line ideas for a trial expiring email, something that doesnt sound spammy",
+   "want": [
+    "copywriting:headline-generator",
+    "email-sequence-writer"
+   ]
+  },
+  {
+   "q": "client sent me 3 of their old blog posts, i need to write the new ones so they sound like them",
+   "want": [
+    "brand-voice:tone-matcher"
+   ]
+  },
+  {
+   "q": "just got off a 40 min call with a new client, here are my messy notes. turn into a proper brief pls",
+   "want": [
+    "client-brief-intake",
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "what should i ask a new client before i start on their website copy? they're a devops monitoring startup",
+   "want": [
+    "discovery-questionnaire",
+    "client-brief-intake"
+   ]
+  },
+  {
+   "q": "write the hero section and features for the landing page, brief is pasted below",
+   "want": [
+    "copywriting:landing-page-copy"
+   ]
+  },
+  {
+   "q": "the button just says Submit and its killing conversions. alternatives?",
+   "want": [
+    "copywriting:cta-optimizer",
+    "copywriting:ab-test-variants"
+   ]
+  },
+  {
+   "q": "draft a 5 email onboarding sequence for new trial users of a project mgmt app",
+   "want": [
+    "email-sequence-writer"
+   ]
+  },
+  {
+   "q": "how do competitor sites for this crm tool position themselves, whos saying what",
+   "want": [
+    "competitor-messaging-audit",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "i want to test two versions of this pricing page headline. help me set up what to test",
+   "want": [
+    "copywriting:ab-test-variants",
+    "copywriting:headline-generator"
+   ]
+  },
+  {
+   "q": "can you proof this before i send it to the client, feels clunky in places",
+   "want": [
+    "copy-editor",
+    "readability-checker"
+   ]
+  },
+  {
+   "q": "interview notes from a customer who cut churn by 18% using the product. make it into something publishable",
+   "want": [
+    "case-study-builder"
+   ]
+  },
+  {
+   "q": "make linkedin posts out of this announcement blog, 3 diff hooks",
+   "want": [
+    "social-post-writer"
+   ]
+  },
+  {
+   "q": "they want to rank for 'saas onboarding checklist'. what should the article cover",
+   "want": [
+    "seo-content-brief"
+   ]
+  },
+  {
+   "q": "i did 22 hours for acme in november and 9 for brightloop, put together the bill, my rate is R650/hr",
+   "want": [
+    "invoice-generator",
+    "time-tracker"
+   ]
+  },
+  {
+   "q": "how much is $2400 in rand right now, quoting a us client",
+   "want": [
+    "currency-converter"
+   ]
+  },
+  {
+   "q": "put together a proposal for a 3 month retainer, 4 blog posts a month plus email",
+   "want": [
+    "proposal-writer"
+   ]
+  },
+  {
+   "q": "can you make a short guide so their other writers know how the brand should sound",
+   "want": [
+    "brand-voice:style-guide-builder",
+    "brand-voice:tone-matcher"
+   ]
+  },
+  {
+   "q": "this word doc has the client's tracked changes and comments, can you go through and apply them",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "turn my copy deck into slides for the client presentation tomorrow",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "its load shedding again so i might be offline this afternoon",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "its load shedding again so i might be offline this afternoon",
+  "whats a good name for a cat, i'm thinking something saas-y lol",
+  "my client said the last email sequence was fine but they went quiet, should i worry",
+  "do you know when the next public holiday is in south africa",
+  "i keep staring at the blank page today, not feeling it",
+  "thanks that was great, the client loved it",
+  "what does MRR stand for again",
+  "is it ok to charge in dollars if i'm invoicing from cape town? i just wonder about the tax side generally",
+  "i watched a pdf of a talk on youtube earlier, funny how everyone mixes up the words",
+  "the brief for tomorrow is due at 9, going to make coffee first"
+ ]
+}

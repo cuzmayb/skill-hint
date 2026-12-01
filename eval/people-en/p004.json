@@ -1,0 +1,255 @@
+{
+ "who": "Android developer in Bengaluru, 3 years of Kotlin at a food-delivery startup; uses Claude to explain legacy code and write unit tests",
+ "skills": [
+  {
+   "name": "android-kotlin-style",
+   "desc": "Apply Kotlin and Android code style conventions: naming, null-safety idioms, scope functions, sealed classes and data classes. Use when reviewing or rewriting Kotlin to match the team style guide."
+  },
+  {
+   "name": "jetpack-compose-helper",
+   "desc": "Build and debug Jetpack Compose UI: state hoisting, recomposition issues, previews, modifiers and theming. Use when writing or fixing composables."
+  },
+  {
+   "name": "android-legacy-explainer",
+   "desc": "Explain unfamiliar legacy Android code (Java or old Kotlin): Activities, Fragments, AsyncTask, custom Views and tangled lifecycle logic. Produces a plain-language walkthrough with a call flow."
+  },
+  {
+   "name": "kotlin-unit-test-writer",
+   "desc": "Generate JUnit 5 unit tests for Kotlin classes using MockK, Turbine and coroutine test dispatchers. Covers edge cases, error paths and parameterized cases."
+  },
+  {
+   "name": "android-ui-test",
+   "desc": "Write Espresso and Compose UI tests, with idling resources and test tags. Helps stabilise flaky instrumented tests."
+  },
+  {
+   "name": "coroutines-flow-debugger",
+   "desc": "Diagnose Kotlin coroutine and Flow problems: leaked scopes, wrong dispatchers, cancellation bugs, StateFlow vs SharedFlow misuse, and collectors that never fire."
+  },
+  {
+   "name": "gradle-build-fixer",
+   "desc": "Troubleshoot Gradle and Android Gradle Plugin failures: dependency conflicts, version catalogs, slow builds, kapt/KSP errors, R8 and ProGuard rules."
+  },
+  {
+   "name": "hilt-di-assistant",
+   "desc": "Set up and debug dependency injection with Hilt and Dagger: modules, scopes, qualifiers, assisted injection and missing binding errors."
+  },
+  {
+   "name": "room-database-helper",
+   "desc": "Design Room entities, DAOs, migrations and type converters. Reviews queries for performance and writes migration tests."
+  },
+  {
+   "name": "retrofit-api-integration",
+   "desc": "Integrate REST APIs using Retrofit, OkHttp and Moshi or kotlinx.serialization. Handles interceptors, error mapping, auth refresh and mock servers."
+  },
+  {
+   "name": "android-crash-triage",
+   "desc": "Read Firebase Crashlytics reports, stack traces and ANR traces, identify the likely root cause, and suggest a fix and a regression test."
+  },
+  {
+   "name": "android-performance-profiler",
+   "desc": "Investigate jank, memory leaks, slow cold start and battery drain using Android Profiler, Perfetto and LeakCanary output."
+  },
+  {
+   "name": "maps-location-android",
+   "desc": "Work with Google Maps SDK, fused location provider, geofencing and background location permissions for delivery tracking features."
+  },
+  {
+   "name": "play-store-release",
+   "desc": "Prepare Play Store releases: versioning, staged rollouts, release notes, Play Console policy checks and app bundle signing."
+  },
+  {
+   "name": "firebase-android",
+   "desc": "Use Firebase on Android: Remote Config, FCM push notifications, Analytics events and Crashlytics setup."
+  },
+  {
+   "name": "pr-description-writer",
+   "desc": "Write clear pull request titles and descriptions from a git diff, with a summary, testing notes and risk section."
+  },
+  {
+   "name": "git-helper",
+   "desc": "Help with git workflows: rebasing, resolving merge conflicts, cherry-picks, bisecting and cleaning up commit history."
+  },
+  {
+   "name": "jira-ticket-writer",
+   "desc": "Turn rough notes or bug reports into well-formed Jira tickets with acceptance criteria, repro steps and story points suggestions."
+  },
+  {
+   "name": "mobile-system-design",
+   "desc": "Plan mobile app architecture: MVVM, MVI, clean architecture, offline-first sync and modularisation. Useful for design docs and interview prep."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including headings, tables and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and summarise PDF files, including forms, tables and scanned pages."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) from an outline or notes, with layouts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets (.xlsx): formulas, pivot-style summaries, charts and cleaning of CSV data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source research investigation on a technical or product question and return a cited report with comparisons and recommendations."
+  },
+  {
+   "name": "interview-prep",
+   "desc": "Prepare for software engineering interviews: Kotlin and Android questions, DSA practice, mock interviews and feedback on answers."
+  },
+  {
+   "name": "resume-builder",
+   "desc": "Write and tailor resumes and cover letters for software roles, quantifying achievements and matching job descriptions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got this old OrderTrackingActivity from like 2017, 1200 lines, has AsyncTask and a bunch of static vars. can you tell me what its actually doing before i touch it",
+   "want": [
+    "android-legacy-explainer"
+   ]
+  },
+  {
+   "q": "write unit tests for my CartViewModel, it uses a repository and exposes StateFlow",
+   "want": [
+    "kotlin-unit-test-writer"
+   ]
+  },
+  {
+   "q": "my collector on the orders flow just never emits after i rotate the screen, no errors nothing",
+   "want": [
+    "coroutines-flow-debugger"
+   ]
+  },
+  {
+   "q": "build failing: Duplicate class kotlin.collections.jdk8.CollectionsJDK8Kt found in modules, after bumping a lib",
+   "want": [
+    "gradle-build-fixer"
+   ]
+  },
+  {
+   "q": "crashlytics shows NPE in DeliveryMapFragment.onViewCreated for 3% of users on android 12, stack trace below. what do you think",
+   "want": [
+    "android-crash-triage"
+   ]
+  },
+  {
+   "q": "need to tell the rider where the app is when its in the background but play store keeps rejecting for location permission use",
+   "want": [
+    "maps-location-android",
+    "play-store-release"
+   ]
+  },
+  {
+   "q": "can you turn this diff into a PR description? mostly refactoring the checkout flow to use sealed UI states",
+   "want": [
+    "pr-description-writer"
+   ]
+  },
+  {
+   "q": "i rebased and now have conflicts in 14 files, how do i not lose my changes",
+   "want": [
+    "git-helper"
+   ]
+  },
+  {
+   "q": "the restaurant list screen lags a lot when scrolling fast on low end phones",
+   "want": [
+    "android-performance-profiler",
+    "jetpack-compose-helper"
+   ]
+  },
+  {
+   "q": "migrate Room db from v3 to v4, adding a nullable column to orders table. need the migration and a test",
+   "want": [
+    "room-database-helper"
+   ]
+  },
+  {
+   "q": "hilt says [Dagger/MissingBinding] for AnalyticsTracker in my fragment module, wth",
+   "want": [
+    "hilt-di-assistant"
+   ]
+  },
+  {
+   "q": "my manager wants a 10 slide deck on why we should move from xml to compose. can u draft it",
+   "want": [
+    "pptx",
+    "jetpack-compose-helper"
+   ]
+  },
+  {
+   "q": "compare paging 3 vs manual pagination vs cursor based api for infinite scroll of restaurants, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "here's the PRD pdf from product for the new coupons feature, summarise the requirements",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "convert these bug notes to a proper jira ticket: promo code not applied on second order, happens only on reorder",
+   "want": [
+    "jira-ticket-writer"
+   ]
+  },
+  {
+   "q": "recomposition keeps firing for my whole list when only one item changes, how to fix",
+   "want": [
+    "jetpack-compose-helper"
+   ]
+  },
+  {
+   "q": "going for senior android roles next quarter, can you quiz me on kotlin and architecture stuff",
+   "want": [
+    "interview-prep",
+    "mobile-system-design"
+   ]
+  },
+  {
+   "q": "update my resume, add the part where i cut crash rate from 1.8% to 0.6%",
+   "want": [
+    "resume-builder",
+    "docx"
+   ]
+  },
+  {
+   "q": "ok so this data export of delivery times is a csv with 80k rows, i need avg per city and a chart",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write espresso test for the login screen, its flaky because of the otp field loading",
+   "want": [
+    "android-ui-test"
+   ]
+  },
+  {
+   "q": "rewrite this retrofit call, it throws on 404 and i want a sealed Result instead",
+   "want": [
+    "retrofit-api-integration",
+    "android-kotlin-style"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the difference between a coroutine and a thread, quick one",
+  "lol the build took 14 mins today, my laptop is dying",
+  "is bengaluru traffic worse on mondays or fridays",
+  "thanks, that worked",
+  "what year did kotlin become the preferred language for android",
+  "i need a break, standup was brutal and the test run is still going",
+  "can you recommend a good filter coffee place near indiranagar",
+  "my friend says the release went out to 10% yesterday, anyone know how it went? just curious",
+  "how do you pronounce Dagger, like the weapon right",
+  "whats a good name for my cat, she keeps sitting on my keyboard while i debug"
+ ]
+}

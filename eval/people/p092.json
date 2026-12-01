@@ -1,0 +1,269 @@
+{
+ "who": "요리 인스타 인플루언서 30대. 레시피 글, 협찬 제안 답장, 캡션 작성",
+ "skills": [
+  {
+   "name": "recipe-writer",
+   "desc": "Write structured recipe posts with ingredient lists, measured quantities, step-by-step method, cook time and serving size. Adapts tone for blog or Instagram carousel format."
+  },
+  {
+   "name": "instagram-caption",
+   "desc": "Draft Instagram captions with a hook line, body, call to action and hashtag set. Offers several tone variants and keeps within the character limit."
+  },
+  {
+   "name": "hashtag-research",
+   "desc": "Suggest and group hashtags by reach tier (niche, mid, broad) for food and lifestyle posts, and avoid banned or spammy tags."
+  },
+  {
+   "name": "brand-collab-reply",
+   "desc": "Draft replies to brand sponsorship and collaboration proposals: accept, negotiate rate, ask for details, or politely decline. Keeps a professional but friendly tone."
+  },
+  {
+   "name": "협찬-제안-답장",
+   "desc": "협찬 및 광고 제안 메일에 대한 답장을 작성합니다. 수락, 단가 협상, 조건 확인, 정중한 거절 등 상황별로 문구를 제안합니다."
+  },
+  {
+   "name": "rate-card-builder",
+   "desc": "Build an influencer rate card with pricing for feed posts, reels, stories and usage rights. Includes package discounts and exclusivity fees."
+  },
+  {
+   "name": "content-calendar",
+   "desc": "Plan a monthly social media content calendar with post themes, posting days, series and seasonal topics, exported as a table."
+  },
+  {
+   "name": "reels-script",
+   "desc": "Write short-form video scripts for Reels and Shorts with hook, shot list, on-screen text and voiceover timing."
+  },
+  {
+   "name": "리일스-대본",
+   "desc": "릴스와 숏폼 영상용 대본을 써 줍니다. 첫 3초 후킹, 컷 구성, 자막 문구, 나레이션을 포함합니다."
+  },
+  {
+   "name": "recipe-scaler",
+   "desc": "Scale recipe quantities up or down for different servings and convert between metric and US units, grams, cups and spoons."
+  },
+  {
+   "name": "nutrition-calc",
+   "desc": "Estimate calories, protein, carbs and fat per serving from an ingredient list. Useful for healthy or diet recipe posts."
+  },
+  {
+   "name": "meal-planner",
+   "desc": "Create weekly meal plans and shopping lists based on dietary goals, budget and available ingredients."
+  },
+  {
+   "name": "food-photo-brief",
+   "desc": "Plan food photography shoots: styling, props, lighting, angles and shot list for flat lay and 45-degree shots."
+  },
+  {
+   "name": "image-edit-prompt",
+   "desc": "Write prompts and editing instructions for color correction, cropping and background cleanup of food photos."
+  },
+  {
+   "name": "engagement-analyzer",
+   "desc": "Analyze Instagram insights data: reach, saves, shares, follower growth. Finds the top performing post types and suggests what to repeat."
+  },
+  {
+   "name": "media-kit",
+   "desc": "Build a creator media kit with audience demographics, past collaborations, engagement stats and contact info as a polished one-pager."
+  },
+  {
+   "name": "contract-review",
+   "desc": "Review sponsorship or advertising contracts and flag risky clauses such as exclusivity, usage rights, payment terms and revision limits."
+  },
+  {
+   "name": "invoice-maker",
+   "desc": "Generate invoices and payment request documents for brand collaborations, with tax and bank details."
+  },
+  {
+   "name": "블로그-포스팅",
+   "desc": "네이버 블로그나 브런치용 긴 글을 구조화해서 작성합니다. 제목, 소제목, 본문, 태그까지 만들어 줍니다."
+  },
+  {
+   "name": "comment-reply",
+   "desc": "Draft friendly replies to follower comments and DMs, including FAQ answers about ingredients and substitutions."
+  },
+  {
+   "name": "trend-research",
+   "desc": "Research trending food topics, viral recipes and seasonal ingredients on social platforms and the web to inspire content ideas."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report with findings and sources."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents, including proposals, reports and templates with formatting and tables."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and create PDF files, including filling forms and merging pages."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with slide layouts, images and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, tables and charts, for example income tracking and expense logs."
+  },
+  {
+   "name": "korean-proofread",
+   "desc": "한국어 문장의 맞춤법, 띄어쓰기, 어색한 표현을 교정하고 자연스러운 말투로 다듬어 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "토마토 달걀볶음 레시피 정리해줘. 재료는 토마토 2개, 달걀 3개, 설탕 한 꼬집, 소금, 대파, 굴소스 조금이야",
+   "want": [
+    "recipe-writer"
+   ]
+  },
+  {
+   "q": "오늘 올릴 크림 파스타 사진에 쓸 캡션 좀 써줘. 너무 광고같지 않게 ㅎㅎ",
+   "want": [
+    "instagram-caption"
+   ]
+  },
+  {
+   "q": "OO푸드에서 밀키트 협찬 DM 왔는데 단가 얘기가 없어요. 어떻게 답장하면 좋을까요?",
+   "want": [
+    "brand-collab-reply",
+    "협찬-제안-답장"
+   ]
+  },
+  {
+   "q": "이 레시피 4인분인데 2인분으로 줄이고 컵 단위는 그램으로 바꿔줘",
+   "want": [
+    "recipe-scaler"
+   ]
+  },
+  {
+   "q": "릴스로 올릴건데 첫 3초에 뭘 보여줘야 사람들이 안 넘길까",
+   "want": [
+    "reels-script",
+    "리일스-대본"
+   ]
+  },
+  {
+   "q": "이번 달 인사이트 보니까 저장수는 늘었는데 도달이 줄었어. 뭐가 문제인지 같이 봐줄래?",
+   "want": [
+    "engagement-analyzer"
+   ]
+  },
+  {
+   "q": "팔로워 2만 넘었는데 피드 한 개에 얼마 받아야 적당할까요? 단가표 같은 거 만들고 싶어요",
+   "want": [
+    "rate-card-builder"
+   ]
+  },
+  {
+   "q": "다음 달 올릴 거 미리 짜놔야 하는데 12월이라 크리스마스 쪽으로 주 3회 정도 계획 잡아줘",
+   "want": [
+    "content-calendar",
+    "trend-research"
+   ]
+  },
+  {
+   "q": "광고주가 보낸 계약서 PDF인데 2차 활용이랑 독점 기간 조항이 괜찮은지 봐줘",
+   "want": [
+    "contract-review",
+    "pdf"
+   ]
+  },
+  {
+   "q": "이 레시피 1인분 칼로리랑 단백질 대충 얼마나 나와? 다이어트 식단이라고 올리려고",
+   "want": [
+    "nutrition-calc"
+   ]
+  },
+  {
+   "q": "요즘 뜨는 두바이 쫀득쿠키 같은 거 말고 겨울에 반응 좋을 만한 소재 뭐 있나 찾아봐줘",
+   "want": [
+    "trend-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "브랜드에 보낼 소개서 한 장짜리 만들어야 해요. 팔로워 연령대랑 성별 비율, 지난 협업 이력 넣어서요",
+   "want": [
+    "media-kit"
+   ]
+  },
+  {
+   "q": "촬영 때 조명을 어떻게 놔야 국물요리가 덜 칙칙하게 나와?",
+   "want": [
+    "food-photo-brief"
+   ]
+  },
+  {
+   "q": "지난달 협찬비 입금 안 된 곳에 보낼 정산 요청서 만들어줘",
+   "want": [
+    "invoice-maker"
+   ]
+  },
+  {
+   "q": "수입이랑 지출 정리해서 종소세 신고 때 쓸 표 하나 만들어줘 엑셀로",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이 글 맞춤법이랑 말투 좀 봐줘. 어색한 데 있으면 고쳐주고",
+   "want": [
+    "korean-proofread"
+   ]
+  },
+  {
+   "q": "댓글에 '버터 대신 뭐 써도 돼요?' 이런 질문 엄청 많이 달려서 복붙할 답변 좀 만들어놔야겠어",
+   "want": [
+    "comment-reply"
+   ]
+  },
+  {
+   "q": "인스타 올린 레시피를 네이버 블로그용으로 길게 풀어서 써줘",
+   "want": [
+    "블로그-포스팅",
+    "recipe-writer"
+   ]
+  },
+  {
+   "q": "해시태그 뭘로 달아야 노출 잘 될까? 맨날 똑같은 것만 써서",
+   "want": [
+    "hashtag-research"
+   ]
+  },
+  {
+   "q": "다음주 장보기 목록이랑 일주일 저녁 메뉴 짜줘. 예산은 10만원",
+   "want": [
+    "meal-planner"
+   ]
+  },
+  {
+   "q": "오늘 하루종일 촬영했더니 너무 피곤하다",
+   "want": []
+  },
+  {
+   "q": "대파 손질한 거 냉동하면 얼마나 가?",
+   "want": []
+  },
+  {
+   "q": "엄마가 김장 하신다는데 배추 몇 포기 해야 4인 가족 한 해 먹어?",
+   "want": []
+  },
+  {
+   "q": "인스타 알고리즘이 또 바뀌었다는 얘기 들었는데 너도 들어봤어?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 올린 사진 좋아요가 별로 안 눌려서 좀 속상하네",
+  "계약서 쓰는 거 너무 어렵다 진짜, 누구 도와줄 사람 없나",
+  "리일스 보다가 새벽 3시 됐어 ㅋㅋㅋ",
+  "압력솥이랑 에어프라이어 중에 어느 게 더 자주 쓰여?",
+  "내일 협찬 받은 팬 오는 날인데 어디에 두지",
+  "비건 치즈 맛있는 데 어디야? 그냥 궁금해서",
+  "소금 종류가 왜 이렇게 많은지 모르겠다",
+  "캡션 쓰다 보면 시간이 너무 빨리 가",
+  "냉장고 정리하다가 유통기한 지난 소스 세 개 나왔어",
+  "서울에서 제일 큰 식자재 마트가 어디야?"
+ ]
+}

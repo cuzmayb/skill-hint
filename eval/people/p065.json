@@ -1,0 +1,249 @@
+{
+ "who": "문과 대학생(정치외교학). 리포트 구조 잡기와 발표 자료 준비",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, footnotes, tables of contents, and tracked changes. Use when producing reports, essays, or formal documents."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split, and annotate PDF files. Use when working with PDF papers, readings, or forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, and charts. Use when building slide decks for talks or class presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, pivot tables, and charts. Use when working with tabular data or survey results."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a topic and produce a structured, cited synthesis. Use for literature scans, background briefings, and comparing sources."
+  },
+  {
+   "name": "academic-essay-outline",
+   "desc": "Build a structured outline for a term paper or essay: research question, thesis statement, argument sections, and counterarguments. Use when planning an academic paper from a topic."
+  },
+  {
+   "name": "thesis-statement-coach",
+   "desc": "Sharpen a vague paper topic into an arguable thesis with scope, claim, and rationale. Gives feedback on weak or overly broad theses."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references and in-text citations in APA, MLA, Chicago, and Korean journal styles. Convert between styles and fix inconsistent bibliographies."
+  },
+  {
+   "name": "reference-check",
+   "desc": "Verify that cited papers and books actually exist by checking titles, authors, and years against scholarly databases. Flags fabricated or mismatched references."
+  },
+  {
+   "name": "paper-summarizer",
+   "desc": "Summarize academic articles and book chapters into key argument, method, evidence, and limitations. Use for reading notes and annotated bibliographies."
+  },
+  {
+   "name": "논문-요약노트",
+   "desc": "영어·한국어 학술 논문을 읽고 핵심 주장, 이론적 틀, 사례, 한계를 정리한 독서노트로 만들어 줍니다. 수업 리딩 과제 정리에 사용합니다."
+  },
+  {
+   "name": "ir-theory-guide",
+   "desc": "Explain international relations theories (realism, liberalism, constructivism, English School) and apply them to cases. Use for comparing frameworks in IR coursework."
+  },
+  {
+   "name": "comparative-politics-cases",
+   "desc": "Provide structured case comparisons across countries on regime type, institutions, electoral systems, and party politics. Helps design most-similar and most-different case studies."
+  },
+  {
+   "name": "policy-brief",
+   "desc": "Write a concise policy brief or memo with problem statement, options, and recommendation. Use for foreign policy analysis and think-tank style assignments."
+  },
+  {
+   "name": "외교정책-분석틀",
+   "desc": "한반도 및 동북아 외교·안보 사안을 행위자, 이익, 제약 요인 중심으로 분석하는 틀을 제공합니다. 외교정책 수업 과제와 토론 준비에 활용합니다."
+  },
+  {
+   "name": "news-briefing",
+   "desc": "Collect and summarize recent news on a political or diplomatic event with timeline and key actors. Use for current-affairs background and discussion prep."
+  },
+  {
+   "name": "slide-storyline",
+   "desc": "Turn a paper or topic into a presentation storyline: one message per slide, flow, and speaker script. Use before building slides for a class presentation."
+  },
+  {
+   "name": "presentation-coach",
+   "desc": "Rehearse oral presentations: timing, delivery tips, anticipated Q&A, and feedback on script clarity. Use for seminar and class talks."
+  },
+  {
+   "name": "survey-data-analysis",
+   "desc": "Analyze survey and public opinion data with descriptive statistics, cross-tabs, and simple regression, and explain results in plain language. Use for social science projects."
+  },
+  {
+   "name": "chart-maker",
+   "desc": "Generate clean charts and graphs from data for reports and slides, with labeled axes and readable colors."
+  },
+  {
+   "name": "proofread-ko",
+   "desc": "한국어 글의 맞춤법, 띄어쓰기, 문체 일관성을 교정하고 학술 문체로 다듬습니다. 리포트와 발표 대본에 사용합니다."
+  },
+  {
+   "name": "translate-academic",
+   "desc": "Translate academic text between Korean and English while preserving technical terms and citation structure."
+  },
+  {
+   "name": "study-planner",
+   "desc": "Plan study schedules and assignment deadlines across courses, breaking big papers into weekly tasks."
+  },
+  {
+   "name": "flashcards",
+   "desc": "Generate flashcards and practice questions from lecture notes and readings for exam preparation."
+  },
+  {
+   "name": "debate-prep",
+   "desc": "Prepare for class debates and model UN: build arguments, rebuttals, and position papers for assigned countries or sides."
+  }
+ ],
+ "cases": [
+  {
+   "q": "국제정치 기말 리포트 주제를 '미중 경쟁 속 한국의 헤징 전략'으로 잡았는데 어떻게 뼈대를 짜야 할지 모르겠어요",
+   "want": [
+    "academic-essay-outline"
+   ]
+  },
+  {
+   "q": "교수님이 읽어오라는 월츠 논문 영어라 너무 길다ㅠ 핵심만 정리해줄 수 있어?",
+   "want": [
+    "paper-summarizer",
+    "논문-요약노트"
+   ]
+  },
+  {
+   "q": "제 주제가 너무 넓다고 피드백 받았어요. 좁혀서 논증 가능한 주장 형태로 만들고 싶은데 도와주세요",
+   "want": [
+    "thesis-statement-coach"
+   ]
+  },
+  {
+   "q": "각주랑 참고문헌 형식이 들쭉날쭉한데 시카고 스타일로 다 맞춰줘",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "AI한테 참고문헌 받았는데 이게 진짜 있는 논문인지 확인하고 싶어요",
+   "want": [
+    "reference-check"
+   ]
+  },
+  {
+   "q": "다음주 목요일 15분 발표인데 슬라이드를 몇 장 만들고 각 장에 뭘 넣을지 흐름부터 잡고 싶어",
+   "want": [
+    "slide-storyline"
+   ]
+  },
+  {
+   "q": "발표 대본 써놨는데 시간 맞춰서 연습하고 예상 질문도 뽑아주세요",
+   "want": [
+    "presentation-coach"
+   ]
+  },
+  {
+   "q": "이 내용으로 ppt 만들어줘. 표지 포함 10장 정도로",
+   "want": [
+    "pptx",
+    "slide-storyline"
+   ]
+  },
+  {
+   "q": "리포트 초안 문장이 어색한 데가 많은 것 같아요. 맞춤법이랑 문체 좀 봐주세요",
+   "want": [
+    "proofread-ko"
+   ]
+  },
+  {
+   "q": "현실주의랑 구성주의 관점에서 북핵 문제를 각각 어떻게 설명하는지 비교해줘",
+   "want": [
+    "ir-theory-guide"
+   ]
+  },
+  {
+   "q": "독일이랑 프랑스 선거제도 비교해서 레포트 쓰려고 하는데 사례 선정 기준 같은 거 알려줘요",
+   "want": [
+    "comparative-politics-cases"
+   ]
+  },
+  {
+   "q": "이번 주 한일 정상회담 관련 뉴스 정리해서 타임라인으로 보고 싶어",
+   "want": [
+    "news-briefing"
+   ]
+  },
+  {
+   "q": "모의유엔 배정국이 이란인데 입장문이랑 반박 논리 준비해야 돼요",
+   "want": [
+    "debate-prep"
+   ]
+  },
+  {
+   "q": "중간고사 범위 정치사상사 노트 올릴게. 문제 만들어서 퀴즈 내줘",
+   "want": [
+    "flashcards"
+   ]
+  },
+  {
+   "q": "리포트 세 개랑 발표 하나가 2주 안에 몰려 있는데 일정 좀 짜줘",
+   "want": [
+    "study-planner"
+   ]
+  },
+  {
+   "q": "설문조사 엑셀 파일에서 연령대별 정당 지지율 교차표 만들어서 해석까지 해줄래요?",
+   "want": [
+    "survey-data-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "영어 논문 초록을 한국어로 번역하는데 용어가 이상하지 않게 해줘",
+   "want": [
+    "translate-academic"
+   ]
+  },
+  {
+   "q": "정책 제안서 형식으로 대북 인도지원 재개 방안 A4 한 장 분량으로 써줘",
+   "want": [
+    "policy-brief"
+   ]
+  },
+  {
+   "q": "이 pdf 읽기자료 3번째 챕터에서 저자 주장이 뭔지 알려줘",
+   "want": [
+    "pdf",
+    "paper-summarizer"
+   ]
+  },
+  {
+   "q": "한미동맹 관련해서 최근 5년 연구들 폭넓게 조사해서 출처 달아서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "최종 리포트 워드 파일로 목차랑 각주 넣어서 만들어줘",
+   "want": [
+    "docx"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 학교 식당 메뉴 뭐 나오는지 알아?",
+  "아 오늘 발표 끝났다 진짜 살 것 같네",
+  "베스트팔리아 조약이 몇 년도였지?",
+  "리포트 쓰다가 머리 아파서 카페 왔어 ㅋㅋ",
+  "교수님이 슬라이드에 글씨 너무 작다고 한마디 하셨음",
+  "논문 쓰는 선배들 진짜 대단한 것 같아요",
+  "지금 몇 시야?",
+  "대학원 가면 정치외교학 말고 다른 전공도 괜찮을까?",
+  "토론 수업에서 맨날 말을 못해서 고민이야",
+  "요즘 기분이 좀 안 좋은데 그냥 얘기 좀 들어줄래"
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "who": "Lifecycle email marketer in Brisbane; uses Claude to draft sequences, subject line tests and segmentation logic",
+ "skills": [
+  {
+   "name": "email-sequence-writer",
+   "desc": "Drafts multi-step lifecycle email sequences such as welcome, onboarding, win-back and post-purchase flows. Outputs per-email goal, trigger, timing, copy and CTA."
+  },
+  {
+   "name": "subject-line-lab",
+   "desc": "Generates and ranks subject line and preheader variants for A/B testing, with hypotheses for each test cell."
+  },
+  {
+   "name": "ab-test-calculator",
+   "desc": "Calculates sample size, minimum detectable effect, significance and confidence intervals for email split tests. Flags underpowered tests."
+  },
+  {
+   "name": "segmentation-builder",
+   "desc": "Designs audience segments from behavioural, RFM and demographic data and writes the logic as plain rules or SQL-style filters."
+  },
+  {
+   "name": "rfm-analysis",
+   "desc": "Scores customers on recency, frequency and monetary value from a purchase export and assigns them to named tiers."
+  },
+  {
+   "name": "klaviyo-flows",
+   "desc": "Helps build and debug Klaviyo flows, triggers, conditional splits and dynamic blocks, including liquid-style template syntax."
+  },
+  {
+   "name": "braze-canvas-helper",
+   "desc": "Plans Braze Canvas journeys, entry criteria, Liquid personalization and Content Cards."
+  },
+  {
+   "name": "email-deliverability-audit",
+   "desc": "Diagnoses inbox placement problems: SPF, DKIM, DMARC, sender reputation, spam complaints, bounce and list hygiene issues."
+  },
+  {
+   "name": "html-email-coder",
+   "desc": "Writes responsive, client-safe HTML email with inline CSS, tables, dark mode support and Outlook fallbacks."
+  },
+  {
+   "name": "copy-editor",
+   "desc": "Edits marketing copy for clarity, tone, brand voice and length. Tightens CTAs and removes filler."
+  },
+  {
+   "name": "spam-trigger-checker",
+   "desc": "Scans email copy and subject lines for spam filter triggers and compliance risks, including the Australian Spam Act and unsubscribe requirements."
+  },
+  {
+   "name": "cohort-retention-analysis",
+   "desc": "Builds cohort and retention tables from event or order data, and finds churn drop-off points in the customer lifecycle."
+  },
+  {
+   "name": "campaign-report",
+   "desc": "Summarizes email campaign performance (opens, clicks, conversion, revenue per recipient) into a readable stakeholder report with takeaways."
+  },
+  {
+   "name": "persona-messaging",
+   "desc": "Creates audience personas and message maps, matching value propositions and tone to each segment."
+  },
+  {
+   "name": "win-back-playbook",
+   "desc": "Strategy and example copy for re-engaging lapsed subscribers and sunset policies for inactive contacts."
+  },
+  {
+   "name": "sql-query-helper",
+   "desc": "Writes and explains SQL for BigQuery, Snowflake and Postgres, such as customer table joins, window functions and dedupe queries."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets, including formulas, pivot-style summaries and charts."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables and tracked changes."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint slide decks from outlines or data."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, and fill or merge PDFs."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and returns a cited report."
+  },
+  {
+   "name": "competitor-email-teardown",
+   "desc": "Analyzes competitor emails and flows: cadence, offers, structure and design patterns, and summarizes what to borrow."
+  },
+  {
+   "name": "brief-writer",
+   "desc": "Turns rough notes into a structured creative or campaign brief with objective, audience, timeline and success metrics."
+  },
+  {
+   "name": "csv-cleaner",
+   "desc": "Cleans and dedupes CSV list exports: fixes encoding, normalizes columns, merges duplicates and validates email addresses."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a 5 email welcome series for a new skincare subscriber, day 0, 2, 5, 9, 14. first purchase discount in the last one",
+   "want": [
+    "email-sequence-writer"
+   ]
+  },
+  {
+   "q": "give me 12 subject lines for the black friday last chance send, want to test urgency vs curiosity",
+   "want": [
+    "subject-line-lab"
+   ]
+  },
+  {
+   "q": "we got 4,200 per cell and open rate is about 22%. is a 1.5 pt lift even detectable?",
+   "want": [
+    "ab-test-calculator"
+   ]
+  },
+  {
+   "q": "split my list into people who bought in last 30 days, 31-90, and never bought but opened 3+ emails. write the filter logic",
+   "want": [
+    "segmentation-builder"
+   ]
+  },
+  {
+   "q": "here's the orders export, can you score everyone and tell me who my best customers are vs the ones slipping away",
+   "want": [
+    "rfm-analysis"
+   ]
+  },
+  {
+   "q": "my abandoned cart flow keeps sending to people who already purchased, conditional split isnt working",
+   "want": [
+    "klaviyo-flows"
+   ]
+  },
+  {
+   "q": "building a canvas for onboarding, entry on first app open, need liquid to pull first name and fallback",
+   "want": [
+    "braze-canvas-helper"
+   ]
+  },
+  {
+   "q": "gmail is dumping half my sends in spam since last week, dmarc report shows fails. where do i start",
+   "want": [
+    "email-deliverability-audit"
+   ]
+  },
+  {
+   "q": "can you code up a 600px email template that doesnt break in outlook, with a hero image and two column product row",
+   "want": [
+    "html-email-coder"
+   ]
+  },
+  {
+   "q": "tighten this paragraph, it reads too salesy and the CTA is buried",
+   "want": [
+    "copy-editor"
+   ]
+  },
+  {
+   "q": "is 'FREE!!! act now' going to get me flagged, and does our footer meet the spam act",
+   "want": [
+    "spam-trigger-checker"
+   ]
+  },
+  {
+   "q": "customers who signed up in jan vs feb, how many still ordering after 3 months? have the event table",
+   "want": [
+    "cohort-retention-analysis"
+   ]
+  },
+  {
+   "q": "turn this week's send stats into a one pager for the CMO, highlight what worked",
+   "want": [
+    "campaign-report",
+    "docx"
+   ]
+  },
+  {
+   "q": "people who haven't opened in 6 months, what should i send before i cut them off",
+   "want": [
+    "win-back-playbook"
+   ]
+  },
+  {
+   "q": "write a bigquery query to dedupe subscribers by email keeping the most recent signup and join to orders",
+   "want": [
+    "sql-query-helper"
+   ]
+  },
+  {
+   "q": "put the quarterly lifecycle results into a deck, 8 slides max, for the leadership meeting thursday",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "look at these 6 competitor welcome emails i screenshotted and tell me what they're doing differently to us",
+   "want": [
+    "competitor-email-teardown"
+   ]
+  },
+  {
+   "q": "the esp export is a mess, dupes and some emails with trailing spaces and weird characters. clean it before i upload",
+   "want": [
+    "csv-cleaner"
+   ]
+  },
+  {
+   "q": "what do recent studies say about optimal send frequency for retail email, need sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "make me a spreadsheet to track the test calendar with columns for hypothesis, segment, send date and result, plus a formula for lift",
+   "want": [
+    "xlsx"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's a good name for my cat, she's orange and judgy",
+  "is it normal for subject lines to feel harder to write on mondays lol",
+  "what time is it in Brisbane when it's 9am in London",
+  "ok thanks, that segment thing is sorted now",
+  "remind me what BST stands for",
+  "my flow has been running smoothly all week, nice change",
+  "how do you pronounce 'segue'",
+  "the template for our team lunch order is on my desk somewhere, ugh",
+  "what's the capital of Queensland's neighbour state to the south",
+  "i think the deck is mostly done, just need coffee first"
+ ]
+}

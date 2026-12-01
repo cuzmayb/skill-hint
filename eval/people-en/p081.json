@@ -1,0 +1,274 @@
+{
+ "who": "Civil engineer in Leeds reviewing drainage designs; uses Claude to summarise standards, write calculation notes and tidy site reports",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, tracked changes and templates. Use when producing reports, memos or calculation notes as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use for any task involving PDF documents such as standards, drawings or issued reports."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes. Use for slide decks and client or committee presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use for calculation tables, schedules and data analysis."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and produce a cited summary of findings. Use for investigating technical questions, guidance documents and regulations."
+  },
+  {
+   "name": "drainage-design-check",
+   "desc": "Review drainage designs against standards such as Sewers for Adoption 8th edition, CIRIA C753 and BS EN 752. Checks pipe sizing, gradients, velocities, cover depths and flags non-compliance."
+  },
+  {
+   "name": "suds-assessment",
+   "desc": "Assess sustainable drainage systems including attenuation tanks, swales, permeable paving and soakaways. Covers treatment train, interception and CIRIA SuDS Manual requirements."
+  },
+  {
+   "name": "flood-risk-assessment",
+   "desc": "Draft and review flood risk assessments to NPPF and Environment Agency guidance. Covers sources of flooding, sequential test, climate change allowances and mitigation."
+  },
+  {
+   "name": "hydraulic-calcs",
+   "desc": "Produce hydraulic calculations for pipe flow, Manning and Colebrook-White, greenfield runoff rates, storage volumes and rainfall FEH data. Outputs worked calculation notes."
+  },
+  {
+   "name": "calc-note-writer",
+   "desc": "Write structured engineering calculation notes with purpose, inputs, method, results, checks and references. Follows a consistent house format for review and sign-off."
+  },
+  {
+   "name": "standards-summariser",
+   "desc": "Summarise technical standards, codes and guidance documents into key requirements, clauses and design implications. Produces concise tables for engineers."
+  },
+  {
+   "name": "site-report-tidy",
+   "desc": "Clean up and structure site visit notes and inspection reports. Fixes wording, adds headings, tabulates observations and actions, and keeps a neutral technical tone."
+  },
+  {
+   "name": "engineering-comments-log",
+   "desc": "Prepare and respond to design review comment schedules. Tracks reviewer comments, responses and close-out status in a table."
+  },
+  {
+   "name": "planning-conditions",
+   "desc": "Interpret and draft responses to planning conditions relating to drainage, surface water and flood risk. Helps prepare discharge of condition submissions."
+  },
+  {
+   "name": "water-company-consultation",
+   "desc": "Draft correspondence and pre-development enquiries for Yorkshire Water and other sewerage undertakers, including S104 and S106 adoption queries."
+  },
+  {
+   "name": "drawing-markup-review",
+   "desc": "Review drawing PDFs and produce markup lists of errors, missing levels, inconsistent labelling and clash points on drainage layouts."
+  },
+  {
+   "name": "quantity-takeoff",
+   "desc": "Extract quantities from drainage schedules such as pipe lengths, manhole counts and excavation volumes, and organise them into bills of quantities."
+  },
+  {
+   "name": "csv-data-cleaner",
+   "desc": "Clean and reformat CSV and tabular data such as manhole schedules, survey exports and flow monitoring logs. Fixes columns, units and duplicates."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails and replies for clients, contractors and colleagues. Adjusts tone and keeps messages short and clear."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into minutes with decisions, actions and owners."
+  },
+  {
+   "name": "unit-converter",
+   "desc": "Convert between engineering units such as l/s, m3/hr, mm/hr, mAOD and imperial measures, and sanity-check results."
+  },
+  {
+   "name": "cpd-record",
+   "desc": "Log and summarise continuing professional development activities for ICE membership and chartership. Formats entries against competence objectives."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify references and citations in reports, checking that standards numbers, editions and publication details are correct."
+  },
+  {
+   "name": "proofreader",
+   "desc": "Proofread and polish text for grammar, spelling, clarity and consistency in British English. Suggests edits without changing technical meaning."
+  },
+  {
+   "name": "engineering-tender:method-statement",
+   "desc": "Draft construction method statements and risk assessments for drainage installation works, covering excavation, trench support, pipe laying and testing."
+  },
+  {
+   "name": "engineering-tender:tender-response",
+   "desc": "Write tender submissions and quality responses for civil engineering contracts, including methodology and programme narrative."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you check my pipe sizes and gradients on the attached drainage layout against sfa 8, think a couple of the lengths are too flat",
+   "want": [
+    "drainage-design-check"
+   ]
+  },
+  {
+   "q": "need a calc note for the attenuation tank sizing on the Kirkstall site, 1 in 100 + 40% cc, 5 l/s discharge",
+   "want": [
+    "calc-note-writer",
+    "hydraulic-calcs"
+   ]
+  },
+  {
+   "q": "whats the greenfield runoff rate for a 2.3 ha site using ihr124, qbar and the 1 in 30 and 1 in 100",
+   "want": [
+    "hydraulic-calcs"
+   ]
+  },
+  {
+   "q": "I've got the C753 pdf, give me a one page summary of the interception and treatment requirements",
+   "want": [
+    "standards-summariser",
+    "pdf",
+    "suds-assessment"
+   ]
+  },
+  {
+   "q": "tidy these site visit notes from yesterday, they're a mess, make them into a proper report with an actions table",
+   "want": [
+    "site-report-tidy",
+    "docx"
+   ]
+  },
+  {
+   "q": "the lead local flood authority wants more info on our surface water strategy, what do i need to put in the discharge of condition response",
+   "want": [
+    "planning-conditions",
+    "suds-assessment"
+   ]
+  },
+  {
+   "q": "reviewer sent 34 comments on rev B of the drainage design, help me set up a response table",
+   "want": [
+    "engineering-comments-log",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write an email to yorkshire water asking about connection points and whether they'd adopt the new foul sewer",
+   "want": [
+    "water-company-consultation",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "convert 12.5 l/s to m3/hr and also tell me if 0.9 m/s is ok for self cleansing in a 225 pipe",
+   "want": [
+    "unit-converter",
+    "hydraulic-calcs"
+   ]
+  },
+  {
+   "q": "do a flood risk assessment outline for a housing site in flood zone 2 near the river aire",
+   "want": [
+    "flood-risk-assessment"
+   ]
+  },
+  {
+   "q": "pull all the pipe lengths and manhole counts from this schedule and total them by diameter",
+   "want": [
+    "quantity-takeoff",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "this manhole schedule export from the survey is full of duplicate rows and weird units, can you sort it",
+   "want": [
+    "csv-data-cleaner"
+   ]
+  },
+  {
+   "q": "can you look through the drainage plan pdf and list anything that looks wrong or missing, like cover levels or labels",
+   "want": [
+    "drawing-markup-review",
+    "pdf"
+   ]
+  },
+  {
+   "q": "need slides for the planning committee on how the swales and ponds deal with runoff, 10 mins max",
+   "want": [
+    "pptx",
+    "suds-assessment"
+   ]
+  },
+  {
+   "q": "write up my cpd for last month, I did a webinar on climate change allowances and a site visit",
+   "want": [
+    "cpd-record"
+   ]
+  },
+  {
+   "q": "check my reference list, im worried the edition numbers on the BS EN 752 and the SuDS manual are off",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "find out what the latest EA guidance says on peak rainfall climate change allowances for yorkshire and cite it",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "draft a method statement for laying 300 dia pipe in a 3m deep trench with trench boxes",
+   "want": [
+    "engineering-tender:method-statement"
+   ]
+  },
+  {
+   "q": "turn this rough transcript from the design team call into minutes with actions",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "read over this report intro for typos and make it sound less clunky, keep it british english",
+   "want": [
+    "proofreader"
+   ]
+  },
+  {
+   "q": "what's the capital of Norway",
+   "want": []
+  },
+  {
+   "q": "lol this deadline is brutal, drainage review due friday and I've got three more",
+   "want": []
+  },
+  {
+   "q": "which is better for note taking, a paper notebook or tablet",
+   "want": []
+  },
+  {
+   "q": "thanks, that looks fine for now",
+   "want": []
+  },
+  {
+   "q": "how long does it take to drive from leeds to york",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the capital of Norway",
+  "lol this deadline is brutal, drainage review due friday and I've got three more",
+  "how long does it take to drive from leeds to york",
+  "thanks, that looks fine for now",
+  "my pdf reader keeps crashing on my laptop, any idea what could cause that generally?",
+  "i left my hard hat in the site office again, typical monday",
+  "who won the rugby last night",
+  "just got back from a site meeting, the weather was awful and the report can wait till tomorrow",
+  "is it worth getting a new monitor for working from home",
+  "remind me what day the clocks go back"
+ ]
+}

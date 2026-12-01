@@ -1,0 +1,262 @@
+{
+ "who": "Restaurant owner in Mombasa; uses Claude to plan menus, compute food costs and write staff rosters and ads",
+ "skills": [
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets with formulas, formatting and charts. Use for budgets, cost sheets, rosters and any tabular data in .xlsx or .csv files."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables and letterheads. Use for contracts, staff memos, policies and printed handouts."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split and fill PDF files, and generate new PDFs from text or HTML. Use for invoices, licences and printable menus."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations from an outline or notes, with layouts, images and speaker notes."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and return a cited report. Good for market scans, supplier comparisons and regulation lookups."
+  },
+  {
+   "name": "restaurant:menu-engineering",
+   "desc": "Analyse menu items by popularity and contribution margin (stars, plowhorses, puzzles, dogs) and suggest which dishes to promote, reprice or drop."
+  },
+  {
+   "name": "restaurant:recipe-costing",
+   "desc": "Cost a recipe from ingredient prices, yields and trim loss to get plate cost, food cost percentage and suggested selling price."
+  },
+  {
+   "name": "restaurant:menu-planner",
+   "desc": "Plan weekly or seasonal menus around available produce, budget, dietary needs and kitchen capacity, with prep lists."
+  },
+  {
+   "name": "restaurant:staff-rostering",
+   "desc": "Build weekly shift rosters for kitchen and floor staff based on forecast covers, labour budget, days off and peak hours."
+  },
+  {
+   "name": "restaurant:inventory-par",
+   "desc": "Set par levels, reorder points and stock-take sheets for dry goods, produce, seafood and bar stock to reduce waste and shortages."
+  },
+  {
+   "name": "restaurant:supplier-orders",
+   "desc": "Draft purchase orders and price comparison tables for suppliers, and track delivery issues and credit notes."
+  },
+  {
+   "name": "restaurant:haccp-food-safety",
+   "desc": "Create HACCP plans, temperature logs, cleaning schedules and food hygiene checklists for kitchen inspections."
+  },
+  {
+   "name": "restaurant:daily-sales-report",
+   "desc": "Turn daily till or POS figures into a sales summary with covers, average spend, cost of sales and a comparison to last week."
+  },
+  {
+   "name": "marketing:ad-copy",
+   "desc": "Write short ads, social media captions and promotional offers in a chosen tone, with variations for A/B testing."
+  },
+  {
+   "name": "marketing:social-calendar",
+   "desc": "Plan a month of social posts for Instagram, Facebook and WhatsApp status with themes, dates and post ideas."
+  },
+  {
+   "name": "marketing:whatsapp-broadcast",
+   "desc": "Write short WhatsApp broadcast and customer reply messages for bookings, promos and event announcements."
+  },
+  {
+   "name": "marketing:review-reply",
+   "desc": "Draft polite replies to Google, TripAdvisor and Facebook reviews, both praise and complaints."
+  },
+  {
+   "name": "translate:swahili-english",
+   "desc": "Translate between Swahili and English, keeping a natural tone for staff notices, menus and customer messages."
+  },
+  {
+   "name": "hr:staff-policies",
+   "desc": "Draft staff rules, job descriptions, warning letters and training outlines for hospitality teams."
+  },
+  {
+   "name": "finance:payroll-calc",
+   "desc": "Calculate wages, overtime, tips split and statutory deductions such as NSSF and PAYE for Kenyan staff."
+  },
+  {
+   "name": "finance:cashflow-forecast",
+   "desc": "Build monthly cashflow and break-even forecasts from sales, rent, wages and supplier costs."
+  },
+  {
+   "name": "finance:mpesa-reconcile",
+   "desc": "Match M-Pesa statements and till records with sales and supplier payments, and flag unmatched entries."
+  },
+  {
+   "name": "design:poster-flyer",
+   "desc": "Design printable posters, flyers and table tents with layout, fonts and colour suggestions."
+  },
+  {
+   "name": "design:menu-layout",
+   "desc": "Lay out printed and digital menus with sections, prices, dish descriptions and a clean visual hierarchy."
+  },
+  {
+   "name": "events:catering-quote",
+   "desc": "Prepare catering and private party quotes with per-head pricing, menus, staffing and deposit terms."
+  },
+  {
+   "name": "compliance:kenya-licences",
+   "desc": "Checklist and reminders for Mombasa county business permits, liquor licences, public health certificates and KRA tax filing."
+  },
+  {
+   "name": "tax:kra-vat-turnover",
+   "desc": "Prepare monthly VAT and turnover tax summaries from sales and purchase records for KRA filing."
+  },
+  {
+   "name": "data:csv-cleaner",
+   "desc": "Clean and reshape messy CSV or spreadsheet exports, fix dates and duplicates, and merge files."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you work out the food cost % for my coconut fish curry, snapper is 650 a kg and I lose about 30% when filleting",
+   "want": [
+    "restaurant:recipe-costing"
+   ]
+  },
+  {
+   "q": "which dishes on my menu are making me money and which should I kill? I have last month's sales per item",
+   "want": [
+    "restaurant:menu-engineering",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need a 2 week menu for december, tourists are coming in and mangoes and prawns are cheap right now",
+   "want": [
+    "restaurant:menu-planner"
+   ]
+  },
+  {
+   "q": "make me the staff roster for next week, 4 waiters 3 cooks 2 dishwashers, friday and saturday are busy, everyone needs 1 day off",
+   "want": [
+    "restaurant:staff-rostering",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write an ad for our seafood platter special this weekend, 2 for 1 on cocktails",
+   "want": [
+    "marketing:ad-copy"
+   ]
+  },
+  {
+   "q": "write that ad in swahili also so I can put it on the board outside",
+   "want": [
+    "translate:swahili-english",
+    "marketing:ad-copy"
+   ]
+  },
+  {
+   "q": "a guest gave us 2 stars on google saying the chips were cold and the waiter was rude. what do I reply",
+   "want": [
+    "marketing:review-reply"
+   ]
+  },
+  {
+   "q": "inspector from public health is coming thursday, what do I need to have ready in the kitchen",
+   "want": [
+    "restaurant:haccp-food-safety",
+    "compliance:kenya-licences"
+   ]
+  },
+  {
+   "q": "calculate salaries for 12 staff for november, with overtime for the weekend shifts and NSSF",
+   "want": [
+    "finance:payroll-calc",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "I have the mpesa statement for the month and my till sheet, they dont match. find the difference",
+   "want": [
+    "finance:mpesa-reconcile",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "a wedding party of 80 people wants a quote for a buffet at the beach, per head",
+   "want": [
+    "events:catering-quote",
+    "docx"
+   ]
+  },
+  {
+   "q": "make a printable A4 flyer for our new year's eve dinner with a nice layout",
+   "want": [
+    "design:poster-flyer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "how much stock should I always keep of rice, cooking oil and fish so I never run out on weekends",
+   "want": [
+    "restaurant:inventory-par"
+   ]
+  },
+  {
+   "q": "put together a month of instagram posts for the restaurant, I am running out of ideas",
+   "want": [
+    "marketing:social-calendar"
+   ]
+  },
+  {
+   "q": "compare prices from 3 suppliers of prawns and tell me who is cheapest, and write the order to the best one",
+   "want": [
+    "restaurant:supplier-orders"
+   ]
+  },
+  {
+   "q": "find out what other beachfront restaurants in Nyali and Diani charge for lobster and what people say about them",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "turn these daily till numbers into a summary: covers 94, sales 187,400, cost of sales 71,000, compared to last tuesday",
+   "want": [
+    "restaurant:daily-sales-report"
+   ]
+  },
+  {
+   "q": "need to send vat figures to kra this month, here are my sales and purchase receipts",
+   "want": [
+    "tax:kra-vat-turnover",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write a warning letter for a waiter who came late 3 times this month",
+   "want": [
+    "hr:staff-policies",
+    "docx"
+   ]
+  },
+  {
+   "q": "the export from my pos is a mess, dates are mixed up and some rows doubled. can you tidy it",
+   "want": [
+    "data:csv-cleaner",
+    "xlsx"
+   ]
+  }
+ ],
+ "nothing": [
+  "good morning, slow day today, rain since 6am",
+  "what is the capital of Tanzania again",
+  "how many tablespoons in a cup",
+  "thanks that worked",
+  "my cook just quit and the new one starts monday, wish me luck",
+  "is it ok to freeze cooked rice, my wife says no",
+  "I'm tired of the whole roster thing honestly, staff always complain about weekends",
+  "the fish supplier was late again today, so annoying",
+  "what time does the sun set in Mombasa in december",
+  "my phone battery is dying, I will write later"
+ ]
+}

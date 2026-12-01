@@ -1,0 +1,293 @@
+{
+ "who": "First-year investment banking analyst in Boston; uses Claude to summarise filings, check model logic and tidy pitchbook text",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including tracked changes, comments, headers and formatting. Use when the user wants a Word file produced or revised."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use when working with PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx): slides, layouts, speaker notes, templates and charts. Use for decks and slide edits."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create and edit Excel workbooks (.xlsx) with formulas, formatting, named ranges and multiple sheets. Use when the task involves spreadsheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-step web research investigation on a topic and produce a cited report. Use for broad questions that need many sources."
+  },
+  {
+   "name": "sec-filings-summarizer",
+   "desc": "Summarize 10-K, 10-Q, 8-K, proxy and S-1 filings into key business, risk, segment and MD&A takeaways. Pulls out guidance, liquidity and footnote items."
+  },
+  {
+   "name": "edgar-search",
+   "desc": "Find and retrieve company filings from SEC EDGAR by ticker, CIK or form type. Returns links and the relevant sections."
+  },
+  {
+   "name": "earnings-call-analyzer",
+   "desc": "Analyze earnings call transcripts for management tone, guidance changes, Q&A themes and analyst concerns."
+  },
+  {
+   "name": "dcf-builder",
+   "desc": "Build and review discounted cash flow models: free cash flow projections, WACC, terminal value (Gordon growth and exit multiple) and sensitivity tables."
+  },
+  {
+   "name": "model-auditor",
+   "desc": "Audit financial models for logic errors, broken links, hardcodes in formulas, sign errors, circular references and balance sheet imbalances. Produces a list of issues with cell references."
+  },
+  {
+   "name": "three-statement-model",
+   "desc": "Build and check integrated income statement, balance sheet and cash flow models with debt schedules, D&A and working capital."
+  },
+  {
+   "name": "lbo-model",
+   "desc": "Construct leveraged buyout models with sources and uses, debt tranches, cash sweep, and IRR/MOIC returns analysis."
+  },
+  {
+   "name": "comps-analysis",
+   "desc": "Build trading comparables and precedent transaction tables: EV/EBITDA, P/E, EV/Revenue multiples, peer selection and summary statistics."
+  },
+  {
+   "name": "accretion-dilution",
+   "desc": "Analyze merger consequences on acquirer EPS: purchase price, financing mix (cash, stock, debt), synergies and pro forma accretion/dilution."
+  },
+  {
+   "name": "pitchbook-writer",
+   "desc": "Draft and tighten pitchbook text: company overviews, situation overviews, transaction summaries and executive summaries in clear banker style."
+  },
+  {
+   "name": "deck-formatter",
+   "desc": "Standardize pitchbook slide formatting: fonts, alignment, footnotes, source lines, number formats and page numbering to house style."
+  },
+  {
+   "name": "market-data-lookup",
+   "desc": "Pull share prices, market cap, enterprise value, beta and consensus estimates for public companies."
+  },
+  {
+   "name": "industry-report",
+   "desc": "Create sector overviews with market size, growth drivers, key players and recent M&A activity for a given industry."
+  },
+  {
+   "name": "cim-reader",
+   "desc": "Read confidential information memoranda and management presentations and extract business description, financials, and key diligence questions."
+  },
+  {
+   "name": "financial-statement-normalizer",
+   "desc": "Normalize and adjust historical financials: add-backs, one-time items, EBITDA bridge and LTM/NTM calendarization."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails, including concise replies to senior bankers and clients."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn call or meeting transcripts and rough notes into structured summaries with action items and owners."
+  },
+  {
+   "name": "proofread",
+   "desc": "Proofread text for typos, grammar, consistency and style; flag inconsistent terminology and number formatting."
+  },
+  {
+   "name": "excel-formula-helper",
+   "desc": "Write, explain and debug Excel formulas such as INDEX/MATCH, XLOOKUP, SUMIFS, OFFSET and array formulas."
+  },
+  {
+   "name": "credit-analysis",
+   "desc": "Assess credit profile: leverage and coverage ratios, covenants, debt capacity, ratings and capital structure."
+  },
+  {
+   "name": "data-room-index",
+   "desc": "Organize and index data room documents, summarize their contents and track outstanding diligence requests."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you pull the key risk factors and liquidity stuff out of this 10-K for me, need it in like 10 min",
+   "want": [
+    "sec-filings-summarizer"
+   ]
+  },
+  {
+   "q": "my balance sheet isn't balancing in the model and i've been staring at it for an hour. attached the xlsx",
+   "want": [
+    "model-auditor",
+    "three-statement-model",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "can you check the formulas in the DCF tab, terminal value looks way too high",
+   "want": [
+    "model-auditor",
+    "dcf-builder"
+   ]
+  },
+  {
+   "q": "vp wants a sensitivity table on WACC vs terminal growth, 5x5",
+   "want": [
+    "dcf-builder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "rewrite this company overview paragraph so it sounds less like marketing and more like a banker wrote it",
+   "want": [
+    "pitchbook-writer",
+    "proofread"
+   ]
+  },
+  {
+   "q": "all the footnotes on pages 12-30 are in different fonts and the source lines don't line up, fix pls",
+   "want": [
+    "deck-formatter",
+    "pptx"
+   ]
+  },
+  {
+   "q": "find me the latest 8-K for tsla about the exec change",
+   "want": [
+    "edgar-search"
+   ]
+  },
+  {
+   "q": "what did mgmt say about guidance on the call last night? anything the analysts pushed back on",
+   "want": [
+    "earnings-call-analyzer"
+   ]
+  },
+  {
+   "q": "need to show whether buying target X for $2bn at 30% stock 70% debt is EPS accretive in year 1",
+   "want": [
+    "accretion-dilution"
+   ]
+  },
+  {
+   "q": "build a comps table for these 8 software companies w/ ev/rev and ev/ebitda",
+   "want": [
+    "comps-analysis",
+    "market-data-lookup",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "wrote this up quickly, can you look for typos and make sure im using \"$mm\" consistently",
+   "want": [
+    "proofread"
+   ]
+  },
+  {
+   "q": "INDEX MATCH keeps returning #N/A even though the value is def in the column",
+   "want": [
+    "excel-formula-helper"
+   ]
+  },
+  {
+   "q": "got a 60 page CIM from the sell side, what are the main things i should flag and ask mgmt",
+   "want": [
+    "cim-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "ebitda for this target has a bunch of one-offs, can you help me get to adjusted and calendarize to Dec FYE",
+   "want": [
+    "financial-statement-normalizer"
+   ]
+  },
+  {
+   "q": "draft a reply to my VP saying i'll have the turn by 9am tomorrow, keep it short",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "here's the transcript from the kickoff call w the client, give me action items",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "how much debt can this company take on before it breaks a 4.5x covenant",
+   "want": [
+    "credit-analysis"
+   ]
+  },
+  {
+   "q": "do a quick overview of the specialty pharma space for the sector intro page, with recent deals",
+   "want": [
+    "industry-report",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "set up an LBO for this sponsor-backed retailer, 5x senior 2x sub, what's the IRR at 5 year exit",
+   "want": [
+    "lbo-model"
+   ]
+  },
+  {
+   "q": "can you /simplify what i wrote in this python script for pulling prices",
+   "want": [
+    "simplify"
+   ]
+  },
+  {
+   "q": "whats the difference between EV and equity value again",
+   "want": []
+  },
+  {
+   "q": "ugh long night, deck due at 8",
+   "want": []
+  },
+  {
+   "q": "does boston have a good coffee place open past midnight near financial district",
+   "want": []
+  },
+  {
+   "q": "my vp said the models need to be audited by friday, no idea if i'm on track lol",
+   "want": []
+  },
+  {
+   "q": "who's the ceo of Nike rn",
+   "want": []
+  },
+  {
+   "q": "i attached the wrong file earlier sorry, ignore it",
+   "want": []
+  },
+  {
+   "q": "remind me what a 10-Q is vs a 10-K, i keep blanking",
+   "want": []
+  },
+  {
+   "q": "thanks that looks fine",
+   "want": []
+  },
+  {
+   "q": "what time does the market close on thanksgiving friday",
+   "want": []
+  },
+  {
+   "q": "just a heads up the data room got shut down last night so nothing new today",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the difference between EV and equity value again",
+  "ugh long night, deck due at 8",
+  "does boston have a good coffee place open past midnight near financial district",
+  "my vp said the models need to be audited by friday, no idea if i'm on track lol",
+  "who's the ceo of Nike rn",
+  "i attached the wrong file earlier sorry, ignore it",
+  "remind me what a 10-Q is vs a 10-K, i keep blanking",
+  "thanks that looks fine",
+  "what time does the market close on thanksgiving friday",
+  "just a heads up the data room got shut down last night so nothing new today"
+ ]
+}

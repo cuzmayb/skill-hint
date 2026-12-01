@@ -1,0 +1,252 @@
+{
+ "who": "임베디드 펌웨어 개발자(C, 자동차 ECU) 12년차. 데이터시트 읽기와 레지스터 설정 확인",
+ "skills": [
+  {
+   "name": "pdf",
+   "desc": "Extract text, tables, and figures from PDF files, merge or split pages, and fill forms. Use when a task involves reading or producing PDF documents."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes, and comments. Use for reports, specs, and formal write-ups."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and revise PowerPoint decks with layouts, speaker notes, and charts. Use when preparing presentation slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create, and edit Excel spreadsheets with formulas, formatting, and charts. Use for tabular data, trackers, and calculations."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source research pass on a technical topic and return a cited summary. Use for comparing standards, vendors, or approaches."
+  },
+  {
+   "name": "embedded:datasheet-reader",
+   "desc": "Parse MCU and peripheral datasheets and reference manuals to pull out electrical characteristics, timing parameters, pin mux tables, and absolute maximum ratings into a structured summary."
+  },
+  {
+   "name": "embedded:register-map-check",
+   "desc": "Verify register configuration against the reference manual: bit fields, reset values, access types (RW/RO/W1C), and reserved bits. Flags mismatches between code and the manual."
+  },
+  {
+   "name": "svd-to-header",
+   "desc": "Generate C register definition headers and bitfield structs from CMSIS-SVD or vendor register description files. Keeps peripheral base addresses and offsets consistent."
+  },
+  {
+   "name": "autosar-config-review",
+   "desc": "Review AUTOSAR Classic BSW configuration (ARXML) for the MCAL, ComStack, Os, and NvM modules. Detects inconsistent task/alarm/ISR mappings and missing module dependencies."
+  },
+  {
+   "name": "can-dbc-analyzer",
+   "desc": "Parse CAN/CAN-FD DBC and ARXML signal databases, check signal layouts, byte order, scaling and offset, and report overlapping or out-of-range signals."
+  },
+  {
+   "name": "misra-c-checker",
+   "desc": "Check C code against MISRA C:2012 rules, explain each violation, and suggest compliant rewrites. Helps prepare for static analysis review."
+  },
+  {
+   "name": "iso26262-safety-docs",
+   "desc": "Draft ISO 26262 work products such as HARA, safety goals, FMEA, and software safety requirements with ASIL decomposition and traceability to tests."
+  },
+  {
+   "name": "linker-map-analyzer",
+   "desc": "Analyze GCC/IAR/Green Hills linker map files to find ROM/RAM usage by module, large symbols, and section overflows."
+  },
+  {
+   "name": "timing-budget-calc",
+   "desc": "Compute clock tree frequencies, baud rate and prescaler settings, timer reload values, and interrupt latency budgets with error percentages."
+  },
+  {
+   "name": "uds-diag-helper",
+   "desc": "Explain ISO 14229 UDS services, DIDs, DTCs, and negative response codes, and build request/response byte sequences for diagnostic testing."
+  },
+  {
+   "name": "ecu-log-triage",
+   "desc": "Read serial, trace32, and CAN trace logs from an ECU bench and find the first anomaly, reset cause, or watchdog event."
+  },
+  {
+   "name": "register-dump-diff",
+   "desc": "Compare two peripheral register dumps and decode the changed bits using the reference manual, to see what a driver actually changed."
+  },
+  {
+   "name": "schematic-pinout-check",
+   "desc": "Cross-check schematic netlists and pin tables against the MCU pin mux configuration to catch wrong alternate function or conflicting pin assignments."
+  },
+  {
+   "name": "c-unit-test-gen",
+   "desc": "Generate Unity/Ceedling or GoogleTest unit tests for embedded C modules with mocked HAL layers and boundary value cases."
+  },
+  {
+   "name": "rtos-task-analyzer",
+   "desc": "Analyze RTOS task sets for priority inversion, stack usage, and schedulability with rate monotonic analysis."
+  },
+  {
+   "name": "errata-lookup",
+   "desc": "MCU errata 문서에서 사용 중인 페리페럴과 관련된 칩 버그와 우회 방법을 찾아 정리한다. 리비전별 영향 여부를 표로 보여준다."
+  },
+  {
+   "name": "데이터시트-번역요약",
+   "desc": "영문 데이터시트와 기술 문서를 한국어로 번역하고 핵심 스펙을 요약한다. 전문 용어는 원문을 병기한다."
+  },
+  {
+   "name": "코드리뷰-펌웨어",
+   "desc": "펌웨어 C 코드에서 volatile 누락, 인터럽트 공유 변수 경합, 오버플로, 정렬 문제를 점검하고 개선안을 제시한다."
+  },
+  {
+   "name": "git-commit-helper",
+   "desc": "Write clear commit messages and PR descriptions from a diff, following conventional commits."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw meeting transcripts or bullet notes into structured minutes with decisions and action items."
+  },
+  {
+   "name": "mermaid-diagram",
+   "desc": "Draw state machines, sequence diagrams, and block diagrams in Mermaid from a text description."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 TC397 레퍼런스 매뉴얼 PDF에서 ASCLIN 챕터만 뽑아서 보내줘",
+   "want": [
+    "pdf",
+    "embedded:datasheet-reader"
+   ]
+  },
+  {
+   "q": "STM32 데이터시트에서 VDD 최소/최대 전압이랑 I/O 핀 전류 제한 정리해줘",
+   "want": [
+    "embedded:datasheet-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "CAN 보레이트 500k 맞추려는데 클럭 80MHz에서 prescaler랑 TSEG1/TSEG2 어떻게 잡아야 해?",
+   "want": [
+    "timing-budget-calc"
+   ]
+  },
+  {
+   "q": "TCR 레지스터 설정한 코드가 매뉴얼이랑 맞는지 봐줄래? reserved 비트 건드린 것 같아서",
+   "want": [
+    "embedded:register-map-check"
+   ]
+  },
+  {
+   "q": "드라이버 init 전후로 덤프 두 개 떠놨는데 뭐가 바뀐 건지 보고 싶어",
+   "want": [
+    "register-dump-diff"
+   ]
+  },
+  {
+   "q": "이 ARXML에서 Os 태스크랑 알람 매핑이 이상한 거 같은데 확인 좀",
+   "want": [
+    "autosar-config-review"
+   ]
+  },
+  {
+   "q": "DBC 파일 신호 start bit이 겹치는 게 있나 확인해줘",
+   "want": [
+    "can-dbc-analyzer"
+   ]
+  },
+  {
+   "q": "링커 맵 보니까 RAM이 98%인데 어디서 먹는지 찾아줘",
+   "want": [
+    "linker-map-analyzer"
+   ]
+  },
+  {
+   "q": "CMSIS-SVD 파일로 레지스터 헤더 새로 뽑고 싶어",
+   "want": [
+    "svd-to-header"
+   ]
+  },
+  {
+   "q": "이 모듈 MISRA 위반 몇 개나 나올지 미리 보고 싶다",
+   "want": [
+    "misra-c-checker"
+   ]
+  },
+  {
+   "q": "ASIL-C 요구사항 쪼개서 ASIL B + A로 분해하는 근거 문서 초안 좀",
+   "want": [
+    "iso26262-safety-docs"
+   ]
+  },
+  {
+   "q": "0x27 보냈는데 0x35 NRC가 오네. 이게 무슨 뜻이고 요청 바이트 다시 만들어줘",
+   "want": [
+    "uds-diag-helper"
+   ]
+  },
+  {
+   "q": "벤치에서 ECU가 가끔 리셋되는데 로그 첨부할게. 처음 이상한 지점이 어디야",
+   "want": [
+    "ecu-log-triage"
+   ]
+  },
+  {
+   "q": "회로도 핀 테이블이랑 pinmux 설정이 같은지 대조해줘. 대체 기능 틀린 게 있을 수 있어",
+   "want": [
+    "schematic-pinout-check"
+   ]
+  },
+  {
+   "q": "ADC 모듈 쓰려는데 이 칩 리비전에서 알려진 버그 있는지 찾아봐줘",
+   "want": [
+    "errata-lookup"
+   ]
+  },
+  {
+   "q": "이 영문 application note 한국어로 번역해서 핵심만 요약해줘",
+   "want": [
+    "데이터시트-번역요약"
+   ]
+  },
+  {
+   "q": "ISR이랑 메인루프 공유하는 변수 처리 맞게 했는지 리뷰 부탁해",
+   "want": [
+    "코드리뷰-펌웨어",
+    "misra-c-checker"
+   ]
+  },
+  {
+   "q": "이 상태머신 그림으로 그려줘. INIT에서 RUN 가는 조건이랑 FAULT 전이까지",
+   "want": [
+    "mermaid-diagram"
+   ]
+  },
+  {
+   "q": "우리 CAN 드라이버 함수들 HAL 목킹해서 테스트 짜고 싶은데",
+   "want": [
+    "c-unit-test-gen"
+   ]
+  },
+  {
+   "q": "태스크 5개 주기랑 WCET 있는데 스케줄 가능한지 계산해줘",
+   "want": [
+    "rtos-task-analyzer"
+   ]
+  },
+  {
+   "q": "어제 리뷰 회의 녹취 정리해서 액션아이템 뽑아줘",
+   "want": [
+    "meeting-notes"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을지 모르겠다",
+  "12년차인데 요즘 번아웃 온 것 같아서 좀 쉬고 싶네",
+  "UDS가 영어로 뭐의 약자였지?",
+  "오늘 회의 너무 길었다 ㅠㅠ",
+  "C언어에서 volatile 키워드 처음 만든 사람이 누구야?",
+  "내일 오전에 일찍 나가야 해서 오늘은 일찍 잘래",
+  "방금 커밋한 거 잘 올라간 거 맞지?",
+  "부산에서 서울까지 KTX 몇 시간 걸려?",
+  "PDF 파일 열 때마다 뷰어가 느려서 짜증나",
+  "우리 팀 새로 온 분 이름이 뭐였더라 기억이 안 나네"
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "who": "Public librarian in Minneapolis; uses Claude to design programming, write grant applications and answer tricky reference questions",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes, comments and templates. Use when the deliverable is a .docx file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, summarize, merge, split and fill out PDF files, including long reports and forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and revise PowerPoint slide decks with consistent layouts, speaker notes and simple charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and clean spreadsheets, write formulas, build pivot tables and tidy messy CSV exports."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a question, cross-check findings and return a cited report with a source list."
+  },
+  {
+   "name": "grant-writer",
+   "desc": "Draft grant applications for libraries and nonprofits: statement of need, project narrative, goals and objectives, sustainability plan and budget justification."
+  },
+  {
+   "name": "logic-model-builder",
+   "desc": "Turn a program idea into a logic model or theory of change with inputs, activities, outputs and outcomes laid out in a table."
+  },
+  {
+   "name": "outcome-evaluation",
+   "desc": "Design evaluation plans, patron surveys and outcome measures to show whether a program worked, following IMLS and OBE conventions."
+  },
+  {
+   "name": "library-programs",
+   "desc": "Plan library programs and event series for children, teens and adults, with schedules, supply lists, budgets, partners and promotion ideas."
+  },
+  {
+   "name": "storytime-planner",
+   "desc": "Build storytime plans for babies, toddlers and preschoolers with books, songs, rhymes, flannel boards and early literacy tips."
+  },
+  {
+   "name": "reference-interview",
+   "desc": "Walk through a reference interview to clarify a patron's real question, then suggest databases, search strategies and sources to try."
+  },
+  {
+   "name": "source-evaluator",
+   "desc": "Evaluate whether a website, article or claim is credible using lateral reading and fact-checking steps, and explain it in patron-friendly terms."
+  },
+  {
+   "name": "genealogy-research",
+   "desc": "Help with local history and genealogy questions: find newspaper archives, city directories, census records and vital records, and plan a search."
+  },
+  {
+   "name": "readers-advisory",
+   "desc": "Recommend books and read-alikes by appeal factors such as pacing, tone and theme, for any age group, and build themed booklists."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format citations and bibliographies in APA, MLA or Chicago style and fix inconsistent reference lists."
+  },
+  {
+   "name": "census-data-lookup",
+   "desc": "Pull demographic and broadband data from the American Community Survey and Census Bureau for a zip code, tract or service area."
+  },
+  {
+   "name": "community-needs-assessment",
+   "desc": "Combine demographic data, surveys and focus group notes into a community needs assessment for a library branch or program."
+  },
+  {
+   "name": "collection-development",
+   "desc": "Support collection development: weeding with CREW criteria, circulation analysis, gap analysis and purchase lists by subject."
+  },
+  {
+   "name": "policy-drafter",
+   "desc": "Draft and update library policy documents such as meeting room use, patron behavior, collection development and display policies in clear language."
+  },
+  {
+   "name": "board-report",
+   "desc": "Summarize monthly statistics, program highlights and budget status into a short report for the library board or city council."
+  },
+  {
+   "name": "newsletter-writer",
+   "desc": "Write friendly library newsletters and e-blasts with event roundups, new titles and calls to action."
+  },
+  {
+   "name": "flyer-designer",
+   "desc": "Design flyers, posters, bookmarks and social graphics for library events, with layout and copy suggestions."
+  },
+  {
+   "name": "social-media-calendar",
+   "desc": "Plan a month of social media posts for a library with captions, hashtags and posting dates tied to events and holidays."
+  },
+  {
+   "name": "plain-language",
+   "desc": "Rewrite text in plain language at a target reading level for signs, handouts, forms and web pages."
+  },
+  {
+   "name": "accessibility-check",
+   "desc": "Check documents, web pages and handouts for accessibility problems: alt text, headings, contrast, screen reader order and ADA or WCAG issues."
+  },
+  {
+   "name": "multilingual-outreach",
+   "desc": "Translate and adapt outreach materials into Spanish, Somali, Hmong and other community languages, with notes on tone and cultural fit."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft clear professional emails to patrons, partners, funders and city staff, in the tone you ask for."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn meeting notes or transcripts into minutes with decisions, action items and owners."
+  }
+ ],
+ "cases": [
+  {
+   "q": "the hennepin county people want a case for why our north side branch needs a bilingual outreach person, i need like 3 solid paragraphs",
+   "want": [
+    "grant-writer",
+    "community-needs-assessment"
+   ]
+  },
+  {
+   "q": "patron wants every mention of her great-grandfather's lumber mill in minneapolis papers 1890-1910, where do i even start",
+   "want": [
+    "genealogy-research",
+    "reference-interview"
+   ]
+  },
+  {
+   "q": "i keep getting asked for books like the hate u give but for 5th graders. what do i hand over",
+   "want": [
+    "readers-advisory"
+   ]
+  },
+  {
+   "q": "attached is the 40 page packet from the trustees, tell me what changed from last month's",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "a guy at the desk says the 2020 election was stolen and showed me a website, how do i help him check it without being a jerk",
+   "want": [
+    "source-evaluator",
+    "reference-interview"
+   ]
+  },
+  {
+   "q": "need to turn 12 months of door counts and circ numbers into something the director gets at a glance",
+   "want": [
+    "dataviz",
+    "xlsx",
+    "board-report"
+   ]
+  },
+  {
+   "q": "remind me every first monday to pull the monthly stats",
+   "want": [
+    "schedule"
+   ]
+  },
+  {
+   "q": "our community room rules are from 2009 and nobody can tell me what we're allowed to say no to",
+   "want": [
+    "policy-drafter"
+   ]
+  },
+  {
+   "q": "6 weeks of summer reading to fill, zero budget, 40 kids ages 6-10",
+   "want": [
+    "library-programs"
+   ]
+  },
+  {
+   "q": "can the somali families in cedar-riverside actually read our new library card handout? need it in their language",
+   "want": [
+    "multilingual-outreach",
+    "plain-language"
+   ]
+  },
+  {
+   "q": "half the 600s haven't gone out since 2012, what should go",
+   "want": [
+    "collection-development"
+   ]
+  },
+  {
+   "q": "how many households in 55407 have no internet at home",
+   "want": [
+    "census-data-lookup"
+   ]
+  },
+  {
+   "q": "blind patron says her screen reader reads our event calendar page as gibberish",
+   "want": [
+    "accessibility-check"
+   ]
+  },
+  {
+   "q": "how do i show funders our teen drop-in helped kids when all we have is sign in sheets",
+   "want": [
+    "outcome-evaluation",
+    "logic-model-builder"
+   ]
+  },
+  {
+   "q": "funder emailed that they want a logic model attached by friday and i've never made one. program is a tween coding club",
+   "want": [
+    "logic-model-builder",
+    "grant-writer"
+   ]
+  },
+  {
+   "q": "write the narrative for the legacy grant as a docx, 5 pages, with headings",
+   "want": [
+    "docx",
+    "grant-writer"
+   ]
+  },
+  {
+   "q": "make a pptx for the city council budget hearing, 8 slides, keep it simple",
+   "want": [
+    "pptx",
+    "board-report"
+   ]
+  },
+  {
+   "q": "can you format these 14 sources in APA 7, they're a mess",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "do a deep research pass on whether storytime improves kindergarten readiness, i want cites",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "plan a 6 week toddler storytime series about animals, with rhymes and a flannel board",
+   "want": [
+    "storytime-planner",
+    "library-programs"
+   ]
+  }
+ ],
+ "nothing": [
+  "my kid's school newsletter said picture day is thursday, lol i forgot again",
+  "my neighbor asked if i know anything about a grant for fixing porches, no idea, just venting",
+  "what year did the minneapolis central library open its current building",
+  "the budget meeting ran two hours and i'm fried, getting coffee",
+  "who won the twins game last night",
+  "huh my census form came with a letter in four languages, just curious why",
+  "thanks that worked",
+  "the new policy of no food at the desk is making me hungry lol",
+  "what's the capital of burkina faso",
+  "i spent the whole weekend weeding the garden and my back hurts. storytime kids today were wild too, one bit the flannel board"
+ ]
+}

@@ -1,0 +1,293 @@
+{
+ "who": "Freelance graphic designer in Bristol doing branding for cafes; uses Claude for naming ideas, client emails and brief summaries",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx), including letters, proposals, contracts and briefs with consistent styles, headers and tables."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files, including client briefs and scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations, such as brand pitch decks and concept boards, with layouts, speaker notes and images."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts for budgets, invoices and time tracking."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and return a cited report. Good for market, competitor and audience research."
+  },
+  {
+   "name": "brand-naming",
+   "desc": "Generate and evaluate brand name candidates for businesses. Covers wordplay, portmanteaus, meaning checks, pronunciation and shortlist scoring against a naming brief."
+  },
+  {
+   "name": "name-availability-check",
+   "desc": "Check whether a proposed business name is likely free across domains, social handles and trademark registers before presenting it to a client."
+  },
+  {
+   "name": "brand-guidelines",
+   "desc": "Draft brand guideline documents covering logo usage, colour palette, typography, tone of voice and application examples."
+  },
+  {
+   "name": "brief-summarizer",
+   "desc": "Condense long client briefs, questionnaires and meeting notes into a one-page summary with goals, audience, constraints, deliverables and open questions."
+  },
+  {
+   "name": "client-email-writer",
+   "desc": "Write clear, friendly and professional client emails: project updates, feedback requests, chasing late replies, polite pushback and revision responses."
+  },
+  {
+   "name": "proposal-writer",
+   "desc": "Produce design project proposals and quotes with scope, timeline, deliverables, pricing options and terms."
+  },
+  {
+   "name": "contract-reviewer",
+   "desc": "Review freelance client contracts and flag unusual clauses on IP ownership, kill fees, revisions, payment terms and liability."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Create itemised invoices and payment reminders for freelance work, with VAT handling, due dates and late-fee wording."
+  },
+  {
+   "name": "colour-palette-generator",
+   "desc": "Suggest colour palettes from a mood, keyword or reference image, with hex, RGB and CMYK values and contrast checks."
+  },
+  {
+   "name": "font-pairing",
+   "desc": "Recommend typeface pairings for logos and menus, with licensing notes and web-safe fallbacks."
+  },
+  {
+   "name": "logo-critique",
+   "desc": "Give structured feedback on logo concepts for scalability, legibility at small sizes, balance, memorability and appropriateness for the sector."
+  },
+  {
+   "name": "mood-board-brief",
+   "desc": "Turn a brand direction into a mood board plan with keywords, imagery references, textures and style cues to collect."
+  },
+  {
+   "name": "packaging-copy",
+   "desc": "Write short copy for cups, bags, labels and menu boards, such as taglines, descriptions and allergen notes."
+  },
+  {
+   "name": "menu-design-layout",
+   "desc": "Plan the layout and hierarchy of cafe menus and price lists, including column structure, spacing and print-ready sizes."
+  },
+  {
+   "name": "print-prep-checker",
+   "desc": "Checklist for print-ready artwork: bleed, trim, resolution, colour mode, fonts outlined and paper stock considerations."
+  },
+  {
+   "name": "social-media-captions",
+   "desc": "Draft Instagram captions, hashtags and post schedules for small cafes and independent food businesses."
+  },
+  {
+   "name": "competitor-audit",
+   "desc": "Compare the branding of competing local businesses, summarising their visual identity, positioning and gaps to exploit."
+  },
+  {
+   "name": "portfolio-case-study",
+   "desc": "Write portfolio case studies from project notes, covering the challenge, process, solution and results."
+  },
+  {
+   "name": "design-feedback-handler",
+   "desc": "Interpret vague client feedback on designs, turn it into an actionable revision list and suggest how to reply diplomatically."
+  },
+  {
+   "name": "copy-editor",
+   "desc": "Proofread and tighten text for spelling, grammar, tone and consistency. Handles British English conventions."
+  },
+  {
+   "name": "time-tracker-summary",
+   "desc": "Summarise logged hours by client and project, estimate whether a fixed fee was worth it and help set day rates."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Convert call transcripts or rough notes into structured minutes with decisions, action items and owners."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a bunch of name ideas for a new coffee shop in clifton, owner likes plants and old maps. not too twee",
+   "want": [
+    "brand-naming"
+   ]
+  },
+  {
+   "q": "can you check if 'Fernwood Coffee' is free anywhere before i show it to the client",
+   "want": [
+    "name-availability-check"
+   ]
+  },
+  {
+   "q": "summarise this 6 page questionnaire the cafe owner filled in, i just need the key points",
+   "want": [
+    "brief-summarizer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "client has gone quiet for 2 weeks after i sent the logo options, write something friendly to nudge them",
+   "want": [
+    "client-email-writer"
+   ]
+  },
+  {
+   "q": "she says the logo feels 'a bit too corporate but also not fun enough'. what do i actually change",
+   "want": [
+    "design-feedback-handler"
+   ]
+  },
+  {
+   "q": "pull together a quote for a full brand identity: logo, menu, cups, signage. roughly 6 weeks",
+   "want": [
+    "proposal-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "here's the contract the new client sent me, anything dodgy in it?",
+   "want": [
+    "contract-reviewer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "need an invoice for 50% deposit on the Crumb & Co job, 1,800 plus vat",
+   "want": [
+    "invoice-generator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "warm earthy colours for a bakery cafe, think terracotta and oat, with hex codes",
+   "want": [
+    "colour-palette-generator"
+   ]
+  },
+  {
+   "q": "what serif would go nicely with a rounded sans for a menu",
+   "want": [
+    "font-pairing"
+   ]
+  },
+  {
+   "q": "here's my logo for the roastery, does it hold up when its tiny on a cup lid?",
+   "want": [
+    "logo-critique"
+   ]
+  },
+  {
+   "q": "printer is asking about bleed and cmyk on the menu files, what should i check before i send",
+   "want": [
+    "print-prep-checker"
+   ]
+  },
+  {
+   "q": "write a few short lines for the back of takeaway cups, cheeky but not cringe",
+   "want": [
+    "packaging-copy"
+   ]
+  },
+  {
+   "q": "put together a pitch deck for the new bistro project, about 10 slides",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "who are the other cafes doing branding in bishopston and what do their identities look like",
+   "want": [
+    "competitor-audit",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "turn my notes on the Brew Lab project into a case study for my website",
+   "want": [
+    "portfolio-case-study"
+   ]
+  },
+  {
+   "q": "how many hours did i spend on the Oakley branding vs what i charged? think i undercharged",
+   "want": [
+    "time-tracker-summary",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "tidy up the minutes from my call with the owners, i need action items and who's doing what",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "laying out the menu for a 40 seat cafe, breakfast lunch and drinks, how should i arrange it on an A4",
+   "want": [
+    "menu-design-layout"
+   ]
+  },
+  {
+   "q": "can you proofread this about page, the client is fussy about spelling",
+   "want": [
+    "copy-editor"
+   ]
+  },
+  {
+   "q": "anyone know what time the post office closes on saturday",
+   "want": []
+  },
+  {
+   "q": "ugh long week, three clients all wanting changes at once",
+   "want": []
+  },
+  {
+   "q": "what's the difference between a trademark and a registered design in the uk, just curious",
+   "want": []
+  },
+  {
+   "q": "is 'colour' with a u still the right spelling for british clients, or do some people prefer color",
+   "want": []
+  },
+  {
+   "q": "thanks that email was spot on",
+   "want": []
+  },
+  {
+   "q": "my laptop fan is really loud when i run illustrator, any idea why",
+   "want": []
+  },
+  {
+   "q": "the cafe owner brought me a flat white and a menu to look over, nice start to the day",
+   "want": []
+  },
+  {
+   "q": "how do i say 'looking forward to working together' in french",
+   "want": []
+  },
+  {
+   "q": "what's a good name for my cat, she's a grey tabby",
+   "want": []
+  },
+  {
+   "q": "is it worth getting a second monitor for design work",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "anyone know what time the post office closes on saturday",
+  "ugh long week, three clients all wanting changes at once",
+  "what's the difference between a trademark and a registered design in the uk, just curious",
+  "is 'colour' with a u still the right spelling for british clients, or do some people prefer color",
+  "thanks that email was spot on",
+  "my laptop fan is really loud when i run illustrator, any idea why",
+  "the cafe owner brought me a flat white and a menu to look over, nice start to the day",
+  "how do i say 'looking forward to working together' in french",
+  "what's a good name for my cat, she's a grey tabby",
+  "is it worth getting a second monitor for design work"
+ ]
+}

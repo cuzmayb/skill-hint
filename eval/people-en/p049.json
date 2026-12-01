@@ -1,0 +1,277 @@
+{
+ "who": "Astrophysics postdoc in Cambridge, UK; uses Claude to debug Python analysis code and draft grant and paper sections",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with tracked changes, comments, headings and tables. Use when the user wants a Word file or is working from one."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use for any task where a PDF is the input or the output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations, slides and speaker notes from an outline or from existing content."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use for tabular data, budgets and quick calculations in .xlsx or .csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a question and return a sourced report with citations. Use for literature scans, background reading and comparing competing claims."
+  },
+  {
+   "name": "astropy-helper",
+   "desc": "Work with astropy: units, Quantity arithmetic, coordinates (SkyCoord), time scales, cosmology, and FITS tables. Helps fix unit and frame errors."
+  },
+  {
+   "name": "fits-inspector",
+   "desc": "Inspect FITS files: list HDUs, print headers, check WCS keywords, and summarise image and table extensions. Handy for catalogs, cubes and survey cutouts."
+  },
+  {
+   "name": "cosmology-calc",
+   "desc": "Compute cosmological quantities such as luminosity and angular diameter distances, lookback time, comoving volume and growth factor for a given H0, Om and Ol or w0wa model."
+  },
+  {
+   "name": "mcmc-diagnostics",
+   "desc": "Diagnose emcee, dynesty and PyMC chains: autocorrelation time, R-hat, effective sample size, burn-in and trace/corner plots. Suggests fixes for poor mixing."
+  },
+  {
+   "name": "bayesian-fitting",
+   "desc": "Set up likelihoods, priors and posterior sampling for model fitting in Python. Covers Gaussian and Poisson likelihoods, nested sampling, evidence and model comparison."
+  },
+  {
+   "name": "matplotlib-publication",
+   "desc": "Produce publication-quality matplotlib figures: consistent fonts, colourblind-safe palettes, column-width sizing, multi-panel layouts, and vector export for journals."
+  },
+  {
+   "name": "latex-paper",
+   "desc": "Write and fix LaTeX for papers: MNRAS, ApJ and A&A class files, bibtex, figures, tables, cross-references and compile errors."
+  },
+  {
+   "name": "bibtex-cleanup",
+   "desc": "Tidy a .bib file: dedupe entries, fix ADS keys, unify journal abbreviations and flag missing DOIs or arXiv ids."
+  },
+  {
+   "name": "reference-check",
+   "desc": "Verify citations against OpenAlex and arXiv to catch wrong authors, years or invented papers before submission."
+  },
+  {
+   "name": "ads-search",
+   "desc": "Search the NASA Astrophysics Data System for papers by author, abstract keywords or bibcode, and fetch citation counts and bibtex."
+  },
+  {
+   "name": "arxiv-digest",
+   "desc": "Summarise new arXiv astro-ph listings by category and match them against your research keywords. Produces a short morning reading list."
+  },
+  {
+   "name": "grant-writer",
+   "desc": "Draft and tighten research grant sections: case for support, impact statements, work packages, timelines and lay summaries. Aligned to UKRI, STFC, ERC and Royal Society formats."
+  },
+  {
+   "name": "referee-response",
+   "desc": "Draft point-by-point responses to referee reports, keeping a polite tone and tracking which comments have been addressed in the revised manuscript."
+  },
+  {
+   "name": "python-debugger",
+   "desc": "Debug Python scripts: read tracebacks, isolate the failing line, reproduce minimally and propose a fix. Covers numpy shape errors, dtype issues and pandas pitfalls."
+  },
+  {
+   "name": "numpy-performance",
+   "desc": "Speed up numerical Python: vectorisation, broadcasting, numba, memory layout, chunked processing of large arrays, and profiling hot loops."
+  },
+  {
+   "name": "hpc-slurm",
+   "desc": "Write and debug SLURM batch scripts for HPC clusters: array jobs, module loads, memory and walltime requests, and reading job logs. Useful for CSD3 and DiRAC-style systems."
+  },
+  {
+   "name": "jupyter-notebook",
+   "desc": "Create, clean and convert Jupyter notebooks: restructure cells, strip outputs, fix kernel issues, and export to scripts or HTML."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Help with git day to day: branching, rebasing, resolving merge conflicts, undoing commits and writing clear commit messages."
+  },
+  {
+   "name": "unit-testing-python",
+   "desc": "Add pytest tests to scientific code: fixtures, parametrised cases, numerical tolerances with approx, and regression tests against reference outputs."
+  },
+  {
+   "name": "simulation-analysis",
+   "desc": "Analyse N-body and hydrodynamical simulation snapshots (Gadget, AREPO, EAGLE-style): halo catalogs, density profiles, merger trees and mass functions."
+  },
+  {
+   "name": "spectral-fitting",
+   "desc": "Fit emission and absorption lines in spectra: continuum modelling, Gaussian and Voigt profiles, redshift estimates, and uncertainty propagation."
+  },
+  {
+   "name": "time-series-lightcurves",
+   "desc": "Analyse light curves: Lomb-Scargle periodograms, detrending, transit and flare detection, gaps and irregular sampling."
+  },
+  {
+   "name": "paper-summarizer",
+   "desc": "Summarise a research paper from a PDF or arXiv link into key results, methods, assumptions and caveats, with a note on how it relates to your own work."
+  },
+  {
+   "name": "talk-prep",
+   "desc": "Plan conference and seminar talks: time budget per slide, narrative arc, likely questions, and trimming content to fit a 12 minute slot."
+  },
+  {
+   "name": "stats-sanity-check",
+   "desc": "Sanity-check statistical claims: error propagation, chi-square and reduced chi-square, significance, multiple comparisons, and whether a fit is overfitting."
+  }
+ ],
+ "cases": [
+  {
+   "q": "getting UnitConversionError when i add a column in Jy to one in erg/s/cm2/Hz, whats the right way",
+   "want": [
+    "astropy-helper",
+    "python-debugger"
+   ]
+  },
+  {
+   "q": "my emcee walkers all seem stuck, tau is like 800 steps and i only ran 2000. is this usable",
+   "want": [
+    "mcmc-diagnostics",
+    "stats-sanity-check"
+   ]
+  },
+  {
+   "q": "what's the lookback time at z=2.3 for H0=67.4 Om=0.315",
+   "want": [
+    "cosmology-calc"
+   ]
+  },
+  {
+   "q": "can you make the figure for the paper col-width and colourblind safe, three panels sharing x axis",
+   "want": [
+    "matplotlib-publication"
+   ]
+  },
+  {
+   "q": "overleaf says 'Missing $ inserted' somewhere in my table in mnras template, no idea where",
+   "want": [
+    "latex-paper"
+   ]
+  },
+  {
+   "q": "need to write the impact section for the STFC consolidated grant, about 500 words, here are my notes...",
+   "want": [
+    "grant-writer"
+   ]
+  },
+  {
+   "q": "referee 2 says our error bars are underestimated and wants a different completeness correction. help me reply without sounding defensive",
+   "want": [
+    "referee-response"
+   ]
+  },
+  {
+   "q": "script runs fine on 1e5 sources but dies with MemoryError at 5e7, it's a pairwise distance thing",
+   "want": [
+    "numpy-performance",
+    "python-debugger"
+   ]
+  },
+  {
+   "q": "job on csd3 keeps getting killed after about 20 min with no error message",
+   "want": [
+    "hpc-slurm"
+   ]
+  },
+  {
+   "q": "can you tell me what's in the extension 2 of this fits file and whether the wcs is sane",
+   "want": [
+    "fits-inspector",
+    "astropy-helper"
+   ]
+  },
+  {
+   "q": "I need to double check that all 84 refs in my bib are real and the years are right before i submit tonight",
+   "want": [
+    "reference-check",
+    "bibtex-cleanup"
+   ]
+  },
+  {
+   "q": "whats new on astro-ph.GA this week that touches on JWST high-z galaxy sizes",
+   "want": [
+    "arxiv-digest",
+    "ads-search"
+   ]
+  },
+  {
+   "q": "i have 12 mins at the EAS meeting and 31 slides. help",
+   "want": [
+    "talk-prep",
+    "pptx"
+   ]
+  },
+  {
+   "q": "fit Halpha + NII doublet with a shared velocity width, and give me uncertainties on the flux",
+   "want": [
+    "spectral-fitting"
+   ]
+  },
+  {
+   "q": "found a period of 3.4 d in tess data but there are big gaps every 13 days, is it real or window function",
+   "want": [
+    "time-series-lightcurves"
+   ]
+  },
+  {
+   "q": "summarise this paper for me and tell me if their halo mass assumption breaks my comparison https://arxiv.org/abs/2411.01234",
+   "want": [
+    "paper-summarizer",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "got a docx from my PI with tracked changes in the case for support, can you accept the formatting ones and list the content edits",
+   "want": [
+    "docx",
+    "grant-writer"
+   ]
+  },
+  {
+   "q": "reduced chi2 of 0.4 on 12 dof, is my model overfitting or are the errors just too big",
+   "want": [
+    "stats-sanity-check",
+    "bayesian-fitting"
+   ]
+  },
+  {
+   "q": "i merged master into my branch and now half the notebook cells are conflicted, how do i get out",
+   "want": [
+    "git-workflow",
+    "jupyter-notebook"
+   ]
+  },
+  {
+   "q": "extract the table of redshifts from the appendix of this pdf into a csv",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "want to compute the halo mass function from my snapshot and compare to Tinker 2008",
+   "want": [
+    "simulation-analysis"
+   ]
+  }
+ ],
+ "nothing": [
+  "its raining again in cambridge, classic",
+  "whats the capital of chile",
+  "ugh the grant deadline is next friday and i havent slept properly",
+  "thanks that worked",
+  "do you know a good place for lunch near the Institute of Astronomy",
+  "my supervisor said the figure looks fine so i'm leaving it for now",
+  "how many moons does saturn have these days",
+  "i was reading about how the fits of my old laptop battery are getting worse lol",
+  "what year did hubble launch",
+  "just finished a long run on the cluster, going to get coffee while the notebook cools off"
+ ]
+}

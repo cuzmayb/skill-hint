@@ -1,0 +1,310 @@
+{
+ "who": "스마트스토어 운영자 20대. 상품 상세 페이지 문구와 고객 문의 답변",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and analyze Word documents (.docx) including tracked changes, comments, headings and tables."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and fill PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and templates."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, formatting and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research and produce a cited report on a topic, market or competitor."
+  },
+  {
+   "name": "ecommerce:product-description",
+   "desc": "Write persuasive product detail page copy for online stores: headline, key benefits, spec table, FAQ and CTA blocks."
+  },
+  {
+   "name": "상세페이지-카피",
+   "desc": "스마트스토어, 쿠팡 등 오픈마켓용 상품 상세페이지 문구를 구매 전환 중심으로 작성합니다. 후킹 문구, 특징, 사용법 구성 포함."
+  },
+  {
+   "name": "ecommerce:cs-reply",
+   "desc": "Draft polite, on-brand customer support replies for order, shipping, exchange and refund inquiries. Handles angry customers and templates."
+  },
+  {
+   "name": "고객문의-답변",
+   "desc": "고객 문의(배송, 교환, 환불, 상품 문의)에 대한 정중하고 일관된 답변 초안을 작성합니다. 클레임 대응 톤 조절 지원."
+  },
+  {
+   "name": "ecommerce:review-reply",
+   "desc": "Write public replies to product reviews, both positive and negative, that protect brand reputation and encourage repeat purchases."
+  },
+  {
+   "name": "seo-keyword-research",
+   "desc": "Find search keywords, estimate intent and difficulty, and suggest titles and tags for product listings and blog posts."
+  },
+  {
+   "name": "상품명-최적화",
+   "desc": "네이버 쇼핑 검색 노출을 위한 상품명과 태그를 키워드 기반으로 제안하고 금칙어를 점검합니다."
+  },
+  {
+   "name": "image-prompt-writer",
+   "desc": "Write detailed prompts for AI image generation to create product mockups, lifestyle shots and banner backgrounds."
+  },
+  {
+   "name": "canvas-design",
+   "desc": "Create visual designs such as posters, banners and thumbnails with consistent layout, typography and color."
+  },
+  {
+   "name": "brand-guidelines",
+   "desc": "Apply a brand's colors, fonts, tone of voice and logo rules consistently across marketing materials."
+  },
+  {
+   "name": "sales-analytics",
+   "desc": "Analyze order and sales data: revenue trends, best sellers, return rates, margin by product and ad ROAS."
+  },
+  {
+   "name": "margin-calculator",
+   "desc": "Calculate unit economics for online sellers: marketplace fees, shipping, ad spend, VAT and net margin per product."
+  },
+  {
+   "name": "정산-세금-도우미",
+   "desc": "스마트스토어 정산 내역, 부가세, 종합소득세 신고를 위한 매출·매입 자료를 정리하고 항목별로 설명합니다."
+  },
+  {
+   "name": "ads-copywriter",
+   "desc": "Write ad copy for search, display and social campaigns, with A/B variants and character-limit checks."
+  },
+  {
+   "name": "instagram-content",
+   "desc": "Plan and write Instagram posts, captions, hashtags and reels scripts for small online shops."
+  },
+  {
+   "name": "블로그-체험단-글쓰기",
+   "desc": "네이버 블로그용 상품 후기, 정보성 포스팅 초안을 자연스러운 말투로 작성하고 구조를 잡아줍니다."
+  },
+  {
+   "name": "translate-localize",
+   "desc": "Translate and localize product pages and messages between Korean, English, Chinese and Japanese, keeping tone and terminology."
+  },
+  {
+   "name": "supplier-negotiation",
+   "desc": "Draft emails and message scripts for sourcing, price negotiation and order terms with suppliers and wholesalers."
+  },
+  {
+   "name": "inventory-planner",
+   "desc": "Forecast demand and plan reorder quantities and timing from sales history and lead time to avoid stockouts."
+  },
+  {
+   "name": "email-templates",
+   "desc": "Create reusable email and message templates for confirmations, delays, apologies and promotions."
+  },
+  {
+   "name": "competitor-analysis",
+   "desc": "Compare competing listings and shops by price, titles, reviews and positioning, and point out gaps to exploit."
+  },
+  {
+   "name": "event-promo-planner",
+   "desc": "Plan sales events and promotions such as seasonal sales, coupons and bundle deals, with schedule and copy checklist."
+  },
+  {
+   "name": "legal-ecommerce-check",
+   "desc": "Review product claims and policies for e-commerce law risks: labeling, exaggerated advertising, return policy and KC certification."
+  },
+  {
+   "name": "csv-cleanup",
+   "desc": "Clean, dedupe and reformat CSV and Excel data such as order exports and product upload sheets."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 무선 마사지건 상세페이지 문구 좀 써줘. 타겟은 20~30대 직장인이고 특징은 4단계 강도, 저소음, 배터리 8시간이야",
+   "want": [
+    "상세페이지-카피",
+    "ecommerce:product-description"
+   ]
+  },
+  {
+   "q": "고객이 배송 일주일째 안 온다고 화나서 문의 남겼는데 답변 어떻게 쓰면 좋을까요ㅠ",
+   "want": [
+    "고객문의-답변",
+    "ecommerce:cs-reply"
+   ]
+  },
+  {
+   "q": "상품명 뭐라고 지어야 검색 잘 걸릴까? 여성 린넨 원피스인데 지금은 '린넨 원피스'만 써놨어",
+   "want": [
+    "상품명-최적화",
+    "seo-keyword-research"
+   ]
+  },
+  {
+   "q": "별점 1점 리뷰 달렸어요 사이즈 작다고. 공개 답글 뭐라고 달죠",
+   "want": [
+    "ecommerce:review-reply"
+   ]
+  },
+  {
+   "q": "이번달 정산금 들어온 거랑 수수료 엑셀로 정리해서 마진 얼마 남았는지 보고싶어",
+   "want": [
+    "xlsx",
+    "margin-calculator",
+    "정산-세금-도우미"
+   ]
+  },
+  {
+   "q": "도매처에서 단가 올려달라고 하는데 좀 깎아보고 싶어. 메시지 초안 부탁",
+   "want": [
+    "supplier-negotiation"
+   ]
+  },
+  {
+   "q": "부가세 신고 기간이라는데 뭘 준비해야 하는지 모르겠어요 매출 자료는 주문내역 엑셀밖에 없어요",
+   "want": [
+    "정산-세금-도우미"
+   ]
+  },
+  {
+   "q": "'국내 최초', '100% 효과' 이런 문구 상세페이지에 써도 되나? 걸리는 거 아니야?",
+   "want": [
+    "legal-ecommerce-check"
+   ]
+  },
+  {
+   "q": "옆 가게 같은 제품 나보다 3천원 싸게 파는데 리뷰도 많아. 뭐가 다른지 비교해줘",
+   "want": [
+    "competitor-analysis"
+   ]
+  },
+  {
+   "q": "추석 앞두고 쿠폰이랑 묶음할인 이벤트 하려는데 일정이랑 문구 짜줘",
+   "want": [
+    "event-promo-planner"
+   ]
+  },
+  {
+   "q": "지난 3개월 주문 데이터 있는데 뭐가 제일 잘 나가고 반품 많은 건 뭔지 알려줘",
+   "want": [
+    "sales-analytics",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이 상세페이지 영어로 번역해서 아마존 글로벌셀링에도 올리려고. 톤 그대로 부탁",
+   "want": [
+    "translate-localize"
+   ]
+  },
+  {
+   "q": "주문서 엑셀에 중복이 너무 많고 전화번호 형식이 제각각이야 정리 좀",
+   "want": [
+    "csv-cleanup",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "재고가 자꾸 바닥나서 품절 뜨는데 얼마나 미리 발주해야 하는지 계산해줘",
+   "want": [
+    "inventory-planner"
+   ]
+  },
+  {
+   "q": "인스타에 신상 올릴 건데 캡션이랑 해시태그 같이 만들어줘",
+   "want": [
+    "instagram-content"
+   ]
+  },
+  {
+   "q": "대표 이미지에 쓸 감성 배경 AI로 만들고 싶은데 프롬프트 어떻게 쓰죠",
+   "want": [
+    "image-prompt-writer"
+   ]
+  },
+  {
+   "q": "교환 요청 오는 거 템플릿으로 만들어 두면 편할 듯. 자주 오는 5가지 정도",
+   "want": [
+    "email-templates",
+    "ecommerce:cs-reply",
+    "고객문의-답변"
+   ]
+  },
+  {
+   "q": "네이버 파워링크 광고 문구 3가지 버전으로 써줘 글자수 제한 있는 거 맞지?",
+   "want": [
+    "ads-copywriter"
+   ]
+  },
+  {
+   "q": "체험단 후기 블로그 글 초안 써줘. 핸드크림이고 향이 은은한 게 포인트",
+   "want": [
+    "블로그-체험단-글쓰기"
+   ]
+  },
+  {
+   "q": "배너 사이즈 맞춰서 썸네일 만들어줘 파란색 계열로",
+   "want": [
+    "canvas-design"
+   ]
+  },
+  {
+   "q": "요즘 캠핑 의자 시장 어떤지 트렌드랑 경쟁 브랜드 조사해서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "오늘 택배 마감 몇 시까지였지? 그냥 물어봄",
+   "want": []
+  },
+  {
+   "q": "아 오늘 주문 하나도 없네 ㅋㅋ 망했다",
+   "want": []
+  },
+  {
+   "q": "부가세 10%면 11000원짜리는 공급가액 얼마야",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹지 추천 좀",
+   "want": []
+  },
+  {
+   "q": "스마트스토어 판매자 등급 기준이 굿서비스 말고 뭐가 있었더라",
+   "want": []
+  },
+  {
+   "q": "상세페이지 보다가 눈 빠지겠다 오늘은 좀 쉬어야지",
+   "want": []
+  },
+  {
+   "q": "고객이 어제 전화로 한참 얘기하다 끊었는데 목소리 되게 친절하더라",
+   "want": []
+  },
+  {
+   "q": "엑셀 단축키 중에 셀 병합 단축키가 뭐였지 그냥 궁금",
+   "want": []
+  },
+  {
+   "q": "친구가 쿠팡에서 파는데 요즘 마진 장난 아니라더라 부럽다",
+   "want": []
+  },
+  {
+   "q": "내일 비 온대? 택배 기사님 힘드시겠다",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 택배 마감 몇 시까지였지? 그냥 물어봄",
+  "아 오늘 주문 하나도 없네 ㅋㅋ 망했다",
+  "부가세 10%면 11000원짜리는 공급가액 얼마야",
+  "점심 뭐 먹지 추천 좀",
+  "스마트스토어 판매자 등급 기준이 굿서비스 말고 뭐가 있었더라",
+  "상세페이지 보다가 눈 빠지겠다 오늘은 좀 쉬어야지",
+  "고객이 어제 전화로 한참 얘기하다 끊었는데 목소리 되게 친절하더라",
+  "엑셀 단축키 중에 셀 병합 단축키가 뭐였지 그냥 궁금",
+  "친구가 쿠팡에서 파는데 요즘 마진 장난 아니라더라 부럽다",
+  "내일 비 온대? 택배 기사님 힘드시겠다"
+ ]
+}

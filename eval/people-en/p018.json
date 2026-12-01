@@ -1,0 +1,244 @@
+{
+ "who": "Motion designer in Montreal making explainer videos; uses Claude to write storyboards, voiceover scripts and After Effects expressions",
+ "skills": [
+  {
+   "name": "storyboard-writer",
+   "desc": "Turns a brief or script into a shot-by-shot storyboard with frame descriptions, camera moves, durations and transitions. Outputs a table ready for boards or an animatic."
+  },
+  {
+   "name": "voiceover-script",
+   "desc": "Writes and tightens voiceover scripts for explainer videos with timing per line, word-count targets and pronunciation notes. Handles reading speed for a given runtime."
+  },
+  {
+   "name": "ae-expressions",
+   "desc": "Writes and debugs After Effects expressions in JavaScript: wiggle, loopOut, linear/ease interpolation, time remap and property linking. Explains what an existing expression does."
+  },
+  {
+   "name": "ae-scripting",
+   "desc": "Generates ExtendScript and CEP panel code for After Effects to automate layer renaming, comp setup, batch rendering and precomposing."
+  },
+  {
+   "name": "motion-principles",
+   "desc": "Reviews animation for timing, easing, spacing, anticipation, overlap and follow-through. Suggests graph editor curves and keyframe adjustments."
+  },
+  {
+   "name": "explainer-structure",
+   "desc": "Plans the narrative arc of an explainer video: hook, problem, solution, proof and call to action. Suggests length and scene breakdown for a target audience."
+  },
+  {
+   "name": "creative-brief",
+   "desc": "Drafts and reviews client creative briefs and project scopes for video work, including deliverables, revisions, timeline and approvals."
+  },
+  {
+   "name": "client-feedback-digest",
+   "desc": "Condenses messy client feedback emails and review comments into a clean, prioritized change list with conflicts flagged."
+  },
+  {
+   "name": "lottie-export",
+   "desc": "Advises on building After Effects comps for Bodymovin/Lottie export, listing unsupported features and file-size optimisation tips."
+  },
+  {
+   "name": "color-palette",
+   "desc": "Generates accessible brand-aligned color palettes with hex values, contrast ratios and usage notes for motion and UI graphics."
+  },
+  {
+   "name": "font-pairing",
+   "desc": "Recommends typeface pairings and type hierarchy for video titles and lower thirds, with licensing and legibility-at-size notes."
+  },
+  {
+   "name": "render-settings",
+   "desc": "Recommends export codecs, bitrates, resolutions and frame rates for YouTube, broadcast, social and web delivery, including Media Encoder presets."
+  },
+  {
+   "name": "sound-design-notes",
+   "desc": "Plans sound design and music cues for animation: SFX lists, timing against keyframes, mix levels and licensing-friendly music direction."
+  },
+  {
+   "name": "subtitles-captions",
+   "desc": "Creates SRT/VTT captions and translated subtitles from scripts, with line-length and timing rules for readability."
+  },
+  {
+   "name": "translate-localize",
+   "desc": "Translates scripts and on-screen text between English and French, adapting tone and length for Quebec audiences and text-fit in animation."
+  },
+  {
+   "name": "invoice-quote",
+   "desc": "Builds freelance quotes and invoices with line items, taxes (GST/QST) and payment terms."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including headings, tables, comments and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split and annotate PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and images."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and returns a cited report with findings and open questions."
+  },
+  {
+   "name": "pitch-deck-builder",
+   "desc": "Builds a pitch or case-study deck for a studio portfolio, showing process, before/after and results in a clear narrative."
+  },
+  {
+   "name": "ae-plugin:expression-library",
+   "desc": "Provides a library of tested, reusable After Effects expression snippets for bounce, overshoot, counters, auto-fit text and scroll."
+  },
+  {
+   "name": "script-timing-sheet",
+   "desc": "Builds a timing sheet that maps script lines to seconds and frames at a chosen fps, for syncing voiceover to animation."
+  },
+  {
+   "name": "project-timeline",
+   "desc": "Plans video production schedules with milestones for script, boards, style frames, animation, revisions and delivery."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a bounce expression for a ball logo that settles after it lands, overshoots like 3 times",
+   "want": [
+    "ae-expressions",
+    "ae-plugin:expression-library"
+   ]
+  },
+  {
+   "q": "got a 90 sec script for a fintech app, can you break it into scenes with camera moves and how long each one runs",
+   "want": [
+    "storyboard-writer",
+    "explainer-structure"
+   ]
+  },
+  {
+   "q": "my vo is running 2:10 and client wants 1:30. trim it without losing the main points",
+   "want": [
+    "voiceover-script"
+   ]
+  },
+  {
+   "q": "why does this wiggle(2,50) make my text jitter around the wrong position",
+   "want": [
+    "ae-expressions"
+   ]
+  },
+  {
+   "q": "i have like 80 layers named 'Shape Layer 14' etc, want them renamed from the text inside each one automatically",
+   "want": [
+    "ae-scripting"
+   ]
+  },
+  {
+   "q": "this animation feels floaty and stiff somehow, the ease on the icon pop doesnt look right",
+   "want": [
+    "motion-principles"
+   ]
+  },
+  {
+   "q": "client sent 4 emails of notes some contradict each other, help me figure out what to actually change",
+   "want": [
+    "client-feedback-digest"
+   ]
+  },
+  {
+   "q": "what settings should i export for instagram reels vs a youtube 4k upload",
+   "want": [
+    "render-settings"
+   ]
+  },
+  {
+   "q": "need to put the voiceover lines against frames at 24fps so i can lock the animatic",
+   "want": [
+    "script-timing-sheet",
+    "voiceover-script"
+   ]
+  },
+  {
+   "q": "make me a quote for a 60s explainer, 3 rounds of revisions, include gst and qst",
+   "want": [
+    "invoice-quote",
+    "creative-brief"
+   ]
+  },
+  {
+   "q": "traduis ce script en français québécois mais garde la longueur à peu près pareille pour que ça rentre dans les textes à l'écran",
+   "want": [
+    "translate-localize"
+   ]
+  },
+  {
+   "q": "need an srt from this final script, max 2 lines per caption",
+   "want": [
+    "subtitles-captions"
+   ]
+  },
+  {
+   "q": "can you pick a color scheme for a green energy startup, has to pass AA contrast on dark bg",
+   "want": [
+    "color-palette"
+   ]
+  },
+  {
+   "q": "which sans goes well with a rounded display font for lower thirds",
+   "want": [
+    "font-pairing"
+   ]
+  },
+  {
+   "q": "build me a case study deck of the healthcare explainer for my portfolio site",
+   "want": [
+    "pitch-deck-builder",
+    "pptx"
+   ]
+  },
+  {
+   "q": "what can't i use in AE if i want it to work in lottie on the web",
+   "want": [
+    "lottie-export"
+   ]
+  },
+  {
+   "q": "plan the whole schedule for a 2 min explainer, deadline is jan 20, client approvals in between",
+   "want": [
+    "project-timeline"
+   ]
+  },
+  {
+   "q": "what sfx should hit on each of these transitions and where should the music dip under the vo",
+   "want": [
+    "sound-design-notes"
+   ]
+  },
+  {
+   "q": "summarize this client contract pdf, esp the usage rights and kill fee parts",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "look into what the current trends are in explainer video styles for saas in 2026, with sources",
+   "want": [
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "ugh my render queue crashed again at frame 1800, such a monday",
+  "what's the capital of quebec lol",
+  "thanks that worked",
+  "is the metro running on sunday morning or should i bike to the studio",
+  "how many ounces in 250 ml",
+  "i just watched a great video about the history of animation, the old cel stuff is wild",
+  "my script for tonight's dinner is just pasta again haha",
+  "what time is it in london right now",
+  "the client said the timeline is too tight but whatever, i'm taking a walk",
+  "good morning, coffee first then keyframes"
+ ]
+}

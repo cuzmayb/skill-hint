@@ -1,0 +1,287 @@
+{
+ "who": "Social media manager for a small agency in Calgary; uses Claude to plan content calendars, write captions and reply to comments in brand voice",
+ "skills": [
+  {
+   "name": "content-calendar",
+   "desc": "Plan monthly or weekly social media content calendars with post themes, formats, platforms, posting times and campaign tie-ins. Outputs a table ready to paste into a spreadsheet or scheduler."
+  },
+  {
+   "name": "caption-writer",
+   "desc": "Write social media captions for Instagram, Facebook, LinkedIn, TikTok and X with hooks, CTAs and hashtags. Produces several variations per post in a chosen tone."
+  },
+  {
+   "name": "brand-voice",
+   "desc": "Store a client's brand voice guide (tone, vocabulary, do/don't words, emoji rules) and apply it to any copy. Use to keep writing consistent across posts, replies and emails."
+  },
+  {
+   "name": "comment-reply",
+   "desc": "Draft replies to comments and DMs on social posts, including praise, questions, complaints and trolls. Matches the brand voice and flags anything that needs escalation."
+  },
+  {
+   "name": "hashtag-research",
+   "desc": "Suggest relevant, mixed-size hashtag sets for a post or niche, grouped by reach and relevance. Avoids banned or spammy tags."
+  },
+  {
+   "name": "social-analytics-report",
+   "desc": "Turn exported platform metrics (reach, impressions, engagement rate, follower growth, link clicks) into a monthly performance summary with insights and recommendations."
+  },
+  {
+   "name": "client-report-deck",
+   "desc": "Build a clean client-facing results presentation from analytics and campaign notes, with charts, highlights and next-month plan."
+  },
+  {
+   "name": "reels-script",
+   "desc": "Write short-form video scripts for Reels, TikTok and Shorts with hook, beats, on-screen text and audio suggestions. Includes shot lists for simple phone shoots."
+  },
+  {
+   "name": "carousel-copy",
+   "desc": "Draft slide-by-slide copy for Instagram and LinkedIn carousels, with a strong cover slide, one idea per slide and a closing CTA."
+  },
+  {
+   "name": "ad-copy",
+   "desc": "Write paid social ad copy for Meta and LinkedIn ads: primary text, headlines, descriptions and A/B variants within character limits."
+  },
+  {
+   "name": "campaign-brief",
+   "desc": "Create a campaign brief covering goals, audience, key messages, channels, deliverables, timeline and KPIs. Useful for kickoff docs and client sign-off."
+  },
+  {
+   "name": "competitor-audit",
+   "desc": "Audit competitor social accounts: posting frequency, content mix, engagement and gaps. Summarizes what is working and where the client can differentiate."
+  },
+  {
+   "name": "trend-scout",
+   "desc": "Find current trending topics, audio, memes and seasonal moments relevant to a niche or region, and suggest how a brand might join in safely."
+  },
+  {
+   "name": "crisis-response",
+   "desc": "Prepare holding statements, response drafts and an escalation checklist for negative PR moments or viral complaints on social channels."
+  },
+  {
+   "name": "ugc-outreach",
+   "desc": "Draft messages asking customers, creators and micro-influencers for permission to repost content or collaborate, with usage-rights wording."
+  },
+  {
+   "name": "influencer-brief",
+   "desc": "Write briefs for influencer and creator partnerships: deliverables, talking points, disclosure requirements (#ad), dates and approval steps."
+  },
+  {
+   "name": "newsletter-draft",
+   "desc": "Draft email newsletters and announcement emails from a topic or a set of social posts, with subject line options and preview text."
+  },
+  {
+   "name": "seo-blog-post",
+   "desc": "Write SEO-friendly blog posts with keyword targeting, headings, meta description and internal link suggestions."
+  },
+  {
+   "name": "alt-text",
+   "desc": "Write concise, descriptive alt text for images and short accessibility captions for video. Follows platform accessibility guidance."
+  },
+  {
+   "name": "content-repurpose",
+   "desc": "Turn one long piece (blog, webinar, podcast, case study) into a batch of posts across platforms: threads, carousels, quotes and short videos."
+  },
+  {
+   "name": "survey-summary",
+   "desc": "Summarize survey responses, review text or comment threads into themes, sentiment and quotable highlights."
+  },
+  {
+   "name": "canva-design-brief",
+   "desc": "Turn post ideas into design briefs for Canva templates: layout, copy blocks, colors and image direction for a designer or for self-serve use.",
+   "plugin": "design"
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets, including formulas, formatting and charts. Use for any .xlsx or .csv deliverable."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables and tracked formatting. Use for any .docx deliverable."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and images. Use for any .pptx deliverable."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and generate PDF files, including filling forms and merging documents."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and return a cited report with findings and open questions."
+  },
+  {
+   "name": "proofread",
+   "desc": "Proofread and tighten copy for spelling, grammar, punctuation and clarity. Keeps the author's tone, flags unclear lines, and supports Canadian English spelling."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw meeting notes or transcripts into a clean summary with decisions, action items and owners. Good for client calls and internal standups."
+  },
+  {
+   "name": "invoice-tracker",
+   "desc": "Track client retainers, hours and invoices, and draft payment reminder emails. Outputs a simple ledger and a status summary."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you map out march content for the bakery client, 4 posts a week across ig and fb, they have a spring menu launch on the 15th",
+   "want": [
+    "content-calendar"
+   ]
+  },
+  {
+   "q": "need 3 caption options for a photo of our client's new patio, brand is chill and a bit cheeky, no hashtags overload pls",
+   "want": [
+    "caption-writer",
+    "brand-voice"
+   ]
+  },
+  {
+   "q": "someone left a comment saying their latte was cold and they won't be back. what do i say",
+   "want": [
+    "comment-reply"
+   ]
+  },
+  {
+   "q": "got the instagram insights export for november, make sense of it for me",
+   "want": [
+    "social-analytics-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "client call tomorrow at 10, need something to show them how december went",
+   "want": [
+    "client-report-deck",
+    "pptx",
+    "social-analytics-report"
+   ]
+  },
+  {
+   "q": "i have a 40 sec video idea for a hair salon, just me and an iphone. help me plan it",
+   "want": [
+    "reels-script"
+   ]
+  },
+  {
+   "q": "turn this blog post about winter tire tips into a week of posts",
+   "want": [
+    "content-repurpose",
+    "caption-writer"
+   ]
+  },
+  {
+   "q": "what are other gyms in calgary posting that i should be worried about",
+   "want": [
+    "competitor-audit",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "a customer posted a pic of our dessert and it looks amazing, how do i ask if we can reshare it",
+   "want": [
+    "ugc-outreach"
+   ]
+  },
+  {
+   "q": "rules for the boot company's stampede campaign: who we are targeting, kpis, timeline. one pager for sign off",
+   "want": [
+    "campaign-brief",
+    "docx"
+   ]
+  },
+  {
+   "q": "someone is going viral for saying our client's restaurant gave them food poisoning. its all over x. help",
+   "want": [
+    "crisis-response"
+   ]
+  },
+  {
+   "q": "what's happening this week in yyc that a local coffee shop could post about",
+   "want": [
+    "trend-scout",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "write the text for a 7 slide linkedin post on why bookkeeping is boring but needed",
+   "want": [
+    "carousel-copy"
+   ]
+  },
+  {
+   "q": "meta ad for the dental client, they want to push free whitening consult, need 3 versions",
+   "want": [
+    "ad-copy"
+   ]
+  },
+  {
+   "q": "fix this before i send it to the client, thinks my commas are off: Hi team, we're pleased to share the Q1 plan, which includes 3 new campaigns, and a refreshed look.",
+   "want": [
+    "proofread"
+   ]
+  },
+  {
+   "q": "can you read through these 200 comments from the giveaway and tell me what people actually liked",
+   "want": [
+    "survey-summary"
+   ]
+  },
+  {
+   "q": "need to invoice the plumbing client for 12 hrs plus the retainer, and chase the other one thats 30 days late",
+   "want": [
+    "invoice-tracker"
+   ]
+  },
+  {
+   "q": "here is my notes from the kickoff w/ the brewery, make it into something i can send around",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "got the creator for the sunscreen collab lined up, she needs to know what to post and the legal stuff about disclosing",
+   "want": [
+    "influencer-brief"
+   ]
+  },
+  {
+   "q": "this poster image has no description for screen readers, write one: a woman in a red toque holding a steaming mug in front of a snowy mountain",
+   "want": [
+    "alt-text"
+   ]
+  },
+  {
+   "q": "email to subscribers about the holiday hours, friendly, with a few subject line ideas",
+   "want": [
+    "newsletter-draft"
+   ]
+  },
+  {
+   "q": "the voice guide for this client says no exclamation marks and never say 'guys'. save that so you remember it",
+   "want": [
+    "brand-voice"
+   ]
+  },
+  {
+   "q": "what's a good time of day to post on linkedin for b2b",
+   "want": [
+    "content-calendar",
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "ugh the algorithm is acting up again today, my reach is basically dead lol",
+  "what's the difference between a reel and a story",
+  "thanks, that was perfect",
+  "how many characters does a tweet allow now",
+  "i'm so tired of writing captions this week, my brain is mush",
+  "is it going to snow in calgary this weekend",
+  "whats the capital of saskatchewan",
+  "i just got back from lunch, the pdf of the menu was still open on my screen so that's funny",
+  "the client said they'll send the spreadsheet tomorrow so nothing to do until then",
+  "my coworker is making a deck for another account, i'm just waiting on her"
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "who": "16-year-old GCSE student in Leicester; uses Claude to explain maths and chemistry and to build revision timetables",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents (.docx) with headings, tables, and formatting. Use for essays, worksheets, reports, or any Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split, and create PDF files. Use when working with past papers, mark schemes, or any PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with slides, layouts, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting, and charts. Use for tracking grades, data tables, or calculations."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a sourced summary with citations. Use for in-depth investigations that need many sources."
+  },
+  {
+   "name": "revision-timetable",
+   "desc": "Build a day-by-day revision timetable from exam dates, subjects, and available study hours. Balances subjects, spaces out topics, and leaves rest days and breaks."
+  },
+  {
+   "name": "study-planner",
+   "desc": "Plan study schedules and weekly routines around school, clubs, and free time. Helps break big goals into daily tasks and keep on track."
+  },
+  {
+   "name": "exam-countdown",
+   "desc": "Track days remaining until each exam and show a prioritized to-do list for the weeks leading up to them."
+  },
+  {
+   "name": "maths-step-solver",
+   "desc": "Solve GCSE maths problems step by step with clear working, covering algebra, geometry, trigonometry, ratio, probability and statistics. Shows method marks as in exam mark schemes."
+  },
+  {
+   "name": "algebra-helper",
+   "desc": "Explain and work through algebra topics such as expanding brackets, factorising, quadratics, simultaneous equations, and rearranging formulae."
+  },
+  {
+   "name": "geometry-trig-helper",
+   "desc": "Help with angles, circle theorems, Pythagoras, SOH CAH TOA, sine and cosine rule, vectors, and area and volume problems."
+  },
+  {
+   "name": "graph-plotter",
+   "desc": "Plot graphs of functions, straight lines, quadratics, and data from a table, and describe gradient, intercepts, and turning points."
+  },
+  {
+   "name": "chemistry-explainer",
+   "desc": "Explain GCSE chemistry topics such as atomic structure, bonding, the periodic table, rates of reaction, and organic chemistry in plain language with examples."
+  },
+  {
+   "name": "equation-balancer",
+   "desc": "Balance chemical equations and add state symbols. Handles ionic equations, half equations, and word equations."
+  },
+  {
+   "name": "mole-calculations",
+   "desc": "Work through moles, Mr, concentration, gas volume, percentage yield, and limiting reagent calculations step by step."
+  },
+  {
+   "name": "periodic-table-lookup",
+   "desc": "Look up element properties, electron configurations, group and period trends, and common ions."
+  },
+  {
+   "name": "flashcard-maker",
+   "desc": "Turn notes or a topic into flashcards for active recall and export them as Anki or Quizlet-ready lists."
+  },
+  {
+   "name": "quiz-generator",
+   "desc": "Generate practice questions and short quizzes on a topic with an answer key and mark scheme style marking."
+  },
+  {
+   "name": "past-paper-marker",
+   "desc": "Mark a student's answers against an exam board mark scheme (AQA, Edexcel, OCR) and explain where marks were lost and how to improve."
+  },
+  {
+   "name": "summary-notes",
+   "desc": "Condense textbook pages or long notes into short revision summaries, bullet points, and mind-map outlines."
+  },
+  {
+   "name": "essay-feedback",
+   "desc": "Review written answers and essays for structure, clarity, and evidence, and suggest improvements. Good for English literature and long-answer questions."
+  },
+  {
+   "name": "citation-helper",
+   "desc": "Format references and bibliographies in Harvard, APA, or MLA style."
+  },
+  {
+   "name": "science-practical-helper",
+   "desc": "Help write up required practicals: method, variables, hazards, results tables, graphs, and evaluation."
+  },
+  {
+   "name": "memory-techniques",
+   "desc": "Suggest mnemonics, spaced repetition schedules, and memory palaces for learning formulae, equations, and key terms."
+  },
+  {
+   "name": "pomodoro-focus",
+   "desc": "Run focus sessions with timed work and break intervals, and log what was completed to help avoid procrastination."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i have maths paper 1 on 12 may and chem paper 2 on 20 may, can u make me a plan for the next 5 weeks, i can do like 2 hrs on weekdays and 4 on sat",
+   "want": [
+    "revision-timetable",
+    "study-planner"
+   ]
+  },
+  {
+   "q": "how many days left until my first gcse exam",
+   "want": [
+    "exam-countdown"
+   ]
+  },
+  {
+   "q": "solve 3x + 7 = 2x - 5 and show working pls",
+   "want": [
+    "maths-step-solver",
+    "algebra-helper"
+   ]
+  },
+  {
+   "q": "factorise x^2 + 5x + 6 and then solve it",
+   "want": [
+    "algebra-helper",
+    "maths-step-solver"
+   ]
+  },
+  {
+   "q": "a right angled triangle has hyp 13cm and one side 5cm, whats the other side and the angle opposite 5",
+   "want": [
+    "geometry-trig-helper",
+    "maths-step-solver"
+   ]
+  },
+  {
+   "q": "can u balance Fe + O2 -> Fe2O3 and put the state symbols in",
+   "want": [
+    "equation-balancer"
+   ]
+  },
+  {
+   "q": "how many moles is 24g of magnesium and then how many grams of MgO would it make",
+   "want": [
+    "mole-calculations"
+   ]
+  },
+  {
+   "q": "i dont get why sodium is more reactive than lithium",
+   "want": [
+    "chemistry-explainer",
+    "periodic-table-lookup"
+   ]
+  },
+  {
+   "q": "what's the electron config of chlorine",
+   "want": [
+    "periodic-table-lookup"
+   ]
+  },
+  {
+   "q": "draw y = 2x^2 - 3x - 5 so i can see where it crosses the axis",
+   "want": [
+    "graph-plotter"
+   ]
+  },
+  {
+   "q": "i've pasted my notes on rates of reaction, turn them into something i can test myself with",
+   "want": [
+    "flashcard-maker",
+    "quiz-generator"
+   ]
+  },
+  {
+   "q": "give me 10 questions on circle theorems with answers",
+   "want": [
+    "quiz-generator"
+   ]
+  },
+  {
+   "q": "here's my answer to the 6 marker on electrolysis, how many marks would i get on aqa",
+   "want": [
+    "past-paper-marker"
+   ]
+  },
+  {
+   "q": "my teacher gave me this pdf of the mark scheme, can u pull out the answers for q4 to q9",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "i keep forgetting all the formulae for the maths exam, any tricks",
+   "want": [
+    "memory-techniques",
+    "flashcard-maker"
+   ]
+  },
+  {
+   "q": "i just got my required practical on titration to write up, need method and hazards and a results table",
+   "want": [
+    "science-practical-helper"
+   ]
+  },
+  {
+   "q": "keep getting distracted on my phone when i revise, can u time me in 25 min chunks",
+   "want": [
+    "pomodoro-focus"
+   ]
+  },
+  {
+   "q": "shrink these 8 pages on organic chemistry into one page of revision notes",
+   "want": [
+    "summary-notes"
+   ]
+  },
+  {
+   "q": "can u put my predicted grades and mock results into a spreadsheet with an average for each subject",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "can u check my english lit paragraph on macbeth, is the structure ok",
+   "want": [
+    "essay-feedback"
+   ]
+  }
+ ],
+ "nothing": [
+  "lol my mum just made me turn off the wifi so i'm doing this on my phone",
+  "what time does the leicester city game start tonight",
+  "thanks that explanation was really helpful",
+  "is it true that gold is the least reactive metal or was that something else",
+  "ugh i have so much homework this week, i'm so tired",
+  "what's the capital of australia",
+  "do you think i should take triple science or stick with combined",
+  "my friend says she's already finished all her revision and i haven't even started, i feel behind",
+  "i got a 7 in my last maths mock!!",
+  "how do you pronounce 'sulfuric'"
+ ]
+}

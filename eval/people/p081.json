@@ -1,0 +1,312 @@
+{
+ "who": "기계설계 엔지니어 20년차, 중공업. 도면 검토 체크리스트와 공차 계산 확인",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents (.docx) including tracked changes, comments, headers/footers, and tables. Use when producing reports, review sheets, or formal documents."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split pages, and fill forms. Use when you need to read or manipulate PDF documents such as drawings, standards, or vendor manuals."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, charts, and speaker notes. Use for design review decks and customer briefings."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, write, and analyze Excel spreadsheets with formulas, charts, and pivot tables. Use for data tables, calculations, and tracking sheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and produce a cited report on a technical topic, comparing standards, suppliers, or methods."
+  },
+  {
+   "name": "drawing-review-checklist",
+   "desc": "Generate and apply a checklist for mechanical drawing review: title block, views and sections, dimensions, tolerances, surface finish, material, notes, and revision history. Flags missing or inconsistent items."
+  },
+  {
+   "name": "tolerance-stackup",
+   "desc": "Compute worst-case, RSS, and statistical tolerance stack-ups for assemblies. Takes a dimension chain and returns nominal gap, min/max, and contribution of each dimension."
+  },
+  {
+   "name": "gdt-asme-y14-5",
+   "desc": "Interpret and check GD&T callouts per ASME Y14.5 / ISO 1101: datum schemes, position, flatness, runout, profile, MMC/LMC modifiers, and bonus tolerance."
+  },
+  {
+   "name": "iso-fits-calculator",
+   "desc": "Look up and calculate ISO 286 hole/shaft fits (H7/g6, H7/p6, etc.), limit deviations, and clearance or interference ranges for a given nominal size."
+  },
+  {
+   "name": "bolted-joint-check",
+   "desc": "Check bolted flange and structural joints: preload, tightening torque, VDI 2230-style margins, and shear/tension load capacity."
+  },
+  {
+   "name": "weld-symbol-reader",
+   "desc": "Read AWS/ISO 2553 weld symbols on drawings and verify joint type, throat size, and inspection requirements against WPS and code."
+  },
+  {
+   "name": "pressure-vessel-code-lookup",
+   "desc": "Find relevant ASME VIII Div.1/Div.2 and KS B 6750 requirements for shell thickness, nozzle reinforcement, and allowable stress for a given material and design condition."
+  },
+  {
+   "name": "material-spec-finder",
+   "desc": "Cross-reference steel and alloy grades across ASTM, EN, JIS, and KS standards with yield, tensile, and heat treatment data."
+  },
+  {
+   "name": "bom-compare",
+   "desc": "Compare two BOM revisions or a BOM against drawings and report added, removed, and changed items with quantities and part numbers."
+  },
+  {
+   "name": "ecn-writer",
+   "desc": "Draft engineering change notices and deviation requests with reason, affected drawings, impact analysis, and approval routing."
+  },
+  {
+   "name": "fea-report-reviewer",
+   "desc": "Review FEA reports for mesh quality, boundary conditions, load cases, stress linearization, and consistency with hand calculations."
+  },
+  {
+   "name": "hand-calc-sanity",
+   "desc": "Quick engineering sanity checks: beam deflection, torsion, bearing life, shaft critical speed, and unit consistency, to compare with simulation or vendor numbers."
+  },
+  {
+   "name": "unit-converter",
+   "desc": "Convert between SI and imperial units for mechanical quantities such as stress, torque, flow, and surface roughness, preserving significant figures."
+  },
+  {
+   "name": "도면-검토-코멘트",
+   "desc": "도면 검토 중 발견한 지적사항을 번호, 위치, 사유, 조치 요청 형식의 코멘트 목록으로 정리합니다. 설계팀 회신용 양식으로 내보냅니다."
+  },
+  {
+   "name": "공차-해석-보고서",
+   "desc": "공차 누적 계산 결과를 근거 수식과 함께 사내 보고서 양식으로 정리합니다. 최악조건/통계 방식을 비교해 줍니다."
+  },
+  {
+   "name": "사내-표준-규격-찾기",
+   "desc": "KS, KS B, 사내 설계기준서에서 해당 항목의 규정 조문을 찾아 인용합니다. 중공업 설비 설계 기준에 맞춰 답합니다."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn meeting notes or transcripts into structured minutes with decisions, action items, owners, and due dates."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails in Korean or English, such as supplier inquiries, design clarification requests, and replies to customers."
+  },
+  {
+   "name": "lessons-learned",
+   "desc": "Capture lessons learned from nonconformance reports, field failures, and review findings into a reusable knowledge entry with root cause and prevention."
+  },
+  {
+   "name": "fmea-builder",
+   "desc": "Build and review design FMEA tables: failure modes, effects, causes, severity/occurrence/detection ratings, and RPN with recommended actions."
+  },
+  {
+   "name": "supplier-quote-compare",
+   "desc": "Compare machining or fabrication supplier quotes side by side on price, lead time, capability, and stated tolerances, and highlight risks."
+  },
+  {
+   "name": "inspection-report-check",
+   "desc": "Check dimensional inspection reports and mill certificates against drawing requirements, flagging out-of-tolerance values and missing measurements."
+  },
+  {
+   "name": "bearing-seal-selection",
+   "desc": "Select bearings and seals for rotating equipment based on load, speed, life requirement (L10), lubrication, and shaft/housing fits."
+  },
+  {
+   "name": "translate-tech-ko-en",
+   "desc": "Translate mechanical engineering documents between Korean and English with consistent terminology for drawings, specs, and reports."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번에 협력사에서 올라온 도면 한 장 검토해야 하는데 빠뜨리지 않고 볼 항목 목록 좀 만들어줘",
+   "want": [
+    "drawing-review-checklist"
+   ]
+  },
+  {
+   "q": "샤프트 하우징 조립 치수 체인 5개 있는데 틈새 최소 최대 어떻게 나오는지 계산해줘. 공차는 다 ±0.05",
+   "want": [
+    "tolerance-stackup"
+   ]
+  },
+  {
+   "q": "H7/p6 압입 끼워맞춤 지름 80에서 죔새 범위가 얼마야?",
+   "want": [
+    "iso-fits-calculator"
+   ]
+  },
+  {
+   "q": "위치도 Ø0.2 (M) A B C 이거 보너스 공차 계산 맞는지 확인 좀 해주세요",
+   "want": [
+    "gdt-asme-y14-5"
+   ]
+  },
+  {
+   "q": "도면 보다가 지적할 게 열두 개쯤 나왔는데 설계팀에 보낼 회신 양식으로 깔끔하게 정리해줘",
+   "want": [
+    "도면-검토-코멘트",
+    "docx",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "공차 누적 계산한 거 팀장님께 보고해야 해서 근거 수식 넣어서 보고서로 만들어줘",
+   "want": [
+    "공차-해석-보고서",
+    "docx"
+   ]
+  },
+  {
+   "q": "M24 볼트 12개로 체결한 플랜지인데 토크랑 체결력 여유 확인해줘",
+   "want": [
+    "bolted-joint-check"
+   ]
+  },
+  {
+   "q": "SA-516 Gr.70이랑 비슷한 KS나 EN 재질이 뭐였지",
+   "want": [
+    "material-spec-finder"
+   ]
+  },
+  {
+   "q": "압력용기 동체 두께 계산하는데 ASME 8 Div.1 어느 조항 보면 되는지 찾아줘",
+   "want": [
+    "pressure-vessel-code-lookup",
+    "사내-표준-규격-찾기"
+   ]
+  },
+  {
+   "q": "BOM Rev.C랑 Rev.D 뭐가 바뀌었는지 비교해서 알려줘",
+   "want": [
+    "bom-compare",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "설계 변경 사유 쓰고 영향받는 도면 나열해서 ECN 초안 하나 써줘",
+   "want": [
+    "ecn-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "해석팀에서 FEA 보고서 왔는데 메쉬나 경계조건 이상한 데 없는지 봐줘",
+   "want": [
+    "fea-report-reviewer"
+   ]
+  },
+  {
+   "q": "빔 처짐이 시뮬레이션은 3.2mm인데 손계산으론 얼마 나오는지 빨리 확인하고 싶어",
+   "want": [
+    "hand-calc-sanity"
+   ]
+  },
+  {
+   "q": "외주 가공업체 견적 세 곳 받았는데 가격이랑 납기 한눈에 비교해줘",
+   "want": [
+    "supplier-quote-compare",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "성적서랑 치수검사 성적서 받았는데 도면 공차 벗어난 거 있는지 확인해줘",
+   "want": [
+    "inspection-report-check",
+    "pdf"
+   ]
+  },
+  {
+   "q": "이 PDF 도면 규격서 40페이지인데 표만 뽑아서 엑셀로 옮겨줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "고객사 설계 검토 회의 내용 정리해서 액션아이템 뽑아줘",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "펌프 베어링 L10 수명 요구 40000시간인데 어떤 걸 쓰면 될지 후보 좀 줘",
+   "want": [
+    "bearing-seal-selection"
+   ]
+  },
+  {
+   "q": "이 용접 기호 의미가 뭐야? 필릿 사이즈랑 전둘레 표시 읽어줘",
+   "want": [
+    "weld-symbol-reader"
+   ]
+  },
+  {
+   "q": "다음 주 설계 심사용으로 지난 프로젝트 부적합 사례 모아서 발표자료 만들어줘",
+   "want": [
+    "pptx",
+    "lessons-learned"
+   ]
+  },
+  {
+   "q": "ISO 2768 일반공차랑 KS B 0401 차이 같은 거 자료 찾아서 정리해줘",
+   "want": [
+    "deep-research",
+    "사내-표준-규격-찾기"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까 오늘 현장 다녀와서 피곤하네",
+   "want": []
+  },
+  {
+   "q": "내일 오전 회의 몇 시였더라",
+   "want": []
+  },
+  {
+   "q": "도면 보는 눈이 20년 해도 아직 안 늘어서 좀 답답하다",
+   "want": []
+  },
+  {
+   "q": "스테인리스 304 비중이 얼마였지",
+   "want": []
+  },
+  {
+   "q": "오늘 공차 맞추느라 하루 다 갔네",
+   "want": []
+  },
+  {
+   "q": "체크리스트 이거 맨날 쓰는데 왜 이렇게 귀찮은지 몰라",
+   "want": []
+  },
+  {
+   "q": "1인치가 몇 mm야?",
+   "want": []
+  },
+  {
+   "q": "후배가 용접 쪽으로 이직한다는데 괜찮은 선택일까?",
+   "want": []
+  },
+  {
+   "q": "압력용기 설계 경력 20년이면 연봉 협상할 때 어느 정도 부르는 게 맞을까",
+   "want": []
+  },
+  {
+   "q": "엑셀이 너무 느려져서 컴퓨터 새로 사야 하나 고민 중이야",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을까 오늘 현장 다녀와서 피곤하네",
+  "내일 오전 회의 몇 시였더라",
+  "도면 보는 눈이 20년 해도 아직 안 늘어서 좀 답답하다",
+  "스테인리스 304 비중이 얼마였지",
+  "오늘 공차 맞추느라 하루 다 갔네",
+  "체크리스트 이거 맨날 쓰는데 왜 이렇게 귀찮은지 몰라",
+  "1인치가 몇 mm야?",
+  "후배가 용접 쪽으로 이직한다는데 괜찮은 선택일까?",
+  "압력용기 설계 경력 20년이면 연봉 협상할 때 어느 정도 부르는 게 맞을까",
+  "엑셀이 너무 느려져서 컴퓨터 새로 사야 하나 고민 중이야"
+ ]
+}

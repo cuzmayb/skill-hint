@@ -1,0 +1,6 @@
+{
+  "name": "skill-hint",
+  "description": "skill-hint: suggests the installed Claude Code skill that fits what you are typing",
+  "owner": { "name": "cuzmayb" },
+  "plugins": [{ "name": "skill-hint", "source": "./" }]
+}

@@ -1,0 +1,294 @@
+{
+ "who": "Account manager at a logistics software firm in Singapore; uses Claude to summarise renewal risk and write QBR decks",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including headings, tables, tracked changes and comments. Use for memos, proposals, contracts and any formatted document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split them, and fill forms. Use when a task involves reading or producing PDFs."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks (.pptx) with layouts, speaker notes, charts and images. Use for slide decks, presentations and QBR packs."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot-style summaries, formatting and charts. Use for tabular data, models and trackers."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and produce a cited report on a company, market or topic. Use for background briefs that need many sources."
+  },
+  {
+   "name": "qbr-builder",
+   "desc": "Structure a quarterly business review for a customer: executive summary, KPIs vs targets, value delivered, risks and next-quarter plan. Outputs a slide outline with talking points."
+  },
+  {
+   "name": "renewal-risk-scorer",
+   "desc": "Score account renewal risk from usage trends, support tickets, NPS, champion changes and contract dates. Returns a ranked list with red/amber/green flags and reasons."
+  },
+  {
+   "name": "churn-analysis",
+   "desc": "Analyse churned and at-risk customers to find common patterns in usage, segment and lifecycle stage. Produces cohort tables and likely drivers."
+  },
+  {
+   "name": "account-health-summary",
+   "desc": "Summarise the health of a single customer account in one page from CRM notes, usage data and recent emails. Highlights wins, concerns and recommended actions."
+  },
+  {
+   "name": "customer-success:renewal-playbook",
+   "desc": "Step-by-step renewal motion from 180 days out: stakeholder mapping, value recap, pricing conversation and negotiation prep. Includes email templates for each stage."
+  },
+  {
+   "name": "customer-success:expansion-plays",
+   "desc": "Identify upsell and cross-sell opportunities from product usage and customer goals. Suggests talk tracks and sequencing for expansion conversations."
+  },
+  {
+   "name": "stakeholder-map",
+   "desc": "Build a stakeholder map for an enterprise account with roles, influence, sentiment and engagement gaps. Suggests who to multi-thread next."
+  },
+  {
+   "name": "meeting-notes-to-actions",
+   "desc": "Turn raw call transcripts or meeting notes into decisions, action items with owners and due dates, and a follow-up email draft."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft concise, professional customer emails in a chosen tone, such as check-ins, escalation replies and renewal nudges. Adapts to regional business etiquette."
+  },
+  {
+   "name": "exec-summary-writer",
+   "desc": "Condense long documents, threads or reports into a tight executive summary with key numbers and a clear ask. Good for leadership updates."
+  },
+  {
+   "name": "logistics-glossary",
+   "desc": "Explain freight and supply chain terms and acronyms such as TMS, WMS, FTL, LTL, ETA, POD, 3PL and customs docs. Helps translate customer language into product terms."
+  },
+  {
+   "name": "tms-feature-mapper",
+   "desc": "Map a customer's logistics workflow pain points to features in a transport management platform, such as route optimisation, carrier management, tracking and freight audit. Flags gaps for the product team."
+  },
+  {
+   "name": "competitor-battlecard",
+   "desc": "Create a battlecard comparing our logistics software with named competitors: strengths, weaknesses, pricing signals and objection handling."
+  },
+  {
+   "name": "roi-calculator",
+   "desc": "Build a customer ROI or business case from cost savings, efficiency gains and licence cost. Outputs a simple model and a narrative for the QBR."
+  },
+  {
+   "name": "salesforce-note-cleaner",
+   "desc": "Clean up messy CRM account notes and opportunity updates into consistent fields: next step, risks, close date and forecast category."
+  },
+  {
+   "name": "data-viz-storyteller",
+   "desc": "Pick the right chart for a metric and write a one-line takeaway for each chart. Useful for usage trends and KPI slides."
+  },
+  {
+   "name": "csv-analyst",
+   "desc": "Load a CSV export, clean it and answer questions with summary stats, group-bys and anomalies. Use for usage logs, ticket exports and invoice lists."
+  },
+  {
+   "name": "sg-business-etiquette",
+   "desc": "Advise on communication norms and holidays across Singapore, Malaysia, Indonesia, Thailand and Vietnam for customer meetings and emails. Includes timing around CNY, Hari Raya and Deepavali."
+  },
+  {
+   "name": "contract-reviewer",
+   "desc": "Review customer contracts and order forms for renewal terms, auto-renew clauses, SLAs, termination rights and pricing escalators. Flags risky or unusual clauses."
+  },
+  {
+   "name": "support-ticket-triage",
+   "desc": "Categorise and prioritise support tickets by severity, product area and customer tier. Summarises open escalations for an account."
+  },
+  {
+   "name": "nps-feedback-themes",
+   "desc": "Cluster NPS and survey verbatims into themes with sentiment and example quotes. Shows what drives promoters and detractors."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you put together the QBR deck for PSA Logistics, their usage is up 18% but 2 champions left",
+   "want": [
+    "qbr-builder",
+    "pptx"
+   ]
+  },
+  {
+   "q": "which of my accounts are most likely to churn at renewal this half? have usage export attached",
+   "want": [
+    "renewal-risk-scorer",
+    "csv-analyst"
+   ]
+  },
+  {
+   "q": "what does 3PL mean vs 4PL, customer keeps using both and i dont wanna sound dumb",
+   "want": [
+    "logistics-glossary"
+   ]
+  },
+  {
+   "q": "summarise this 40 page MSA, mainly care about the auto renew and the notice period",
+   "want": [
+    "contract-reviewer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "need a one pager on how Kerry Express is doing before my call tmr",
+   "want": [
+    "account-health-summary"
+   ]
+  },
+  {
+   "q": "here's my notes from the call w/ the ops director, turn into actions and a follow up mail",
+   "want": [
+    "meeting-notes-to-actions",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "customer says their dispatchers waste hours on manual carrier booking. what in our product helps",
+   "want": [
+    "tms-feature-mapper"
+   ]
+  },
+  {
+   "q": "they're also looking at project44, how do we position against them",
+   "want": [
+    "competitor-battlecard",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "i need to write to the cfo of a Malaysian customer about a 7% price increase, keep it polite",
+   "want": [
+    "email-drafter",
+    "sg-business-etiquette",
+    "customer-success:renewal-playbook"
+   ]
+  },
+  {
+   "q": "build me a business case showing they save money if they move 3 more depots onto the platform",
+   "want": [
+    "roi-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "clean this up so it's ready to paste into salesforce: talked to john, maybe sign q1 but waiting on legal, budget unclear",
+   "want": [
+    "salesforce-note-cleaner"
+   ]
+  },
+  {
+   "q": "what chart should i use to show tickets per month vs on-time delivery rate",
+   "want": [
+    "data-viz-storyteller",
+    "dataviz"
+   ]
+  },
+  {
+   "q": "theres 600 survey comments from last quarter, what are people actually complaining about",
+   "want": [
+    "nps-feedback-themes"
+   ]
+  },
+  {
+   "q": "is it ok to send a renewal email to my Indonesian customer during lebaran week",
+   "want": [
+    "sg-business-etiquette"
+   ]
+  },
+  {
+   "q": "who else should i get in the room at Yang Ming, i only know the logistics manager",
+   "want": [
+    "stakeholder-map"
+   ]
+  },
+  {
+   "q": "find upsell angles for an account that only uses tracking and not freight audit",
+   "want": [
+    "customer-success:expansion-plays",
+    "tms-feature-mapper"
+   ]
+  },
+  {
+   "q": "renewal in 5 months and no exec sponsor. what should the plan look like",
+   "want": [
+    "customer-success:renewal-playbook",
+    "stakeholder-map"
+   ]
+  },
+  {
+   "q": "tldr this long thread for my director, she only wants the numbers and what i need from her",
+   "want": [
+    "exec-summary-writer"
+   ]
+  },
+  {
+   "q": "why did the 12 customers we lost last year leave, any pattern by size or onboarding",
+   "want": [
+    "churn-analysis"
+   ]
+  },
+  {
+   "q": "which open tickets for Ninja Van are P1 and what product area are they in",
+   "want": [
+    "support-ticket-triage"
+   ]
+  },
+  {
+   "q": "morning, did the singapore holiday move to monday?",
+   "want": []
+  },
+  {
+   "q": "lol my QBR calendar is a mess this month",
+   "want": []
+  },
+  {
+   "q": "whats the capital of vietnam again",
+   "want": []
+  },
+  {
+   "q": "i think the renewal went fine, they signed yesterday",
+   "want": []
+  },
+  {
+   "q": "thanks that was helpful",
+   "want": []
+  },
+  {
+   "q": "is a TMS the same thing as an ERP? just curious for myself",
+   "want": []
+  },
+  {
+   "q": "my laptop keeps crashing when i open excel, any idea",
+   "want": []
+  },
+  {
+   "q": "remind me how many days are in q3",
+   "want": []
+  },
+  {
+   "q": "i'm so tired of customer emails today haha",
+   "want": []
+  },
+  {
+   "q": "what time is it in Frankfurt right now",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "morning, did the singapore holiday move to monday?",
+  "lol my QBR calendar is a mess this month",
+  "whats the capital of vietnam again",
+  "i think the renewal went fine, they signed yesterday",
+  "thanks that was helpful",
+  "is a TMS the same thing as an ERP? just curious for myself",
+  "my laptop keeps crashing when i open excel, any idea",
+  "remind me how many days are in q3",
+  "i'm so tired of customer emails today haha",
+  "what time is it in Frankfurt right now"
+ ]
+}

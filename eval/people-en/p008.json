@@ -1,0 +1,246 @@
+{
+ "who": "Embedded firmware engineer in Munich writing C for motor controllers; uses Claude to read datasheets and explain register maps and RTOS bugs",
+ "skills": [
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, and inspect PDF files. Use when the user hands over a PDF such as a datasheet, reference manual, or application note."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, and tracked changes. Use for specs, test reports, and design documents delivered as .docx."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint slide decks from an outline or notes. Use for design reviews and status presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read, and edit Excel spreadsheets with formulas and charts. Use for BOMs, pin maps, test result tables, and parameter sheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source research pass on a technical topic and return a cited summary. Use for comparing MCUs, gate drivers, or control approaches across vendor docs and papers."
+  },
+  {
+   "name": "datasheet-extract",
+   "desc": "Pull electrical characteristics, absolute maximum ratings, timing tables, and pinouts out of a component datasheet into structured form. Handles MCU, gate driver, and sensor datasheets."
+  },
+  {
+   "name": "register-map-decoder",
+   "desc": "Decode a peripheral register dump or bitfield value against the reference manual, naming each field and its meaning. Also generates C bitfield structs and mask/shift macros from a register description."
+  },
+  {
+   "name": "svd-to-header",
+   "desc": "Generate or review CMSIS-style C header files from SVD or register tables, including peripheral base addresses and register structs."
+  },
+  {
+   "name": "rtos-debug",
+   "desc": "Diagnose FreeRTOS and Zephyr problems such as priority inversion, deadlocks, stack overflow, missed deadlines, and ISR-safe API misuse. Reads task lists, trace logs, and fault dumps."
+  },
+  {
+   "name": "hardfault-analyzer",
+   "desc": "Analyze Cortex-M fault registers (CFSR, HFSR, MMFAR, BFAR) and stacked exception frames to locate the faulting instruction and likely cause."
+  },
+  {
+   "name": "misra-c-check",
+   "desc": "Review C code against MISRA C:2012 rules and explain each violation with a compliant rewrite. Useful for functional-safety code reviews."
+  },
+  {
+   "name": "foc-motor-control",
+   "desc": "Help design and debug field-oriented control for PMSM and BLDC motors: Clarke/Park transforms, current loop PI tuning, SVPWM, observers, and field weakening."
+  },
+  {
+   "name": "pwm-timer-calc",
+   "desc": "Calculate timer prescaler, auto-reload, dead-time, and ADC trigger timing for center-aligned PWM on STM32, TI C2000, and NXP parts."
+  },
+  {
+   "name": "adc-sampling-analysis",
+   "desc": "Work out ADC sampling windows, shunt current-sense timing, oversampling, and noise budgets for motor phase current measurement."
+  },
+  {
+   "name": "fixed-point-math",
+   "desc": "Convert floating-point control code to Q-format fixed-point, check overflow and scaling, and generate lookup tables for sine and atan."
+  },
+  {
+   "name": "linker-script-helper",
+   "desc": "Read and write GNU ld linker scripts and map files; place sections in flash, RAM, CCM, and bootloader regions; explain memory usage and symbol layout."
+  },
+  {
+   "name": "can-bus-helper",
+   "desc": "Define and decode CAN, CAN-FD, and CANopen/CiA 402 messages; produce DBC files and check bit timing and sample-point settings."
+  },
+  {
+   "name": "spi-i2c-debug",
+   "desc": "Interpret logic analyzer captures and timing diagrams for SPI, I2C, and UART traffic, and find protocol or wiring causes of failures."
+  },
+  {
+   "name": "gate-driver-design",
+   "desc": "Help select gate resistors, bootstrap capacitors, dead time, and desaturation protection for MOSFET and IGBT half-bridges."
+  },
+  {
+   "name": "unit-test-embedded",
+   "desc": "Write Unity/CMock or Ceedling unit tests for embedded C and set up host-side builds with stubbed hardware."
+  },
+  {
+   "name": "git-commit-writer",
+   "desc": "Write clear commit messages and changelog entries from a staged diff."
+  },
+  {
+   "name": "german-translate",
+   "desc": "Translate technical text between English and German, keeping terminology consistent for engineering documents and emails."
+  },
+  {
+   "name": "iec-61508-safety",
+   "desc": "Support functional safety work under IEC 61508 and ISO 13849: FMEDA tables, diagnostic coverage, safe-state design, and safety manual review."
+  },
+  {
+   "name": "scope-trace-reader",
+   "desc": "Interpret oscilloscope screenshots and CSV exports of phase currents, DC bus voltage, and gate signals to spot ringing, shoot-through, and saturation."
+  }
+ ],
+ "cases": [
+  {
+   "q": "here's the stm32g4 reference manual chapter on HRTIM, can you pull out the table of burst mode controller registers",
+   "want": [
+    "pdf",
+    "datasheet-extract"
+   ]
+  },
+  {
+   "q": "TIM1->CCER reads 0x1155 after init, what's actually enabled",
+   "want": [
+    "register-map-decoder"
+   ]
+  },
+  {
+   "q": "my task keeps starving, a low prio task holds a mutex and the high prio one sits blocked forever while a medium one runs. freertos on an m4",
+   "want": [
+    "rtos-debug"
+   ]
+  },
+  {
+   "q": "got a hardfault, CFSR=0x00000400 and the stacked PC points into the middle of my adc isr. whats going on",
+   "want": [
+    "hardfault-analyzer"
+   ]
+  },
+  {
+   "q": "id=3.2A rms but my d axis current has a huge 6th harmonic ripple at low speed, pmsm w/ 12 bit adc",
+   "want": [
+    "foc-motor-control",
+    "adc-sampling-analysis"
+   ]
+  },
+  {
+   "q": "need 20kHz center aligned pwm on a 170MHz timer, 500ns deadtime, and trigger the adc at the midpoint of low side on time",
+   "want": [
+    "pwm-timer-calc"
+   ]
+  },
+  {
+   "q": "can you turn this float PI controller into something that runs on a cortex-m0 with no fpu, Q15 would be fine",
+   "want": [
+    "fixed-point-math"
+   ]
+  },
+  {
+   "q": "linker keeps complaining .bss overflowed region RAM by 2048 bytes but i have ccm sitting empty",
+   "want": [
+    "linker-script-helper"
+   ]
+  },
+  {
+   "q": "the drive has to answer to cia402 so i need to map controlword/statusword into a PDO, 1ms cycle",
+   "want": [
+    "can-bus-helper"
+   ]
+  },
+  {
+   "q": "logic analyzer shows the SPI clock idle high but my encoder chip wants mode 0, data comes back shifted by one bit",
+   "want": [
+    "spi-i2c-debug"
+   ]
+  },
+  {
+   "q": "high side fets are getting hot and i see 40V ringing on the switch node, currently 4.7 ohm gate res, 600V igbt half bridge",
+   "want": [
+    "gate-driver-design",
+    "scope-trace-reader"
+   ]
+  },
+  {
+   "q": "our customer wants MISRA compliance for the torque limiter module, can you go through this file and tell me what breaks",
+   "want": [
+    "misra-c-check"
+   ]
+  },
+  {
+   "q": "write me ceedling tests for the ramp generator, i dont want to flash the board every time",
+   "want": [
+    "unit-test-embedded"
+   ]
+  },
+  {
+   "q": "turn this FMEDA spreadsheet into a summary for the assessor, we need SIL2 for the STO path",
+   "want": [
+    "iec-61508-safety",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "can you put together a 10 slide deck for the design review on friday, covers the new inverter board bring-up",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "need to write this email to the supplier in german, politely asking about the delay of the gate driver ICs",
+   "want": [
+    "german-translate"
+   ]
+  },
+  {
+   "q": "compare the TI TMS320F28379 against the stm32g474 for a 3 phase servo drive, which has better control peripherals",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "I have an SVD file for this new nxp part, can you give me a header with the peripheral structs",
+   "want": [
+    "svd-to-header"
+   ]
+  },
+  {
+   "q": "write the commit message for this diff, its a fix for the dead time insertion",
+   "want": [
+    "git-commit-writer"
+   ]
+  },
+  {
+   "q": "put the test results from the dyno runs in a spreadsheet with efficiency vs speed chart",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "this is the scope capture of phase current during a step in iq, it overshoots and rings, what do you make of it",
+   "want": [
+    "scope-trace-reader",
+    "foc-motor-control"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that worked, flashing now",
+  "what's the difference between volatile and const volatile in c",
+  "is it ok to use a goto for error cleanup in c",
+  "it's friday and i'm so done with this week",
+  "how do i exit vim lol",
+  "what year did arm release the cortex-m4",
+  "the board came back from the fab with the wrong stackup, ugh",
+  "can you explain what a pull-up resistor does in plain words",
+  "my manager wants a status update on the register work by tomorrow",
+  "what's a good name for a variable that holds the commutation angle"
+ ]
+}

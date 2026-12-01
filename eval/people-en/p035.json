@@ -1,0 +1,246 @@
+{
+ "who": "Chartered accountant in Chennai specialising in GST and income tax; uses Claude to interpret notifications and draft replies to tax notices",
+ "skills": [
+  {
+   "name": "gst-notice-reply",
+   "desc": "Drafts replies to GST department notices and show cause notices (ASMT-10, DRC-01, DRC-01A, REG-17, GSTR-3A) with section-wise rebuttals and annexure lists. Cites relevant provisions and case law."
+  },
+  {
+   "name": "income-tax-notice-reply",
+   "desc": "Interprets Income Tax Act notices under sections 142(1), 143(2), 148, 148A(b) and 245 and drafts responses for the e-filing portal. Structures submissions with facts, grounds and prayer."
+  },
+  {
+   "name": "gstr-reconciliation",
+   "desc": "Reconciles GSTR-2B, GSTR-2A and purchase register with books to find ITC mismatches, ineligible credit and supplier defaults. Outputs a mismatch schedule with suggested actions."
+  },
+  {
+   "name": "tds-reconciliation",
+   "desc": "Matches Form 26AS, AIS and TIS against books and Form 16/16A to find TDS credit mismatches and unreported income. Flags items to be corrected through revised returns or rectification."
+  },
+  {
+   "name": "tax-case-law-research",
+   "desc": "Finds and summarises Supreme Court, High Court and ITAT/GSTAT judgments on a tax issue with citations and holdings. Useful for building grounds of appeal and replies to notices."
+  },
+  {
+   "name": "gst-appeal-drafting",
+   "desc": "Drafts appeals in Form GST APL-01 and APL-05 and writ petitions before the Madras High Court, including statement of facts, grounds and limitation computation."
+  },
+  {
+   "name": "itr-appeal-drafting",
+   "desc": "Drafts Form 35 appeals before CIT(A) and ITAT with grounds of appeal, statement of facts and condonation of delay applications. Follows the e-proceedings format."
+  },
+  {
+   "name": "tax-circular-summarizer",
+   "desc": "Summarises CBIC circulars, GST Council decisions, CBDT circulars and budget amendments into plain-language client alerts. Highlights effective dates and compliance impact."
+  },
+  {
+   "name": "client-tax-advisory-memo",
+   "desc": "Writes tax advisory opinions and memos on transactions, restructuring or compliance questions with issue, law, analysis and conclusion. Suitable for client-facing delivery."
+  },
+  {
+   "name": "gst-return-checker",
+   "desc": "Reviews GSTR-1, GSTR-3B and GSTR-9/9C data for errors, late fee exposure, interest computation and mismatches between returns. Produces a working sheet of corrections."
+  },
+  {
+   "name": "tax-computation-calculator",
+   "desc": "Computes income tax under old and new regimes, advance tax instalments, interest under 234A/B/C and capital gains for individuals and firms. Shows working step by step."
+  },
+  {
+   "name": "tax-audit-3cd",
+   "desc": "Assists with Form 3CB/3CD tax audit clause-wise reporting, including 44AB applicability checks, 40A(3) cash payments, 43B items and TDS compliance schedules."
+  },
+  {
+   "name": "eway-bill-einvoice-helper",
+   "desc": "Explains e-way bill and e-invoice rules, thresholds, IRN generation errors and cancellation timelines. Helps troubleshoot portal rejections."
+  },
+  {
+   "name": "tally-data-cleaner",
+   "desc": "Cleans exports from Tally Prime and Busy, fixes ledger naming, merges duplicates and prepares trial balance data for return filing and audit."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents with tracked changes, letterheads, headings and tables. Use for any .docx deliverable."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Handles scanned orders and notices."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivots and formatting. Use for working papers, schedules and reconciliations."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations with layouts, charts and speaker notes. Use for client training decks and seminar slides."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research and produces a cited report on a question. Good for open-ended legal, regulatory or market topics."
+  },
+  {
+   "name": "translate-tamil-english",
+   "desc": "Translates between Tamil and English for legal and business text, including client letters and department orders in Tamil. Preserves legal terminology."
+  },
+  {
+   "name": "client-email-writer",
+   "desc": "Drafts polite, professional emails to clients about document requests, due-date reminders, fee follow-ups and notice updates. Adjusts tone to the client."
+  },
+  {
+   "name": "legal-drafting-affidavit",
+   "desc": "Drafts affidavits, authorization letters, vakalatnama and condonation of delay petitions in standard Indian legal format."
+  },
+  {
+   "name": "roc-compliance-tracker",
+   "desc": "Tracks MCA/ROC filings such as AOC-4, MGT-7, DIR-3 KYC and ADT-1 with due dates and additional fees for companies. Builds a compliance calendar."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a DRC-01 for FY 2019-20 from the Chennai range, ITC under 16(4) and 73, need a reply draft by friday",
+   "want": [
+    "gst-notice-reply"
+   ]
+  },
+  {
+   "q": "client received 148A(b) notice for AY 2018-19, alleging escaped income of 62 lakh from cash deposits. help me respond",
+   "want": [
+    "income-tax-notice-reply"
+   ]
+  },
+  {
+   "q": "2b and books dont match for april to march, can you find where the itc difference is coming from. both files attached",
+   "want": [
+    "gstr-reconciliation",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "26AS shows 4.2 lakh TDS but client's form 16 says 3.6. figure out which deductor is the issue",
+   "want": [
+    "tds-reconciliation"
+   ]
+  },
+  {
+   "q": "any HC judgment saying 16(2)(c) ITC cant be denied when supplier didnt pay tax but buyer paid by bank?",
+   "want": [
+    "tax-case-law-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "order passed on 14 aug 2025 confirming demand, how long do i have to file appeal and pls draft it",
+   "want": [
+    "gst-appeal-drafting"
+   ]
+  },
+  {
+   "q": "need grounds for ITAT appeal, CIT(A) dismissed ex parte and there is 40 days delay",
+   "want": [
+    "itr-appeal-drafting",
+    "legal-drafting-affidavit"
+   ]
+  },
+  {
+   "q": "summarise the latest CBIC circular on section 74A in simple words so i can send to clients",
+   "want": [
+    "tax-circular-summarizer"
+   ]
+  },
+  {
+   "q": "write an opinion for a client on whether transfer of a going concern under gst is exempt, with the law and conclusion",
+   "want": [
+    "client-tax-advisory-memo",
+    "docx"
+   ]
+  },
+  {
+   "q": "check this 3b vs gstr1 for the year, i think there is excess tax paid in a few months and late fee also",
+   "want": [
+    "gst-return-checker"
+   ]
+  },
+  {
+   "q": "salaried client with 38 lakh income and rental plus LTCG. old vs new regime which is better, and advance tax dates",
+   "want": [
+    "tax-computation-calculator"
+   ]
+  },
+  {
+   "q": "tax audit for a trader, turnover 6.8 cr, cash receipts 4%. do we need 44AB and what to report for 40A(3)",
+   "want": [
+    "tax-audit-3cd"
+   ]
+  },
+  {
+   "q": "irn generation keeps failing with duplicate error 2150 what to do",
+   "want": [
+    "eway-bill-einvoice-helper"
+   ]
+  },
+  {
+   "q": "tally export has same party under 3 names, clean it before i file",
+   "want": [
+    "tally-data-cleaner",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "this scanned assessment order is a pdf in tamil, translate to english and tell me what the demand is",
+   "want": [
+    "translate-tamil-english",
+    "pdf"
+   ]
+  },
+  {
+   "q": "remind the client nicely that docs for notice reply are still pending and fee is overdue",
+   "want": [
+    "client-email-writer"
+   ]
+  },
+  {
+   "q": "need an affidavit for condonation of delay, client was hospitalised in march",
+   "want": [
+    "legal-drafting-affidavit",
+    "docx"
+   ]
+  },
+  {
+   "q": "make a 15 slide deck on new gst changes for a seminar at the chennai ca branch",
+   "want": [
+    "pptx",
+    "tax-circular-summarizer"
+   ]
+  },
+  {
+   "q": "which companies of mine have AOC-4 and MGT-7 pending, due dates and late fees",
+   "want": [
+    "roc-compliance-tracker"
+   ]
+  },
+  {
+   "q": "can you compare how tribunals have treated reopening after 3 years with sanction missing under 151",
+   "want": [
+    "tax-case-law-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "put the mismatch schedule in a nice table in word with our letterhead",
+   "want": [
+    "docx"
+   ]
+  }
+ ],
+ "nothing": [
+  "what is the due date for gstr-3b for november again",
+  "ugh the portal was down the whole morning, so annoying",
+  "thanks, that works",
+  "my client keeps calling about the notice every hour, how do i politely tell him to relax lol",
+  "whats the difference between cgst and igst, explain like i am explaining to a first year article",
+  "can you suggest a good filter coffee place near t nagar",
+  "i need to take a break, back in 30 mins",
+  "what is the current repo rate",
+  "the reply i sent yesterday went through fine, just letting you know",
+  "how many days are there between 5 march and 20 june"
+ ]
+}

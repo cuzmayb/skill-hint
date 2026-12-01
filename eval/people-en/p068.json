@@ -1,0 +1,254 @@
+{
+ "who": "Crime novelist in Vermont, 61; uses Claude for plot continuity checks, character sheets and line edits, never for drafting prose",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including tracked changes, comments, headings and styles. Use when the user wants to produce or modify a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, fill forms, merge and split PDF files. Use when the user needs to read or manipulate a PDF document."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, filters and charts. Use for tabular data, trackers and calculations in .xlsx files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes and images. Use when the user wants a slide deck."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source web research pass on a topic and return a cited report. Use for in-depth questions that need many sources cross-checked."
+  },
+  {
+   "name": "manuscript-continuity",
+   "desc": "Check a long manuscript for continuity errors: character details, timeline slips, object and location consistency, and who knows what when. Produces a list of conflicts with chapter references."
+  },
+  {
+   "name": "character-sheet",
+   "desc": "Build and maintain structured character profiles for fiction: appearance, voice, backstory, relationships, motivations and arc notes. Keeps one sheet per character and flags changes."
+  },
+  {
+   "name": "line-edit",
+   "desc": "Line-edit prose for rhythm, word choice, repetition, filler words and clarity without rewriting the author's voice. Returns suggested changes as tracked-style edits."
+  },
+  {
+   "name": "copyedit-style",
+   "desc": "Copyedit for grammar, punctuation, spelling and consistency against a house style sheet such as Chicago. Maintains a running style sheet of names, hyphenation and spelling choices."
+  },
+  {
+   "name": "timeline-builder",
+   "desc": "Build a dated timeline of story events from notes or chapters, in-world and narrative order, with day-of-week and elapsed-time checks. Useful for mysteries where alibis and sequences matter."
+  },
+  {
+   "name": "story-bible",
+   "desc": "Maintain a story bible for a book or series: settings, recurring characters, rules of the world, running facts and unresolved threads."
+  },
+  {
+   "name": "plot-outline",
+   "desc": "Organize scenes and chapters into an outline with beats, reveals and clue placement. Helps check pacing and where each plot thread is set up and paid off."
+  },
+  {
+   "name": "clue-tracker",
+   "desc": "Track clues, red herrings, suspects and reveals across a mystery plot, showing where each clue is planted and when the reader should be able to solve it."
+  },
+  {
+   "name": "forensics-reference",
+   "desc": "Look up how police procedure and forensic science work in practice, such as autopsy, evidence handling, chain of custody and investigation steps, with notes on what is realistic versus TV."
+  },
+  {
+   "name": "deep-research:fact-check",
+   "desc": "Verify specific factual claims against reliable sources and report what is confirmed, disputed or unsupported, with links."
+  },
+  {
+   "name": "vermont-setting-notes",
+   "desc": "Reference notes on Vermont places, towns, climate, seasons, roads, local institutions and dialect for fiction set in New England."
+  },
+  {
+   "name": "query-letter",
+   "desc": "Draft and polish query letters, synopses and one-page pitches to literary agents. Includes agent submission tracking."
+  },
+  {
+   "name": "submission-tracker",
+   "desc": "Track submissions of manuscripts and short stories to agents and magazines: dates sent, responses, follow-ups and deadlines in a spreadsheet."
+  },
+  {
+   "name": "beta-reader-feedback",
+   "desc": "Collect and summarize notes from beta readers, group repeated comments by chapter and theme, and flag points where several readers disagree."
+  },
+  {
+   "name": "scrivener-export",
+   "desc": "Convert Scrivener project exports and compiled text into clean .docx or .md files with chapter breaks preserved."
+  },
+  {
+   "name": "dialogue-polish",
+   "desc": "Review dialogue for voice distinction between characters, tags, beats and overuse of adverbs, and point out lines that sound alike."
+  },
+  {
+   "name": "word-count-tracker",
+   "desc": "Log daily word counts and revision progress, calculate pace toward a deadline and chart progress by chapter."
+  },
+  {
+   "name": "reading-notes",
+   "desc": "Summarize books and articles into short reading notes with key quotes and page references."
+  },
+  {
+   "name": "email-draft",
+   "desc": "Draft concise professional emails and replies in a requested tone."
+  },
+  {
+   "name": "legal-terms-reference",
+   "desc": "Explain criminal law terms and court procedure such as arraignment, bail, grand jury and plea, in plain language for writers."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you go through chapters 1-30 and tell me if anywhere i have the sheriff driving the wrong truck or Dana's eye color changes",
+   "want": [
+    "manuscript-continuity"
+   ]
+  },
+  {
+   "q": "in ch 12 the body is found on a tuesday but ch 19 says the argument was the night before the funeral, which was friday. does the sequence even work",
+   "want": [
+    "manuscript-continuity",
+    "timeline-builder"
+   ]
+  },
+  {
+   "q": "make me a sheet for the new deputy, Ruth Plante, 34, divorced, ex-army mp, doesn't talk about her brother",
+   "want": [
+    "character-sheet"
+   ]
+  },
+  {
+   "q": "here's the paragraph. tighten it, i'm using 'just' and 'then' way too much. don't change how it sounds",
+   "want": [
+    "line-edit"
+   ]
+  },
+  {
+   "q": "which chapter do we first see the red barn key and does anyone mention it again before the reveal",
+   "want": [
+    "clue-tracker",
+    "manuscript-continuity"
+   ]
+  },
+  {
+   "q": "does a medical examiner actually take liver temp at the scene or is that tv nonsense",
+   "want": [
+    "forensics-reference"
+   ]
+  },
+  {
+   "q": "my detective finds a bloody knife in a snowbank, what does he do next so the evidence is still usable in court",
+   "want": [
+    "forensics-reference"
+   ]
+  },
+  {
+   "q": "can you check this whole file for hyphenation, i keep switching between 'cold case' and 'cold-case' and 'ok'/'okay'",
+   "want": [
+    "copyedit-style"
+   ]
+  },
+  {
+   "q": "need a one page pitch for the agent in new york, book 3 of the Harlan Pike series, 82k words",
+   "want": [
+    "query-letter"
+   ]
+  },
+  {
+   "q": "update my sheet: sent the manuscript to Barbara at Kestrel on Nov 3, she said 8 weeks",
+   "want": [
+    "submission-tracker"
+   ]
+  },
+  {
+   "q": "here are the notes from my three readers. what are they all complaining about",
+   "want": [
+    "beta-reader-feedback"
+   ]
+  },
+  {
+   "q": "turn the scrivener compile into a word file i can send to my editor, keep the chapter breaks",
+   "want": [
+    "scrivener-export",
+    "docx"
+   ]
+  },
+  {
+   "q": "do the two brothers sound too much alike in this scene? i can't tell anymore",
+   "want": [
+    "dialogue-polish"
+   ]
+  },
+  {
+   "q": "what would a vermont state police detective be doing the morning after a hunter finds remains near a logging road in mud season",
+   "want": [
+    "forensics-reference",
+    "vermont-setting-notes"
+   ]
+  },
+  {
+   "q": "how long would it take to drive from Montpelier to Newport in february with a snowstorm, and what roads",
+   "want": [
+    "vermont-setting-notes"
+   ]
+  },
+  {
+   "q": "remind me what the difference is between arraignment and a bail hearing, my defendant is in custody wed night",
+   "want": [
+    "legal-terms-reference"
+   ]
+  },
+  {
+   "q": "how many words did i write this week and am i on pace to finish the draft by march 1",
+   "want": [
+    "word-count-tracker"
+   ]
+  },
+  {
+   "q": "set up a spreadsheet of all my suspects with columns for motive, alibi, and whether they lie in act 2",
+   "want": [
+    "xlsx",
+    "clue-tracker"
+   ]
+  },
+  {
+   "q": "i want to know if there was a real 1970s case where someone was convicted without a body found in new england",
+   "want": [
+    "deep-research",
+    "deep-research:fact-check"
+   ]
+  },
+  {
+   "q": "rework the order of scenes in part two so the reader learns about the sister before the lawyer shows up",
+   "want": [
+    "plot-outline"
+   ]
+  },
+  {
+   "q": "ugh my knee is killing me today after that hike",
+   "nothing": true,
+   "want": []
+  },
+  {
+   "q": "what's a good name for a golden retriever puppy",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "ugh my knee is killing me today after that hike",
+  "what's a good name for a golden retriever puppy",
+  "just finished my coffee, ready to start",
+  "is it ok if i take a break for lunch first",
+  "my sister's coming up from boston for the weekend",
+  "what year did vermont become a state",
+  "how do you spell 'accommodate'",
+  "the weather here is awful, the roads are covered in ice",
+  "my editor said she liked the last chapter, nice day",
+  "can you recommend a good book about birds of new england"
+ ]
+}

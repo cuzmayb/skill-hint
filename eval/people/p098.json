@@ -1,0 +1,296 @@
+{
+ "who": "육아 중인 30대 전업주부. 이유식 식단, 어린이집 서류, 아이 질문 대답",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) including letters, forms, and formatted reports with tables and headings."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, fill, merge, split, and extract text or form fields from PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, images, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Build and edit Excel spreadsheets with formulas, tables, and charts. Good for budgets, trackers, and schedules."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that produces a cited summary report on a topic. Use for in-depth questions that need comparing several sources."
+  },
+  {
+   "name": "baby-food-planner",
+   "desc": "Plan weekly baby food (이유식) menus by stage (초기/중기/후기/완료기) with ingredient lists, portions, and shopping lists."
+  },
+  {
+   "name": "이유식-재료-체크",
+   "desc": "아기 월령별로 먹여도 되는 재료와 피해야 할 재료, 알레르기 주의 식재료를 확인해 줍니다. 새 재료 도입 일정 기록에도 사용합니다."
+  },
+  {
+   "name": "meal-prep-batch",
+   "desc": "Turn a weekly menu into a batch-cooking plan: what to cook, how to portion and freeze, and reheating notes."
+  },
+  {
+   "name": "grocery-list",
+   "desc": "Build a grocery shopping list from recipes or a meal plan, grouped by store section with quantities merged."
+  },
+  {
+   "name": "daycare-forms",
+   "desc": "Fill out and organize daycare enrollment and admission paperwork such as application forms, health records, and pickup authorization."
+  },
+  {
+   "name": "어린이집-서류-도우미",
+   "desc": "어린이집 입소 신청서, 건강검진 확인서, 투약 의뢰서, 귀가 동의서 같은 서류 작성 요령을 알려주고 빈칸을 채울 문장을 만들어 줍니다."
+  },
+  {
+   "name": "form-filler",
+   "desc": "Extract fields from scanned or PDF forms and fill them in from details the user provides, keeping a reusable profile of personal info."
+  },
+  {
+   "name": "parenting-qa",
+   "desc": "Answer children's everyday questions (why is the sky blue, where do babies come from) in age-appropriate, simple language with a short story or analogy."
+  },
+  {
+   "name": "kids-story-writer",
+   "desc": "Write short bedtime stories and picture-book style tales tailored to a child's age, name, and favorite things."
+  },
+  {
+   "name": "아이-발달-체크",
+   "desc": "월령별 발달 이정표(뒤집기, 걷기, 말문 트임 등)와 영유아 건강검진 시기를 정리해 주는 스킬입니다."
+  },
+  {
+   "name": "vaccine-schedule",
+   "desc": "Track infant and toddler vaccination schedules, upcoming shots, and checkup dates, and create a calendar-friendly list."
+  },
+  {
+   "name": "household-budget",
+   "desc": "Track monthly household spending, categorize expenses, and summarize where money went with simple charts."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate between Korean and English while keeping tone natural; useful for notices, emails, and children's book text."
+  },
+  {
+   "name": "notice-summarizer",
+   "desc": "Summarize long school or daycare notices (가정통신문) into key dates, things to bring, and deadlines."
+  },
+  {
+   "name": "calendar-planner",
+   "desc": "Turn events and deadlines into a weekly schedule and reminders, including recurring family routines."
+  },
+  {
+   "name": "recipe-scaler",
+   "desc": "Scale recipes up or down and convert units (g, ml, cups, spoons) for small portions or adult meals."
+  },
+  {
+   "name": "photo-album-maker",
+   "desc": "Organize baby photos by month into a layout and write short captions for printed photo books or growth albums."
+  },
+  {
+   "name": "우리집-장보기-최저가",
+   "desc": "온라인 마트와 쇼핑몰에서 기저귀, 분유, 식재료 가격을 비교하고 가장 저렴한 구매처를 찾아 줍니다."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft polite emails and messages, such as notes to teachers, daycare directors, or pediatric clinics."
+  },
+  {
+   "name": "nutrition-calc",
+   "desc": "Estimate calories, protein, iron, and other nutrients for a dish or a day of meals, with age-based targets for infants and toddlers."
+  },
+  {
+   "name": "deep-research-kr",
+   "desc": "한국어 자료 중심으로 육아 정보, 정책, 지원금(아동수당, 부모급여 등)을 조사해 출처와 함께 정리합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "다음 주 이유식 식단 좀 짜줘. 우리 애 7개월이라 중기 시작했어",
+   "want": [
+    "baby-food-planner",
+    "이유식-재료-체크"
+   ]
+  },
+  {
+   "q": "소고기 미음 말고 닭고기도 이제 시작해도 돼? 알레르기 걱정돼서",
+   "want": [
+    "이유식-재료-체크"
+   ]
+  },
+  {
+   "q": "일요일에 몰아서 만들어서 얼려두고 싶은데 어떻게 하면 효율적일까",
+   "want": [
+    "meal-prep-batch",
+    "baby-food-planner"
+   ]
+  },
+  {
+   "q": "위에 식단에서 장볼 거 목록으로 뽑아줘. 마트 코너별로",
+   "want": [
+    "grocery-list"
+   ]
+  },
+  {
+   "q": "어린이집 입소 서류 내일까지 내야 하는데 건강검진 확인서랑 투약의뢰서 뭐 적어야 하는지 모르겠어",
+   "want": [
+    "어린이집-서류-도우미",
+    "daycare-forms"
+   ]
+  },
+  {
+   "q": "이 PDF 신청서 빈칸에 우리 아이 정보 넣어줘야 해",
+   "want": [
+    "pdf",
+    "form-filler",
+    "daycare-forms"
+   ]
+  },
+  {
+   "q": "어린이집에서 온 가정통신문 너무 길어서 안 읽히는데 요점만 알려줘",
+   "want": [
+    "notice-summarizer"
+   ]
+  },
+  {
+   "q": "아이가 \"엄마, 하늘은 왜 파래?\" 하고 물어보는데 4살한테 어떻게 설명해줘?",
+   "want": [
+    "parenting-qa"
+   ]
+  },
+  {
+   "q": "자기 전에 읽어줄 이야기 하나만 만들어줘. 공룡 좋아하는 5살이야",
+   "want": [
+    "kids-story-writer"
+   ]
+  },
+  {
+   "q": "우리 딸 10개월인데 아직 못 기어다녀도 괜찮은 건가",
+   "want": [
+    "아이-발달-체크"
+   ]
+  },
+  {
+   "q": "예방접종 언제 맞아야 하는지 한눈에 정리해줘",
+   "want": [
+    "vaccine-schedule"
+   ]
+  },
+  {
+   "q": "이번 달 생활비 너무 많이 나간 거 같은데 어디에 썼는지 정리 좀",
+   "want": [
+    "household-budget",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "부모급여랑 아동수당 올해 얼마 나오는지 정확한 자료로 찾아봐줘",
+   "want": [
+    "deep-research-kr",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "선생님께 내일 아파서 못 간다고 정중하게 문자 쓰고 싶어",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "기저귀 제일 싸게 파는 데 비교해줘",
+   "want": [
+    "우리집-장보기-최저가"
+   ]
+  },
+  {
+   "q": "이 이유식 레시피 아기 1회분으로 줄여줘. 원래 4인분이야",
+   "want": [
+    "recipe-scaler"
+   ]
+  },
+  {
+   "q": "오늘 먹인 거 철분이랑 단백질 충분한지 계산해줘",
+   "want": [
+    "nutrition-calc"
+   ]
+  },
+  {
+   "q": "돌 앨범 만들려고 하는데 사진 월별로 정리하고 문구 좀 넣고 싶어",
+   "want": [
+    "photo-album-maker"
+   ]
+  },
+  {
+   "q": "어린이집 알림장에 영어 공지 올라왔는데 한국어로 해줘",
+   "want": [
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "이번 주 병원 예약이랑 어린이집 상담 일정 한 주 달력으로 정리해줘",
+   "want": [
+    "calendar-planner"
+   ]
+  },
+  {
+   "q": "어린이집 준비물 목록 엑셀로 만들어서 체크할 수 있게 해줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "오늘 하루 너무 정신없었다 ㅠㅠ",
+   "want": []
+  },
+  {
+   "q": "밥 먹이는데 자꾸 뱉어서 진짜 힘들다",
+   "want": []
+  },
+  {
+   "q": "어린이집 가는 길에 비 온다는데 우산 챙겨야 할까",
+   "want": []
+  },
+  {
+   "q": "아기 낮잠 시간 서류 말고 그냥 보통 몇 시간 자는 게 평균이야?",
+   "want": []
+  },
+  {
+   "q": "이번 주 식단 뭐 먹을지 모르겠다 날씨도 더운데",
+   "want": []
+  },
+  {
+   "q": "다음 달에 오빠가 휴가라서 같이 놀러 갈 만한 데 추천해줘",
+   "want": []
+  },
+  {
+   "q": "우리 애 이름 지을 때 한자 뜻 좋은 거 뭐 있었지? 갑자기 궁금",
+   "want": []
+  },
+  {
+   "q": "오늘 PDF 파일 하도 많이 봐서 눈이 아프네",
+   "want": []
+  },
+  {
+   "q": "예방접종 맞고 나서 열나는 건 보통 몇 시간 가?",
+   "want": []
+  },
+  {
+   "q": "엄마 생신 선물로 뭐 사면 좋을까 계획은 아직 없어",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 하루 너무 정신없었다 ㅠㅠ",
+  "밥 먹이는데 자꾸 뱉어서 진짜 힘들다",
+  "어린이집 가는 길에 비 온다는데 우산 챙겨야 할까",
+  "아기 낮잠 시간 서류 말고 그냥 보통 몇 시간 자는 게 평균이야?",
+  "이번 주 식단 뭐 먹을지 모르겠다 날씨도 더운데",
+  "다음 달에 오빠가 휴가라서 같이 놀러 갈 만한 데 추천해줘",
+  "우리 애 이름 지을 때 한자 뜻 좋은 거 뭐 있었지? 갑자기 궁금",
+  "오늘 PDF 파일 하도 많이 봐서 눈이 아프네",
+  "예방접종 맞고 나서 열나는 건 보통 몇 시간 가?",
+  "엄마 생신 선물로 뭐 사면 좋을까 계획은 아직 없어"
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "who": "Pre-sales solutions consultant in Gurgaon; uses Claude to turn customer requirements into architecture slides and demo scripts",
+ "skills": [
+  {
+   "name": "pptx",
+   "desc": "Create, edit and restyle PowerPoint decks (.pptx) with layouts, speaker notes and consistent theming. Use when building or modifying slide presentations."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes and templates. Use for proposals, SOWs and written reports."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Build and analyse Excel spreadsheets with formulas, pivots and charts. Use for sizing models, cost sheets and comparison matrices."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, fill forms and merge or split PDF files. Use when a task involves reading or producing PDFs."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and produce a cited report on a topic, vendor or market. Use for competitive and technology landscape questions."
+  },
+  {
+   "name": "architecture-diagrams",
+   "desc": "Generate solution architecture diagrams (logical, deployment, data flow) from a plain description, exported as editable shapes or Mermaid. Use when turning requirements into a visual architecture."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Write and render Mermaid flowcharts, sequence diagrams and ER diagrams from text. Use for quick technical diagrams in docs or slides."
+  },
+  {
+   "name": "requirements-analysis",
+   "desc": "Break customer RFP or discovery notes into functional and non-functional requirements, assumptions and open questions. Use to structure messy customer asks."
+  },
+  {
+   "name": "rfp-response",
+   "desc": "Draft answers to RFP/RFI questionnaires and compliance matrices using a company's past responses and product docs. Use when responding to tenders."
+  },
+  {
+   "name": "demo-script-writer",
+   "desc": "Write step-by-step product demo scripts with talk track, click path, expected outcomes and fallback plans. Use to prepare customer demos and PoC walkthroughs."
+  },
+  {
+   "name": "poc-planner",
+   "desc": "Plan proof-of-concept engagements with scope, success criteria, timeline, resources and exit criteria. Use when scoping a PoC or pilot."
+  },
+  {
+   "name": "solution-sizing",
+   "desc": "Estimate infrastructure and licensing sizing for a solution from user counts, volumes and SLAs. Use for T-shirt sizing and BoM drafts."
+  },
+  {
+   "name": "cost-estimator",
+   "desc": "Build cloud and on-prem TCO and cost comparisons across AWS, Azure and GCP with assumptions listed. Use for pricing and budget discussions."
+  },
+  {
+   "name": "competitive-battlecard",
+   "desc": "Create competitor battlecards with strengths, weaknesses, landmines and objection handling. Use to prepare for competitive deals."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw call transcripts or notes into summaries, action items and follow-up emails. Use after discovery calls and workshops."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails and follow-ups with a chosen tone for customers and internal stakeholders."
+  },
+  {
+   "name": "api-spec-reader",
+   "desc": "Read OpenAPI/Swagger specs and summarise endpoints, auth and integration patterns. Use when mapping a customer's systems to an integration design."
+  },
+  {
+   "name": "security-questionnaire",
+   "desc": "Answer customer security and compliance questionnaires (ISO 27001, SOC 2, GDPR, data residency) from approved policy text."
+  },
+  {
+   "name": "integration-patterns",
+   "desc": "Recommend integration approaches (REST, events, ETL, iPaaS) for connecting enterprise systems such as SAP, Salesforce and legacy databases."
+  },
+  {
+   "name": "slide-storyline",
+   "desc": "Turn a rough pitch idea into a slide-by-slide storyline with titles, key messages and visuals. Use before building a deck."
+  },
+  {
+   "name": "html-artifacts",
+   "desc": "Create clickable HTML mockups and interactive prototypes for demos and wireframes."
+  },
+  {
+   "name": "gws:calendar",
+   "desc": "Read and create Google Calendar events, find free slots and schedule meetings."
+  },
+  {
+   "name": "excalidraw-sketch",
+   "desc": "Produce hand-drawn style whiteboard sketches of systems and flows for workshops and quick customer discussions."
+  },
+  {
+   "name": "translation-localise",
+   "desc": "Translate and localise business content between English and Hindi, keeping technical terms intact."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got the rfp from the bank today, 80 pages. can you pull out all the must-haves and what's unclear so i can send questions back",
+   "want": [
+    "requirements-analysis",
+    "pdf"
+   ]
+  },
+  {
+   "q": "make me a 12 slide deck for the telco customer on our data platform, exec audience, keep it light on text",
+   "want": [
+    "pptx",
+    "slide-storyline"
+   ]
+  },
+  {
+   "q": "need a logical architecture for the discovery notes below, source systems -> ingestion -> lake -> BI. editable please",
+   "want": [
+    "architecture-diagrams"
+   ]
+  },
+  {
+   "q": "demo on thursday, 30 mins, they care about the approval workflow and audit trail. write me the script with what to click",
+   "want": [
+    "demo-script-writer"
+   ]
+  },
+  {
+   "q": "how much would this cost on aws vs azure for 5000 users, 3 yr",
+   "want": [
+    "cost-estimator",
+    "solution-sizing",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "here's the transcript from yesterday's workshop, whats the actions and who owns what",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "customer wants a 4 week pilot before signing. help me define what success looks like and the plan",
+   "want": [
+    "poc-planner"
+   ]
+  },
+  {
+   "q": "they're also talking to a competitor, need to know where we're weak and what to say if they bring up pricing",
+   "want": [
+    "competitive-battlecard",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "write sequence diagram for the login flow with SSO and the token refresh, mermaid",
+   "want": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "fill the compliance matrix in this excel using our last 3 responses",
+   "want": [
+    "rfp-response",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "they sent a 200 question security questionnaire, data residency in india is the big one",
+   "want": [
+    "security-questionnaire"
+   ]
+  },
+  {
+   "q": "can u check this openapi json and tell me if we can plug it into their ERP without custom middleware",
+   "want": [
+    "api-spec-reader",
+    "integration-patterns"
+   ]
+  },
+  {
+   "q": "send a followup mail to the CTO thanking for the call and attaching the proposal, polite but not too formal",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "draft the SOW for the implementation phase, 3 milestones, assumptions and exclusions",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "block 1 hour with rahul and the delivery lead sometime next week, afternoons preferably",
+   "want": [
+    "gws:calendar"
+   ]
+  },
+  {
+   "q": "customer's team in pune wants the summary in hindi too, keep the tech terms in english",
+   "want": [
+    "translation-localise"
+   ]
+  },
+  {
+   "q": "do a quick landscape of vendors doing API gateways for BFSI, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "need a clickable mockup of the dashboard so they can see the flow before we have the real thing",
+   "want": [
+    "html-artifacts"
+   ]
+  },
+  {
+   "q": "every monday morning remind me to refresh the pipeline sizing numbers",
+   "want": [
+    "schedule"
+   ]
+  },
+  {
+   "q": "sketch the current state landscape on a whiteboard style for tomorrow's workshop, rough is fine",
+   "want": [
+    "excalidraw-sketch",
+    "architecture-diagrams"
+   ]
+  }
+ ],
+ "nothing": [
+  "whats the difference between kafka and rabbitmq in simple words",
+  "ugh the customer pushed the demo again, third time this month",
+  "what's the time in singapore right now",
+  "thanks, that helps",
+  "i just finished the deck review with my manager, she liked the architecture part",
+  "is the gurgaon metro running late tonight, anyone know",
+  "the pdf you gave earlier opened fine btw",
+  "what does SLA stand for again in this context, uptime or response time",
+  "my spreadsheet laptop is so slow today, need a new one soon",
+  "which is better for lunch near cyber hub, any idea"
+ ]
+}

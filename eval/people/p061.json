@@ -1,0 +1,254 @@
+{
+ "who": "특수교사 6년차. 개별화교육계획(IEP) 문서 작성과 활동 자료 만들기",
+ "skills": [
+  {
+   "name": "iep-writer",
+   "desc": "개별화교육계획(IEP) 초안을 작성합니다. 현행 수준, 장단기 목표, 평가 계획, 지원 내용을 학생 특성에 맞춰 구조화해 줍니다."
+  },
+  {
+   "name": "special-ed-goal-bank",
+   "desc": "Generate measurable annual and short-term objectives for students with disabilities, aligned to Korean special education curriculum domains (basic academic skills, daily living, social skills, communication)."
+  },
+  {
+   "name": "present-level-summary",
+   "desc": "Draft present levels of performance (현행 수준) statements from assessment results, observation notes, and parent interviews."
+  },
+  {
+   "name": "aba-behavior-plan",
+   "desc": "Create behavior intervention plans (BIP) using ABA principles: ABC data analysis, function hypothesis, replacement behaviors, reinforcement schedules."
+  },
+  {
+   "name": "positive-behavior-support",
+   "desc": "긍정적 행동지원(PBS) 계획서를 작성합니다. 문제행동의 기능을 분석하고 예방 전략, 대체행동 교수, 강화 방안을 정리합니다."
+  },
+  {
+   "name": "aac-visual-supports",
+   "desc": "Make visual schedules, PECS-style picture cards, choice boards, and social stories for students with autism or limited verbal communication."
+  },
+  {
+   "name": "social-story-maker",
+   "desc": "사회적 이야기(Social Story) 를 학생 상황에 맞게 작성합니다. 쉬운 문장과 그림 배치 가이드를 함께 제공합니다."
+  },
+  {
+   "name": "easy-read-adapter",
+   "desc": "Rewrite text at a simplified reading level (easy-read / 쉬운 글) with short sentences, plain vocabulary, and pictogram placement suggestions for learners with intellectual disabilities."
+  },
+  {
+   "name": "task-analysis-builder",
+   "desc": "Break a daily living or vocational skill into teachable steps and produce a task analysis checklist with prompting levels and data sheet."
+  },
+  {
+   "name": "worksheet-generator",
+   "desc": "Create printable worksheets and activity sheets (matching, tracing, sorting, number sense) with large fonts and adjustable difficulty for differentiated instruction."
+  },
+  {
+   "name": "lesson-plan-designer",
+   "desc": "교수·학습 과정안과 수업 지도안을 작성합니다. 통합학급 수업과 특수학급 개별 수업 모두 지원하며 수준별 수정 방안을 포함합니다."
+  },
+  {
+   "name": "universal-design-learning",
+   "desc": "Apply UDL principles to an existing lesson: suggest multiple means of representation, engagement, and expression, plus accommodations and modifications."
+  },
+  {
+   "name": "assessment-report-writer",
+   "desc": "Turn standardized test scores and observation data into a clear evaluation report (진단·평가 보고서) readable by parents and teachers."
+  },
+  {
+   "name": "parent-communication",
+   "desc": "Draft parent letters, 알림장 messages, and meeting scripts for consultation (상담). Handles sensitive topics with a warm, professional tone."
+  },
+  {
+   "name": "data-collection-sheet",
+   "desc": "Design progress monitoring data sheets and graphs for IEP goals: frequency counts, duration, percent correct, interval recording."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including tables, headers, and templates."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, charts, and formatting; useful for data tracking and attendance logs."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations and slide decks with layouts, images, and speaker notes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and fill PDF files."
+  },
+  {
+   "name": "hwp-converter",
+   "desc": "한글(HWP/HWPX) 문서를 docx나 텍스트로 변환하고, 공문서 양식에 맞춰 내용을 옮겨 줍니다."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a topic and produce a cited report; good for literature reviews and evidence-based practice summaries."
+  },
+  {
+   "name": "canva-design",
+   "desc": "Design posters, cards, and printable class materials in Canva from a text brief."
+  },
+  {
+   "name": "transition-plan",
+   "desc": "전환교육 계획(진로·직업·자립생활)을 수립합니다. 졸업 후 목표, 지역사회 연계기관, 현장실습 일정을 포함합니다."
+  },
+  {
+   "name": "sensory-regulation-plan",
+   "desc": "Build sensory diet and self-regulation plans: calm-down corner setup, sensory break schedules, zones-of-regulation style activities."
+  }
+ ],
+ "cases": [
+  {
+   "q": "우리 반 민준이 다음 주 IEP 회의인데 현행 수준이랑 장기목표 초안 좀 잡아줘. 자폐 스펙트럼이고 읽기는 낱말 수준이야",
+   "want": [
+    "iep-writer",
+    "present-level-summary",
+    "special-ed-goal-bank"
+   ]
+  },
+  {
+   "q": "학생이 수업 중에 자꾸 책상 밀치고 소리 지르는데 ABC 기록 정리해서 행동중재 계획 세워야 돼요",
+   "want": [
+    "aba-behavior-plan",
+    "positive-behavior-support"
+   ]
+  },
+  {
+   "q": "점심시간 줄 서기 어려워하는 애한테 쓸 사회적 이야기 하나 만들어줘",
+   "want": [
+    "social-story-maker",
+    "aac-visual-supports"
+   ]
+  },
+  {
+   "q": "손 씻기를 단계별로 가르치고 싶은데 각 단계 프롬프트 수준이랑 체크표 같이 만들어 주세요",
+   "want": [
+    "task-analysis-builder",
+    "data-collection-sheet"
+   ]
+  },
+  {
+   "q": "이 알림 글 학생들이 읽을 수 있게 쉬운 문장으로 바꿔줘. 그림 넣을 자리도 표시해주고",
+   "want": [
+    "easy-read-adapter"
+   ]
+  },
+  {
+   "q": "받아쓰기 어려운 아이용 활동지 A4 한 장짜리 만들어줘. 글씨 크게, 따라쓰기 위주로",
+   "want": [
+    "worksheet-generator"
+   ]
+  },
+  {
+   "q": "웍스시트 말고 자석 붙이는 시간표 카드 만들려고 하는데 하루 일과 그림카드 어떻게 구성할까",
+   "want": [
+    "aac-visual-supports"
+   ]
+  },
+  {
+   "q": "위크 검사 결과 점수표 있는데 학부모님이 이해하실 수 있게 평가 결과 보고서로 풀어서 써줘",
+   "want": [
+    "assessment-report-writer"
+   ]
+  },
+  {
+   "q": "어머님이 요즘 집에서 학교 얘기를 전혀 안 한다고 걱정하시는데 상담 때 어떻게 말씀드리면 좋을지 스크립트 부탁드려요",
+   "want": [
+    "parent-communication"
+   ]
+  },
+  {
+   "q": "IEP 목표별 진전도 매주 기록할 시트 만들어서 그래프까지 자동으로 나오게 하고 싶어",
+   "want": [
+    "data-collection-sheet",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "교육청에서 받은 hwp 양식에 내용 옮겨야 하는데 docx로 먼저 바꿔줄 수 있어?",
+   "want": [
+    "hwp-converter",
+    "docx"
+   ]
+  },
+  {
+   "q": "통합학급 국어 수업인데 우리 아이만 따라가기 힘들어해서 수업 수정안 짜야 해요",
+   "want": [
+    "universal-design-learning",
+    "lesson-plan-designer"
+   ]
+  },
+  {
+   "q": "고등부 3학년 졸업 후 진로 계획 세워야 하는데 현장실습 연계할 기관이랑 일정 포함해서 정리해줘",
+   "want": [
+    "transition-plan"
+   ]
+  },
+  {
+   "q": "쉬는 시간마다 몸 흔들고 귀 막는 애가 있어서 진정 코너랑 감각 휴식 스케줄 짜보려고",
+   "want": [
+    "sensory-regulation-plan"
+   ]
+  },
+  {
+   "q": "연수 자료로 쓸 근거기반 실제 중재 사례 논문들 정리해서 보고서로 만들어줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "특수학급 공개수업 PPT 15장 정도 만들어줘. 발표자 노트도 넣고",
+   "want": [
+    "pptx",
+    "lesson-plan-designer"
+   ]
+  },
+  {
+   "q": "학부모 설명회 안내 포스터 예쁘게 하나 만들어 주세요",
+   "want": [
+    "canva-design"
+   ]
+  },
+  {
+   "q": "이 PDF 검사 결과지에서 점수 부분만 뽑아서 표로 정리해줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "단기목표를 측정 가능하게 다시 써야 하는데 '수 개념 이해하기' 이런 거 말고 구체적으로 5개만",
+   "want": [
+    "special-ed-goal-bank",
+    "iep-writer"
+   ]
+  },
+  {
+   "q": "문제행동 선행사건이랑 결과 기록한 거 보고 기능이 뭔지 가설 세워줘",
+   "want": [
+    "aba-behavior-plan",
+    "positive-behavior-support"
+   ]
+  },
+  {
+   "q": "학기 말 생활기록부용으로 아이 한 학기 변화 정리하고 싶은데 관찰 메모가 흩어져 있어서",
+   "want": [
+    "present-level-summary",
+    "assessment-report-writer"
+   ]
+  }
+ ],
+ "nothing": [
+  "내일 날씨 어때? 우산 챙겨야 하나",
+  "점심 뭐 먹을지 모르겠다 추천 좀",
+  "오늘 수업 너무 힘들었다ㅠㅠ 애들이 다 에너지 폭발",
+  "특수교사 임용 경쟁률 올해 얼마였는지 알아?",
+  "파이썬에서 리스트 정렬하는 법 기억 안 나네",
+  "우리 학교 근처에 맛있는 카페 있을까?",
+  "방학 때 제주도 갈까 생각 중인데 렌터카 꼭 필요할까?",
+  "오늘 아이들 평가 끝나서 홀가분하다 ㅎㅎ",
+  "사회적 거리두기 용어가 영어로 뭐였지?",
+  "docx랑 doc 확장자 차이가 뭐야? 그냥 궁금해서"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "who": "Freelance translator in Valencia working Spanish to English on legal and tourism texts; uses Claude for terminology lists and second-opinion drafts",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including tracked changes, comments, headings and tables. Use when the user mentions Word files, reports or letters."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and fill PDF files. Use when working with PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations and slide decks, with layouts, speaker notes and templates."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets: formulas, formatting, charts and CSV import. Use for any tabular data task."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for in-depth questions that need several sources compared."
+  },
+  {
+   "name": "legal-translation-glossary",
+   "desc": "Build bilingual legal terminology glossaries from source texts, with term, equivalent, jurisdiction note and usage example. Handles contracts, deeds, court rulings and statutes."
+  },
+  {
+   "name": "termbase-builder",
+   "desc": "Extract candidate terms from source documents and export a clean termbase in TBX, CSV or XLSX for import into CAT tools."
+  },
+  {
+   "name": "tmx-cleaner",
+   "desc": "Clean, deduplicate and merge translation memory files (TMX/XLIFF), fixing segment alignment and encoding problems."
+  },
+  {
+   "name": "translation-qa",
+   "desc": "Compare a source text and its translation segment by segment, flagging omissions, mistranslations, inconsistent terms, number and date errors and punctuation issues."
+  },
+  {
+   "name": "back-translation-check",
+   "desc": "Translate a finished target text back into the source language to expose meaning shifts and ambiguities, and report differences."
+  },
+  {
+   "name": "second-opinion-draft",
+   "desc": "Produce an independent alternative translation of a passage and explain how it differs from the existing draft, with notes on register and word choice."
+  },
+  {
+   "name": "spanish-legal-reference",
+   "desc": "Explain Spanish legal institutions and document types (escritura, poder notarial, nota simple, sentencia, recurso) with suggested English equivalents and caveats about no exact match."
+  },
+  {
+   "name": "sworn-translation-formatter",
+   "desc": "Format certified or sworn translations with translator's declaration, stamp placeholders, page numbering and source-document references."
+  },
+  {
+   "name": "tourism-copywriter",
+   "desc": "Write and polish destination, hotel and tour copy that reads naturally for English-speaking travellers, adapting tone and cultural references."
+  },
+  {
+   "name": "style-guide-checker",
+   "desc": "Check a text against a client style guide: British or American spelling, capitalisation, number formats, units and preferred terminology."
+  },
+  {
+   "name": "proofreading",
+   "desc": "Proofread English text for grammar, spelling, punctuation and consistency, returning tracked-style corrections with brief explanations."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Generate professional invoices and quotes for freelancers with per-word or per-hour rates, VAT lines and payment terms, exported to PDF or DOCX."
+  },
+  {
+   "name": "word-count-quote",
+   "desc": "Count words in source files and calculate translation quotes, including fuzzy-match discounts and repetitions from CAT analysis reports."
+  },
+  {
+   "name": "client-email-drafter",
+   "desc": "Draft polite professional emails to clients and agencies: quotes, deadline negotiation, queries about the source text and follow-ups."
+  },
+  {
+   "name": "spanish-english-false-friends",
+   "desc": "Look up Spanish-English false friends and tricky pairs, with examples in legal and tourism contexts."
+  },
+  {
+   "name": "web-research",
+   "desc": "Quickly search the web and summarise findings on a narrow question, with links to sources."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify references, laws and case citations against public databases and format them consistently."
+  },
+  {
+   "name": "date-number-normalizer",
+   "desc": "Convert and standardise dates, currencies, decimal separators and addresses between Spanish and English conventions."
+  },
+  {
+   "name": "subtitle-translator",
+   "desc": "Translate and time subtitle files (SRT, VTT) while respecting line length and reading speed."
+  },
+  {
+   "name": "ocr-scanned-docs",
+   "desc": "Extract text from scanned or photographed documents and clean up OCR errors, preserving layout where possible."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i have a 40 page compraventa contract in spanish, can you pull out all the legal terms and make me a glossary with english equivalents",
+   "want": [
+    "legal-translation-glossary",
+    "termbase-builder"
+   ]
+  },
+  {
+   "q": "client sent me a scanned escritura de poder as a jpg and the text is basically unreadable to me, can you get the text out",
+   "want": [
+    "ocr-scanned-docs"
+   ]
+  },
+  {
+   "q": "what's the closest english term for 'nota simple'? don't think there's an official one",
+   "want": [
+    "spanish-legal-reference"
+   ]
+  },
+  {
+   "q": "here's my translation of a sentencia and the original. check i didn't skip anything or mess up the dates and amounts",
+   "want": [
+    "translation-qa",
+    "date-number-normalizer"
+   ]
+  },
+  {
+   "q": "can you translate this paragraph back into spanish so i can see if the meaning drifted",
+   "want": [
+    "back-translation-check"
+   ]
+  },
+  {
+   "q": "my draft of this hotel blurb feels stiff. give me your own version and tell me where it differs",
+   "want": [
+    "second-opinion-draft",
+    "tourism-copywriter"
+   ]
+  },
+  {
+   "q": "need to make a sworn translation layout for a birth certificate, with the declaration at the end and stamp spot",
+   "want": [
+    "sworn-translation-formatter"
+   ]
+  },
+  {
+   "q": "the agency wants uk spelling and 'e-mail' hyphenated, can you run my text against their rules (pdf attached)",
+   "want": [
+    "style-guide-checker",
+    "pdf"
+   ]
+  },
+  {
+   "q": "my old tmx has loads of duplicates and some segments are shifted by one line, fix it pls",
+   "want": [
+    "tmx-cleaner"
+   ]
+  },
+  {
+   "q": "how much should i charge for 12,400 words, trados says 18% repetitions and some 85-94% fuzzies",
+   "want": [
+    "word-count-quote"
+   ]
+  },
+  {
+   "q": "write an invoice for the valencia tourism board, 3,200 words at 0.07 plus 21% IVA",
+   "want": [
+    "invoice-generator"
+   ]
+  },
+  {
+   "q": "reply to this agency asking if i can deliver by tomorrow, i want to say friday instead but nicely",
+   "want": [
+    "client-email-drafter"
+   ]
+  },
+  {
+   "q": "can you proofread this english version of a walking tour of the albufera, mostly looking for typos and commas",
+   "want": [
+    "proofreading"
+   ]
+  },
+  {
+   "q": "do a proper deep dive on how spanish courts treat 'cláusulas suelo' and how english sources translate that, with sources",
+   "want": [
+    "deep-research",
+    "spanish-legal-reference"
+   ]
+  },
+  {
+   "q": "convert all the 1.234,56 € style numbers and dd/mm/yyyy dates in this doc to english format",
+   "want": [
+    "date-number-normalizer"
+   ]
+  },
+  {
+   "q": "is 'actual' vs 'actually' and 'eventual' one of those traps? list me the ones i should watch in legal texts",
+   "want": [
+    "spanish-english-false-friends"
+   ]
+  },
+  {
+   "q": "turn this glossary into an excel sheet with columns for term, equivalent, note and source so i can import it",
+   "want": [
+    "xlsx",
+    "termbase-builder"
+   ]
+  },
+  {
+   "q": "client wants the final in word with my changes visible as tracked changes",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "check these citations in the ruling: are the STS numbers and dates real",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "i got an srt for a promo video of the fallas, translate it and keep lines short",
+   "want": [
+    "subtitle-translator"
+   ]
+  },
+  {
+   "q": "make a short deck for a client pitch showing my services for tourism boards",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "can you check the web for whether 'power of attorney' or 'general power' is more used for poder general in uk legal sites",
+   "want": [
+    "web-research",
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "ugh it's so hot in valencia today, 34 in october is crazy",
+  "what's the capital of australia again",
+  "thanks, that last answer was really useful",
+  "i'm taking a break, back in an hour",
+  "how do you say 'good morning' in catalan",
+  "my client in london pays so late, annoying lol",
+  "is it ok to use claude for a first pass or do agencies hate that",
+  "what time is it in new york right now",
+  "the pdf was a bit big but it opened fine in the end",
+  "i've been staring at this contract all day and my eyes hurt, any tip for a quick stretch"
+ ]
+}

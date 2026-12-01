@@ -1,0 +1,248 @@
+{
+ "who": "iOS developer in Toronto building a fitness app in Swift; uses Claude for SwiftUI questions, App Store copy and crash log triage",
+ "skills": [
+  {
+   "name": "swiftui-patterns",
+   "desc": "Best practices for building SwiftUI views, including state management with @State, @Binding, @Observable, navigation stacks, and view composition. Use when designing or refactoring SwiftUI screens."
+  },
+  {
+   "name": "swift-concurrency",
+   "desc": "Guidance on async/await, actors, Sendable, MainActor isolation and structured concurrency in Swift 6. Helps migrate completion handlers and fix data race warnings."
+  },
+  {
+   "name": "swiftdata-coredata",
+   "desc": "Persistence help for SwiftData and Core Data: model design, migrations, CloudKit sync, fetch performance and background contexts."
+  },
+  {
+   "name": "healthkit-integration",
+   "desc": "Work with HealthKit: requesting authorization, reading workouts, heart rate, steps and active energy samples, writing workouts, and background delivery with observer queries."
+  },
+  {
+   "name": "watchos-companion",
+   "desc": "Build Apple Watch companion apps with WatchConnectivity, workout sessions (HKWorkoutSession), complications and WidgetKit on watchOS."
+  },
+  {
+   "name": "swift-testing-xctest",
+   "desc": "Write unit and UI tests with Swift Testing and XCTest, including async tests, mocking dependencies, and snapshot tests for SwiftUI views."
+  },
+  {
+   "name": "crash-log-triage",
+   "desc": "Symbolicate and analyze iOS crash reports (.ips, .crash, Xcode Organizer, Crashlytics). Identifies the faulting thread, exception type, and likely root cause such as EXC_BAD_ACCESS or watchdog terminations."
+  },
+  {
+   "name": "instruments-profiling",
+   "desc": "Interpret Xcode Instruments traces for memory leaks, CPU hotspots, energy impact and SwiftUI view update performance. Suggests concrete fixes."
+  },
+  {
+   "name": "app-store-copy",
+   "desc": "Write App Store Connect metadata: app name, subtitle, keywords field, promotional text, description and what's new notes, within character limits and Apple's guidelines."
+  },
+  {
+   "name": "aso-keyword-research",
+   "desc": "App Store Optimization: keyword research, competitor comparison, ranking analysis and metadata A/B test ideas for iOS apps."
+  },
+  {
+   "name": "app-store-review-guidelines",
+   "desc": "Check an app against Apple's App Review Guidelines. Covers health data privacy, subscriptions, in-app purchase rules, privacy nutrition labels and common rejection reasons."
+  },
+  {
+   "name": "storekit-subscriptions",
+   "desc": "Implement in-app purchases and auto-renewable subscriptions with StoreKit 2: paywalls, free trials, offers, receipt validation and RevenueCat integration."
+  },
+  {
+   "name": "testflight-release",
+   "desc": "Prepare builds for TestFlight and release: Xcode Cloud and fastlane lanes, code signing, provisioning profiles, build numbers and release notes."
+  },
+  {
+   "name": "swift-code-review",
+   "desc": "Review Swift code for retain cycles, force unwraps, naming against the Swift API Design Guidelines, access control and unnecessary complexity."
+  },
+  {
+   "name": "privacy-policy-writer",
+   "desc": "Draft privacy policies and terms of service for mobile apps, including PIPEDA and GDPR language for health and fitness data."
+  },
+  {
+   "name": "localization-strings",
+   "desc": "Manage String Catalogs (.xcstrings), pluralization, and translations for app UI and App Store listings in French Canadian and other languages."
+  },
+  {
+   "name": "workout-plan-design",
+   "desc": "Design training programs and workout structures: sets, reps, progression, rest intervals and periodization, for use as app content or seed data."
+  },
+  {
+   "name": "app-analytics-sql",
+   "desc": "Write SQL and analyze retention, funnel and subscription metrics from product analytics exports such as Firebase, Mixpanel and App Store Connect sales reports."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including headings, tables, tracked changes and comments."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDFs, merge or split files, and fill forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations, including slide layouts, speaker notes and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot-style summaries and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Good for competitor, market and technology comparisons."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Help with git branching, rebasing, resolving merge conflicts, writing commit messages and pull request descriptions."
+  },
+  {
+   "name": "email-drafting",
+   "desc": "Draft and polish professional emails, including support replies, beta tester outreach and messages to app reviewers."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my swiftui list re-renders the whole thing every time one row's state changes, how do i stop that",
+   "want": [
+    "swiftui-patterns",
+    "instruments-profiling"
+   ]
+  },
+  {
+   "q": "got a crash from crashlytics, EXC_BAD_ACCESS on thread 4, can you tell me whats going on",
+   "want": [
+    "crash-log-triage"
+   ]
+  },
+  {
+   "q": "need a subtitle and keyword field for the app store, 30 chars and 100 chars, app is a strength training tracker",
+   "want": [
+    "app-store-copy",
+    "aso-keyword-research"
+   ]
+  },
+  {
+   "q": "how do i read the users resting heart rate for the last 7 days",
+   "want": [
+    "healthkit-integration"
+   ]
+  },
+  {
+   "q": "xcode is giving me 'Sending non-Sendable type risks causing data races' about 40 times after i turned on swift 6",
+   "want": [
+    "swift-concurrency"
+   ]
+  },
+  {
+   "q": "apple rejected my build saying 5.1.1 data collection, what do i do",
+   "want": [
+    "app-store-review-guidelines",
+    "privacy-policy-writer"
+   ]
+  },
+  {
+   "q": "want the workout to keep running on the watch when the phone is locked or out of range",
+   "want": [
+    "watchos-companion",
+    "healthkit-integration"
+   ]
+  },
+  {
+   "q": "write the what's new text for 2.4, we added apple watch support and fixed the timer bug",
+   "want": [
+    "app-store-copy"
+   ]
+  },
+  {
+   "q": "app is using 400mb after a 30 min workout session, feels like a leak somewhere",
+   "want": [
+    "instruments-profiling",
+    "swift-code-review"
+   ]
+  },
+  {
+   "q": "add a 7 day free trial to the yearly plan and show the paywall after onboarding",
+   "want": [
+    "storekit-subscriptions"
+   ]
+  },
+  {
+   "q": "migrating from core data to swiftdata, how do i handle the existing store",
+   "want": [
+    "swiftdata-coredata"
+   ]
+  },
+  {
+   "q": "can you look at this pr diff and tell me if anything looks off before i merge",
+   "want": [
+    "swift-code-review",
+    "code-review"
+   ]
+  },
+  {
+   "q": "need a 4 week push pull legs template i can seed into the app, beginner level",
+   "want": [
+    "workout-plan-design"
+   ]
+  },
+  {
+   "q": "xcode cloud keeps failing at signing, profile doesnt match the bundle id",
+   "want": [
+    "testflight-release"
+   ]
+  },
+  {
+   "q": "can you make a quick deck for my investor friend showing our retention numbers",
+   "want": [
+    "pptx",
+    "app-analytics-sql"
+   ]
+  },
+  {
+   "q": "here's the app store connect sales export, which week did trial to paid conversion drop",
+   "want": [
+    "xlsx",
+    "app-analytics-sql"
+   ]
+  },
+  {
+   "q": "write unit tests for my WorkoutViewModel, it calls a network client and a healthkit store",
+   "want": [
+    "swift-testing-xctest"
+   ]
+  },
+  {
+   "q": "need french canadian translations for the onboarding screens and plural rules for 'sets'",
+   "want": [
+    "localization-strings"
+   ]
+  },
+  {
+   "q": "look at who the top 5 competing fitness apps are and compare their pricing and features",
+   "want": [
+    "deep-research",
+    "aso-keyword-research"
+   ]
+  },
+  {
+   "q": "squash my last 6 commits and rebase onto main without breaking the merge",
+   "want": [
+    "git-workflow"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the capital of ontario lol i keep forgetting if its toronto",
+  "ugh long day, the raptors game was wild last night",
+  "how many calories are in a banana roughly",
+  "ok i'm taking a break, back in 20",
+  "thanks that worked",
+  "my coffee order is a flat white, what do you call that in italy",
+  "my sister is writing her thesis in a pdf and asked how long a page of single spaced text is in words",
+  "i hit a new personal best on deadlift today, 405 lbs",
+  "what time is it in london when its 3pm in toronto",
+  "remind me which month apple usually does the big wwdc keynote"
+ ]
+}

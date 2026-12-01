@@ -1,0 +1,255 @@
+{
+ "who": "Medical student in Accra; uses Claude to quiz on pharmacology, explain pathways and make revision schedules",
+ "skills": [
+  {
+   "name": "pharmacology-quiz",
+   "desc": "Generates MCQs, single-best-answer questions and short-answer drills on drug classes, mechanisms, adverse effects and interactions. Tracks weak topics and repeats them with increasing difficulty."
+  },
+  {
+   "name": "drug-mechanism-explainer",
+   "desc": "Explains how a drug acts at the receptor, enzyme or channel level and walks through the downstream signalling steps. Uses clear step-by-step text diagrams."
+  },
+  {
+   "name": "pathway-mapper",
+   "desc": "Draws biochemical and signalling pathways (glycolysis, RAAS, coagulation cascade, etc.) as annotated diagrams, with enzymes, inhibitors and clinical correlations marked."
+  },
+  {
+   "name": "revision-planner",
+   "desc": "Builds day-by-day revision timetables around exam dates, available hours and topic difficulty. Reschedules when sessions are missed."
+  },
+  {
+   "name": "anki-flashcards",
+   "desc": "Turns notes, lectures or textbook passages into spaced-repetition flashcards (basic and cloze) ready to import into Anki."
+  },
+  {
+   "name": "spaced-repetition-scheduler",
+   "desc": "Plans review intervals for topics using spaced repetition principles and outputs a calendar of what to revisit and when."
+  },
+  {
+   "name": "clinical-case-simulator",
+   "desc": "Runs interactive patient cases for history, examination, investigation and management practice, with feedback on reasoning at each step."
+  },
+  {
+   "name": "osce-practice",
+   "desc": "Prepares OSCE stations with mark schemes: history taking, examination steps, communication skills and procedures. Plays the examiner or patient on request."
+  },
+  {
+   "name": "medical-mnemonics",
+   "desc": "Creates memorable mnemonics, acronyms and memory palaces for lists such as cranial nerves, drug side effects and diagnostic criteria."
+  },
+  {
+   "name": "lecture-notes-summarizer",
+   "desc": "Condenses lecture slides, transcripts or textbook chapters into structured revision notes with headings, tables and high-yield points."
+  },
+  {
+   "name": "drug-interaction-checker",
+   "desc": "Looks up and explains interactions between drugs, including CYP450 effects, QT prolongation and serotonin syndrome risk, with severity ratings."
+  },
+  {
+   "name": "dosing-calculator",
+   "desc": "Works through weight-based dosing, infusion rates and unit conversions step by step, flagging common calculation errors."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Searches PubMed and summarises abstracts, trial designs and key findings for a clinical question."
+  },
+  {
+   "name": "evidence-appraisal",
+   "desc": "Critically appraises papers using CASP and GRADE-style checklists: bias, sample size, confidence intervals and applicability."
+  },
+  {
+   "name": "statistics-tutor",
+   "desc": "Explains biostatistics concepts such as sensitivity, specificity, NNT, p-values and survival curves with worked examples."
+  },
+  {
+   "name": "anatomy-explainer",
+   "desc": "Describes anatomical structures, relations, blood supply and innervation, with clinical relevance and common exam angles."
+  },
+  {
+   "name": "differential-diagnosis",
+   "desc": "Builds a structured differential from symptoms, signs and results, ranked by likelihood with red flags highlighted."
+  },
+  {
+   "name": "ghana-stg-guidelines",
+   "desc": "References the Ghana Standard Treatment Guidelines and Essential Medicines List for local first-line treatment of common conditions."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conducts multi-step web research on a topic and produces a cited report with sources and a summary of findings."
+  },
+  {
+   "name": "docx",
+   "desc": "Creates and edits Word documents with headings, tables, and formatting."
+  },
+  {
+   "name": "pdf",
+   "desc": "Reads, extracts and summarises PDF files such as past papers, textbooks and guidelines."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds PowerPoint presentations from outlines or notes, for seminars and case presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Creates and edits Excel spreadsheets with formulas, tables and charts, including study trackers and score logs."
+  },
+  {
+   "name": "past-paper-analyzer",
+   "desc": "Analyses past exam papers to find recurring topics and question styles, and ranks topics by how often they are tested."
+  },
+  {
+   "name": "viva-practice",
+   "desc": "Simulates oral exam questioning with follow-up probing questions, then gives feedback on accuracy and delivery."
+  },
+  {
+   "name": "study:pomodoro-timer",
+   "desc": "Runs focused study blocks with timed breaks and logs completed sessions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "quiz me on beta blockers, 10 mcqs, make them hard",
+   "want": [
+    "pharmacology-quiz"
+   ]
+  },
+  {
+   "q": "can you explain how ACE inhibitors work and why they cause the dry cough",
+   "want": [
+    "drug-mechanism-explainer"
+   ]
+  },
+  {
+   "q": "i keep mixing up the steps of the coagulation cascade, draw it out for me with where warfarin and heparin act",
+   "want": [
+    "pathway-mapper"
+   ]
+  },
+  {
+   "q": "my pharmacology exam is on 14 Jan and i have about 3 hrs a day after wards. need a plan",
+   "want": [
+    "revision-planner"
+   ]
+  },
+  {
+   "q": "here are my notes on antiarrhythmics, make cloze cards for anki",
+   "want": [
+    "anki-flashcards"
+   ]
+  },
+  {
+   "q": "i keep forgetting the side effects of aminoglycosides, anything to help me remember",
+   "want": [
+    "medical-mnemonics"
+   ]
+  },
+  {
+   "q": "is it safe to give clarithromycin with simvastatin? patient is on both",
+   "want": [
+    "drug-interaction-checker"
+   ]
+  },
+  {
+   "q": "child 18kg needs paracetamol 15mg/kg, syrup is 120mg/5ml. how many ml",
+   "want": [
+    "dosing-calculator"
+   ]
+  },
+  {
+   "q": "play a patient with chest pain and let me take the history",
+   "want": [
+    "clinical-case-simulator",
+    "osce-practice"
+   ]
+  },
+  {
+   "q": "what is first line for uncomplicated malaria in pregnancy in ghana",
+   "want": [
+    "ghana-stg-guidelines"
+   ]
+  },
+  {
+   "q": "find recent trials on SGLT2 inhibitors in heart failure and summarise them",
+   "want": [
+    "pubmed-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "I have the 2022 and 2023 past questions as pdfs, which topics keep coming up",
+   "want": [
+    "past-paper-analyzer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "turn this lecture transcript on the autonomic nervous system into short revision notes",
+   "want": [
+    "lecture-notes-summarizer"
+   ]
+  },
+  {
+   "q": "examiner mode please, ask me about digoxin toxicity and push back on my answers",
+   "want": [
+    "viva-practice"
+   ]
+  },
+  {
+   "q": "explain the difference between sensitivity and specificity again, i always flip them",
+   "want": [
+    "statistics-tutor"
+   ]
+  },
+  {
+   "q": "make me a spreadsheet to log my daily mock scores and plot the trend",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need slides for friday's seminar on antimicrobial resistance, about 10 slides",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "patient with fever, neck stiffness and headache, what could it be and what do i rule out first",
+   "want": [
+    "differential-diagnosis"
+   ]
+  },
+  {
+   "q": "what nerve supplies the deltoid and what happens if the surgical neck breaks",
+   "want": [
+    "anatomy-explainer"
+   ]
+  },
+  {
+   "q": "i forgot which topics i reviewed last week, when should i go back over renal physiology so it sticks",
+   "want": [
+    "spaced-repetition-scheduler",
+    "revision-planner"
+   ]
+  },
+  {
+   "q": "ok that was a long day lol",
+   "nothing": true
+  },
+  {
+   "q": "whats the capital of burkina faso",
+   "nothing": true
+  }
+ ],
+ "nothing": [
+  "ok that was a long day lol",
+  "whats the capital of burkina faso",
+  "my plan for tomorrow is just to sleep in, ward round was brutal",
+  "the quiz at our study group last night was so embarrassing",
+  "thanks, that makes sense now",
+  "my laptop battery keeps dying in the library, any idea how long a macbook air battery usually lasts",
+  "i have a lot of notes piled up but i'm too tired to look at them today",
+  "how do you say good morning in twi",
+  "the lecturer said the exam will be hard, i hope the schedule at the hospital doesn't clash",
+  "what time is it in london right now"
+ ]
+}

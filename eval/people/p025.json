@@ -1,0 +1,272 @@
+{
+ "who": "B2B SaaS 영업 대표 7년차. 고객사 조사, 콜드메일, 제안서 요약",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents (.docx) including tracked changes, comments, and formatting. Use when producing proposals, contracts, or reports as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split, and fill PDF files. Use for any PDF processing task."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, and charts. Use when building or modifying slide decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read, and edit Excel spreadsheets with formulas, pivot tables, and charts. Use for data analysis and tabular reporting in .xlsx or .csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report with sources. Use for market, competitor, or company deep dives."
+  },
+  {
+   "name": "account-research",
+   "desc": "Research a target account before outreach: company overview, recent news, funding, tech stack, key stakeholders, and likely pain points."
+  },
+  {
+   "name": "sales:call-prep",
+   "desc": "Prepare for a sales call with account context, attendee background, suggested agenda, discovery questions, and likely objections."
+  },
+  {
+   "name": "sales:draft-outreach",
+   "desc": "Research a prospect and draft personalized outreach emails or LinkedIn messages grounded in recent company signals."
+  },
+  {
+   "name": "cold-email-writer",
+   "desc": "Write high-converting B2B cold emails and follow-up sequences with strong subject lines, short bodies, and a single clear CTA."
+  },
+  {
+   "name": "email-subject-optimizer",
+   "desc": "Generate and A/B test email subject line variants to improve open rates, with length and spam-trigger checks."
+  },
+  {
+   "name": "follow-up-sequence",
+   "desc": "Build multi-touch follow-up cadences for prospects who have gone quiet, with timing, channel mix, and message angles."
+  },
+  {
+   "name": "proposal-summarizer",
+   "desc": "Condense long RFPs, proposals, and SOWs into a one-page executive summary covering scope, pricing, timeline, and risks."
+  },
+  {
+   "name": "proposal-writer",
+   "desc": "Draft customer-facing sales proposals with problem framing, solution fit, ROI case, pricing tiers, and next steps."
+  },
+  {
+   "name": "competitive-battlecard",
+   "desc": "Build competitor battlecards with positioning, strengths and weaknesses, landmine questions, and objection-handling talk tracks."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw meeting transcripts or rough notes into structured minutes with decisions, action items, owners, and due dates."
+  },
+  {
+   "name": "crm-update",
+   "desc": "Convert call notes into clean CRM entries: opportunity stage, next steps, stakeholders, MEDDICC fields, and close date."
+  },
+  {
+   "name": "pipeline-review",
+   "desc": "Analyze a sales pipeline export to flag stalled deals, slipping close dates, coverage gaps, and forecast risk."
+  },
+  {
+   "name": "discovery-questions",
+   "desc": "Generate tailored discovery questions by persona and industry using SPIN and MEDDICC frameworks."
+  },
+  {
+   "name": "objection-handling",
+   "desc": "Prepare responses to common sales objections such as price, timing, incumbent vendor, and security concerns."
+  },
+  {
+   "name": "영업-이메일-번역",
+   "desc": "한국어 영업 이메일을 자연스러운 영어로, 영어 메일을 정중한 한국어로 번역하고 비즈니스 톤을 맞춰준다."
+  },
+  {
+   "name": "견적서-작성",
+   "desc": "고객사 요구사항을 바탕으로 견적서와 제안 가격표를 작성한다. 할인율, 라이선스 수, 계약 기간별 옵션을 정리해준다."
+  },
+  {
+   "name": "고객사-요약",
+   "desc": "고객사 홈페이지, 공시, 뉴스 기사를 읽고 사업 구조, 최근 이슈, 담당자 정보를 한 장으로 요약한다."
+  },
+  {
+   "name": "linkedin-prospecting",
+   "desc": "Find and qualify decision-makers on LinkedIn, craft connection requests and InMail copy, and build prospect lists by title and industry."
+  },
+  {
+   "name": "roi-calculator",
+   "desc": "Build ROI and TCO models for a B2B software deal, estimating payback period, cost savings, and productivity gains."
+  },
+  {
+   "name": "pptx-pitch-deck",
+   "desc": "Generate sales pitch decks and customer presentations with story-driven structure, case studies, and consistent branding."
+  },
+  {
+   "name": "web-search-summary",
+   "desc": "Quickly search the web for a specific fact or recent news item and return a short summary with source links."
+  },
+  {
+   "name": "translate",
+   "desc": "Translate text between languages while preserving tone, formatting, and domain terminology."
+  },
+  {
+   "name": "contract-review",
+   "desc": "Review contracts and MSAs to highlight risky clauses, auto-renewal terms, liability caps, and redline suggestions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "내일 오전에 삼성SDS 담당자 만나는데 어떤 질문 던지면 좋을지 정리해줘",
+   "want": [
+    "sales:call-prep",
+    "discovery-questions"
+   ]
+  },
+  {
+   "q": "이 고객사 요즘 뭐하는 회사인지 홈페이지랑 뉴스 보고 한 장으로 정리해줘 https://www.example-corp.co.kr",
+   "want": [
+    "고객사-요약",
+    "account-research"
+   ]
+  },
+  {
+   "q": "CFO한테 보낼 첫 메일 초안 좀 써줘. 우리 솔루션이 원가 절감에 도움 된다는 각도로",
+   "want": [
+    "cold-email-writer",
+    "sales:draft-outreach"
+   ]
+  },
+  {
+   "q": "30페이지짜리 RFP 받았는데 핵심만 뽑아서 팀장님께 보고할 수 있게 줄여줘",
+   "want": [
+    "proposal-summarizer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "메일 제목이 맨날 안 열려요. 제목 후보 10개만 뽑아주실래요?",
+   "want": [
+    "email-subject-optimizer",
+    "cold-email-writer"
+   ]
+  },
+  {
+   "q": "지난주에 보낸 제안서 이후로 답이 없는데 어떻게 다시 연락하는 게 좋을까",
+   "want": [
+    "follow-up-sequence"
+   ]
+  },
+  {
+   "q": "경쟁사 Salesforce랑 붙는 딜인데 우리가 어떤 포인트로 이겨야 하는지 정리 필요함",
+   "want": [
+    "competitive-battlecard"
+   ]
+  },
+  {
+   "q": "고객이 가격이 너무 비싸다고 하는데 뭐라고 받아쳐야 해?",
+   "want": [
+    "objection-handling"
+   ]
+  },
+  {
+   "q": "방금 통화한 내용 메모야. 이거 CRM에 넣을 수 있게 단계랑 다음 액션 정리해줘 - 예산은 하반기 확정, 결재자는 IT본부장, 12월 말 클로징 희망",
+   "want": [
+    "crm-update",
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "이번 분기 파이프라인 엑셀 줄 테니까 위험한 딜 찾아줘",
+   "want": [
+    "pipeline-review",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "100석 3년 계약이면 할인 15% 했을 때 견적 옵션 3가지 뽑아줘",
+   "want": [
+    "견적서-작성"
+   ]
+  },
+  {
+   "q": "도입하면 1년 안에 얼마 아낄 수 있는지 숫자로 보여줘야 설득이 될 것 같은데",
+   "want": [
+    "roi-calculator"
+   ]
+  },
+  {
+   "q": "Please turn this Korean email into polite English for our Singapore partner.",
+   "want": [
+    "영업-이메일-번역",
+    "translate"
+   ]
+  },
+  {
+   "q": "제안 발표용 슬라이드 15장 정도로 만들어야 하는데 흐름부터 잡아줘",
+   "want": [
+    "pptx",
+    "pptx-pitch-deck",
+    "proposal-writer"
+   ]
+  },
+  {
+   "q": "이 MSA에서 자동갱신이랑 손해배상 한도 조항만 위험한지 봐줘",
+   "want": [
+    "contract-review",
+    "docx"
+   ]
+  },
+  {
+   "q": "제조업 쪽 IT 의사결정자를 링크드인에서 찾고 싶은데 어떻게 접근해야 해?",
+   "want": [
+    "linkedin-prospecting"
+   ]
+  },
+  {
+   "q": "국내 B2B SaaS 시장에서 HR 솔루션 경쟁 구도 깊게 조사해서 보고서로 만들어줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "어제 팀 미팅 녹취 텍스트인데 액션아이템이랑 담당자 정리해줘",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "고객사에 보낼 정식 제안서 초안 써야 해. 문제 정의부터 가격까지",
+   "want": [
+    "proposal-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "이 견적 비교표 엑셀로 정리해서 합계랑 부가세 계산되게 해줘",
+   "want": [
+    "xlsx",
+    "견적서-작성"
+   ]
+  },
+  {
+   "q": "다음 주 미팅 전에 상대 회사 투자 유치 현황이랑 최근 뉴스 알아봐줘",
+   "want": [
+    "account-research",
+    "deep-research",
+    "web-search-summary"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 고민이다",
+  "이번 달 영업 목표 달성 못 할 것 같아서 좀 우울하네",
+  "7년차인데 이직 타이밍 어떻게 생각해?",
+  "어제 고객사 미팅 잘 끝났어. 고마워",
+  "파이썬에서 리스트 중복 제거하는 법 알려줘",
+  "한국 법인세율이 지금 몇 퍼센트였지?",
+  "cold brew랑 아메리카노 중에 카페인 더 많은 게 뭐야?",
+  "우리 팀 슬랙 채널 분위기가 요즘 좀 가라앉았어. 어떻게 하면 좋을까",
+  "제안서 쓰다 보면 시간 순삭이야 ㅋㅋ 오늘도 야근각",
+  "영어 이메일 쓰는 거 아직도 좀 어색한데 영어 공부 팁 있어?"
+ ]
+}

@@ -1,0 +1,263 @@
+{
+ "who": "Paralegal at a Houston litigation firm; uses Claude to summarise depositions, build chronologies and draft discovery requests",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including tracked changes, comments, headers, footers and tables. Use when the user wants a Word file produced or revised."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, split, merge, annotate, and extract text or tables from PDF files. Use for any task involving PDF input or output."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, filters and charts. Use when the deliverable or source is an .xlsx or .csv file."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and images."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic, cross-check sources and produce a cited report."
+  },
+  {
+   "name": "legal:deposition-summary",
+   "desc": "Summarise deposition transcripts into page-and-line indexed digests, topical summaries and key admissions. Handles condensed transcripts and errata sheets."
+  },
+  {
+   "name": "legal:depo-digest",
+   "desc": "Produce a witness-by-witness digest of deposition testimony with page:line cites, organised by topic or chronology for attorney review."
+  },
+  {
+   "name": "legal:case-chronology",
+   "desc": "Build a timeline of events from pleadings, emails, medical records and testimony, with source citations for each entry. Exports to table or spreadsheet."
+  },
+  {
+   "name": "legal:discovery-requests",
+   "desc": "Draft interrogatories, requests for production and requests for admission tailored to the claims and defenses in a case. Follows Texas and federal rules formatting."
+  },
+  {
+   "name": "legal:discovery-responses",
+   "desc": "Draft responses and objections to interrogatories, RFPs and RFAs, and flag privilege and overbreadth issues for attorney review."
+  },
+  {
+   "name": "legal:privilege-log",
+   "desc": "Generate and QC a privilege log from a document set, with author, recipients, date, privilege basis and description fields."
+  },
+  {
+   "name": "legal:bates-stamping",
+   "desc": "Apply, verify and index Bates numbers across production sets, and detect gaps or duplicates in a numbering sequence."
+  },
+  {
+   "name": "legal:medical-records-summary",
+   "desc": "Summarise medical records and bills into a treatment chronology with providers, dates, diagnoses and charges. Useful for personal injury and med-mal matters."
+  },
+  {
+   "name": "legal:citation-check",
+   "desc": "Check case and statute citations for formatting (Bluebook, Texas Greenbook) and flag pin cites, parentheticals and subsequent history that need verification."
+  },
+  {
+   "name": "legal:motion-drafting",
+   "desc": "Draft motions, briefs and proposed orders from an outline and supporting authority, in the user's firm style."
+  },
+  {
+   "name": "legal:subpoena-prep",
+   "desc": "Prepare subpoenas duces tecum, deposition notices and records custodian affidavits with the correct caption, return dates and service instructions."
+  },
+  {
+   "name": "legal:exhibit-list",
+   "desc": "Build and maintain exhibit lists and exhibit indexes for depositions, hearings and trial, with Bates ranges and sponsoring witnesses."
+  },
+  {
+   "name": "legal:deadline-calendar",
+   "desc": "Calculate response and filing deadlines from the Texas Rules of Civil Procedure and scheduling orders, and produce a case calendar."
+  },
+  {
+   "name": "legal:document-review",
+   "desc": "Review a set of documents for responsiveness, issue tags and hot documents, and produce a coding summary for the attorney."
+  },
+  {
+   "name": "legal:contract-review",
+   "desc": "Review contracts for key terms, obligations, risks and non-standard clauses, and summarise them in plain English."
+  },
+  {
+   "name": "legal:trial-notebook",
+   "desc": "Assemble trial and hearing binders: witness outlines, key exhibits, pleadings and testimony excerpts organised by tab."
+  },
+  {
+   "name": "legal:demand-letter",
+   "desc": "Draft demand and settlement letters with a damages summary, supported by records and chronology."
+  },
+  {
+   "name": "transcript-cleanup",
+   "desc": "Clean up raw transcripts: remove timestamps and filler, fix speaker labels and line breaks, and normalise formatting."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails and replies with a chosen tone, and keep them short and clear."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting recordings, notes or transcripts into action items, decisions and a short summary."
+  },
+  {
+   "name": "ocr-scans",
+   "desc": "Run OCR on scanned or image-only documents and return searchable text with page numbers."
+  },
+  {
+   "name": "redaction",
+   "desc": "Find and redact personal and confidential information such as SSNs, DOBs, account numbers and minors' names in documents before production."
+  },
+  {
+   "name": "proofread",
+   "desc": "Proofread documents for spelling, grammar, punctuation and consistency, and suggest tighter wording."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you do a page/line summary of the Rodriguez depo? it's the 212 page condensed one",
+   "want": [
+    "legal:deposition-summary",
+    "legal:depo-digest"
+   ]
+  },
+  {
+   "q": "need a digest of Dr. Patel's testimony by topic w cites for Dave, he wants it by Friday",
+   "want": [
+    "legal:depo-digest",
+    "legal:deposition-summary"
+   ]
+  },
+  {
+   "q": "build me a timeline from these ER records and the incident report, rear-end collision march 2023",
+   "want": [
+    "legal:case-chronology",
+    "legal:medical-records-summary"
+   ]
+  },
+  {
+   "q": "here are 340 pages of medical bills and chart notes. what's the treatment history and total charges",
+   "want": [
+    "legal:medical-records-summary"
+   ]
+  },
+  {
+   "q": "draft first set of ROGs and RFPs to defendant for a trip and fall, premises liability, state court",
+   "want": [
+    "legal:discovery-requests"
+   ]
+  },
+  {
+   "q": "we got hit with 25 interrogatories and i need a first draft of objections and answers for attorney to look over",
+   "want": [
+    "legal:discovery-responses"
+   ]
+  },
+  {
+   "q": "which documents on this list can we withhold? make the log for the production",
+   "want": [
+    "legal:privilege-log",
+    "legal:document-review"
+   ]
+  },
+  {
+   "q": "production is going out tomorrow, need every page numbered ABC000001 onward and a check that nothing skipped",
+   "want": [
+    "legal:bates-stamping"
+   ]
+  },
+  {
+   "q": "when is our response due if we were served on nov 14 by e-service? also anything from the scheduling order",
+   "want": [
+    "legal:deadline-calendar"
+   ]
+  },
+  {
+   "q": "make sure the cites in this MSJ response are formatted right and flag anything that might be bad law",
+   "want": [
+    "legal:citation-check"
+   ]
+  },
+  {
+   "q": "need a deposition notice and sdt for the records custodian at Memorial Hermann",
+   "want": [
+    "legal:subpoena-prep"
+   ]
+  },
+  {
+   "q": "put together the exhibit index for next week's hearing, with who's sponsoring each one",
+   "want": [
+    "legal:exhibit-list"
+   ]
+  },
+  {
+   "q": "the scanned PDFs from opposing counsel have no text, can't search them at all",
+   "want": [
+    "ocr-scans",
+    "pdf"
+   ]
+  },
+  {
+   "q": "cover every SSN and birthday in this folder before we send it out",
+   "want": [
+    "redaction"
+   ]
+  },
+  {
+   "q": "turn the attorney's outline into a motion to compel, use our usual format",
+   "want": [
+    "legal:motion-drafting"
+   ]
+  },
+  {
+   "q": "pls put the chronology in a spreadsheet with filters by date and source",
+   "want": [
+    "xlsx",
+    "legal:case-chronology"
+   ]
+  },
+  {
+   "q": "the raw court reporter file is a mess, timestamps everywhere and speaker names are wrong",
+   "want": [
+    "transcript-cleanup"
+   ]
+  },
+  {
+   "q": "look up what the Texas rules say about expert designation deadlines and what recent cases have held, with sources",
+   "want": [
+    "deep-research",
+    "legal:deadline-calendar"
+   ]
+  },
+  {
+   "q": "can you write a demand letter for the Garza claim using the med summary and the chronology",
+   "want": [
+    "legal:demand-letter"
+   ]
+  },
+  {
+   "q": "turn this call recording transcript into action items for the team",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "ok lunch break, back in 30",
+   "nothing": true,
+   "want": []
+  }
+ ],
+ "nothing": [
+  "ok lunch break, back in 30",
+  "what's the difference between a motion to quash and a motion for protective order, quick answer",
+  "thanks that looks good",
+  "what time zone is Austin in again",
+  "my chronology is basically done, just waiting on the attorney to review it",
+  "is the Houston courthouse open on Monday for the holiday",
+  "lol the deposition got rescheduled three times this month",
+  "how many days are in 30 business days roughly",
+  "the printer on the 12th floor is jammed again, who do i tell",
+  "do you remember what ROG stands for in this context, i keep blanking on it"
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "who": "Plumbing business owner in Leeds with four vans; uses Claude to write quotes, answer reviews and understand regulations",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including letters, quotes, contracts and reports. Supports tables, headers, tracked changes and templates."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, fill in and create PDF files. Use for forms, certificates, manuals and scanned paperwork."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Build and analyse Excel spreadsheets with formulas, pivot tables and charts. Good for price lists, job costing and cash flow sheets."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create PowerPoint presentations with layouts, images and speaker notes for pitches and training sessions."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that produces a cited report. Use for investigating a topic in depth, comparing options or checking current guidance."
+  },
+  {
+   "name": "plumbing-quote-builder",
+   "desc": "Turn job notes into a clear itemised customer quote with labour, parts, call-out fee, VAT and a validity period. Handles boiler swaps, bathroom refits and repairs."
+  },
+  {
+   "name": "trades-estimating",
+   "desc": "Estimate time, materials and margin for trade jobs. Builds a cost breakdown from a job description and a supplier price list."
+  },
+  {
+   "name": "gas-safe-regs-helper",
+   "desc": "Explain UK gas and heating regulations including Gas Safe registration, Building Regulations Part G and Part L, and what paperwork each job needs."
+  },
+  {
+   "name": "water-regs-uk",
+   "desc": "Plain-English guide to the Water Supply (Water Fittings) Regulations 1999, backflow prevention, legionella and unvented hot water rules."
+  },
+  {
+   "name": "cp12-certificate-filler",
+   "desc": "Fill in landlord gas safety records, CP12 certificates, commissioning checklists and Benchmark forms from engineer notes."
+  },
+  {
+   "name": "review-responder",
+   "desc": "Write polite, professional replies to Google and Checkatrade reviews, positive or negative, in the owner's voice."
+  },
+  {
+   "name": "customer-email-drafter",
+   "desc": "Draft emails and texts to customers: appointment confirmations, delays, follow-ups and chasing unpaid invoices."
+  },
+  {
+   "name": "invoice-chaser",
+   "desc": "Generate invoices and escalating payment reminders, including late payment interest and final demand letters under UK small claims rules."
+  },
+  {
+   "name": "van-fleet-tracker",
+   "desc": "Track a small fleet of vans: MOT and service dates, mileage, fuel costs, tax and insurance renewals."
+  },
+  {
+   "name": "job-scheduler",
+   "desc": "Plan daily and weekly job schedules across several engineers and vehicles, balancing travel time, parts pickups and emergency call-outs."
+  },
+  {
+   "name": "parts-reorder-list",
+   "desc": "Maintain a stock list of fittings, valves, copper pipe and consumables, and produce a reorder list for the merchant."
+  },
+  {
+   "name": "vat-and-tax-helper",
+   "desc": "Explain UK VAT, domestic reverse charge, CIS, Making Tax Digital and sole trader or limited company tax basics for small trades businesses."
+  },
+  {
+   "name": "payroll-basics",
+   "desc": "Work out wages, holiday pay, PAYE and employer NI for a small team of employees and subcontractors, and prepare payslip summaries."
+  },
+  {
+   "name": "risk-assessment-rams",
+   "desc": "Write risk assessments and method statements (RAMS) for plumbing and heating work, including asbestos, working at height and confined spaces."
+  },
+  {
+   "name": "job-site-photo-notes",
+   "desc": "Turn photos and rough voice-note descriptions of a job into tidy before-and-after records for customers and insurers."
+  },
+  {
+   "name": "social-post-writer",
+   "desc": "Write short Facebook, Instagram and Google Business posts promoting local services, seasonal offers and finished jobs."
+  },
+  {
+   "name": "local-seo",
+   "desc": "Improve local search visibility: Google Business Profile, service-area pages, keywords and review strategy for local trades."
+  },
+  {
+   "name": "hiring-trades",
+   "desc": "Write job adverts, interview questions and offer letters for apprentices and qualified engineers."
+  },
+  {
+   "name": "contract-reviewer",
+   "desc": "Review contracts, subcontractor agreements and supplier terms and flag risky clauses in plain English."
+  },
+  {
+   "name": "complaint-handling",
+   "desc": "Handle customer complaints and warranty claims: assess the issue, draft a resolution offer and note the legal position under the Consumer Rights Act."
+  },
+  {
+   "name": "insurance-claims-helper",
+   "desc": "Help prepare public liability, van and tool insurance claims and summarise incidents, damage and costs."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Summarise team meetings and phone calls into action points with owners and deadlines."
+  },
+  {
+   "name": "translate",
+   "desc": "Translate text between English and other languages, useful for customers and suppliers who speak Polish, Urdu or Romanian."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a landlord in headingley wanting a new combi swapped, 24kw, plus new radiators in 3 rooms and a magnetic filter. can you put together a quote for him, labour about 2 days",
+   "want": [
+    "plumbing-quote-builder",
+    "trades-estimating"
+   ]
+  },
+  {
+   "q": "someone left a 1 star saying we turned up 2 hours late and left a mess. we were late bc of a burst pipe emergency. need a reply that doesnt sound defensive",
+   "want": [
+    "review-responder",
+    "complaint-handling"
+   ]
+  },
+  {
+   "q": "do i need to notify building control when i replace an unvented cylinder for a customer",
+   "want": [
+    "gas-safe-regs-helper",
+    "water-regs-uk"
+   ]
+  },
+  {
+   "q": "mrs patel still hasnt paid the £1,860 bathroom invoice, its 6 weeks overdue. what should i send her",
+   "want": [
+    "invoice-chaser",
+    "customer-email-drafter"
+   ]
+  },
+  {
+   "q": "can you make me a sheet that shows each van's MOT, service and insurance dates and highlights what's due in the next 30 days",
+   "want": [
+    "xlsx",
+    "van-fleet-tracker"
+   ]
+  },
+  {
+   "q": "tomorrow i have 4 vans, 9 jobs and one lad off sick. who goes where",
+   "want": [
+    "job-scheduler"
+   ]
+  },
+  {
+   "q": "fill out a cp12 for 14 Moor Road, 2 appliances, boiler passed, hob had a minor leak at the fitting that i fixed",
+   "want": [
+    "cp12-certificate-filler"
+   ]
+  },
+  {
+   "q": "need to check what the latest rules are on heat pumps replacing gas boilers in new builds in england and what grants customers can get, with sources",
+   "want": [
+    "deep-research",
+    "gas-safe-regs-helper"
+   ]
+  },
+  {
+   "q": "running low on 15mm copper, push fit elbows and isolating valves across all the vans. make me a list for screwfix and the merchant",
+   "want": [
+    "parts-reorder-list"
+   ]
+  },
+  {
+   "q": "do i have to charge vat on a job for a main contractor doing a new build, someone mentioned reverse charge",
+   "want": [
+    "vat-and-tax-helper"
+   ]
+  },
+  {
+   "q": "write up a risk assessment for stripping out a bathroom in a 1970s house, might have asbestos in the artex",
+   "want": [
+    "risk-assessment-rams"
+   ]
+  },
+  {
+   "q": "i want to take on an apprentice in the spring, what should the advert say",
+   "want": [
+    "hiring-trades"
+   ]
+  },
+  {
+   "q": "what do i owe jake and the two lads for this week, hours attached, plus holiday accrual",
+   "want": [
+    "payroll-basics",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "our van got keyed outside a job in chapel allerton and the insurer wants a summary of what happened with costs",
+   "want": [
+    "insurance-claims-helper"
+   ]
+  },
+  {
+   "q": "can you read this pdf from the manufacturer and tell me the min flow rate and the condensate pipe requirements",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "make a quote letter in word with our logo and terms at the bottom for a kitchen plumbing job",
+   "want": [
+    "docx",
+    "plumbing-quote-builder"
+   ]
+  },
+  {
+   "q": "want more calls from people in roundhay and moortown, what should i do on google",
+   "want": [
+    "local-seo",
+    "social-post-writer"
+   ]
+  },
+  {
+   "q": "just finished a lovely bathroom in Horsforth, got photos. write something i can put on facebook",
+   "want": [
+    "social-post-writer",
+    "job-site-photo-notes"
+   ]
+  },
+  {
+   "q": "the sub contractor agreement a developer sent me has a clause about paying me 90 days after completion. is that normal or a dodge",
+   "want": [
+    "contract-reviewer"
+   ]
+  },
+  {
+   "q": "customer says the tap we fitted 5 months ago is dripping and wants a refund not a repair. what are her rights and what do i say",
+   "want": [
+    "complaint-handling",
+    "customer-email-drafter"
+   ]
+  },
+  {
+   "q": "what's the best way to explain the difference between a combi and a system boiler to a customer",
+   "want": []
+  },
+  {
+   "q": "morning, bloody freezing in leeds today, phones are going mental",
+   "want": []
+  },
+  {
+   "q": "how long does it take to drive from leeds to harrogate",
+   "want": []
+  },
+  {
+   "q": "van number 3 is making a weird noise when i brake, any idea what it could be",
+   "want": []
+  },
+  {
+   "q": "thanks that quote looked good, customer said yes",
+   "want": []
+  },
+  {
+   "q": "what's the capital of australia, settling a bet with the lads",
+   "want": []
+  },
+  {
+   "q": "my daughter is doing a school presentation on water, any fun facts",
+   "want": []
+  },
+  {
+   "q": "i keep getting spam texts pretending to be gas safe register, is that a known thing",
+   "want": []
+  },
+  {
+   "q": "quiet week for jobs, might take a few days off",
+   "want": []
+  },
+  {
+   "q": "whats a good name for my dog, he's a spaniel",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the best way to explain the difference between a combi and a system boiler to a customer",
+  "morning, bloody freezing in leeds today, phones are going mental",
+  "how long does it take to drive from leeds to harrogate",
+  "van number 3 is making a weird noise when i brake, any idea what it could be",
+  "thanks that quote looked good, customer said yes",
+  "what's the capital of australia, settling a bet with the lads",
+  "my daughter is doing a school presentation on water, any fun facts",
+  "i keep getting spam texts pretending to be gas safe register, is that a known thing",
+  "quiet week for jobs, might take a few days off",
+  "whats a good name for my dog, he's a spaniel"
+ ]
+}

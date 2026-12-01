@@ -1,0 +1,261 @@
+{
+ "who": "구조기술사 25년차. 구조계산서 검토와 기준 개정 내용 정리",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and review Word documents (.docx) with tracked changes, comments, headings, tables, and formatting. Use when producing reports, memos, or formal documents."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split pages, and fill forms. Use when reading or processing PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, charts, and speaker notes. Use for slide decks and briefings."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create, and modify Excel spreadsheets with formulas, formatting, and charts. Use when working with tabular data or calculation sheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a topic and produce a cited report. Use for in-depth investigation of regulations, standards, or technical subjects."
+  },
+  {
+   "name": "structural-calc-review",
+   "desc": "Review structural calculation reports for load assumptions, load combinations, member checks, and consistency between model input and hand calculations. Flags missing items and inconsistent values."
+  },
+  {
+   "name": "구조계산서-검토",
+   "desc": "구조계산서의 하중조건, 하중조합, 부재 단면검토, 해석모델 입력값과 결과의 일관성을 점검하고 보완 요청 사항을 정리합니다."
+  },
+  {
+   "name": "kds-code-lookup",
+   "desc": "Look up Korean Design Standards (KDS) and KBC building code provisions, and summarize requirements for loads, concrete, steel, foundations, and seismic design."
+  },
+  {
+   "name": "code-revision-diff",
+   "desc": "Compare two versions of a design code or standard clause by clause and summarize what changed, effective dates, and transitional provisions."
+  },
+  {
+   "name": "기준개정-요약",
+   "desc": "KDS, KBC, 건축구조기준 등의 개정 전후 조문을 비교하여 변경 사항, 시행일, 경과조치를 표로 정리합니다."
+  },
+  {
+   "name": "seismic-design-check",
+   "desc": "Check seismic design parameters including site class, response spectrum, base shear, story drift, and irregularity classification per code."
+  },
+  {
+   "name": "wind-load-calc",
+   "desc": "Compute wind loads on buildings per code: basic wind speed, exposure category, gust factor, and design pressures for MWFRS and cladding."
+  },
+  {
+   "name": "rc-member-design",
+   "desc": "Verify reinforced concrete beams, columns, slabs, and walls for flexure, shear, axial-flexure interaction, and detailing requirements."
+  },
+  {
+   "name": "steel-connection-check",
+   "desc": "Check steel member and connection capacity: bolted and welded joints, base plates, and slenderness limits."
+  },
+  {
+   "name": "foundation-geotech-review",
+   "desc": "Review foundation design including bearing capacity, pile capacity, settlement, and soil investigation report assumptions."
+  },
+  {
+   "name": "midas-result-parser",
+   "desc": "Parse exported results from MIDAS Gen/Civil and ETABS (reactions, member forces, story drift, modal participation) into clean tables for checking."
+  },
+  {
+   "name": "안전진단-보고서",
+   "desc": "기존 건축물 구조안전진단 및 내진성능평가 보고서의 구성, 조사 항목, 판정 근거를 검토하고 초안을 작성합니다."
+  },
+  {
+   "name": "peer-review-comments",
+   "desc": "Draft professional structural peer-review comment letters with numbered findings, code references, and requested responses."
+  },
+  {
+   "name": "검토의견서-작성",
+   "desc": "구조 검토 결과를 번호별 검토의견과 근거 조항, 보완 요구사항 형태의 의견서로 작성합니다."
+  },
+  {
+   "name": "unit-converter",
+   "desc": "Convert between SI and engineering units such as kN, tf, kgf/cm2, MPa, and kN·m, with attention to significant digits."
+  },
+  {
+   "name": "engineering-calc-sheet",
+   "desc": "Build verifiable hand-calculation sheets with formulas, intermediate values, and code references for quick independent checks of member capacity."
+  },
+  {
+   "name": "drawing-review",
+   "desc": "Review structural drawings for general notes, rebar schedules, section details, and consistency with calculation reports."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn meeting notes or recordings into structured minutes with decisions and action items."
+  },
+  {
+   "name": "translate-technical",
+   "desc": "Translate technical documents between Korean and English while preserving engineering terminology and units."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify references and citations in reports, checking that cited standard clauses and papers exist and match."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 구조계산서 풍하중이랑 지진하중 조합이 맞게 들어갔는지 봐줘",
+   "want": [
+    "structural-calc-review",
+    "구조계산서-검토"
+   ]
+  },
+  {
+   "q": "KDS 41 17 00 개정된 거 이전 버전이랑 뭐가 달라졌는지 표로 정리해줘",
+   "want": [
+    "code-revision-diff",
+    "기준개정-요약",
+    "kds-code-lookup"
+   ]
+  },
+  {
+   "q": "MIDAS에서 뽑은 층간변위 결과 엑셀로 정리해서 한계 넘는 층 있는지 확인해줘",
+   "want": [
+    "midas-result-parser",
+    "seismic-design-check",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "철근콘크리트 보 전단설계에서 스터럽 간격이 최소 규정 만족하는지 검토해야 함",
+   "want": [
+    "rc-member-design"
+   ]
+  },
+  {
+   "q": "설계사무소에 보낼 검토의견 회신 초안 만들어줘. 번호 붙여서 근거 조항도 넣고",
+   "want": [
+    "검토의견서-작성",
+    "peer-review-comments",
+    "docx"
+   ]
+  },
+  {
+   "q": "이 PDF 계산서 표지부터 하중 가정 부분 요약해줘",
+   "want": [
+    "pdf",
+    "structural-calc-review",
+    "구조계산서-검토"
+   ]
+  },
+  {
+   "q": "기본풍속이랑 노출범주 바뀐 거 반영해서 이 건물 설계풍압 다시 계산해봐",
+   "want": [
+    "wind-load-calc",
+    "kds-code-lookup"
+   ]
+  },
+  {
+   "q": "지반조사보고서 지지력 산정이 이상한데 말뚝 허용지지력 검증해줄래",
+   "want": [
+    "foundation-geotech-review"
+   ]
+  },
+  {
+   "q": "tf/m2로 된 하중을 kN/m2로 바꿔서 표에 넣어야 돼",
+   "want": [
+    "unit-converter",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "준공 20년 넘은 건물인데 내진성능평가 보고서 목차랑 조사항목 잡아줘",
+   "want": [
+    "안전진단-보고서",
+    "docx"
+   ]
+  },
+  {
+   "q": "볼트 접합부 지압이랑 블록전단 용량 검산 좀 해줘",
+   "want": [
+    "steel-connection-check",
+    "engineering-calc-sheet"
+   ]
+  },
+  {
+   "q": "이번 개정 내용 세미나 때 발표할 거라 슬라이드로 만들어야 해",
+   "want": [
+    "pptx",
+    "기준개정-요약",
+    "code-revision-diff"
+   ]
+  },
+  {
+   "q": "도면 철근 상세랑 계산서 배근이 같은지 대조해줘",
+   "want": [
+    "drawing-review",
+    "structural-calc-review"
+   ]
+  },
+  {
+   "q": "해외 최신 설계기준 동향 쭉 조사해서 출처 붙여 보고서로 써줘",
+   "want": [
+    "deep-research",
+    "docx"
+   ]
+  },
+  {
+   "q": "어제 구조심의 회의 내용 정리해서 후속 조치 뽑아줘",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "밑면전단력이랑 비정형 판정 맞게 했는지 확인",
+   "want": [
+    "seismic-design-check",
+    "structural-calc-review"
+   ]
+  },
+  {
+   "q": "영문 계산서 한글로 번역해줘. 용어는 우리 쪽 표현으로",
+   "want": [
+    "translate-technical"
+   ]
+  },
+  {
+   "q": "보고서에 인용된 조문 번호가 실제 기준에 있는 건지 확인해야 돼",
+   "want": [
+    "citation-checker",
+    "kds-code-lookup"
+   ]
+  },
+  {
+   "q": "기둥 축력 휨 상관도 손계산으로 빨리 검증해보고 싶어",
+   "want": [
+    "engineering-calc-sheet",
+    "rc-member-design"
+   ]
+  },
+  {
+   "q": "개정 기준 경과조치 때문에 이 프로젝트는 구기준 적용 가능한지 시행일 기준으로 알려줘",
+   "want": [
+    "기준개정-요약",
+    "code-revision-diff",
+    "kds-code-lookup"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까",
+  "내일 현장 가는데 비 온다더라, 우산 챙겨야겠지?",
+  "피곤하다 요즘 계산서 검토가 너무 몰려서",
+  "tf가 원래 ton force 줄임말 맞지?",
+  "이번 주 금요일이 며칠이었더라",
+  "구조 쪽 일 오래 하다 보니 눈이 침침하네 ㅎㅎ",
+  "콘크리트 양생 보통 며칠 정도 걸려?",
+  "기준 바뀔 때마다 외우는 거 진짜 지겹다",
+  "우리 사무소 근처에 괜찮은 카페 있나",
+  "어제 회의 길어서 힘들었어"
+ ]
+}

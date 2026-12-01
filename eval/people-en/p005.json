@@ -1,0 +1,296 @@
+{
+ "who": "Data engineer in Sydney running Spark and Airflow pipelines; uses Claude to debug DAGs, optimise SQL and document data models",
+ "skills": [
+  {
+   "name": "airflow-dag-debugger",
+   "desc": "Diagnose failing Apache Airflow DAGs from task logs, scheduler errors and import tracebacks. Suggests fixes for retries, sensors, pools, XCom and dependency issues."
+  },
+  {
+   "name": "airflow-dag-authoring",
+   "desc": "Write and refactor Airflow DAGs using TaskFlow API, dynamic task mapping, datasets and sensible default_args. Follows idempotency and backfill-safe patterns."
+  },
+  {
+   "name": "pyspark-optimizer",
+   "desc": "Tune PySpark and Spark SQL jobs by reading query plans and Spark UI metrics. Covers shuffles, skew, broadcast joins, partitioning, caching and executor memory settings."
+  },
+  {
+   "name": "spark-job-troubleshooter",
+   "desc": "Investigate failed or slow Spark applications from driver and executor logs. Handles OOM errors, fetch failures, stage retries and serialization problems."
+  },
+  {
+   "name": "sql-query-optimizer",
+   "desc": "Rewrite and speed up slow SQL queries across Postgres, Redshift, Snowflake, BigQuery and Spark SQL. Explains execution plans and recommends indexes, window function rewrites and CTE restructuring."
+  },
+  {
+   "name": "data-model-documentation",
+   "desc": "Generate clear documentation for data models including table descriptions, column definitions, grain, keys and lineage notes. Outputs markdown or dbt-style YAML."
+  },
+  {
+   "name": "dbt-model-builder",
+   "desc": "Create and review dbt models, tests, snapshots and sources following staging/intermediate/mart conventions. Adds schema.yml documentation and generic tests."
+  },
+  {
+   "name": "data-quality-checks",
+   "desc": "Design data validation rules and write checks for nulls, duplicates, freshness, referential integrity and row count drift. Works with Great Expectations, Soda and dbt tests."
+  },
+  {
+   "name": "delta-lake-iceberg-helper",
+   "desc": "Help with Delta Lake and Apache Iceberg tables: schema evolution, MERGE upserts, compaction, vacuum, time travel and partition strategy."
+  },
+  {
+   "name": "etl-pipeline-design",
+   "desc": "Plan batch and streaming ETL/ELT architectures with ingestion, transformation, orchestration and backfill strategy. Produces design docs with tradeoffs and failure modes."
+  },
+  {
+   "name": "kafka-streaming-helper",
+   "desc": "Debug and design Kafka and Spark Structured Streaming pipelines, including offsets, watermarks, exactly-once semantics and consumer lag."
+  },
+  {
+   "name": "aws-data-stack",
+   "desc": "Guidance for AWS data services such as S3, Glue, EMR, Athena, Redshift and IAM for data pipelines. Helps with cost, permissions and partition layout."
+  },
+  {
+   "name": "python-data-testing",
+   "desc": "Write pytest unit and integration tests for data transformation code, including PySpark fixtures, mock sources and DAG integrity tests."
+  },
+  {
+   "name": "data-lineage-mapper",
+   "desc": "Trace column and table-level lineage across SQL, dbt and Spark code, and render the result as a dependency diagram or table."
+  },
+  {
+   "name": "runbook-writer",
+   "desc": "Write on-call runbooks and incident postmortems for data pipelines, with symptoms, checks, remediation steps and escalation paths."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with headings, tables, styles and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, fill forms, merge or split pages, and summarize PDF content."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) from an outline or notes, with layouts, charts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create and edit Excel spreadsheets (.xlsx) with formulas, pivot-style summaries and formatting. Also handles CSV cleanup."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a technical topic and produce a cited report comparing sources, versions and tradeoffs."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Create Mermaid flowcharts, ER diagrams and sequence diagrams from a description or code. Good for pipeline and data model diagrams."
+  },
+  {
+   "name": "git-commit-helper",
+   "desc": "Write clear conventional commit messages and PR descriptions from diffs, and summarize changes for reviewers."
+  },
+  {
+   "name": "cost-optimizer-cloud",
+   "desc": "Analyse cloud and warehouse spend from billing exports or query history and suggest savings such as right-sizing clusters, spot usage and storage tiering."
+  },
+  {
+   "name": "ticket-writer",
+   "desc": "Turn rough notes into well-formed Jira tickets with acceptance criteria, estimates and linked context."
+  }
+ ],
+ "cases": [
+  {
+   "q": "the daily_orders dag keeps failing at the load_to_redshift task with a sensor timeout, logs attached below, whats going on",
+   "want": [
+    "airflow-dag-debugger"
+   ]
+  },
+  {
+   "q": "my spark job has one task running for 40 mins while the other 199 finish in seconds, same join key every time",
+   "want": [
+    "pyspark-optimizer",
+    "spark-job-troubleshooter"
+   ]
+  },
+  {
+   "q": "can you rewrite this query, its doing a correlated subquery over 200m rows and takes forever in redshift",
+   "want": [
+    "sql-query-optimizer"
+   ]
+  },
+  {
+   "q": "need to write up the customer dim and fact_orders tables for the wiki, who owns what column, grain etc",
+   "want": [
+    "data-model-documentation"
+   ]
+  },
+  {
+   "q": "executor lost, java.lang.OutOfMemoryError: GC overhead limit exceeded on stage 14, spark 3.4 on emr",
+   "want": [
+    "spark-job-troubleshooter",
+    "pyspark-optimizer"
+   ]
+  },
+  {
+   "q": "convert this old cron script into an airflow dag using taskflow, with retries and a daily schedule",
+   "want": [
+    "airflow-dag-authoring"
+   ]
+  },
+  {
+   "q": "i want to upsert changed rows into our delta table without rewriting the whole partition",
+   "want": [
+    "delta-lake-iceberg-helper"
+   ]
+  },
+  {
+   "q": "draw an ER diagram for these 6 tables",
+   "want": [
+    "mermaid-diagrams",
+    "data-model-documentation"
+   ]
+  },
+  {
+   "q": "make me a slide deck for friday explaining why we're moving off hourly batch to streaming",
+   "want": [
+    "pptx",
+    "etl-pipeline-design"
+   ]
+  },
+  {
+   "q": "we had an outage last night when the upstream feed arrived 3 hrs late, need a postmortem doc for the team",
+   "want": [
+    "runbook-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "how do i make sure duplicate order ids and null customer keys get caught before they hit the mart layer",
+   "want": [
+    "data-quality-checks",
+    "dbt-model-builder"
+   ]
+  },
+  {
+   "q": "s3 bill for the data lake jumped 30% this month, where do i start looking",
+   "want": [
+    "cost-optimizer-cloud",
+    "aws-data-stack"
+   ]
+  },
+  {
+   "q": "write pytest tests for this transform function, need a local spark session fixture",
+   "want": [
+    "python-data-testing"
+   ]
+  },
+  {
+   "q": "here's the vendor's data dictionary pdf, can you pull out all the field definitions into a table",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "which upstream tables feed into revenue_daily? i need to know before i change the join logic",
+   "want": [
+    "data-lineage-mapper"
+   ]
+  },
+  {
+   "q": "compare iceberg vs delta vs hudi for our use case, with recent benchmarks and sources",
+   "want": [
+    "deep-research",
+    "delta-lake-iceberg-helper"
+   ]
+  },
+  {
+   "q": "streaming query keeps reprocessing old events after restart, checkpoint is on s3",
+   "want": [
+    "kafka-streaming-helper"
+   ]
+  },
+  {
+   "q": "write a commit message for this diff, its mostly partition pruning changes",
+   "want": [
+    "git-commit-helper"
+   ]
+  },
+  {
+   "q": "turn these notes from standup into a jira ticket with acceptance criteria",
+   "want": [
+    "ticket-writer"
+   ]
+  },
+  {
+   "q": "this python function i just wrote is a bit long, can you tidy it up",
+   "want": [
+    "simplify"
+   ]
+  },
+  {
+   "q": "whats the difference between a left anti join and not exists, quick answer",
+   "want": []
+  },
+  {
+   "q": "morning, back from lunch. pipelines all green for once lol",
+   "want": []
+  },
+  {
+   "q": "what time is it in sydney when its 9am in london",
+   "want": []
+  },
+  {
+   "q": "my airflow scheduler pod got restarted by k8s again, not asking for anything just venting",
+   "want": []
+  },
+  {
+   "q": "is parquet pronounced par-kay or par-kit",
+   "want": []
+  },
+  {
+   "q": "i spent half the day reading a spark pdf manual, my eyes hurt",
+   "want": []
+  },
+  {
+   "q": "thanks that worked",
+   "want": []
+  },
+  {
+   "q": "going to grab coffee, the dbt run is still going",
+   "want": []
+  },
+  {
+   "q": "who created apache airflow originally",
+   "want": []
+  },
+  {
+   "q": "we got a new sql guy starting monday, any tips for a good first week welcome message",
+   "want": []
+  },
+  {
+   "q": "recommend a good flat white place near circular quay",
+   "want": []
+  },
+  {
+   "q": "remind me what the capital of new south wales is, brain fog",
+   "want": []
+  },
+  {
+   "q": "cool, the docs team said they will review the wiki page tomorrow",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the difference between a left anti join and not exists, quick answer",
+  "morning, back from lunch. pipelines all green for once lol",
+  "what time is it in sydney when its 9am in london",
+  "my airflow scheduler pod got restarted by k8s again, not asking for anything just venting",
+  "is parquet pronounced par-kay or par-kit",
+  "i spent half the day reading a spark pdf manual, my eyes hurt",
+  "going to grab coffee, the dbt run is still going",
+  "who created apache airflow originally",
+  "we got a new sql guy starting monday, any tips for a good first week welcome message",
+  "recommend a good flat white place near circular quay"
+ ]
+}

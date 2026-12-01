@@ -1,0 +1,252 @@
+{
+ "who": "초등학교 교사 15년차. 학급 안내장, 수업 활동 아이디어, 생활기록부 문구",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including letters, forms, and reports with headings, tables, and page layout."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, merge, split, and fill PDF files. Use when the user needs to work with PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with slide layouts, images, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting, charts, and data cleanup."
+  },
+  {
+   "name": "hwpx-writer",
+   "desc": "한글(HWP/HWPX) 문서를 작성하고 서식을 맞춥니다. 공문, 가정통신문, 계획서 등 한글 파일 작업에 사용합니다."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report with findings and open questions."
+  },
+  {
+   "name": "lesson-plan-builder",
+   "desc": "Draft lesson plans and unit outlines aligned to learning objectives, with warm-up, main activity, and closing steps for each period."
+  },
+  {
+   "name": "curriculum-standards-lookup",
+   "desc": "교육과정 성취기준 코드를 찾아 단원과 연결합니다. 학년군별 성취기준과 평가 기준 작성에 도움을 줍니다."
+  },
+  {
+   "name": "parent-letter-writer",
+   "desc": "Write polite, clear letters to parents such as class newsletters, field trip notices, and event announcements, in a warm professional tone."
+  },
+  {
+   "name": "student-record-writer",
+   "desc": "생활기록부 행동특성 및 종합의견, 교과 세부능력 문구를 작성하고 다듬습니다. 글자 수 제한과 표현 규칙을 고려합니다."
+  },
+  {
+   "name": "rubric-generator",
+   "desc": "Generate grading rubrics and assessment criteria with level descriptors for projects, performance tasks, and written work."
+  },
+  {
+   "name": "worksheet-maker",
+   "desc": "Create printable worksheets, quizzes, and practice problems for elementary subjects, with answer keys."
+  },
+  {
+   "name": "classroom-games",
+   "desc": "Suggest quick classroom games, icebreakers, and brain-break activities that need little prep and work for a whole class."
+  },
+  {
+   "name": "seating-chart",
+   "desc": "Generate classroom seating arrangements and group assignments from a roster, with constraints like separating certain students."
+  },
+  {
+   "name": "quiz-slides",
+   "desc": "Turn a topic into an interactive quiz deck with questions, answer reveals, and score tracking for classroom use."
+  },
+  {
+   "name": "counseling-notes",
+   "desc": "상담 일지와 학부모 상담 기록을 정리합니다. 상담 내용을 요약하고 후속 조치를 체계적으로 남깁니다."
+  },
+  {
+   "name": "field-trip-planner",
+   "desc": "Plan field trips and school events: schedule, budget, permission slips, safety checklist, and transport details."
+  },
+  {
+   "name": "edu-news-digest",
+   "desc": "Summarize recent education policy news and teacher-related announcements into a short briefing."
+  },
+  {
+   "name": "image-gen",
+   "desc": "Generate illustrations, icons, and classroom posters from a text description."
+  },
+  {
+   "name": "reading-passage-leveler",
+   "desc": "Rewrite a reading passage to a target grade level and add comprehension questions and vocabulary lists."
+  },
+  {
+   "name": "calendar-planner",
+   "desc": "Organize the school year into a yearly and monthly schedule of events, exams, and deadlines in one view."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish emails and messages for colleagues, administrators, and parents with the right tone."
+  },
+  {
+   "name": "korean-proofread",
+   "desc": "한국어 맞춤법, 띄어쓰기, 문체를 교정하고 더 자연스러운 표현으로 고쳐 줍니다."
+  },
+  {
+   "name": "grade-calculator",
+   "desc": "Compute class grade averages, distributions, and report-card scores from raw score tables."
+  },
+  {
+   "name": "class-meeting-agenda",
+   "desc": "학급회의 안건과 진행 순서를 구성하고 회의록 양식을 만들어 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "내일 현장체험학습 가는데 부모님들께 보낼 안내문 좀 써줘. 도시락이랑 준비물 포함해서",
+   "want": [
+    "parent-letter-writer",
+    "field-trip-planner"
+   ]
+  },
+  {
+   "q": "우리 반 철수가 요즘 친구들이랑 잘 어울리고 발표도 늘었는데 행동특성 종합의견 3줄로 써줄래요",
+   "want": [
+    "student-record-writer"
+   ]
+  },
+  {
+   "q": "3학년 2단원 분수 수업에서 쓸 도입 활동 아이디어 있을까요? 10분 정도로요",
+   "want": [
+    "lesson-plan-builder",
+    "classroom-games"
+   ]
+  },
+  {
+   "q": "이번 학기 학부모 상담 끝나고 정리해야 되는데 내용 요약해서 기록으로 남기고 싶어",
+   "want": [
+    "counseling-notes"
+   ]
+  },
+  {
+   "q": "한글 파일로 가정통신문 양식 만들어줘요. 학교 로고 자리도 비워두고",
+   "want": [
+    "hwpx-writer",
+    "parent-letter-writer"
+   ]
+  },
+  {
+   "q": "5학년 국어 6단원 성취기준 코드가 뭐였지? 평가계획서에 넣어야 해",
+   "want": [
+    "curriculum-standards-lookup"
+   ]
+  },
+  {
+   "q": "자리 바꿀 때가 됐는데 영희랑 민수는 떨어뜨려 놔야 해서 모둠 편성 좀 해줘",
+   "want": [
+    "seating-chart"
+   ]
+  },
+  {
+   "q": "발표 수행평가 채점 기준표 만들어야 해. 상중하로 나눠서",
+   "want": [
+    "rubric-generator"
+   ]
+  },
+  {
+   "q": "이 글 4학년 아이들이 읽기엔 너무 어려워. 쉽게 바꾸고 문제도 몇 개 붙여줘",
+   "want": [
+    "reading-passage-leveler"
+   ]
+  },
+  {
+   "q": "비 와서 체육 못 하는 날 교실에서 애들 에너지 빼줄 만한 거 없을까",
+   "want": [
+    "classroom-games"
+   ]
+  },
+  {
+   "q": "이번 달 교육부 발표 중에 교사한테 관련 있는 거 정리해줄 수 있어?",
+   "want": [
+    "edu-news-digest",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "중간평가 점수표 엑셀에 있는데 반 평균이랑 분포 좀 뽑아줘",
+   "want": [
+    "grade-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "교감선생님께 보낼 체험학습 결과 보고 메일 정중하게 써야 되는데 도와줘",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "아래 문장 맞춤법이랑 띄어쓰기 한번 봐줘요. 학부모 알림장에 쓸 거라서",
+   "want": [
+    "korean-proofread",
+    "parent-letter-writer"
+   ]
+  },
+  {
+   "q": "2학기 행사들 한눈에 보이게 월별로 정리하고 싶어요",
+   "want": [
+    "calendar-planner"
+   ]
+  },
+  {
+   "q": "과학 단원 끝나고 복습용으로 퀴즈 게임처럼 PPT 만들어줘. 정답 공개되는 식으로",
+   "want": [
+    "quiz-slides",
+    "pptx"
+   ]
+  },
+  {
+   "q": "학급회의 때 다룰 안건 정하고 회의록 양식도 만들어줘",
+   "want": [
+    "class-meeting-agenda"
+   ]
+  },
+  {
+   "q": "2학년 덧셈 뺄셈 연습 프린트물 10문제 만들고 정답지도 줘",
+   "want": [
+    "worksheet-maker"
+   ]
+  },
+  {
+   "q": "환경의 날 교실 꾸미기용 포스터 그림 하나 만들어주세요",
+   "want": [
+    "image-gen"
+   ]
+  },
+  {
+   "q": "받은 연수 자료 PDF에서 필요한 페이지만 뽑아서 따로 저장하고 싶어",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "6학년 수학여행 일정이랑 예산 대충 짜봐줘. 안전 점검표도 같이",
+   "want": [
+    "field-trip-planner"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 급식에 뭐 나왔는지 기억나? 아까 애들이 난리였는데",
+  "주말에 등산 가려고 하는데 서울 근교 괜찮은 산 추천해줘",
+  "퇴근하고 나니까 목이 너무 아프다 ㅠㅠ 학급 애들 목소리 따라 하다 이런가",
+  "점수 올리는 법 말고, 요즘 초등학생들 사이에서 유행하는 말이 뭐야?",
+  "수업 끝나고 커피 한 잔 하는데 라떼랑 아메리카노 중에 뭐가 더 낫냐",
+  "올해가 15년차인데 교사 일 계속하는 게 맞는지 가끔 고민이 돼요",
+  "내 폰 배터리가 왜 이렇게 빨리 닳는지 모르겠어",
+  "세종대왕이 한글 만든 게 몇 년도였지?",
+  "우리 반 애가 발표를 정말 잘했어서 기분 좋은 하루였다",
+  "엑셀 말고 노션이 더 편한 사람도 있어? 그냥 궁금해서"
+ ]
+}

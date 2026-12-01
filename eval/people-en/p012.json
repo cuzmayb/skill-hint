@@ -1,0 +1,293 @@
+{
+ "who": "Staff engineer in Vancouver writing Rust systems code; uses Claude for design critiques, unsafe-code audits and RFC drafts",
+ "skills": [
+  {
+   "name": "rust-unsafe-audit",
+   "desc": "Audit Rust unsafe blocks, unsafe fns and FFI boundaries for soundness. Checks aliasing, lifetimes, Send/Sync impls, uninitialized memory, transmute and raw pointer arithmetic, and lists the invariants each block must uphold."
+  },
+  {
+   "name": "miri-ub-triage",
+   "desc": "Run and interpret Miri, Loom and sanitizer output (ASan, TSan, MSan) for Rust crates. Explains undefined behavior reports, stacked/tree borrows violations and data races, and suggests minimal repros."
+  },
+  {
+   "name": "rfc-writer",
+   "desc": "Draft engineering RFCs and design docs with motivation, detailed design, drawbacks, alternatives, unresolved questions and rollout plan. Follows the Rust RFC template by default."
+  },
+  {
+   "name": "design-critique",
+   "desc": "Critique a system or API design document. Finds hidden assumptions, missing failure modes, scaling cliffs and unclear ownership, and ranks the concerns by severity."
+  },
+  {
+   "name": "api-surface-review",
+   "desc": "Review a public Rust crate API for ergonomics, semver hazards, naming, trait coherence, error types and non-exhaustive enums. Aligns with the Rust API Guidelines."
+  },
+  {
+   "name": "cargo-deps-audit",
+   "desc": "Audit Cargo dependency trees with cargo-deny, cargo-audit and cargo-vet. Flags yanked crates, advisories, duplicate versions, license conflicts and heavy transitive dependencies."
+  },
+  {
+   "name": "async-rust-debug",
+   "desc": "Diagnose async Rust problems in tokio and async-std: blocked executors, held locks across await, cancellation safety, Send bound errors, and stuck futures using tokio-console."
+  },
+  {
+   "name": "perf-profiling",
+   "desc": "Profile and optimize native code with perf, flamegraph, samply, criterion and cachegrind. Reads flame graphs, spots false sharing, allocation hot spots and cache misses."
+  },
+  {
+   "name": "lockfree-concurrency-review",
+   "desc": "Review lock-free and concurrent data structures for memory ordering bugs. Checks atomics Ordering choices, ABA problems, fences and happens-before reasoning, optionally models with loom."
+  },
+  {
+   "name": "ffi-bindgen-helper",
+   "desc": "Generate and review C/C++ bindings for Rust using bindgen, cbindgen and cxx. Handles repr(C) layout, callbacks, ownership across the boundary and panics unwinding into C."
+  },
+  {
+   "name": "linux-kernel-rust",
+   "desc": "Help with Rust-for-Linux and kernel-module style code: no_std, allocation-failure handling, pin-init, kernel abstractions and safe wrappers over C APIs."
+  },
+  {
+   "name": "embedded-nostd",
+   "desc": "Work on no_std and embedded Rust: memory maps, interrupt safety, critical sections, linker scripts, embassy and RTIC patterns."
+  },
+  {
+   "name": "git-bisect-regression",
+   "desc": "Find the commit that introduced a regression using git bisect, with automated test scripts, and summarize the culprit change and its blast radius."
+  },
+  {
+   "name": "release-notes",
+   "desc": "Write changelogs and release notes from git history and merged PRs, grouped by breaking changes, features and fixes, with migration hints."
+  },
+  {
+   "name": "adr-writer",
+   "desc": "Record architecture decision records in a consistent format: context, decision, status, consequences. Links related ADRs and supersedes old ones."
+  },
+  {
+   "name": "threat-model",
+   "desc": "Build a threat model for a system component using STRIDE or attack trees. Lists trust boundaries, assets, attacker capabilities and mitigations."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research with source gathering, cross-checking and a cited report. Good for surveying prior art, papers and ecosystem comparisons."
+  },
+  {
+   "name": "paper-reading",
+   "desc": "Read and summarize academic papers (systems, PL, concurrency), extract the key claims, assumptions and results, and relate them to the user's problem."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with headings, tables, tracked changes and comments."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and generate PDF files, including forms, tables and merged documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with layouts, speaker notes and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets (.xlsx) with formulas, pivots and charts. Good for benchmark result tables."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Draw architecture, sequence, state and dependency diagrams in Mermaid and render them for docs and RFCs."
+  },
+  {
+   "name": "commit-message",
+   "desc": "Write clear conventional commit messages and PR descriptions from a staged diff."
+  },
+  {
+   "name": "test-strategy",
+   "desc": "Design test plans for systems code: unit, property-based (proptest), fuzzing (cargo-fuzz), snapshot and integration tests, with coverage gaps called out."
+  },
+  {
+   "name": "fuzz-harness",
+   "desc": "Write and tune cargo-fuzz and libFuzzer/AFL harnesses for parsers and decoders, build seed corpora, and triage crashes into minimal reproducers."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you go through this unsafe block in our slab allocator and tell me what invariants the caller has to uphold, im worried about the aliasing",
+   "want": [
+    "rust-unsafe-audit"
+   ]
+  },
+  {
+   "q": "miri is yelling about a stacked borrows violation in my intrusive list, here's the output. what does it actually mean",
+   "want": [
+    "miri-ub-triage",
+    "rust-unsafe-audit"
+   ]
+  },
+  {
+   "q": "need to write an RFC for splitting the scheduler into per-core run queues. motivation, drawbacks, alternatives, the usual",
+   "want": [
+    "rfc-writer"
+   ]
+  },
+  {
+   "q": "here's the design doc for our new replication layer. poke holes in it, esp failure modes",
+   "want": [
+    "design-critique"
+   ]
+  },
+  {
+   "q": "our tokio service hangs under load and tokio-console shows a task that never gets polled again",
+   "want": [
+    "async-rust-debug"
+   ]
+  },
+  {
+   "q": "is Ordering::Relaxed enough on this counter or do i need Acquire/Release for the ring buffer head/tail?",
+   "want": [
+    "lockfree-concurrency-review"
+   ]
+  },
+  {
+   "q": "something got slower between v0.8 and v0.9 and i have like 200 commits to look through",
+   "want": [
+    "git-bisect-regression"
+   ]
+  },
+  {
+   "q": "cargo deny is failing on a yanked transitive crate and a gpl license, help me figure out what to do",
+   "want": [
+    "cargo-deps-audit"
+   ]
+  },
+  {
+   "q": "we want to expose this crate to C callers. how should the header and ownership look so nobody double frees",
+   "want": [
+    "ffi-bindgen-helper"
+   ]
+  },
+  {
+   "q": "the flamegraph shows 30% in memcpy and i dont know why, where do i start",
+   "want": [
+    "perf-profiling"
+   ]
+  },
+  {
+   "q": "can u look at the public api of our parser crate before we cut 1.0, i'm scared of semver breakage",
+   "want": [
+    "api-surface-review"
+   ]
+  },
+  {
+   "q": "write up the decision to move from mutex to sharded locks as an ADR so we don't relitigate it in 6 months",
+   "want": [
+    "adr-writer"
+   ]
+  },
+  {
+   "q": "turn this branch's merged PRs into release notes for 0.9, flag the breaking stuff",
+   "want": [
+    "release-notes"
+   ]
+  },
+  {
+   "q": "find me prior art on epoch based reclamation vs hazard pointers, with citations, ill use it in the RFC",
+   "want": [
+    "deep-research",
+    "paper-reading"
+   ]
+  },
+  {
+   "q": "I need a diagram of how requests flow through the three services for the doc, sequence style",
+   "want": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "our binary decoder takes untrusted input from the network. how do i start hunting crashes in it",
+   "want": [
+    "fuzz-harness",
+    "test-strategy"
+   ]
+  },
+  {
+   "q": "put the benchmark numbers into a spreadsheet with a before/after column and a chart",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what could an attacker do if they control the plugin that gets loaded into our sandbox process? trust boundaries etc",
+   "want": [
+    "threat-model"
+   ]
+  },
+  {
+   "q": "summarize this pdf paper on tree borrows, what are the main claims",
+   "want": [
+    "paper-reading",
+    "pdf"
+   ]
+  },
+  {
+   "q": "write the commit message for this diff, its a refactor of the page table walker",
+   "want": [
+    "commit-message"
+   ]
+  },
+  {
+   "q": "do a security review of the changes on this branch",
+   "want": [
+    "security-review"
+   ]
+  },
+  {
+   "q": "whats the difference between Arc<Mutex<T>> and Arc<RwLock<T>> in plain terms, quick",
+   "want": []
+  },
+  {
+   "q": "ugh monday again, 3 meetings before lunch",
+   "want": []
+  },
+  {
+   "q": "what year did rust 1.0 come out",
+   "want": []
+  },
+  {
+   "q": "thanks that helped, the audit finished without findings on our side",
+   "want": []
+  },
+  {
+   "q": "is vancouver rainy in december, thinking of flying back from toronto",
+   "want": []
+  },
+  {
+   "q": "what does 'dyn' stand for again",
+   "want": []
+  },
+  {
+   "q": "i'll be in the design review all afternoon, back later",
+   "want": []
+  },
+  {
+   "q": "my laptop fan is loud when cargo builds, normal?",
+   "want": []
+  },
+  {
+   "q": "remind me what the capital of Slovenia is",
+   "want": []
+  },
+  {
+   "q": "the release went out fine yesterday, no rollbacks",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the difference between Arc<Mutex<T>> and Arc<RwLock<T>> in plain terms, quick",
+  "ugh monday again, 3 meetings before lunch",
+  "what year did rust 1.0 come out",
+  "thanks that helped, the audit finished without findings on our side",
+  "is vancouver rainy in december, thinking of flying back from toronto",
+  "what does 'dyn' stand for again",
+  "i'll be in the design review all afternoon, back later",
+  "my laptop fan is loud when cargo builds, normal?",
+  "remind me what the capital of Slovenia is",
+  "the release went out fine yesterday, no rollbacks"
+ ]
+}

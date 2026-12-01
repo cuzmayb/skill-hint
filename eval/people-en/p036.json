@@ -1,0 +1,262 @@
+{
+ "who": "Actuary at an insurer in Toronto; uses Claude to document pricing models, explain results to non-technical staff and review R code",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and review Word documents (.docx) including tracked changes, comments, headings and tables. Use when the user wants a Word file produced or modified."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and fill PDF files. Use when working with PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and charts. Use when the user wants slides or a deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot-style summaries and charts. Use when the user works with .xlsx or .csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report. Use for literature scans, regulatory lookups and comparisons across many sources."
+  },
+  {
+   "name": "r-code-review",
+   "desc": "Review R scripts and packages for correctness, style (tidyverse conventions), vectorisation, reproducibility and common statistical pitfalls. Suggests refactors and flags silent bugs such as factor coercion or NA handling."
+  },
+  {
+   "name": "r-testthat",
+   "desc": "Write and run testthat unit tests for R functions and packages, including snapshot tests and fixtures for pricing or reserving code."
+  },
+  {
+   "name": "tidyverse-style",
+   "desc": "Rewrite R code to follow the tidyverse style guide: pipes, naming, dplyr/tidyr verbs, and readable ggplot2 layering."
+  },
+  {
+   "name": "rmarkdown-report",
+   "desc": "Produce reproducible R Markdown and Quarto reports with parameterised sections, tables, figures and rendered HTML or Word output."
+  },
+  {
+   "name": "glm-pricing-docs",
+   "desc": "Document generalized linear model pricing structures: distribution and link choices, rating factors, offsets, base levels, credibility, and relativities, written for model governance files."
+  },
+  {
+   "name": "model-validation-memo",
+   "desc": "Draft model validation and peer review memos covering assumptions, data lineage, limitations, back-testing and sign-off checklists for actuarial models."
+  },
+  {
+   "name": "actuarial-standards",
+   "desc": "Look up and summarize Canadian actuarial standards of practice, CIA educational notes, OSFI guidelines and IFRS 17 requirements, with section references."
+  },
+  {
+   "name": "ifrs17-reserving",
+   "desc": "Explain and document IFRS 17 measurement for P&C insurers: PAA eligibility, liability for incurred claims, risk adjustment, discounting and onerous contract tests."
+  },
+  {
+   "name": "loss-triangle-analysis",
+   "desc": "Build and interpret loss development triangles, chain-ladder, Bornhuetter-Ferguson and Cape Cod reserve estimates, with diagnostics on development factors."
+  },
+  {
+   "name": "plain-language-explainer",
+   "desc": "Translate technical results into plain language for non-technical audiences such as underwriters, sales and executives. Uses analogies, short sentences and glossary notes."
+  },
+  {
+   "name": "exec-summary",
+   "desc": "Condense long analyses into a one-page executive summary with key findings, numbers, risks and recommended actions."
+  },
+  {
+   "name": "rate-filing-writer",
+   "desc": "Draft rate filing support exhibits and actuarial memoranda for regulators such as FSRA, including rate indications, impact analysis and justification of selected factors."
+  },
+  {
+   "name": "data-quality-checks",
+   "desc": "Profile claims and policy datasets for missing values, outliers, duplicates, exposure mismatches and reconciliation breaks against the ledger."
+  },
+  {
+   "name": "sql-query-helper",
+   "desc": "Write, explain and optimize SQL for policy, claims and exposure data warehouses (Snowflake, SQL Server, Postgres)."
+  },
+  {
+   "name": "ggplot-charts",
+   "desc": "Create publication-quality ggplot2 charts such as lift charts, double-lift charts, actual-vs-expected plots and relativity bar charts."
+  },
+  {
+   "name": "excel-formula-audit",
+   "desc": "Audit Excel workbooks for formula errors, hard-coded values, broken links and inconsistent ranges. Explain complex nested formulas."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails and replies, matching tone for colleagues, executives or external partners."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw meeting transcripts or bullet scribbles into structured notes with decisions, owners and action items."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Help with git branching, commits, merge conflicts and pull request descriptions for analytics repositories."
+  },
+  {
+   "name": "python-pandas-helper",
+   "desc": "Write and debug pandas and numpy code for data wrangling, joins, groupbys and quick statistical checks."
+  },
+  {
+   "name": "tweedie-frequency-severity",
+   "desc": "Guide frequency-severity vs Tweedie pure premium modelling choices, with diagnostics, overdispersion checks and code in R or Python."
+  },
+  {
+   "name": "pricing-governance",
+   "desc": "Maintain model inventory entries, change logs and approval trails for pricing model changes in line with internal model risk policy."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you go through this R script and tell me if anything looks off, esp the part where i join claims to exposure",
+   "want": [
+    "r-code-review"
+   ]
+  },
+  {
+   "q": "need to write up the freq/sev GLM for our auto book for the governance file. gamma log link on severity, poisson on freq, what sections should it have",
+   "want": [
+    "glm-pricing-docs",
+    "pricing-governance"
+   ]
+  },
+  {
+   "q": "the sales team keeps asking why their renewal rate went up 6% in Ontario habitational. can u help me explain it without saying 'relativity' or 'offset'",
+   "want": [
+    "plain-language-explainer"
+   ]
+  },
+  {
+   "q": "ok so i have a triangle for commercial property, paid, 10 yrs. ldfs look weird at the tail. whats going on",
+   "want": [
+    "loss-triangle-analysis"
+   ]
+  },
+  {
+   "q": "need a 1 pager for the CFO on the Q3 reserve movement, she has 5 mins",
+   "want": [
+    "exec-summary"
+   ]
+  },
+  {
+   "q": "does the PAA eligibility test apply to our 2 year warranty-like product or do we need GMM",
+   "want": [
+    "ifrs17-reserving",
+    "actuarial-standards"
+   ]
+  },
+  {
+   "q": "make a testing setup so when i change the base rate function i know the output for the 20 sample policies didn't move",
+   "want": [
+    "r-testthat"
+   ]
+  },
+  {
+   "q": "peer reviewer is asking for assumptions and limitations for the new telematics model. draft something",
+   "want": [
+    "model-validation-memo"
+   ]
+  },
+  {
+   "q": "convert this to proper tidy code pls, lots of nested ifelse and base R loops",
+   "want": [
+    "tidyverse-style",
+    "r-code-review"
+   ]
+  },
+  {
+   "q": "i need a chart showing how the new model sorts risks vs the current one, deciles, actual vs predicted on both",
+   "want": [
+    "ggplot-charts"
+   ]
+  },
+  {
+   "q": "someone left a workbook with like 40 tabs and a #REF in the premium rollup. find it",
+   "want": [
+    "excel-formula-audit",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "claims extract came back with 3% more rows than last month and i suspect dupes. how should i check",
+   "want": [
+    "data-quality-checks",
+    "sql-query-helper"
+   ]
+  },
+  {
+   "q": "FSRA sent back questions on our auto rate filing about the territory factors, need to draft the response letter and supporting exhibit",
+   "want": [
+    "rate-filing-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "tweedie p=1.6 vs separate freq sev, which one do you go with for small commercial fleet with lots of zeros",
+   "want": [
+    "tweedie-frequency-severity"
+   ]
+  },
+  {
+   "q": "what does OSFI say about stress testing P&C capital, need the specific guideline and section",
+   "want": [
+    "actuarial-standards",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "turn this pdf of the CIA educational note into bullet points i can paste in the memo",
+   "want": [
+    "pdf",
+    "actuarial-standards"
+   ]
+  },
+  {
+   "q": "make a deck for the pricing committee on the rate change, 8 slides, include the impact by segment",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "render the monthly monitoring thing as html with the params for line of business and region, i dont want to copy paste it 12 times",
+   "want": [
+    "rmarkdown-report"
+   ]
+  },
+  {
+   "q": "i changed the credibility weighting in the home model, need to log it in the inventory and get approval trail started",
+   "want": [
+    "pricing-governance",
+    "model-validation-memo"
+   ]
+  },
+  {
+   "q": "this transcript from the actuarial committee call is a mess, pull out who owes what by when",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "can you schedule a check on this every monday morning to see if the new data load finished",
+   "want": [
+    "schedule"
+   ]
+  }
+ ],
+ "nothing": [
+  "morning. coffee hasn't kicked in yet",
+  "whats the difference between a mean and a median again, brain is fried",
+  "how many days until the end of the quarter",
+  "is it just me or does everyone hate the new teams layout",
+  "what's the population of Ontario roughly",
+  "i have a meeting at 2 so i'll be quick, just wondering what a good name for a pet goldfish is",
+  "our team lunch is friday, any ideas for vegetarian options near king and bay",
+  "the last git commit message i wrote was embarrassing lol, whatever",
+  "my excel keeps crashing when i open it, probably just need to restart the laptop",
+  "thanks that's helpful, i'll look at the report tomorrow"
+ ]
+}

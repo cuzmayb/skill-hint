@@ -1,0 +1,271 @@
+{
+ "who": "Archaeologist at a UK commercial unit; uses Claude to write site reports, clean up context sheets data and draft planning documents",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, tracked changes, comments and templates. Use when the user wants a report, letter or formal document produced as a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, annotate and fill PDF files, and extract text and tables from them. Use when working with PDF reports, forms or scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, images and charts. Use for slide decks, talks and briefings."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, clean and analyse Excel spreadsheets and CSV files, with formulas, pivot-style summaries, validation and charts. Use when the task involves tabular data in .xlsx or .csv form."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-step web research process that searches many sources, cross-checks claims and produces a cited report. Use for questions that need thorough, sourced answers."
+  },
+  {
+   "name": "archaeology:site-report-writer",
+   "desc": "Draft archaeological site reports, evaluation reports and grey literature in standard UK structure: summary, background, methodology, results by trench, finds and environmental summaries, discussion and archive deposition. Follows CIfA standards and guidance for report content."
+  },
+  {
+   "name": "archaeology:context-sheet-cleaner",
+   "desc": "Normalise and validate archaeological context register data: duplicate context numbers, missing fills and cuts, stratigraphic relationships, inconsistent colour and texture terms, and mismatched plan and section numbers. Outputs a cleaned register with a list of queries."
+  },
+  {
+   "name": "archaeology:harris-matrix",
+   "desc": "Build and check Harris matrices from stratigraphic relationship data (above, below, cuts, filled by, same as). Detects loops and redundant links and exports a diagram for publication."
+  },
+  {
+   "name": "archaeology:wsi-drafter",
+   "desc": "Write written schemes of investigation (WSIs) and project designs for evaluation, watching brief and excavation, with aims, methods, staffing, health and safety, reporting and archiving sections to meet a planning brief."
+  },
+  {
+   "name": "archaeology:finds-register",
+   "desc": "Manage small finds, bulk finds and sample registers. Standardise material and object-type terms, link finds to contexts and phases, and prepare finds tables for specialists and reports."
+  },
+  {
+   "name": "archaeology:pottery-fabric-coder",
+   "desc": "Help code and describe pottery fabrics, forms and sherd counts and weights from a site catalogue, using a type series such as the national Roman or medieval fabric reference collections. Produces quantification tables by context and phase."
+  },
+  {
+   "name": "planning:heritage-statement",
+   "desc": "Prepare heritage statements and archaeological desk-based assessments for planning applications under the NPPF, assessing significance of heritage assets and the impact of proposed development. Includes the HER search summary and map list."
+  },
+  {
+   "name": "planning:planning-condition-response",
+   "desc": "Draft replies to local planning authority archaeology conditions and curators' advice, including discharge of condition submissions, and respond to consultation comments from county archaeologists."
+  },
+  {
+   "name": "planning:hse-rams",
+   "desc": "Write risk assessments and method statements (RAMS) and site-specific health and safety plans for construction and archaeological fieldwork, including CDM duties, ground conditions and plant interaction."
+  },
+  {
+   "name": "geo:gis-data-prep",
+   "desc": "Clean, reproject and convert GIS data (shapefiles, GeoPackage, GeoJSON, CSV with coordinates) between British National Grid and WGS84, and tidy attribute tables for use in QGIS."
+  },
+  {
+   "name": "geo:total-station-import",
+   "desc": "Process total station and GNSS survey exports (raw point files, CSV) into tidy coordinate tables, with point-code decoding, datum checks and basic QA for outliers and duplicate shots."
+  },
+  {
+   "name": "reports:figure-caption-checker",
+   "desc": "Check figure and table numbering, captions and cross-references in long technical documents, and flag missing or out-of-order items and inconsistent captions."
+  },
+  {
+   "name": "reports:bibliography-formatter",
+   "desc": "Format reference lists and in-text citations to a house style such as Harvard or the Chartered Institute for Archaeologists format, and flag incomplete or duplicate entries."
+  },
+  {
+   "name": "reports:proofreader",
+   "desc": "Proofread and tidy technical writing for grammar, consistency, UK spelling, tense and house style, keeping the author's meaning and returning a list of changes."
+  },
+  {
+   "name": "business:quote-and-costing",
+   "desc": "Build fee quotations and project cost estimates, with day rates, staffing, specialist costs, contingencies and a summary table, for clients and developers."
+  },
+  {
+   "name": "business:email-drafter",
+   "desc": "Draft professional emails and replies to clients, consultants, planners and colleagues with a clear tone, a clear ask and sensible subject lines."
+  },
+  {
+   "name": "business:meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into structured minutes with decisions, actions, owners and deadlines."
+  },
+  {
+   "name": "research:literature-review",
+   "desc": "Gather and summarise academic and grey literature on a topic into a structured literature review, with themes, gaps and a reference list."
+  },
+  {
+   "name": "research:radiocarbon-calibration-notes",
+   "desc": "Explain and tabulate radiocarbon dates and calibrated ranges, check lab codes and sample details, and draft the dating section of a report in line with Historic England guidance."
+  },
+  {
+   "name": "writing:plain-english-summary",
+   "desc": "Rewrite technical or specialist text as a plain English non-technical summary for clients, councillors and the public."
+  },
+  {
+   "name": "data:data-visualisation",
+   "desc": "Produce clear charts and graphs from data, such as bar charts, histograms and scatter plots, with sensible labelling and export to PNG or SVG."
+  },
+  {
+   "name": "geo:site-plan-annotator",
+   "desc": "Annotate site and trench plans and drawings with labels, scale bars, north arrows and legends, and prepare figures at a given scale for reports."
+  },
+  {
+   "name": "docs:template-filler",
+   "desc": "Fill in standard document templates and forms from structured data or notes, keeping the formatting of the original template."
+  },
+  {
+   "name": "writing:abstract-writer",
+   "desc": "Write and tighten abstracts, executive summaries and short summaries of long documents to a word limit."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need to knock together the eval report for the Wharf Road site, trenches 1-4, got my notes and the context sheets. where do i start",
+   "want": [
+    "archaeology:site-report-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "the context register has loads of dupes and some fills with no cuts, can you sort it out and tell me what to query with the digger",
+   "want": [
+    "archaeology:context-sheet-cleaner",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "here are my above/below relationships for the trench 2 stratigraphy, tell me if there's a loop somewhere",
+   "want": [
+    "archaeology:harris-matrix"
+   ]
+  },
+  {
+   "q": "planners have asked for a WSI for a watching brief on the new warehouse footprint, brief attached",
+   "want": [
+    "archaeology:wsi-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "got a condition 7 from the county arch officer and need to reply to say we've done the eval and report is coming",
+   "want": [
+    "planning:planning-condition-response",
+    "business:email-drafter"
+   ]
+  },
+  {
+   "q": "client wants a DBA for a housing scheme on the edge of the village, what do we need in it",
+   "want": [
+    "planning:heritage-statement"
+   ]
+  },
+  {
+   "q": "RAMS for the stripping with a 360, plus the cable avoidance bit. site is next to a live rail line",
+   "want": [
+    "planning:hse-rams"
+   ]
+  },
+  {
+   "q": "the total station gave me a csv with weird point codes and some shots doubled up, can you tidy that into easting northing level",
+   "want": [
+    "geo:total-station-import",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "convert these shapefiles from BNG to wgs84 for the client's web map",
+   "want": [
+    "geo:gis-data-prep"
+   ]
+  },
+  {
+   "q": "got 400 sherds from the pit group, need counts and weights by context and phase in a table",
+   "want": [
+    "archaeology:pottery-fabric-coder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "can you check my figure numbers actually match what the text refers to, 86 pages and i've lost track",
+   "want": [
+    "reports:figure-caption-checker"
+   ]
+  },
+  {
+   "q": "reformat the refs to CIfA style and spot any that are missing a year",
+   "want": [
+    "reports:bibliography-formatter"
+   ]
+  },
+  {
+   "q": "the OSL and C14 dates came back from the lab, write up the dating section for me",
+   "want": [
+    "research:radiocarbon-calibration-notes",
+    "archaeology:site-report-writer"
+   ]
+  },
+  {
+   "q": "councillor needs to understand what we found without the jargon, can you simplify the summary para",
+   "want": [
+    "writing:plain-english-summary"
+   ]
+  },
+  {
+   "q": "quote for a 3 week excavation, 4 staff, plus finds and environmental specialists, developer wants it by friday",
+   "want": [
+    "business:quote-and-costing",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need the cleaned small finds list ready for the specialist, link them back to contexts and phases",
+   "want": [
+    "archaeology:finds-register",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "slides for the community talk on the Roman farmstead, about 15 mins",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "turn the notes from this morning's call with the planner into minutes with actions",
+   "want": [
+    "business:meeting-notes"
+   ]
+  },
+  {
+   "q": "can you proof read the discussion chapter, UK spelling and tense all over the place",
+   "want": [
+    "reports:proofreader"
+   ]
+  },
+  {
+   "q": "what's been published on Iron Age enclosures in the Thames valley in the last ten years",
+   "want": [
+    "deep-research",
+    "research:literature-review"
+   ]
+  },
+  {
+   "q": "add scale bars and a north arrow to these trench plans and put them at 1:50",
+   "want": [
+    "geo:site-plan-annotator"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it bad that i've just had my third coffee before 9am",
+  "what's the date of the battle of Hastings again",
+  "ugh, the site was absolutely sodden today, can't wait for friday",
+  "just finished the evaluation, feeling pretty shattered",
+  "how many days are there until Christmas",
+  "my colleague keeps calling the context sheets 'the book', it's driving me up the wall",
+  "what does CIfA stand for",
+  "thanks, that was really helpful",
+  "the finds shelf in the store is a mess again lol",
+  "is the report due on the 12th or the 15th? i can't remember what the client said"
+ ]
+}

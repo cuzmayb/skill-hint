@@ -1,0 +1,258 @@
+{
+ "who": "PCB 회로 설계자 8년차. 부품 데이터시트 비교와 노이즈 문제 추적",
+ "skills": [
+  {
+   "name": "datasheet-compare",
+   "desc": "Compare component datasheets side by side and build a normalized spec table (absolute max ratings, typical vs. min/max values, test conditions). Flags specs that are not comparable because conditions differ."
+  },
+  {
+   "name": "부품-데이터시트-비교",
+   "desc": "여러 부품의 데이터시트를 읽고 핵심 스펙(전압, 전류, 온도 범위, 패키지)을 표로 비교한다. 대체품 선정 시 조건이 다른 항목을 따로 표시한다."
+  },
+  {
+   "name": "noise-debug",
+   "desc": "Trace noise problems on a board: classify as conducted, radiated, ground bounce, crosstalk or power rail ripple, and propose a measurement plan with scope probing setup."
+  },
+  {
+   "name": "emi-emc-precheck",
+   "desc": "Review a layout and schematic for likely EMI/EMC failures before the test lab: return paths, loop areas, clock routing, cable filtering, and shielding. Outputs a risk checklist."
+  },
+  {
+   "name": "power-integrity-analysis",
+   "desc": "Analyze PDN impedance, decoupling capacitor selection and placement, and rail ripple budgets. Helps choose bulk and bypass cap values with target impedance calculations."
+  },
+  {
+   "name": "signal-integrity-review",
+   "desc": "Check high-speed nets for impedance control, termination, stub length, via transitions and length matching. Suggests stackup and routing fixes for reflections and eye closure."
+  },
+  {
+   "name": "schematic-review",
+   "desc": "Systematic schematic review checklist: pin connections vs. datasheet, pull-ups, decoupling, reset and boot straps, power sequencing, ESD protection, and unused pins."
+  },
+  {
+   "name": "회로-리뷰-체크리스트",
+   "desc": "회로도와 아트워크 리뷰 전에 확인할 항목을 정리한다. 전원 시퀀스, 풀업/풀다운, 바이패스 커패시터, 테스트포인트 누락 등을 점검한다."
+  },
+  {
+   "name": "bom-optimizer",
+   "desc": "Analyze a BOM for cost, lifecycle status, single-source risk and lead times. Suggests second-source alternatives and consolidates passive values."
+  },
+  {
+   "name": "component-alternates",
+   "desc": "Find drop-in or pin-compatible replacements for obsolete or out-of-stock parts, and list the electrical and footprint differences that need a re-check."
+  },
+  {
+   "name": "spice-simulation",
+   "desc": "Write and interpret SPICE netlists (LTspice, ngspice) for transient, AC and noise analysis of analog circuits and power stages. Helps debug convergence errors."
+  },
+  {
+   "name": "layout-drc-helper",
+   "desc": "Explain DRC/ERC violations from KiCad, Altium or OrCAD and propose fixes: clearance, annulus, acid traps, courtyard overlaps, and net-tie issues."
+  },
+  {
+   "name": "stackup-designer",
+   "desc": "Propose PCB layer stackups for a given impedance, thickness and fab house, with dielectric thickness, copper weight and reference plane assignment for each signal layer."
+  },
+  {
+   "name": "emc-test-report-analyzer",
+   "desc": "Read EMC pre-compliance or lab test reports (CISPR 32, FCC Part 15) and list the failing frequency bands with probable sources and mitigation steps."
+  },
+  {
+   "name": "oscilloscope-capture-analysis",
+   "desc": "Analyze scope or spectrum analyzer captures exported as CSV or screenshots: ripple amplitude, spike frequency content, FFT peaks, and correlation with switching events."
+  },
+  {
+   "name": "design-review-notes",
+   "desc": "Turn meeting notes from a design review into action items with owners, severity, and linked schematic or layout references."
+  },
+  {
+   "name": "문제-추적-일지",
+   "desc": "노이즈나 불량 재현 과정을 시간순으로 정리해 가설, 실험, 결과를 표로 남긴다. 원인 후보를 제거해 가는 과정을 기록할 때 쓴다."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets with formulas, formatting, charts and pivot tables. Use for any .xlsx or CSV deliverable."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and fill PDF files, including scanned documents via OCR."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes and comments. Use for reports, specs and memos in .docx format."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts, images and speaker notes."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and return a cited report with findings and open questions. Use for vendor, standard or technology investigations."
+  },
+  {
+   "name": "기술-문서-번역",
+   "desc": "영문 데이터시트, 앱노트, 규격 문서를 용어를 유지하면서 한국어로 번역하고 요약한다. 약어와 부품명은 원문 그대로 둔다."
+  },
+  {
+   "name": "supplier-email-draft",
+   "desc": "Draft concise emails to component vendors, FAEs and board fabs: sample requests, quotation follow-ups, errata questions and RMA claims."
+  },
+  {
+   "name": "ecn-change-notice",
+   "desc": "Write engineering change notices and revision histories that describe what changed on the schematic, BOM or layout and the reason, impact and retest scope."
+  }
+ ],
+ "cases": [
+  {
+   "q": "TI랑 ADI 두 LDO 데이터시트 PSRR이랑 noise 스펙 비교해줘, 조건이 다르면 표시해주고",
+   "want": [
+    "datasheet-compare",
+    "부품-데이터시트-비교"
+   ]
+  },
+  {
+   "q": "보드에서 1.8V 레일에 스위칭 노이즈가 50mV 정도 얹히는데 어디서부터 봐야 할지 모르겠어",
+   "want": [
+    "noise-debug",
+    "power-integrity-analysis"
+   ]
+  },
+  {
+   "q": "이 MCU 단종됐다는데 핀 호환되는 걸로 뭐가 있을까",
+   "want": [
+    "component-alternates",
+    "bom-optimizer"
+   ]
+  },
+  {
+   "q": "EMC 시험실 가기 전에 레이아웃에서 문제될 만한 거 미리 점검하고 싶어",
+   "want": [
+    "emi-emc-precheck"
+   ]
+  },
+  {
+   "q": "스코프 캡처 CSV 뽑았는데 리플 주파수 성분이 어디서 나오는지 FFT로 봐줄래?",
+   "want": [
+    "oscilloscope-capture-analysis"
+   ]
+  },
+  {
+   "q": "DDR4 라우팅했는데 길이 매칭이랑 임피던스 한번 같이 봐주세요",
+   "want": [
+    "signal-integrity-review",
+    "stackup-designer"
+   ]
+  },
+  {
+   "q": "이번 주 회로도 리뷰 회의록 정리해서 담당자별로 할 일 뽑아줘",
+   "want": [
+    "design-review-notes"
+   ]
+  },
+  {
+   "q": "LTspice에서 buck converter 시뮬레이션 돌리는데 계속 timestep too small 에러가 떠",
+   "want": [
+    "spice-simulation"
+   ]
+  },
+  {
+   "q": "이 앱노트 영어라 읽기 귀찮은데 한글로 요약 좀",
+   "want": [
+    "기술-문서-번역",
+    "pdf"
+   ]
+  },
+  {
+   "q": "CISPR 32 시험 결과 PDF 받았는데 어느 대역이 fail인지 원인 후보까지 정리해줘",
+   "want": [
+    "emc-test-report-analyzer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "6층 보드 스택업 짜야 하는데 100옴 차동이랑 50옴 싱글 둘 다 맞추려면 어떻게 해야 돼?",
+   "want": [
+    "stackup-designer",
+    "signal-integrity-review"
+   ]
+  },
+  {
+   "q": "BOM 엑셀에서 리드타임 20주 넘는 부품만 뽑고 대체품 후보도 같이 달아줘",
+   "want": [
+    "bom-optimizer",
+    "xlsx",
+    "component-alternates"
+   ]
+  },
+  {
+   "q": "디커플링 캡 0.1uF 몇 개 어디에 놔야 하는지 타깃 임피던스 기준으로 계산해줘",
+   "want": [
+    "power-integrity-analysis"
+   ]
+  },
+  {
+   "q": "Altium에서 DRC 돌렸더니 acid trap 경고 수십 개 나오는데 다 고쳐야 해?",
+   "want": [
+    "layout-drc-helper"
+   ]
+  },
+  {
+   "q": "ADC 앞단에서 노이즈 잡는 중인데 가설 세우고 실험한 거 시간순으로 기록 남기고 싶어",
+   "want": [
+    "문제-추적-일지",
+    "noise-debug"
+   ]
+  },
+  {
+   "q": "리비전 B로 올리면서 저항값 바뀌고 패턴 수정한 거 ECN 문서로 써줘",
+   "want": [
+    "ecn-change-notice",
+    "docx"
+   ]
+  },
+  {
+   "q": "FAE한테 이 칩 errata 관련해서 물어볼 메일 초안 좀 써줘",
+   "want": [
+    "supplier-email-draft"
+   ]
+  },
+  {
+   "q": "신규 회로 넘기기 전에 풀업이랑 리셋 라인, 전원 시퀀스 빠진 거 없나 체크하고 싶어",
+   "want": [
+    "schematic-review",
+    "회로-리뷰-체크리스트"
+   ]
+  },
+  {
+   "q": "GaN 드라이버 업체 3곳 시장 동향이랑 신뢰성 이슈 좀 조사해줘, 출처 달아서",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "분기 리뷰 발표용으로 노이즈 개선 결과 슬라이드 만들어야 돼",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "클럭 라인 근처에 케이블 나가는 구조인데 방사 쪽 위험한지 감이 안 와",
+   "want": [
+    "emi-emc-precheck",
+    "noise-debug"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 회의 길어져서 배고프다",
+  "커패시터 영어로 capacitor 맞지? 철자 확인만",
+  "어제 보드 노이즈 잡느라 야근했더니 피곤하다",
+  "저 회사 데이터시트 사이트 접속이 왜 이렇게 느리냐",
+  "슬라이드 넘기는 리모컨 배터리 뭐 쓰는 거야?",
+  "내일 오전에 회로도 리뷰 있어서 일찍 가야 돼",
+  "엑셀 단축키 중에 셀 편집 모드 들어가는 게 F2 맞나?",
+  "PDF 뷰어 새로 깔았는데 폰트가 좀 이상하네",
+  "대체 휴일에 출근한 거 보상휴가 며칠이었지",
+  "납땜 인두 팁 온도 보통 몇 도로 맞춰 쓰더라"
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "who": "Performance marketer in Chicago managing paid social budgets; uses Claude to analyse campaign exports, write ad variants and weekly reports",
+ "skills": [
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets and CSV exports, including formulas, pivot-style summaries and charts. Use when working with .xlsx or .csv files."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables and tracked formatting. Use for reports, briefs and written deliverables in .docx format."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations from outlines or data, with consistent layouts and charts. Use for client decks and quarterly reviews."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, fill forms and merge or split documents."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited summary with sources. Good for market, competitor and industry investigations."
+  },
+  {
+   "name": "campaign-performance-analyzer",
+   "desc": "Analyze ad platform exports (Meta, TikTok, Pinterest, Snapchat) for spend, CPA, ROAS, CTR and CPM trends. Flags underperforming ad sets and suggests budget shifts."
+  },
+  {
+   "name": "ad-copy-generator",
+   "desc": "Write multiple ad copy variants with headlines, primary text and CTAs for paid social. Follows character limits and tests different hooks and angles."
+  },
+  {
+   "name": "weekly-report-builder",
+   "desc": "Turn raw campaign metrics into a structured weekly performance report with wins, losses, learnings and next-week actions. Outputs a stakeholder-ready summary."
+  },
+  {
+   "name": "creative-testing-planner",
+   "desc": "Design A/B and multivariate creative test plans with hypotheses, variants, budgets and success criteria. Helps decide when a test has reached significance."
+  },
+  {
+   "name": "ab-test-significance",
+   "desc": "Calculate statistical significance, confidence intervals and required sample size for A/B tests on conversion rate, CTR or CPA."
+  },
+  {
+   "name": "audience-segmentation",
+   "desc": "Build and compare paid social audience segments: lookalikes, interest stacks, retargeting windows and exclusions. Recommends overlap fixes and testing structure."
+  },
+  {
+   "name": "budget-pacing-tracker",
+   "desc": "Track monthly ad spend against budget, project end-of-month spend and recommend daily budget adjustments across campaigns."
+  },
+  {
+   "name": "media-plan-builder",
+   "desc": "Draft a media plan with channel mix, flighting, budgets and forecasted reach and conversions for a campaign or quarter."
+  },
+  {
+   "name": "ga4-analysis",
+   "desc": "Interpret Google Analytics 4 exports and funnels, attribution paths and landing page performance. Helps reconcile GA4 numbers with platform-reported conversions."
+  },
+  {
+   "name": "attribution-reconciler",
+   "desc": "Compare platform-reported conversions with GA4, CRM or backend data and explain discrepancies from attribution windows, view-through and tracking gaps."
+  },
+  {
+   "name": "utm-builder",
+   "desc": "Generate consistent UTM parameters and naming conventions for campaigns, ad sets and ads, and audit existing tagged URLs."
+  },
+  {
+   "name": "landing-page-critique",
+   "desc": "Review landing page copy and layout for conversion issues, message match with the ad and clarity of offer. Gives prioritized fixes."
+  },
+  {
+   "name": "social-listening-brief",
+   "desc": "Summarize audience sentiment, trends and competitor ads from social platforms and ad libraries into a short brief."
+  },
+  {
+   "name": "competitor-ad-research",
+   "desc": "Review competitor ads from Meta Ad Library and other ad libraries to identify angles, offers, formats and creative patterns."
+  },
+  {
+   "name": "ugc-script-writer",
+   "desc": "Write short-form video scripts for UGC and creator ads, with hooks, body, CTA and shot notes for TikTok and Reels."
+  },
+  {
+   "name": "creative-brief-writer",
+   "desc": "Produce creative briefs for designers and video editors, including audience, key message, formats, specs and references."
+  },
+  {
+   "name": "data-visualization",
+   "desc": "Create clean charts and dashboards from tabular data, with guidance on chart types, labeling and color use."
+  },
+  {
+   "name": "client-email-drafter",
+   "desc": "Draft concise, professional emails to clients and stakeholders about performance, budget changes and test results."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into summaries with decisions, owners and action items."
+  },
+  {
+   "name": "sql-helper",
+   "desc": "Write and debug SQL queries for BigQuery and Snowflake, including joins on ad spend and revenue tables."
+  },
+  {
+   "name": "google-sheets",
+   "desc": "Read, write and update Google Sheets, including formulas and tab organization for reporting templates."
+  },
+  {
+   "name": "brand-voice-guard",
+   "desc": "Check copy against a brand's tone of voice, banned words and compliance rules, and rewrite off-brand lines."
+  },
+  {
+   "name": "ad-policy-checker",
+   "desc": "Review ad copy and creative descriptions against Meta, TikTok and Google ad policies to catch likely disapprovals before launch."
+  },
+  {
+   "name": "forecasting-model",
+   "desc": "Forecast spend, conversions and revenue from historical data using simple trend and seasonality models, with scenarios for budget changes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you look at this meta export and tell me which ad sets are burning money, cpa is way up vs last week",
+   "want": [
+    "campaign-performance-analyzer",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write me 8 headline variants for our spring sale, 40 chars max, mix of urgency and social proof",
+   "want": [
+    "ad-copy-generator"
+   ]
+  },
+  {
+   "q": "need the weekly report for the client done by 3, here's the numbers from mon-sun",
+   "want": [
+    "weekly-report-builder"
+   ]
+  },
+  {
+   "q": "is a 4.1% vs 3.7% ctr difference real with 12k impressions each or just noise?",
+   "want": [
+    "ab-test-significance"
+   ]
+  },
+  {
+   "q": "meta says 412 purchases but ga4 shows like 290. why the gap",
+   "want": [
+    "attribution-reconciler",
+    "ga4-analysis"
+   ]
+  },
+  {
+   "q": "we've spent 62% of the monthly budget and it's the 17th, am i going to overshoot",
+   "want": [
+    "budget-pacing-tracker",
+    "forecasting-model"
+   ]
+  },
+  {
+   "q": "make me a deck for the QBR with spend, roas by channel and top creatives",
+   "want": [
+    "pptx",
+    "data-visualization"
+   ]
+  },
+  {
+   "q": "set up a test for hook styles on tiktok, 3 variants, what budget and how long should it run",
+   "want": [
+    "creative-testing-planner"
+   ]
+  },
+  {
+   "q": "need utm tags for all the new q1 ads, we use source_medium_campaign_content format",
+   "want": [
+    "utm-builder"
+   ]
+  },
+  {
+   "q": "can you check this ad copy won't get rejected by meta before i upload",
+   "want": [
+    "ad-policy-checker",
+    "brand-voice-guard"
+   ]
+  },
+  {
+   "q": "what are our 3 biggest competitors running on meta right now, any new angles",
+   "want": [
+    "competitor-ad-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "write a 30 sec script for a creator, she's reviewing our skincare serum, needs a strong first 3 seconds",
+   "want": [
+    "ugc-script-writer"
+   ]
+  },
+  {
+   "q": "my lookalikes and interest audiences are overlapping like crazy, how should i restructure",
+   "want": [
+    "audience-segmentation"
+   ]
+  },
+  {
+   "q": "clicks are good but nobody converts on this page, can you tell me what's wrong with it",
+   "want": [
+    "landing-page-critique",
+    "ga4-analysis"
+   ]
+  },
+  {
+   "q": "pull the spend by campaign from the bigquery table and join it with revenue by date",
+   "want": [
+    "sql-helper"
+   ]
+  },
+  {
+   "q": "here's the pdf of the agency's media proposal, summarize the budget split",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "draft a note to the client explaining why we're pausing the prospecting campaign and moving 20% to retargeting",
+   "want": [
+    "client-email-drafter"
+   ]
+  },
+  {
+   "q": "chart roas and cpa by week for the last 12 weeks in one clean graph",
+   "want": [
+    "data-visualization",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "brief for our designer: 5 static ads for the black friday push, 1080x1350 and 9:16",
+   "want": [
+    "creative-brief-writer"
+   ]
+  },
+  {
+   "q": "put together a q2 media plan, 80k total, meta tiktok and pinterest, goal is 1500 leads",
+   "want": [
+    "media-plan-builder",
+    "forecasting-model"
+   ]
+  },
+  {
+   "q": "ok so how much would it cost to be on a tiktok spark ad run for a month, ballpark",
+   "want": []
+  },
+  {
+   "q": "who won the world series in 2016",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "thanks that worked, going to lunch",
+  "what's the difference between roas and mer, always mix them up",
+  "my ga4 dashboard keeps loading forever lol",
+  "is it weird that i like writing sql more than ad copy",
+  "what time is it in london rn",
+  "morning! quick one, what does CPM stand for again",
+  "the client meeting went ok i think, they seemed happy",
+  "can you explain what a lookalike audience is in one sentence",
+  "i need coffee before i touch another spreadsheet",
+  "how many days until christmas"
+ ]
+}

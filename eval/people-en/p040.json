@@ -1,0 +1,296 @@
+{
+ "who": "Immigration lawyer in Sydney; uses Claude to organise client evidence, draft submissions and explain visa pathways in plain language",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including letters, submissions and statutory declarations. Handles headings, numbered paragraphs, tables, tracked changes and templates."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, rotate and annotate PDF files, and fill in PDF forms. Use when working with scanned or digital PDFs such as certified copies and application forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations with clean layouts, speaker notes and charts. Useful for training slides, client briefings and seminar decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets with formulas, pivot tables and charts. Good for tracking, calculations and tidy tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a topic, follow citations and produce a sourced briefing. Use for questions that need many sources cross-checked."
+  },
+  {
+   "name": "evidence-bundle-index",
+   "desc": "Turn a pile of client documents into a paginated, indexed evidence bundle with consistent labels, page numbers and a table of contents. Suited to tribunal and departmental lodgements."
+  },
+  {
+   "name": "document-chronology",
+   "desc": "Extract dates and events from letters, emails, passports and statements and assemble them into a sorted chronology with source references. Flags gaps and inconsistencies in the timeline."
+  },
+  {
+   "name": "visa-pathway-explainer",
+   "desc": "Explain Australian visa subclasses, eligibility criteria and pathways to permanent residence in plain language a client can follow. Compares options side by side and notes key risks."
+  },
+  {
+   "name": "migration-submission-drafter",
+   "desc": "Draft written submissions and statements of facts and contentions for visa applications and merits review. Structures arguments against legislative criteria with evidence cross-references."
+  },
+  {
+   "name": "ART-review-prep",
+   "desc": "Prepare materials for Administrative Review Tribunal matters including application summaries, issue lists, hearing outlines and witness preparation notes. Tracks deadlines for lodgement and evidence."
+  },
+  {
+   "name": "s56-natural-justice-response",
+   "desc": "Draft responses to procedural fairness letters, notices of intention to consider refusal or cancellation, and requests for further information. Matches each concern in the letter to evidence and argument."
+  },
+  {
+   "name": "character-reference-drafter",
+   "desc": "Draft and polish character references, personal statements and support letters from friends, family and employers. Keeps the tone sincere and ensures key facts are covered."
+  },
+  {
+   "name": "relationship-evidence-organiser",
+   "desc": "Sort evidence of genuine and continuing relationship for partner visa applications into categories such as financial, household, social and commitment. Highlights thin areas and suggests further evidence."
+  },
+  {
+   "name": "skills-assessment-guide",
+   "desc": "Map a client's occupation and qualifications to ANZSCO codes and assessing authorities, and outline assessment requirements and typical documents. Helpful for skilled migration planning."
+  },
+  {
+   "name": "points-calculator",
+   "desc": "Calculate points test scores for skilled visas including age, English, experience, study and partner points. Shows which changes would lift a client over the invitation threshold."
+  },
+  {
+   "name": "client-letter-plain-english",
+   "desc": "Rewrite legal advice and technical explanations as warm, clear letters and emails for clients, including those with limited English. Keeps reading level low without losing accuracy."
+  },
+  {
+   "name": "translation-check",
+   "desc": "Review translations of foreign-language documents for completeness and consistency, and prepare translator certification wording and cover notes. Flags names, dates and terms that differ between versions."
+  },
+  {
+   "name": "police-check-tracker",
+   "desc": "Track police certificates, health examinations and biometrics across applicants and countries, noting validity periods and expiry dates. Produces a checklist of what is outstanding."
+  },
+  {
+   "name": "fee-estimate-builder",
+   "desc": "Produce client cost agreements and fee estimates for migration matters, itemising professional fees, VAC, disbursements and third-party costs. Outputs a clear scope-of-work summary."
+  },
+  {
+   "name": "legislation-lookup",
+   "desc": "Find and quote provisions of the Migration Act, Migration Regulations and policy guidance, and explain how sections interact. Provides citations with section and clause numbers."
+  },
+  {
+   "name": "case-law-research",
+   "desc": "Search Federal Court, High Court and tribunal decisions on a legal issue and summarise the holdings, with neutral citations. Useful for finding authority on jurisdictional error and merits review."
+  },
+  {
+   "name": "email-triage",
+   "desc": "Sort an inbox into urgent, waiting on client, waiting on department and filing, and draft short replies. Highlights messages with deadlines attached."
+  },
+  {
+   "name": "calendar-deadlines",
+   "desc": "Turn key dates such as visa expiry, review time limits and hearing dates into calendar events with reminders. Calculates deadlines counting from date of notification."
+  },
+  {
+   "name": "form-filler",
+   "desc": "Fill online and PDF application forms from structured client data, check each field against supporting documents and list any missing answers. Reduces transcription errors."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn a rough transcript or voice memo from a client interview into clean file notes with action items and follow-ups. Separates instructions from background facts."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Draw flowcharts and timelines from a description using Mermaid. Handy for visa pathway maps, process flows and sequences of events."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client has a folder of 80 scanned docs all named scan001 etc, need them as one numbered bundle for the tribunal with an index",
+   "want": [
+    "evidence-bundle-index",
+    "pdf"
+   ]
+  },
+  {
+   "q": "can you explain to my client in simple terms how she gets from a 482 to PR",
+   "want": [
+    "visa-pathway-explainer",
+    "client-letter-plain-english"
+   ]
+  },
+  {
+   "q": "got a letter from the department saying they're thinking of refusing because of a bad provider, i have 28 days. help me respond",
+   "want": [
+    "s56-natural-justice-response",
+    "calendar-deadlines"
+   ]
+  },
+  {
+   "q": "build me a timeline of this guy's movements in and out of australia from the passport stamps and his emails to the case officer",
+   "want": [
+    "document-chronology",
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "draft the contentions section for an ART application, delegate said the relationship wasn't genuine and continuing",
+   "want": [
+    "migration-submission-drafter",
+    "relationship-evidence-organiser",
+    "ART-review-prep"
+   ]
+  },
+  {
+   "q": "these two have been together 4 yrs but only have a joint lease and a few photos. what else should we ask for",
+   "want": [
+    "relationship-evidence-organiser"
+   ]
+  },
+  {
+   "q": "he's 34, 8 years as a software engineer, ielts 7 each band, bachelor from india. is he over 90 on 189?",
+   "want": [
+    "points-calculator",
+    "skills-assessment-guide"
+   ]
+  },
+  {
+   "q": "whats the assessing body for a chef and what do they usually want to see",
+   "want": [
+    "skills-assessment-guide"
+   ]
+  },
+  {
+   "q": "tidy up this reference from her boss, its a bit stiff and doesnt mention the 6 years she's worked there",
+   "want": [
+    "character-reference-drafter"
+   ]
+  },
+  {
+   "q": "need a cost agreement for a 820/801 partner visa, 4950 prof fees plus the VAC and a couple of translations",
+   "want": [
+    "fee-estimate-builder"
+   ]
+  },
+  {
+   "q": "which section of the act lets the minister cancel under character grounds and how does it sit with reg 2.41",
+   "want": [
+    "legislation-lookup"
+   ]
+  },
+  {
+   "q": "any recent fed court cases on jurisdictional error where the tribunal didnt consider an integer claim",
+   "want": [
+    "case-law-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "the arabic translation of the birth certificate has her middle name spelled differently to the passport, can you check the whole translation",
+   "want": [
+    "translation-check"
+   ]
+  },
+  {
+   "q": "list of 6 applicants, which ones still need AFP checks or medicals and when do they expire",
+   "want": [
+    "police-check-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "inbox is a mess after the long weekend, can you sort what needs action today",
+   "want": [
+    "email-triage"
+   ]
+  },
+  {
+   "q": "write up my notes from the call with mr nguyen, he rambled a lot but the main thing is employer might not sponsor him anymore",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "put these dates in my calendar with reminders: visa expires 14 march, review rights end 7 jan, hearing 22 feb",
+   "want": [
+    "calendar-deadlines"
+   ]
+  },
+  {
+   "q": "make a 15 slide deck for the community legal seminar on student visa work conditions",
+   "want": [
+    "pptx",
+    "visa-pathway-explainer"
+   ]
+  },
+  {
+   "q": "fill the form 888 from this spreadsheet of details and tell me what's missing",
+   "want": [
+    "form-filler",
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write the statement of facts and contentions for the s501 revocation request, client has 3 kids and lived here since age 4",
+   "want": [
+    "migration-submission-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "morning! long day ahead",
+   "want": []
+  },
+  {
+   "q": "what time is it in delhi when its 3pm in sydney",
+   "want": []
+  },
+  {
+   "q": "my daughter's school wants a doc for the excursion, what's a good lunch idea for 30 kids",
+   "want": []
+  },
+  {
+   "q": "do you think the weather will hold for the weekend, i was going to go to the beach",
+   "want": []
+  },
+  {
+   "q": "thanks, that last draft was great, i'm going to sleep on it",
+   "want": []
+  },
+  {
+   "q": "bit annoyed, the department changed another form again and i've lost my afternoon",
+   "want": []
+  },
+  {
+   "q": "whats the capital of the northern territory again, forgot",
+   "want": []
+  },
+  {
+   "q": "i need to take my kid to the dentist at 4, remind me later to look at the visa stuff",
+   "want": []
+  },
+  {
+   "q": "how many days is it until christmas",
+   "want": []
+  },
+  {
+   "q": "tracking my steps this month and i'm way behind, any easy way to get more walking in",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "morning! long day ahead",
+  "what time is it in delhi when its 3pm in sydney",
+  "my daughter's school wants a doc for the excursion, what's a good lunch idea for 30 kids",
+  "do you think the weather will hold for the weekend, i was going to go to the beach",
+  "thanks, that last draft was great, i'm going to sleep on it",
+  "bit annoyed, the department changed another form again and i've lost my afternoon",
+  "whats the capital of the northern territory again, forgot",
+  "i need to take my kid to the dentist at 4, remind me later to look at the visa stuff",
+  "how many days is it until christmas",
+  "tracking my steps this month and i'm way behind, any easy way to get more walking in"
+ ]
+}

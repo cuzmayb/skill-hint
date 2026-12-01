@@ -1,0 +1,253 @@
+{
+ "who": "구청 민원 담당 주무관 9급 5년차. 민원 답변 초안과 공문서 형식 점검",
+ "skills": [
+  {
+   "name": "hwpx-docx-convert",
+   "desc": "한글(HWP/HWPX) 공문서를 docx로, docx를 HWPX 호환 형식으로 변환하고 서식 깨짐을 점검합니다. 기안문, 시행문 양식 변환에 사용."
+  },
+  {
+   "name": "official-doc-format-check",
+   "desc": "Checks Korean government document (공문서) formatting against the 행정업무운영 편람 rules: 항목 기호 순서, 날짜·시간 표기, 붙임 표기, 두문·결문 구성, and spacing."
+  },
+  {
+   "name": "민원-답변-초안",
+   "desc": "민원 제목과 내용을 받아 관련 법령·내규를 근거로 정중한 답변 초안을 작성합니다. 처리기간, 불수리 사유, 이의신청 안내 문구 포함."
+  },
+  {
+   "name": "complaint-reply-tone",
+   "desc": "Rewrites draft replies to citizen complaints in a polite, empathetic, non-defensive administrative tone while keeping legal grounds intact."
+  },
+  {
+   "name": "law-lookup",
+   "desc": "Search and summarize Korean statutes, enforcement decrees, and local ordinances (자치법규) from open.law.go.kr, citing article numbers."
+  },
+  {
+   "name": "민원처리법-가이드",
+   "desc": "민원 처리에 관한 법률 및 시행령 기준으로 민원 종류(일반·고충·질의·건의), 처리기한, 반복민원 판단, 이송 절차를 안내합니다."
+  },
+  {
+   "name": "info-disclosure-request",
+   "desc": "Drafts decisions and notices for 정보공개 청구 under the Official Information Disclosure Act: full/partial disclosure, non-disclosure grounds, fee notice, extension notice."
+  },
+  {
+   "name": "personal-info-masking",
+   "desc": "Detects and masks personal information (주민번호, phone, address, names, plate numbers) in documents before disclosure or reply, per 개인정보 보호법."
+  },
+  {
+   "name": "개인정보-처리-점검",
+   "desc": "답변서나 첨부 문서에 개인정보가 불필요하게 포함됐는지 확인하고 제3자 제공·열람 가능 여부를 판단하는 체크리스트를 제공합니다."
+  },
+  {
+   "name": "repeat-complaint-tracker",
+   "desc": "Tracks repeat complaints by complainant and subject, summarizes prior replies, and flags cases that qualify as 반복·악성민원 for escalation."
+  },
+  {
+   "name": "minwon-statistics",
+   "desc": "Aggregates 민원 처리 대장 data by category, department, and processing time; computes 처리기한 준수율 and produces monthly report tables."
+  },
+  {
+   "name": "기안문-작성",
+   "desc": "시행문, 기안문, 협조전, 회신 공문을 행정 표준 서식에 맞춰 작성합니다. 제목, 수신, 경유, 본문, 붙임까지 구성."
+  },
+  {
+   "name": "meeting-minutes-kr",
+   "desc": "Turns rough notes from team meetings or 민원 대책 회의 into structured 회의록 with attendees, agenda, decisions, and action items."
+  },
+  {
+   "name": "traffic-parking-penalty-guide",
+   "desc": "Explains 불법주정차 과태료, 이의신청, 감경 기준, and 도로교통법 related complaint handling for municipal staff."
+  },
+  {
+   "name": "building-permit-faq",
+   "desc": "건축허가·신고, 불법 건축물 이행강제금, 가설건축물 관련 민원에 대한 근거 법령과 표준 답변 문구를 정리합니다."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents including tracked changes, comments, headers, footers, and formatting preservation."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDFs, merge or split files, fill forms, and inspect PDF structure."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot-style summaries, charts, and cleaning of messy tabular data."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations from outlines, with layouts, speaker notes, and template reuse."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source research on a topic with citations, comparing sources and producing a structured report with open questions."
+  },
+  {
+   "name": "proofread-korean",
+   "desc": "한국어 문서의 맞춤법, 띄어쓰기, 문장 호응, 중복 표현을 교정하고 공문서체로 다듬습니다."
+  },
+  {
+   "name": "work-handover-note",
+   "desc": "Writes 인수인계서 and duty handover documents: ongoing cases, deadlines, contacts, pending replies, and where files are stored."
+  },
+  {
+   "name": "phone-call-script",
+   "desc": "전화 민원 응대 스크립트와 항의 전화 대응 멘트, 통화 내용 기록 요약을 작성합니다. 감정 노동 상황에서 침착한 표현 제안."
+  },
+  {
+   "name": "performance-report-writer",
+   "desc": "Drafts 업무 실적 보고서, 근무성적평정 자료, and 성과 면담 summaries from a list of completed tasks."
+  }
+ ],
+ "cases": [
+  {
+   "q": "아파트 앞 불법주차 때문에 구청에 세 번째 민원 넣은 분인데 답변을 어떻게 써야 할지 모르겠어요 ㅠ 초안 좀 잡아줄래요?",
+   "want": [
+    "민원-답변-초안",
+    "repeat-complaint-tracker"
+   ]
+  },
+  {
+   "q": "이 문서 항목 기호 1. 가. 1) 가) 순서 맞게 썼는지 봐주세요",
+   "want": [
+    "official-doc-format-check"
+   ]
+  },
+  {
+   "q": "한글 파일로 받은 기안문인데 워드로 바꿔야 해서요. 표 깨지지 않게 변환되나요?",
+   "want": [
+    "hwpx-docx-convert",
+    "docx"
+   ]
+  },
+  {
+   "q": "답변서 초안에 \"불편을 드려 죄송합니다\"만 계속 반복돼요. 좀 덜 방어적이면서 정중하게 고쳐줘",
+   "want": [
+    "complaint-reply-tone",
+    "proofread-korean"
+   ]
+  },
+  {
+   "q": "이 분이 올해만 민원을 열두 번 넣었는데 악성민원으로 봐야 하는지 판단 기준 알려주세요",
+   "want": [
+    "repeat-complaint-tracker",
+    "민원처리법-가이드"
+   ]
+  },
+  {
+   "q": "정보공개 청구 들어왔는데 일부만 공개해야 할 것 같아요. 통지서 어떻게 쓰죠",
+   "want": [
+    "info-disclosure-request"
+   ]
+  },
+  {
+   "q": "공개할 문서에 주민번호랑 전화번호가 섞여 있어서 가리고 싶어요",
+   "want": [
+    "personal-info-masking",
+    "개인정보-처리-점검"
+   ]
+  },
+  {
+   "q": "민원 접수하고 며칠 안에 답해야 하는지 헷갈려요. 법정처리기한 연장하려면 어떻게 하더라",
+   "want": [
+    "민원처리법-가이드"
+   ]
+  },
+  {
+   "q": "옆집 증축이 불법 같다는 민원인데 이행강제금 관련해서 답변 근거 법령 좀 찾아주세요",
+   "want": [
+    "building-permit-faq",
+    "law-lookup",
+    "민원-답변-초안"
+   ]
+  },
+  {
+   "q": "지난달 민원 처리대장 엑셀로 유형별 건수랑 기한 내 처리율 뽑아야 해요",
+   "want": [
+    "minwon-statistics",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "과태료 부과받은 분이 이의신청하겠다는데 감경 가능한 경우가 있나요?",
+   "want": [
+    "traffic-parking-penalty-guide"
+   ]
+  },
+  {
+   "q": "다음주 휴가라 업무 넘겨야 하는데 진행 중인 민원 정리해서 문서 하나 만들어줘",
+   "want": [
+    "work-handover-note"
+   ]
+  },
+  {
+   "q": "전화로 소리 지르는 민원인 응대할 때 쓸 멘트 몇 개만 알려줘",
+   "want": [
+    "phone-call-script"
+   ]
+  },
+  {
+   "q": "협조전 형식으로 타 부서에 회신 공문 써야 하는데 제목이랑 본문 틀 좀요",
+   "want": [
+    "기안문-작성",
+    "official-doc-format-check"
+   ]
+  },
+  {
+   "q": "어제 팀 회의 메모 대충 적어놨는데 회의록으로 정리해줘",
+   "want": [
+    "meeting-minutes-kr"
+   ]
+  },
+  {
+   "q": "자치법규 중에 주정차 단속 관련 조례가 어떻게 돼 있는지 조문 번호까지 알려주세요",
+   "want": [
+    "law-lookup"
+   ]
+  },
+  {
+   "q": "하반기 근평 앞두고 올해 한 일 정리해야 하는데 실적보고서 초안 부탁드립니다",
+   "want": [
+    "performance-report-writer"
+   ]
+  },
+  {
+   "q": "이 PDF 공문에서 붙임 파일 목록만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "다른 지자체 사례랑 판례까지 찾아서 반복민원 대응 방안 조사해줄 수 있어?",
+   "want": [
+    "deep-research",
+    "repeat-complaint-tracker"
+   ]
+  },
+  {
+   "q": "답변서 맞춤법이랑 띄어쓰기 한번만 봐줘요. 내일 결재 올려야 함",
+   "want": [
+    "proofread-korean",
+    "official-doc-format-check"
+   ]
+  },
+  {
+   "q": "민원 처리 현황 발표자료 10장 정도로 만들어야 하는데 슬라이드 구성 도와줘",
+   "want": [
+    "pptx",
+    "minwon-statistics"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을지 모르겠다 구내식당 메뉴 별로네",
+  "5년차 되니까 9급에서 8급 승진하려면 보통 몇 년 걸려?",
+  "서울에서 부산 KTX 얼마나 걸려요?",
+  "오전에 민원인 한 분이 너무 오래 앉아 계셔서 진이 다 빠졌어요 ㅎㅎ",
+  "공문 보내는 거 말고 엑셀 단축키 중에 행 삭제는 뭐였지",
+  "내년 공무원 보수 인상률 얼마로 확정됐는지 아는 대로 말해줘",
+  "민원실 에어컨이 계속 고장이라 더운데 총무과에 말하면 되겠죠?",
+  "오늘 회의 끝나고 시간이 남는데 뭐하지",
+  "개인정보 유출 사고 뉴스 요즘 많던데 무섭다 그치",
+  "법령 공부하다 보니 머리 아파서 커피 한 잔 하러 간다"
+ ]
+}

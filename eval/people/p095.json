@@ -1,0 +1,262 @@
+{
+ "who": "교회 목사 50대. 설교 본문 연구 보조와 주보 문구, 성경 원어 질문",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, footnotes, and tracked changes. Use when the user needs a Word file for a letter, report, or manuscript."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and extract text from PDF files, and fill PDF forms. Use when working with any .pdf file."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with layouts, speaker notes, and images. Use for slide decks and presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and charts. Use when the user works with .xlsx or .csv tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research that gathers sources, cross-checks claims, and produces a cited report. Use for in-depth investigation of a topic."
+  },
+  {
+   "name": "bible-exegesis",
+   "desc": "Structured passage study: context, genre, literary structure, key terms, parallel passages, and interpretive options for a given biblical text. Use when preparing a sermon or Bible study on a specific passage."
+  },
+  {
+   "name": "greek-hebrew-lexicon",
+   "desc": "Look up Biblical Hebrew and Koine Greek words: lemma, parsing, morphology, semantic range, and usage in the LXX and New Testament. Use for original-language word studies."
+  },
+  {
+   "name": "interlinear-parser",
+   "desc": "성경 구절의 히브리어/헬라어 원문을 단어별로 분해하고 품사, 시제, 격, 어근을 표시합니다. 원문 문법 질문에 사용하세요."
+  },
+  {
+   "name": "sermon-outliner",
+   "desc": "Turn a passage and a main idea into a sermon outline with a big idea, main points, transitions, illustrations, and application. Use when drafting or restructuring a sermon manuscript."
+  },
+  {
+   "name": "설교-원고-다듬기",
+   "desc": "설교 원고의 문장을 구어체로 다듬고, 호흡과 길이를 조정하며, 중복과 어색한 표현을 정리합니다. 강단에서 읽기 좋은 문장으로 고칠 때 사용합니다."
+  },
+  {
+   "name": "bulletin-writer",
+   "desc": "Draft short church bulletin copy: weekly announcements, prayer requests, greetings, and column text sized to fit a page layout."
+  },
+  {
+   "name": "주보-편집",
+   "desc": "주보 한 면에 들어갈 광고, 소식, 기도제목, 예배 순서를 정해진 분량으로 정리합니다. 주일 주보 문구가 필요할 때 사용합니다."
+  },
+  {
+   "name": "hymn-finder",
+   "desc": "Find hymns and worship songs by theme, scripture, or season, with lyrics themes and Korean hymnal numbers. Use when choosing music for a service."
+  },
+  {
+   "name": "liturgical-calendar",
+   "desc": "Look up the church year: Advent, Lent, Easter, Pentecost, lectionary readings (RCL), and special Sundays for a given date."
+  },
+  {
+   "name": "commentary-summarizer",
+   "desc": "Summarize and compare Bible commentaries and scholarly articles on a passage, noting where interpreters agree and differ. Use for background reading."
+  },
+  {
+   "name": "theology-concepts",
+   "desc": "Explain systematic and historical theology topics such as atonement, justification, creeds, and Reformed vs. Wesleyan positions with primary-source references."
+  },
+  {
+   "name": "bible-cross-reference",
+   "desc": "Find cross-references, quotations, and allusions between OT and NT passages and trace a theme across the canon."
+  },
+  {
+   "name": "pastoral-care-notes",
+   "desc": "Draft sensitive messages for visits, funerals, weddings, and hospital calls, and organize care follow-up notes. Use for pastoral correspondence."
+  },
+  {
+   "name": "prayer-writer",
+   "desc": "Compose congregational prayers, pastoral prayers, and benedictions in a reverent register for worship services."
+  },
+  {
+   "name": "bible-study-guide",
+   "desc": "Create small-group Bible study handouts with observation, interpretation, and application questions for cell groups or Sunday school."
+  },
+  {
+   "name": "korean-editing",
+   "desc": "한국어 글의 맞춤법, 띄어쓰기, 문체를 교정하고 존댓말과 어투를 통일합니다. 글을 읽기 좋게 고칠 때 사용합니다."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate between Korean and English while keeping theological terms and tone consistent. Use for letters, articles, and sermon excerpts."
+  },
+  {
+   "name": "church-newsletter-layout",
+   "desc": "Lay out church newsletters and special-event flyers with consistent fonts, columns, and images, ready for print."
+  },
+  {
+   "name": "sermon-archive",
+   "desc": "Index past sermons by passage, date, and topic so previous preaching can be searched and reused without repeating series."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn notes from elders' board, session, or committee meetings into clean minutes with decisions and action items."
+  },
+  {
+   "name": "budget-offering-report",
+   "desc": "Build monthly offering and church budget summaries in spreadsheet form with category totals and year-over-year comparison."
+  },
+  {
+   "name": "scripture-memory-cards",
+   "desc": "Generate memory verse cards and weekly Scripture memorization schedules for children, youth, or adults."
+  }
+ ],
+ "cases": [
+  {
+   "q": "다음 주 로마서 8장 1-11절로 설교하려는데 문맥이랑 구조부터 잡아주세요",
+   "want": [
+    "bible-exegesis"
+   ]
+  },
+  {
+   "q": "롬 8:1에 나오는 κατάκριμα가 신약에서 또 어디 쓰였는지 알려줘요",
+   "want": [
+    "greek-hebrew-lexicon"
+   ]
+  },
+  {
+   "q": "창세기 1:1 베레쉬트 바라 엘로힘 단어 하나씩 문법 풀어줘",
+   "want": [
+    "interlinear-parser",
+    "greek-hebrew-lexicon"
+   ]
+  },
+  {
+   "q": "이번 주일 광고란에 넣을 수요예배 시간 변경이랑 새가족 환영 문구 짧게 써줘",
+   "want": [
+    "bulletin-writer",
+    "주보-편집"
+   ]
+  },
+  {
+   "q": "주보 뒷면 기도제목 5개를 칸에 맞게 정리해야 하는데 글자 수가 넘쳐요",
+   "want": [
+    "주보-편집",
+    "bulletin-writer"
+   ]
+  },
+  {
+   "q": "원고 초안 읽어보니 문장이 너무 글 같아서 강단에서 말하기 어색해요. 입말로 좀 바꿔주세요",
+   "want": [
+    "설교-원고-다듬기"
+   ]
+  },
+  {
+   "q": "빌립보서 4장 본문으로 대지 셋 잡고 서론 결론까지 설교 개요 짜줘",
+   "want": [
+    "sermon-outliner"
+   ]
+  },
+  {
+   "q": "대림절 첫째 주일 본문이 뭐였죠? 올해 날짜로 알려주세요",
+   "want": [
+    "liturgical-calendar"
+   ]
+  },
+  {
+   "q": "부활절 예배에 어울리는 찬송가 몇 곡 추천해주세요. 통일찬송가 번호도요",
+   "want": [
+    "hymn-finder"
+   ]
+  },
+  {
+   "q": "이사야 53장 주석서들이 고난받는 종을 어떻게 보는지 비교해서 요약해줘",
+   "want": [
+    "commentary-summarizer"
+   ]
+  },
+  {
+   "q": "칭의에 대해서 개혁파랑 웨슬리안이 어디서 갈리는지 정리 좀",
+   "want": [
+    "theology-concepts"
+   ]
+  },
+  {
+   "q": "시편 23편 이미지가 신약에서 인용되거나 암시된 곳 찾아줘",
+   "want": [
+    "bible-cross-reference"
+   ]
+  },
+  {
+   "q": "권사님 장례 심방 가기 전에 유가족께 보낼 위로 문자 써야 하는데 도와줘",
+   "want": [
+    "pastoral-care-notes"
+   ]
+  },
+  {
+   "q": "주일 대표기도 원고 써줘. 감사절 분위기로",
+   "want": [
+    "prayer-writer"
+   ]
+  },
+  {
+   "q": "청년부 셀모임 때 쓸 요한복음 15장 나눔 질문지 만들어줘요",
+   "want": [
+    "bible-study-guide"
+   ]
+  },
+  {
+   "q": "지난 3년 동안 로마서 설교를 어느 날 했는지 찾아보고 싶어요",
+   "want": [
+    "sermon-archive"
+   ]
+  },
+  {
+   "q": "당회 어제 회의 메모 정리해서 결정사항이랑 담당자 뽑아줘",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "이번 달 헌금 내역 엑셀로 항목별 합계 내고 작년 같은 달이랑 비교해줘",
+   "want": [
+    "budget-offering-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "교회 창립기념 주보 특집호 레이아웃 인쇄용으로 잡아야 해요",
+   "want": [
+    "church-newsletter-layout"
+   ]
+  },
+  {
+   "q": "이 PDF 주석서 스캔본에서 갈라디아서 3장 부분만 텍스트로 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "칼뱅 기독교강요가 처음 한국어로 번역된 게 언제고 번역 논쟁이 있었는지 자료 찾아서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "nothing_placeholder": "",
+   "q": "",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 날씨 쌀쌀하네요. 새벽기도 가는 길에 손이 시렸어요",
+  "주보 인쇄소에서 오늘 못 온다고 연락 왔어. 어쩔 수 없지 뭐",
+  "그리스어 공부 다시 시작했는데 생각보다 기억이 안 나서 좀 웃기네",
+  "요즘 설교 준비하느라 잠을 못 잤더니 눈이 뻑뻑해요",
+  "서울에서 대전까지 KTX로 얼마나 걸려요?",
+  "점심 뭐 먹을까요. 칼국수 아니면 비빔밥",
+  "찬송가 부르다가 목이 쉬었네 ㅎㅎ 꿀차 어떻게 타는 게 좋아요",
+  "다음 주 당회 있는 거 알고 있어요? 일정만 한번 얘기해봤어요",
+  "엑셀 단축키 중에 셀 합치는 거 말고 그냥 컴퓨터 새로 사려는데 맥북 에어랑 프로 차이가 뭐예요?",
+  "우리 손주가 PDF 읽는 앱이 뭐냐고 물어보는데 저도 잘 모르겠네요"
+ ]
+}

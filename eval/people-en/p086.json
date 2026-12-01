@@ -1,0 +1,270 @@
+{
+ "who": "Property manager of 60 rental flats in Glasgow; uses Claude to draft tenant letters, maintenance triage and rent review notices",
+ "skills": [
+  {
+   "name": "tenancy-letters",
+   "desc": "Drafts formal landlord-to-tenant correspondence such as reminders, notices of entry, warnings and lease queries in a clear, courteous tone. Includes templates for common property management situations."
+  },
+  {
+   "name": "rent-increase-notice",
+   "desc": "Prepares rent review and rent increase notices for private residential tenancies, checking notice periods and required wording. Calculates the new rent and flags rent cap limits."
+  },
+  {
+   "name": "scotland-tenancy-law",
+   "desc": "Answers questions about the Private Residential Tenancy in Scotland, including notice to leave grounds, rent adjustment rules, deposit protection and First-tier Tribunal procedure. Always cites the relevant section of the Private Housing (Tenancies) (Scotland) Act 2016."
+  },
+  {
+   "name": "maintenance-triage",
+   "desc": "Classifies incoming repair reports by urgency (emergency, urgent, routine) and suggests the next action and contractor type. Useful for leaks, boilers, damp, electrics and pest reports."
+  },
+  {
+   "name": "repairing-standard-check",
+   "desc": "Checks reported defects against the Scottish Repairing Standard and advises on landlord obligations and reasonable timescales for repairs."
+  },
+  {
+   "name": "contractor-quote-compare",
+   "desc": "Compares quotes from tradespeople side by side, normalising scope, materials, VAT and warranty, and recommends the best value option."
+  },
+  {
+   "name": "damp-mould-advisor",
+   "desc": "Helps diagnose condensation, rising damp and penetrating damp from a description or photos, and drafts tenant guidance and remediation steps."
+  },
+  {
+   "name": "deposit-dispute-pack",
+   "desc": "Builds an evidence bundle for end-of-tenancy deposit claims: itemised deductions, check-in and check-out comparisons, fair wear and tear notes and replies to the tenant."
+  },
+  {
+   "name": "inventory-condition-report",
+   "desc": "Turns room-by-room notes and photo captions into a structured check-in or check-out inventory and condition report."
+  },
+  {
+   "name": "compliance-calendar",
+   "desc": "Tracks gas safety, EICR, PAT, smoke and CO alarm, legionella and HMO licence due dates across a portfolio and produces reminder lists for upcoming expiries."
+  },
+  {
+   "name": "gas-safety-certificate-reader",
+   "desc": "Reads landlord gas safety record PDFs and extracts the engineer, date, appliances, defects found and next due date."
+  },
+  {
+   "name": "tenant-reference-check",
+   "desc": "Assesses applicant details, employer and previous landlord references and affordability, and summarises risk with a recommended decision."
+  },
+  {
+   "name": "listing-writer",
+   "desc": "Writes appealing rental listings and property descriptions from a list of features, with suggested headline and viewing call-to-action."
+  },
+  {
+   "name": "arrears-chaser",
+   "desc": "Produces a staged sequence of rent arrears communications from a friendly reminder to a final notice, and logs payment plans. Keeps tone firm but fair."
+  },
+  {
+   "name": "rent-roll-reconciler",
+   "desc": "Matches bank statement payments to expected rent per flat, flagging underpayments, overpayments and unidentified transfers."
+  },
+  {
+   "name": "void-period-planner",
+   "desc": "Plans the turnaround between tenancies: cleaning, repairs, redecoration, inspections and re-letting steps, with a day-by-day schedule to minimise empty days."
+  },
+  {
+   "name": "landlord-owner-report",
+   "desc": "Compiles monthly or quarterly reports for property owners covering income, expenses, repairs, occupancy and upcoming costs."
+  },
+  {
+   "name": "noise-complaint-handler",
+   "desc": "Handles neighbour and tenant complaints about noise or anti-social behaviour: logs incidents, drafts warning letters and advises on escalation."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including letters, notices and reports. Supports tables, headers, tracked changes and templates."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and fill PDF files, merge or split pages, and generate PDFs from text or documents."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets with formulas, pivot tables and charts. Good for budgets, trackers and data clean-up."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds PowerPoint presentations from an outline or document, with consistent layouts and speaker notes."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and produces a cited summary with findings and open questions."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Drafts and polishes professional emails, from short replies to difficult messages, adjusting tone and length."
+  },
+  {
+   "name": "photo-defect-describer",
+   "desc": "Looks at photos of property defects and writes a plain description of what is visible, likely cause and severity for records or contractors."
+  },
+  {
+   "name": "hmo-licensing-guide",
+   "desc": "Explains HMO licence requirements, occupancy limits and fire safety standards for houses in multiple occupation in Glasgow and across Scotland."
+  },
+  {
+   "name": "council-tax-utilities-handover",
+   "desc": "Prepares move-in and move-out checklists for council tax, gas, electric, water and broadband, including meter reading records and notification letters."
+  },
+  {
+   "name": "tribunal-application-prep",
+   "desc": "Helps prepare First-tier Tribunal Housing and Property Chamber applications for eviction or rent arrears, assembling evidence, timelines and required forms."
+  }
+ ],
+ "cases": [
+  {
+   "q": "flat 14 tenant says the boiler has packed in and its minus 2 outside. what should i do first",
+   "want": [
+    "maintenance-triage"
+   ]
+  },
+  {
+   "q": "need to put the rent up for the Dennistoun flats from April, what notice do i have to give and how much can i actually charge",
+   "want": [
+    "rent-increase-notice",
+    "scotland-tenancy-law"
+   ]
+  },
+  {
+   "q": "write a letter to Mr Aziz in 3/2 saying we need access on thursday to check the smoke alarms",
+   "want": [
+    "tenancy-letters",
+    "docx"
+   ]
+  },
+  {
+   "q": "got 3 quotes for re-roofing the close at Allison St, can you tell me which is best",
+   "want": [
+    "contractor-quote-compare",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "tenant in 22 Hyndland Rd is 5 weeks behind and not answering. draft something firm",
+   "want": [
+    "arrears-chaser",
+    "tenancy-letters"
+   ]
+  },
+  {
+   "q": "here's last month's bank csv, which tenants haven't paid yet",
+   "want": [
+    "rent-roll-reconciler",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "whats due to expire in the next 60 days across the portfolio, gas certs eicr etc",
+   "want": [
+    "compliance-calendar"
+   ]
+  },
+  {
+   "q": "tenant moved out yesterday, left the oven filthy and theres a hole in the bedroom door. how much can i take from the deposit",
+   "want": [
+    "deposit-dispute-pack"
+   ]
+  },
+  {
+   "q": "can you read this gas safety pdf and tell me when the next one is due",
+   "want": [
+    "gas-safety-certificate-reader",
+    "pdf"
+   ]
+  },
+  {
+   "q": "black spots on the bathroom ceiling in flat 7, tenant blames me, i think its just no ventilation. thoughts?",
+   "want": [
+    "damp-mould-advisor",
+    "repairing-standard-check"
+   ]
+  },
+  {
+   "q": "someone's applied for the 2 bed in Partick, employer is NHS and landlord ref is lukewarm. worth taking?",
+   "want": [
+    "tenant-reference-check"
+   ]
+  },
+  {
+   "q": "flat on Dumbarton Rd is empty from friday, plan the next two weeks so i can get someone in fast",
+   "want": [
+    "void-period-planner",
+    "listing-writer"
+   ]
+  },
+  {
+   "q": "tenant upstairs keeps having parties till 3am, neighbours are emailing me every week",
+   "want": [
+    "noise-complaint-handler"
+   ]
+  },
+  {
+   "q": "owner of the Shawlands flat wants a summary of how his property did this quarter",
+   "want": [
+    "landlord-owner-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "is it true i have to fix the window if its been painted shut? repairing standard",
+   "want": [
+    "repairing-standard-check",
+    "scotland-tenancy-law"
+   ]
+  },
+  {
+   "q": "tenant hasnt paid in 3 months, how do i get them out through the tribunal",
+   "want": [
+    "tribunal-application-prep",
+    "scotland-tenancy-law"
+   ]
+  },
+  {
+   "q": "do i need an HMO licence if 4 students share a flat in Garnethill",
+   "want": [
+    "hmo-licensing-guide"
+   ]
+  },
+  {
+   "q": "new tenants get the keys on monday, make me a checklist for meters and council tax and all that",
+   "want": [
+    "council-tax-utilities-handover"
+   ]
+  },
+  {
+   "q": "photo of the ceiling in the kitchen attached, brown stain spreading. what am i looking at",
+   "want": [
+    "photo-defect-describer",
+    "damp-mould-advisor"
+   ]
+  },
+  {
+   "q": "write a nice ad for a bright 1 bed in Finnieston with a balcony, near the subway",
+   "want": [
+    "listing-writer"
+   ]
+  },
+  {
+   "q": "what are council rent cap rules looking like for next year, compare what other landlords are doing",
+   "want": [
+    "deep-research",
+    "scotland-tenancy-law"
+   ]
+  }
+ ],
+ "nothing": [
+  "morning, long day of viewings today",
+  "whats the capital of australia",
+  "i left the report for the owner in my car lol",
+  "can you explain what a pivot is in plain words, my accountant keeps saying it",
+  "just wanted to say thanks, the last letter went down well",
+  "how many days are in february this year",
+  "my tenant's cat is called Gas Mark 4 which is hilarious",
+  "thinking of taking a week off in august, any ideas where it's sunny and cheap",
+  "the deposit for my own flat in Edinburgh was crazy back then, anyway",
+  "whats a good name for a dog, my daughter keeps asking"
+ ]
+}

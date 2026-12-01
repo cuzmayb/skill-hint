@@ -1,0 +1,290 @@
+{
+ "who": "Physiotherapist in Kochi; uses Claude to create home exercise plans and patient handouts",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) with headings, tables, images, headers and footers, and tracked changes. Use when the user wants a Word file or letter-style document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, fill and generate PDF files. Use for any task where a PDF is the input or the required output, including forms and printable handouts."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, charts and images. Use when the user asks for slides or a deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts and pivot-style summaries. Use when the user needs a .xlsx file or tabular data work."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source literature and web investigation on a question and produce a cited report. Use for in-depth topic research that needs many sources compared."
+  },
+  {
+   "name": "exercise-prescription",
+   "desc": "Generate a structured exercise programme with sets, reps, tempo, rest and progression for a given condition, goal and fitness level. Includes regression and progression options for each movement."
+  },
+  {
+   "name": "home-exercise-program",
+   "desc": "Build a printable home exercise programme (HEP) for patients using household equipment only, with clear step-by-step cues, frequency and precautions per exercise."
+  },
+  {
+   "name": "patient-handout-writer",
+   "desc": "Write clear patient education handouts at a 6th-8th grade reading level covering a condition, self-care advice, red flags and when to seek review. Supports multiple languages and a large-print layout."
+  },
+  {
+   "name": "exercise-illustration",
+   "desc": "Produce simple line-drawing style illustrations or labelled diagrams of exercises and anatomy suitable for handouts. Outputs PNG or SVG sized for A4 pages."
+  },
+  {
+   "name": "soap-notes",
+   "desc": "Draft SOAP-format clinical notes (Subjective, Objective, Assessment, Plan) from short bullet points or dictated shorthand. Expands abbreviations and keeps a consistent clinical tone."
+  },
+  {
+   "name": "clinical-assessment-templates",
+   "desc": "Create assessment forms and checklists for musculoskeletal, neurological and post-operative physio evaluations, including ROM, MMT, special tests and outcome scoring tables."
+  },
+  {
+   "name": "outcome-measures",
+   "desc": "Score and interpret standard physiotherapy outcome measures such as NPRS, VAS, ODI, NDI, DASH, LEFS, TUG, Berg Balance and 6MWT, and track change against MCID."
+  },
+  {
+   "name": "evidence-search",
+   "desc": "Search PubMed, PEDro and Cochrane for clinical trials and systematic reviews on a rehab question, and summarise the level of evidence and key findings."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify that references exist and match their title, authors and year, and flag fabricated or mismatched citations in a bibliography."
+  },
+  {
+   "name": "progress-tracker",
+   "desc": "Log patient visits and metrics in a spreadsheet and plot progress charts for pain, range of motion and strength over sessions."
+  },
+  {
+   "name": "appointment-scheduler",
+   "desc": "Plan clinic timetables and follow-up schedules, produce session reminders and avoid double-booking across practitioners."
+  },
+  {
+   "name": "patient-reminder-messages",
+   "desc": "Write short, friendly WhatsApp or SMS messages for appointment reminders, exercise adherence nudges and follow-up check-ins."
+  },
+  {
+   "name": "translate-malayalam",
+   "desc": "Translate and adapt health text between English and Malayalam, keeping medical terms accurate and the tone plain for lay readers."
+  },
+  {
+   "name": "billing-invoice",
+   "desc": "Generate itemised invoices and receipts for physiotherapy sessions and packages, with GST fields, in PDF or Excel format."
+  },
+  {
+   "name": "gait-analysis-report",
+   "desc": "Turn gait observations or video-analysis notes into a structured report covering stance and swing phase deviations, likely causes and suggested interventions."
+  },
+  {
+   "name": "sports-rehab-planner",
+   "desc": "Design phased return-to-sport rehabilitation plans for injuries such as ACL reconstruction, hamstring strains and ankle sprains, with criteria to progress between phases."
+  },
+  {
+   "name": "geriatric-fall-prevention",
+   "desc": "Create balance, strength and home-safety programmes for older adults at risk of falls, with a risk screening checklist and caregiver instructions."
+  },
+  {
+   "name": "social-media-posts",
+   "desc": "Draft Instagram and Facebook posts, captions and carousel text for a clinic's health awareness content, with hashtag suggestions."
+  },
+  {
+   "name": "poster-design",
+   "desc": "Design A4 and A3 posters and flyers for clinic notice boards and awareness days, using brand colours and a clear layout."
+  },
+  {
+   "name": "cpd-learning-log",
+   "desc": "Record continuing professional development activities, summarise journal articles and webinars, and keep a log of CPD hours for registration renewal."
+  },
+  {
+   "name": "email-writer",
+   "desc": "Draft professional emails and referral letters to doctors, insurers and employers, with a clear subject line and polite tone."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a home program for a 58 yr old lady with knee OA, she only has a chair and a towel at home",
+   "want": [
+    "home-exercise-program",
+    "exercise-prescription"
+   ]
+  },
+  {
+   "q": "can you make a one page handout on lumbar disc prolapse for patients, simple language, with red flags",
+   "want": [
+    "patient-handout-writer"
+   ]
+  },
+  {
+   "q": "turn this into a soap note: c/o L shoulder pain 3wks, NPRS 6/10, ROM flex 110, abd 90, +painful arc, plan: ultrasound, pendulum ex, review 1wk",
+   "want": [
+    "soap-notes"
+   ]
+  },
+  {
+   "q": "make the handout in malayalam too, my patients are mostly older and dont read english well",
+   "want": [
+    "translate-malayalam",
+    "patient-handout-writer"
+   ]
+  },
+  {
+   "q": "post acl recon 12 weeks now, surgeon cleared for jogging. what should the next phases look like",
+   "want": [
+    "sports-rehab-planner",
+    "exercise-prescription"
+   ]
+  },
+  {
+   "q": "i need pictures of a bridging exercise and a clamshell to put on the sheet",
+   "want": [
+    "exercise-illustration",
+    "home-exercise-program"
+   ]
+  },
+  {
+   "q": "patient ODI was 42 at start and now 28, is that real change or just noise",
+   "want": [
+    "outcome-measures"
+   ]
+  },
+  {
+   "q": "find me good trials on dry needling for chronic neck pain, what does the evidence say",
+   "want": [
+    "evidence-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "my 78 yo father in law has had two falls this year. what can the family do at home and what exercises",
+   "want": [
+    "geriatric-fall-prevention"
+   ]
+  },
+  {
+   "q": "make a sheet where i can enter each visit's pain score and rom and see a graph going up or down",
+   "want": [
+    "progress-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "please check if these 6 references in my article are real, chatgpt gave them to me",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "write a msg to remind patients about tomorrow's appts and to do their exercises, short for whatsapp",
+   "want": [
+    "patient-reminder-messages"
+   ]
+  },
+  {
+   "q": "need an invoice for 10 session package, Rs 500 each, with GST",
+   "want": [
+    "billing-invoice"
+   ]
+  },
+  {
+   "q": "watched her walk today, trendelenburg on the right and short step length on left, write it up properly",
+   "want": [
+    "gait-analysis-report"
+   ]
+  },
+  {
+   "q": "design a poster for world physiotherapy day for the clinic waiting room",
+   "want": [
+    "poster-design"
+   ]
+  },
+  {
+   "q": "i'm doing a webinar on stroke rehab for local GPs next week, need about 12 slides",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "write to dr. menon thanking him for the referral and updating on mr nair's recovery",
+   "want": [
+    "email-writer"
+   ]
+  },
+  {
+   "q": "need an assessment form for post op TKR patients, rom, strength, swelling, gait aids, the lot",
+   "want": [
+    "clinical-assessment-templates",
+    "docx"
+   ]
+  },
+  {
+   "q": "instagram caption for a post about desk workers neck pain, something not boring",
+   "want": [
+    "social-media-posts"
+   ]
+  },
+  {
+   "q": "attended a 2 hr webinar on pelvic floor today, need to log it for my kerala council renewal",
+   "want": [
+    "cpd-learning-log"
+   ]
+  },
+  {
+   "q": "how was your weekend, mine was onam sadya overload",
+   "want": []
+  },
+  {
+   "q": "what's the normal range of shoulder external rotation in degrees",
+   "want": []
+  },
+  {
+   "q": "my clinic schedule is crazy this week, wednesday was a total mess",
+   "want": []
+  },
+  {
+   "q": "is it ok to eat banana before a physio session or does it not matter",
+   "want": []
+  },
+  {
+   "q": "just wanted to say the pdf you made yesterday looked great, patients liked it",
+   "want": []
+  },
+  {
+   "q": "what does MCL stand for again, blanking",
+   "want": []
+  },
+  {
+   "q": "thinking about getting a new treatment table, any general tips on what to look for",
+   "want": []
+  },
+  {
+   "q": "the evidence for rest after ankle sprain has changed a lot since i studied, funny how that goes",
+   "want": []
+  },
+  {
+   "q": "my instagram is just my cat photos lol, no clinic stuff yet",
+   "want": []
+  },
+  {
+   "q": "how long does it usually take to get a foreign physio licence recognised in the gulf",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "how was your weekend, mine was onam sadya overload",
+  "what's the normal range of shoulder external rotation in degrees",
+  "my clinic schedule is crazy this week, wednesday was a total mess",
+  "is it ok to eat banana before a physio session or does it not matter",
+  "just wanted to say the pdf you made yesterday looked great, patients liked it",
+  "what does MCL stand for again, blanking",
+  "thinking about getting a new treatment table, any general tips on what to look for",
+  "the evidence for rest after ankle sprain has changed a lot since i studied, funny how that goes",
+  "my instagram is just my cat photos lol, no clinic stuff yet",
+  "how long does it usually take to get a foreign physio licence recognised in the gulf"
+ ]
+}

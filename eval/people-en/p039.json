@@ -1,0 +1,301 @@
+{
+ "who": "In-house counsel at a Canadian mining company; uses Claude to review contracts against a playbook and summarise regulatory changes",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and redline Word documents (.docx), including tracked changes, comments, headings and tables. Use when the user wants to produce or modify a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use when the task involves a PDF as input or output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and charts. Use for slide decks and briefing packs."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use when working with tabular data, trackers or schedules in .xlsx or .csv."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research across many sources and produce a cited report. Use for open-ended questions that need broad investigation and synthesis."
+  },
+  {
+   "name": "contract-review",
+   "desc": "Review a contract against a legal playbook, flagging deviations, missing clauses and risk levels with suggested fallback language. Use for first-pass review of commercial agreements."
+  },
+  {
+   "name": "clause-redline",
+   "desc": "Draft proposed amendments and redlines to specific contract clauses based on preferred positions and fallbacks. Produces tracked-change language ready to send to the counterparty."
+  },
+  {
+   "name": "nda-triage",
+   "desc": "Quickly screen incoming non-disclosure agreements for standard vs. non-standard terms, term length, residuals and governing law. Returns a green/yellow/red routing recommendation."
+  },
+  {
+   "name": "legal:contract-playbook",
+   "desc": "Maintain and apply a negotiation playbook of standard positions, acceptable fallbacks and escalation triggers. Helps keep contract reviews consistent across the legal team."
+  },
+  {
+   "name": "regulatory-change-summary",
+   "desc": "Summarise new or amended statutes, regulations, consultation papers and guidance into a short plain-language brief with impact on the business and key dates."
+  },
+  {
+   "name": "reg-tracker",
+   "desc": "Maintain a running register of regulatory developments by jurisdiction and topic, with effective dates, status and owner. Exports to a spreadsheet for compliance reporting."
+  },
+  {
+   "name": "canadian-mining-law",
+   "desc": "Reference for Canadian mining and resource law: provincial mining acts, mineral tenure, claim staking, permitting and royalties. Use for questions on how mineral rights and approvals work in Canada."
+  },
+  {
+   "name": "duty-to-consult",
+   "desc": "Guidance on Crown duty to consult and accommodate, UNDRIP implementation, and Indigenous impact benefit agreements (IBAs). Helps structure engagement records and agreement terms."
+  },
+  {
+   "name": "environmental-permitting",
+   "desc": "Track and draft materials for environmental assessments, water licences, tailings and closure plan requirements under federal and provincial regimes."
+  },
+  {
+   "name": "securities-disclosure",
+   "desc": "Check disclosure obligations for TSX/TSXV issuers, including NI 43-101 technical reports, material change reports, MD&A and continuous disclosure timelines."
+  },
+  {
+   "name": "esg-reporting",
+   "desc": "Help prepare sustainability and climate disclosure, including CSSB/ISSB standards, Bill S-211 supply chain reports, and tailings management disclosure."
+  },
+  {
+   "name": "board-materials",
+   "desc": "Draft board resolutions, minutes, committee briefing notes and legal updates for directors. Keeps a consistent house format."
+  },
+  {
+   "name": "legal-memo",
+   "desc": "Write structured legal memoranda with issue, short answer, analysis and recommendation. Use for internal opinions and research summaries."
+  },
+  {
+   "name": "case-law-research",
+   "desc": "Find and summarise Canadian case law and statutory authorities relevant to a legal question, with citations in McGill Guide format."
+  },
+  {
+   "name": "citation-check",
+   "desc": "Verify legal and academic citations, statute section numbers and pinpoint references in a draft, flagging any that cannot be confirmed."
+  },
+  {
+   "name": "procurement-agreements",
+   "desc": "Review and draft supply, equipment, offtake and services agreements typical to mining operations, including indemnities, limitation of liability and force majeure."
+  },
+  {
+   "name": "compliance-obligations-register",
+   "desc": "Extract obligations, deadlines, notice periods and renewal dates from executed contracts into a structured register with reminders."
+  },
+  {
+   "name": "email-drafting",
+   "desc": "Draft and polish professional emails to business stakeholders, counterparties and outside counsel in a clear, courteous tone."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw meeting transcripts or notes into a clean summary with decisions, action items and owners."
+  },
+  {
+   "name": "doc-summarizer",
+   "desc": "Produce short executive summaries of long documents, reports or filings, with key points and open issues."
+  },
+  {
+   "name": "translate-fr-en",
+   "desc": "Translate between English and Canadian French for contracts, regulatory notices and correspondence, preserving legal terminology."
+  },
+  {
+   "name": "privilege-review",
+   "desc": "Help identify privileged and confidential material in document sets, and flag items for privilege log entries before disclosure."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a new supply agreement from a haul truck vendor, can you run it against our playbook and tell me where it deviates",
+   "want": [
+    "contract-review",
+    "legal:contract-playbook",
+    "procurement-agreements"
+   ]
+  },
+  {
+   "q": "counterparty sent back a 3 page NDA, is it ok to sign or does it need escalation",
+   "want": [
+    "nda-triage"
+   ]
+  },
+  {
+   "q": "need fallback language for the limitation of liability clause in section 14, they won't accept our cap",
+   "want": [
+    "clause-redline",
+    "legal:contract-playbook"
+   ]
+  },
+  {
+   "q": "ontario just released proposed changes to the mining act regs, can you give me a one pager on what it means for us",
+   "want": [
+    "regulatory-change-summary"
+   ]
+  },
+  {
+   "q": "pull out all the termination notice periods and renewal dates from these 12 signed offtake agreements and put them in a table",
+   "want": [
+    "compliance-obligations-register",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "we're closing a financing and the tech report on the project is 14 months old. do we have to update it before filing?",
+   "want": [
+    "securities-disclosure"
+   ]
+  },
+  {
+   "q": "the Band council wants changes to the IBA consultation terms, how should we think about the consultation record",
+   "want": [
+    "duty-to-consult"
+   ]
+  },
+  {
+   "q": "write me a memo for the GC on whether we can start site prep before the water licence is issued",
+   "want": [
+    "legal-memo",
+    "environmental-permitting",
+    "canadian-mining-law"
+   ]
+  },
+  {
+   "q": "can you read this pdf of the BC consultation paper and tell me the key dates",
+   "want": [
+    "pdf",
+    "regulatory-change-summary"
+   ]
+  },
+  {
+   "q": "need slides for the audit committee on our S-211 report status, 6 slides max",
+   "want": [
+    "pptx",
+    "esg-reporting",
+    "board-materials"
+   ]
+  },
+  {
+   "q": "here's the transcript from yesterday's call with outside counsel, what did we actually decide",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "check that every cite in this brief is real and the section numbers are right",
+   "want": [
+    "citation-check",
+    "case-law-research"
+   ]
+  },
+  {
+   "q": "find me recent canadian cases on tailings dam liability and the standard for director due diligence",
+   "want": [
+    "case-law-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "redline the attached msa, change governing law to alberta and add a mutual indemnity",
+   "want": [
+    "docx",
+    "clause-redline"
+   ]
+  },
+  {
+   "q": "going through 4000 docs for the regulator request, which ones are likely lawyer-client stuff that I need to log",
+   "want": [
+    "privilege-review"
+   ]
+  },
+  {
+   "q": "keep a running list of all the federal and provincial changes affecting us, by jurisdiction and when they take effect",
+   "want": [
+    "reg-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "draft the directors resolution approving the royalty purchase and a short note explaining it",
+   "want": [
+    "board-materials"
+   ]
+  },
+  {
+   "q": "translate this quebec notice from the ministry for me, legal terms matter",
+   "want": [
+    "translate-fr-en"
+   ]
+  },
+  {
+   "q": "write a polite but firm email to the vendor saying we can't accept their payment terms",
+   "want": [
+    "email-drafting"
+   ]
+  },
+  {
+   "q": "give me a quick summary of this 80 page closure plan guidance doc",
+   "want": [
+    "doc-summarizer",
+    "environmental-permitting"
+   ]
+  },
+  {
+   "q": "whats the capital of saskatchewan again",
+   "want": []
+  },
+  {
+   "q": "thanks that worked, going to lunch",
+   "want": []
+  },
+  {
+   "q": "convert 450 acres to hectares",
+   "want": []
+  },
+  {
+   "q": "my team keeps calling every agreement a master thing, what does MSA stand for in this context",
+   "want": []
+  },
+  {
+   "q": "the board meeting got moved to thursday ugh",
+   "want": []
+  },
+  {
+   "q": "i'm so tired of regulatory season honestly",
+   "want": []
+  },
+  {
+   "q": "what time is it in vancouver when its 3pm in toronto",
+   "want": []
+  },
+  {
+   "q": "is a 43-101 the same as a feasibility study or different? just curious",
+   "want": []
+  },
+  {
+   "q": "my coworker sent me a nice excel joke, you know any good ones?",
+   "want": []
+  },
+  {
+   "q": "random q, how many provinces have a mining act?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the capital of saskatchewan again",
+  "thanks that worked, going to lunch",
+  "convert 450 acres to hectares",
+  "my team keeps calling every agreement a master thing, what does MSA stand for in this context",
+  "the board meeting got moved to thursday ugh",
+  "i'm so tired of regulatory season honestly",
+  "what time is it in vancouver when its 3pm in toronto",
+  "is a 43-101 the same as a feasibility study or different? just curious",
+  "my coworker sent me a nice excel joke, you know any good ones?",
+  "random q, how many provinces have a mining act?"
+ ]
+}

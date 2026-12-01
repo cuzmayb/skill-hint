@@ -1,0 +1,258 @@
+{
+ "who": "PR consultant in London handling tech clients; uses Claude for press releases, journalist pitch lists and media monitoring summaries",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including tracked changes, comments, headers and styles. Use when the user wants a .docx file produced or modified."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split and fill PDF files, and extract text or tables from them. Use for any task involving PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and consistent branding. Use when a slide deck is requested."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use for tabular data, trackers and lists in .xlsx or .csv form."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for market scans, competitor background and fact-finding that needs many sources."
+  },
+  {
+   "name": "press-release-writer",
+   "desc": "Draft news-style press releases with headline, dateline, lead paragraph, quotes, boilerplate and notes to editors. Follows AP and UK house style conventions."
+  },
+  {
+   "name": "embargo-announcement",
+   "desc": "Prepare embargoed announcements and briefing notes with release timing, time-zone conversions and sign-off checklists for coordinating simultaneous coverage."
+  },
+  {
+   "name": "journalist-pitch",
+   "desc": "Write short, personalised pitch emails to reporters and editors, tailored to their beat and recent bylines. Produces subject line options and follow-up drafts."
+  },
+  {
+   "name": "media-list-builder",
+   "desc": "Build and segment targeted journalist and outlet lists by beat, region and tier. Outputs spreadsheet-ready contact tables with notes on recent coverage."
+  },
+  {
+   "name": "media-monitoring-summary",
+   "desc": "Summarise press and online coverage for a client into a clean daily or weekly digest with sentiment, key messages picked up and share of voice notes."
+  },
+  {
+   "name": "coverage-report",
+   "desc": "Turn a list of earned media hits into a client-ready coverage report with reach, tier, sentiment and message pull-through, plus a short written analysis."
+  },
+  {
+   "name": "crisis-comms",
+   "desc": "Plan and draft crisis communications: holding statements, Q&A for hostile questions, escalation steps and stakeholder messaging. Use for data breaches, outages and reputational incidents."
+  },
+  {
+   "name": "spokesperson-briefing",
+   "desc": "Prepare executives for interviews with briefing packs, likely questions, key messages and bridging lines. Includes a mock interview mode."
+  },
+  {
+   "name": "messaging-framework",
+   "desc": "Develop a client messaging house: positioning, core narrative, proof points and audience-specific messages. Useful for launches and rebrands."
+  },
+  {
+   "name": "tech-explainer",
+   "desc": "Translate technical product details such as AI, cybersecurity and cloud into plain-English copy for non-specialist journalists and readers."
+  },
+  {
+   "name": "byline-ghostwriter",
+   "desc": "Ghostwrite bylined opinion pieces and thought leadership articles in a named executive's voice, with a pitch angle for target publications."
+  },
+  {
+   "name": "linkedin-post-writer",
+   "desc": "Write LinkedIn posts and short social copy for executives and brand pages, with hook options and hashtag suggestions."
+  },
+  {
+   "name": "social-media-calendar",
+   "desc": "Plan a content calendar across channels with post themes, timing and campaign tie-ins, exported as a table."
+  },
+  {
+   "name": "launch-campaign-planner",
+   "desc": "Plan a product launch communications campaign with timeline, workstreams, audiences, spokespeople and measurement. Produces a one-page plan and a detailed run sheet."
+  },
+  {
+   "name": "client-proposal",
+   "desc": "Write PR agency proposals and pitch documents for new business, including scope, approach, team, fees and timelines."
+  },
+  {
+   "name": "pr-measurement",
+   "desc": "Design PR measurement frameworks and KPIs, covering AMEC-style outputs, outcomes and impact, and avoid vanity metrics such as AVEs."
+  },
+  {
+   "name": "competitor-comms-audit",
+   "desc": "Audit a competitor's press activity, messaging and share of voice by scanning their newsroom, coverage and social channels."
+  },
+  {
+   "name": "fact-check-claims",
+   "desc": "Verify statistics, quotes and claims in draft copy against sources and flag unsupported statements before publication. Helps keep releases defensible."
+  },
+  {
+   "name": "style-guide-editor",
+   "desc": "Proofread and edit copy against a house style guide: UK spelling, tone of voice, banned phrases and consistency of capitalisation and product names."
+  },
+  {
+   "name": "pr-ops:inbox-triage",
+   "desc": "Sort and summarise a busy inbox of journalist replies, client requests and agency threads, and draft quick responses with next actions."
+  },
+  {
+   "name": "pr-ops:meeting-notes",
+   "desc": "Turn call transcripts and rough notes into structured meeting minutes with decisions, owners and deadlines."
+  },
+  {
+   "name": "pr-ops:client-status-update",
+   "desc": "Draft weekly client status emails covering activity done, coverage won, upcoming milestones and issues needing attention."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a press release for acme cloud's new zero trust product, going out tues 9am GMT. quote from their CTO Dan Reyes, boilerplate attached",
+   "want": [
+    "press-release-writer"
+   ]
+  },
+  {
+   "q": "can you turn this into a word doc with tracked changes so the client can see what i edited",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "write me a pitch to Mark from the FT tech desk about the fintech funding round, he covered their rival last month",
+   "want": [
+    "journalist-pitch"
+   ]
+  },
+  {
+   "q": "who should we be targeting for a UK cybersecurity story? need trade and nationals, tier 1 and 2, in a sheet",
+   "want": [
+    "media-list-builder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "here's 40 articles from this week mentioning our client, give me a digest for monday morning",
+   "want": [
+    "media-monitoring-summary"
+   ]
+  },
+  {
+   "q": "client's app has gone down for 6 hours and twitter is blowing up. need a holding statement asap and a q&a for hostile questions",
+   "want": [
+    "crisis-comms"
+   ]
+  },
+  {
+   "q": "our CEO has a bbc radio interview thursday. prep him pls, he tends to ramble on pricing",
+   "want": [
+    "spokesperson-briefing"
+   ]
+  },
+  {
+   "q": "this embargo lifts 07:00 BST but the US team wants it at the same moment for them, whats the cleanest way to line it all up and a checklist for sign off",
+   "want": [
+    "embargo-announcement"
+   ]
+  },
+  {
+   "q": "explain what a zero-day vulnerability is in terms my mum would get, for the pitch intro",
+   "want": [
+    "tech-explainer"
+   ]
+  },
+  {
+   "q": "ghostwrite a 800 word op-ed for our CEO about AI regulation in the UK, aimed at City AM",
+   "want": [
+    "byline-ghostwriter"
+   ]
+  },
+  {
+   "q": "got a new business pitch next week for a quantum computing startup, need the proposal doc with fees and timeline",
+   "want": [
+    "client-proposal",
+    "docx"
+   ]
+  },
+  {
+   "q": "how do we prove to the client that the launch actually moved the needle without using AVEs",
+   "want": [
+    "pr-measurement"
+   ]
+  },
+  {
+   "q": "check all the stats in this draft release, my boss thinks the 73% number is wrong",
+   "want": [
+    "fact-check-claims"
+   ]
+  },
+  {
+   "q": "what is our rival doing on comms lately? i want a feel for how loud they are vs us",
+   "want": [
+    "competitor-comms-audit",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "make me a deck for the quarterly review with coverage highlights",
+   "want": [
+    "pptx",
+    "coverage-report"
+   ]
+  },
+  {
+   "q": "clean up this copy, it should be in our house style, british spelling and no 'leverage' or 'synergy'",
+   "want": [
+    "style-guide-editor"
+   ]
+  },
+  {
+   "q": "monday status email to the client, we landed techcrunch and sifted a few others, next step is the webinar",
+   "want": [
+    "pr-ops:client-status-update"
+   ]
+  },
+  {
+   "q": "here are my notes from the 2pm call, make them into minutes with who does what by when",
+   "want": [
+    "pr-ops:meeting-notes"
+   ]
+  },
+  {
+   "q": "plan the whole comms side of a september app launch, 8 weeks out, three spokespeople",
+   "want": [
+    "launch-campaign-planner",
+    "messaging-framework"
+   ]
+  },
+  {
+   "q": "extract the table of survey results from this pdf so i can quote the numbers",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "need linkedin post for our founder about winning the award, something not cringe",
+   "want": [
+    "linkedin-post-writer"
+   ]
+  }
+ ],
+ "nothing": [
+  "what time is it in new york right now",
+  "ugh the tube was a nightmare this morning, anyway ready to start",
+  "thanks that was helpful",
+  "whats the capital of estonia",
+  "the client said they want the release to be more punchy, not sure what they mean",
+  "my inbox is a mess today haha",
+  "i read an interesting article about spokespeople in politics last night",
+  "is a coverage book still a thing or does everyone just use links now",
+  "how many words is roughly a standard press release",
+  "feeling a bit behind on the social side this week, not sure why"
+ ]
+}

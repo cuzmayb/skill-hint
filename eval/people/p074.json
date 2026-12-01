@@ -1,0 +1,251 @@
+{
+ "who": "동시통역사(영어) 12년차. 행사 전 용어집 준비와 연설문 사전 조사",
+ "skills": [
+  {
+   "name": "glossary-builder",
+   "desc": "Build bilingual EN-KO terminology glossaries from source documents. Extracts domain terms, proposes translations, and outputs a table with term, translation, context sentence, and source."
+  },
+  {
+   "name": "용어집-정리",
+   "desc": "행사 자료에서 전문 용어를 뽑아 영한 용어집으로 정리한다. 중복 항목과 표기 불일치를 잡아주고 분야별로 묶어준다."
+  },
+  {
+   "name": "speech-research",
+   "desc": "Research a speaker, organization, and topic before an interpreting assignment. Collects the speaker's past speeches, recurring phrases, stance, and background, and returns a prep sheet."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that produces a long, cited report. Use for open-ended questions that need many sources read and cross-checked."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, headers and footers, and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split pages, and fill forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations, and read slide text and speaker notes from existing decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and basic charts. Reads .xlsx and .csv files."
+  },
+  {
+   "name": "speech-transcript-cleaner",
+   "desc": "Clean raw transcripts and auto-captions of speeches or meetings. Fixes punctuation, sentence breaks, speaker labels, and obvious recognition errors without changing meaning."
+  },
+  {
+   "name": "term-consistency-check",
+   "desc": "Compare a Korean or English document against a glossary and flag terms translated inconsistently or missing from the glossary."
+  },
+  {
+   "name": "acronym-expander",
+   "desc": "Expand acronyms and abbreviations found in documents from international organizations such as UN agencies, WHO, OECD, and WTO, with full names and Korean equivalents."
+  },
+  {
+   "name": "briefing-notes",
+   "desc": "Produce a one-page interpreter briefing sheet for an event: agenda, speakers, key figures, names and titles, and likely vocabulary. Prints cleanly."
+  },
+  {
+   "name": "number-converter",
+   "desc": "Convert numbers, units, and currencies between Korean (만, 억, 조) and English (million, billion, trillion) conventions. Handles tables of figures in bulk."
+  },
+  {
+   "name": "연설문-구어체-다듬기",
+   "desc": "연설문과 발표 원고를 통역사가 따라가기 쉬운 구어체로 다듬는다. 긴 문장을 끊고 숫자와 고유명사 위치를 표시한다."
+  },
+  {
+   "name": "consecutive-note-taking",
+   "desc": "Design and practice symbol systems for consecutive interpreting note-taking. Generates drills, layout templates, and sample notes from a short speech."
+  },
+  {
+   "name": "interpreting-practice-drill",
+   "desc": "Generate shadowing, sight translation, and paraphrasing exercises from recent news and speeches, with difficulty levels and speed targets."
+  },
+  {
+   "name": "event-schedule-planner",
+   "desc": "Plan run-of-show timelines and booth rotation for simultaneous interpreter pairs, including break slots, handover times, and session lengths."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Create invoices and quotes for freelance services in KRW or USD, with rate, hours, cancellation terms, and payment details. Outputs docx or pdf."
+  },
+  {
+   "name": "세무-정리",
+   "desc": "프리랜서 수입 정리를 돕는다. 3.3% 원천징수 내역을 월별로 모으고 종합소득세 신고 전에 필요한 항목을 점검한다."
+  },
+  {
+   "name": "news-digest",
+   "desc": "Summarize the latest news on a company, country, or topic over a chosen period, with key figures, dates, and quoted statements."
+  },
+  {
+   "name": "youtube-transcript",
+   "desc": "Fetch transcripts and captions from YouTube videos so a speaker's talks can be searched, quoted, and analyzed."
+  },
+  {
+   "name": "proper-noun-lookup",
+   "desc": "Look up official English names of Korean ministries, agencies, companies, and places, and the standard romanization of personal names."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft polite professional emails to clients, agencies, and organizers in English or Korean, such as follow-ups, reminders, and confirmations."
+  },
+  {
+   "name": "회의록-요약",
+   "desc": "녹취 텍스트나 회의 메모를 안건별로 요약하고 결정 사항과 후속 할 일을 따로 뽑아준다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "다음 주 목요일 한미 반도체 포럼 통역인데 연사 이름만 받았어. 이 사람 최근 발언이랑 자주 쓰는 표현 좀 모아줘",
+   "want": [
+    "speech-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이 PDF 발표자료에서 전문용어 뽑아서 영한 표로 정리해줘",
+   "want": [
+    "glossary-builder",
+    "용어집-정리",
+    "pdf"
+   ]
+  },
+  {
+   "q": "연설문 영어 원고 받았는데 문장이 너무 길어서 따라가기 힘들어. 끊어서 읽기 편하게 손봐줄 수 있어?",
+   "want": [
+    "연설문-구어체-다듬기"
+   ]
+  },
+  {
+   "q": "이 시트에 있는 금액 억이랑 조 단위로 돼 있는데 영어 표기로 싹 바꿔줘. 매번 헷갈려",
+   "want": [
+    "number-converter",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "UNEP 보고서에 줄임말이 너무 많아서 머리 아프다. 풀네임 좀 알려줘",
+   "want": [
+    "acronym-expander"
+   ]
+  },
+  {
+   "q": "방금 만든 용어집이랑 연설문 비교해서 같은 말을 다르게 번역한 데 없는지 봐줘",
+   "want": [
+    "term-consistency-check"
+   ]
+  },
+  {
+   "q": "이번 컨퍼런스 부스 2명이서 30분씩 번갈아 들어가야 하는데 하루치 순서 짜줘",
+   "want": [
+    "event-schedule-planner"
+   ]
+  },
+  {
+   "q": "3월 행사 통역료 청구해야 하는데 에이전시 앞으로 달러로 한 장 만들어줘",
+   "want": [
+    "invoice-generator"
+   ]
+  },
+  {
+   "q": "올해 3.3% 떼인 수입 월별로 모아서 종소세 준비하려고 하는데 뭐부터 하면 돼?",
+   "want": [
+    "세무-정리"
+   ]
+  },
+  {
+   "q": "작년에 이 연사가 했던 키노트 유튜브 링크야. 대본 따서 말투 어떤지 보고 싶어",
+   "want": [
+    "youtube-transcript",
+    "speech-research"
+   ]
+  },
+  {
+   "q": "자동자막으로 받은 원고인데 엉망이야. 문장 부호랑 화자 구분 좀 깔끔하게 해줘",
+   "want": [
+    "speech-transcript-cleaner"
+   ]
+  },
+  {
+   "q": "순차통역 노트 기호를 새로 정리하고 싶어. 연습할 수 있게 자료로 만들어줘",
+   "want": [
+    "consecutive-note-taking"
+   ]
+  },
+  {
+   "q": "섀도잉 연습할 만한 최근 연설 지문 난이도별로 몇 개 골라줘",
+   "want": [
+    "interpreting-practice-drill"
+   ]
+  },
+  {
+   "q": "행사 정보 한 장으로 요약해서 부스에 들고 들어갈 수 있게 워드로 뽑아줘",
+   "want": [
+    "briefing-notes",
+    "docx"
+   ]
+  },
+  {
+   "q": "발표 PPT 먼저 받았는데 슬라이드마다 나오는 용어만 따로 뽑아서 정리해줘",
+   "want": [
+    "pptx",
+    "glossary-builder",
+    "용어집-정리"
+   ]
+  },
+  {
+   "q": "내일 이 회사 실적발표 통역이라 지난주 뉴스에서 나온 숫자랑 발언 정리해줘",
+   "want": [
+    "news-digest",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "클라이언트가 자료를 아직도 안 보내서 정중하게 재촉하는 메일 써줘",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "어제 사전 미팅 녹음 풀어놨는데 결정된 것만 뽑아서 요약해줘",
+   "want": [
+    "회의록-요약"
+   ]
+  },
+  {
+   "q": "매주 월요일 아침마다 그 주 통역 일정 정리해서 알려주는 거 걸어놔줘",
+   "want": [
+    "schedule"
+   ]
+  },
+  {
+   "q": "올해 월별 통역 건수랑 수입 추이를 그래프로 보여줘. 데이터는 엑셀에 있어",
+   "want": [
+    "dataviz",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "한국 환경부 산하 기관들 영문 공식 명칭 한번에 확인하고 싶은데",
+   "want": [
+    "proper-noun-lookup"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심에 먹은 돈까스 진짜 별로였어",
+  "어제 연설이 너무 길어서 졸았다 ㅋㅋ",
+  "행사장에서 받은 PDF가 하나도 안 열려서 당황했어 ㅠ",
+  "WHO가 세계보건기구 맞지? 다른 건 아니지?",
+  "송년회 일정이 두 개 겹쳐서 고민이야",
+  "invoice가 청구서 맞지? receipt랑은 뭐가 달라?",
+  "내일 비 온다던데 우산 챙겨야겠다",
+  "미국 대통령 임기가 몇 년이었지?",
+  "요즘 뉴스 보면 환율 때문에 다들 난리던데 너는 어떻게 생각해?",
+  "부스 안이 너무 좁아서 파트너랑 무릎 닿았어 ㅋㅋ"
+ ]
+}

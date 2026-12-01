@@ -1,0 +1,276 @@
+{
+ "who": "물리치료사 재활병원 7년차. 운동 처방 설명자료와 보험 청구 문서 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, headers/footers, and tracked changes. Use when the user needs a formatted Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDFs, merge or split files, fill forms, and create new PDFs. Use for any PDF reading or generation task."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, images and charts. Use when the user mentions slides, a deck, or .pptx."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot-style summaries and charts. Use for .xlsx, .csv data cleanup and calculations."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that plans sub-questions, reads sources in parallel, and writes a cited report. Use for literature or evidence questions needing depth."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Search PubMed and Cochrane for clinical studies, systematic reviews and RCTs, and return citations with abstracts and study design notes."
+  },
+  {
+   "name": "evidence-summary",
+   "desc": "Summarize clinical evidence for an intervention, grading study quality (PEDro, GRADE) and stating effect sizes in plain terms."
+  },
+  {
+   "name": "patient-handout",
+   "desc": "Write patient-friendly handouts at a 6th-8th grade reading level with clear headings, short sentences, and do/don't lists for home care."
+  },
+  {
+   "name": "exercise-prescription",
+   "desc": "Design therapeutic exercise programs with sets, reps, frequency, progression criteria and precautions for musculoskeletal and neuro conditions."
+  },
+  {
+   "name": "home-exercise-program",
+   "desc": "재활 환자용 가정 운동 프로그램 안내문을 만들어 줍니다. 동작 설명, 횟수, 주의사항, 통증 시 중단 기준을 쉬운 말로 정리합니다."
+  },
+  {
+   "name": "exercise-diagram",
+   "desc": "Generate simple line-drawing style exercise illustrations and step-by-step pose sequences for handouts and printable cards."
+  },
+  {
+   "name": "soap-note",
+   "desc": "Draft SOAP progress notes and daily treatment documentation from brief bullet inputs, using concise clinical language."
+  },
+  {
+   "name": "rehab-assessment-report",
+   "desc": "Compose initial evaluation and re-evaluation reports: ROM, MMT, balance scales, gait findings, goals, and plan of care."
+  },
+  {
+   "name": "outcome-measures",
+   "desc": "Explain and score standardized outcome measures such as Berg Balance Scale, TUG, FIM, K-MBI, 6MWT, NRS and track change against MCID."
+  },
+  {
+   "name": "insurance-claim-writer",
+   "desc": "건강보험 요양급여 청구 서류 작성 도우미. 진료비 명세서, 소견서, 심사 이의신청 문구를 심평원 기준에 맞게 정리합니다."
+  },
+  {
+   "name": "claim-denial-appeal",
+   "desc": "Draft appeal letters for denied or reduced insurance claims, citing medical necessity, treatment history, and functional goals."
+  },
+  {
+   "name": "medical-coding",
+   "desc": "Look up and suggest diagnosis (ICD-10 / KCD) and procedure codes for physical therapy services, with notes on code pairing and common billing errors."
+  },
+  {
+   "name": "medical-necessity-letter",
+   "desc": "Write letters of medical necessity justifying continued rehabilitation, linking impairments to functional limitations and measurable goals."
+  },
+  {
+   "name": "rehab-fee-schedule",
+   "desc": "물리치료 행위별 수가, 산정 횟수 제한, 인정 기준을 정리해 청구 전에 확인할 수 있게 도와줍니다."
+  },
+  {
+   "name": "clinical-guideline-lookup",
+   "desc": "Find and summarize clinical practice guidelines for stroke, low back pain, knee OA, rotator cuff and post-surgical rehabilitation."
+  },
+  {
+   "name": "anatomy-reference",
+   "desc": "Quick reference for muscle origin/insertion/action, innervation, joint mechanics and movement analysis in plain language."
+  },
+  {
+   "name": "inservice-presentation",
+   "desc": "Build case-conference and in-service presentations for clinical teams: case summary, assessment, intervention rationale, outcomes."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate between Korean and English with attention to medical and rehabilitation terminology, keeping register appropriate to the audience."
+  },
+  {
+   "name": "plain-language-rewriter",
+   "desc": "Rewrite technical or jargon-heavy text into plain language for patients and caregivers while preserving meaning and safety warnings."
+  },
+  {
+   "name": "patient-education-quiz",
+   "desc": "Create short comprehension checks and teach-back question lists to confirm patients and caregivers understood their instructions."
+  },
+  {
+   "name": "caregiver-guide",
+   "desc": "보호자를 위한 환자 이송, 체위 변경, 낙상 예방 안내서를 작성합니다. 그림 설명과 체크리스트 포함."
+  },
+  {
+   "name": "form-filler",
+   "desc": "Fill out repeated administrative forms and templates from a data table, producing batch documents ready to print."
+  },
+  {
+   "name": "case-report-writer",
+   "desc": "Structure and write clinical case reports following CARE guidelines, with timeline, intervention details and outcome tables."
+  }
+ ],
+ "cases": [
+  {
+   "q": "뇌졸중 편마비 환자 보호자한테 드릴 집에서 하는 운동 안내문 좀 만들어줘. 어르신이라 글씨 크고 쉬운 말로",
+   "want": [
+    "home-exercise-program",
+    "patient-handout",
+    "plain-language-rewriter"
+   ]
+  },
+  {
+   "q": "이 환자 심평원에서 물리치료 횟수 삭감됐는데 이의신청서 어떻게 쓰지",
+   "want": [
+    "claim-denial-appeal",
+    "insurance-claim-writer",
+    "medical-necessity-letter"
+   ]
+  },
+  {
+   "q": "오늘 본 환자 5명 SOAP 메모로 정리해야 해. 메모 불러줄게",
+   "want": [
+    "soap-note"
+   ]
+  },
+  {
+   "q": "Berg 점수가 32에서 41로 올랐는데 이게 의미 있는 변화인지 알려줘",
+   "want": [
+    "outcome-measures"
+   ]
+  },
+  {
+   "q": "무릎 골관절염 환자한테 근력운동 처방 4주 프로그램 짜줘. 단계별 진행기준도 같이",
+   "want": [
+    "exercise-prescription"
+   ]
+  },
+  {
+   "q": "요추 추간판탈출증 보존적 치료 최신 근거 정리해서 보고서로 줘",
+   "want": [
+    "deep-research",
+    "evidence-summary",
+    "pubmed-search"
+   ]
+  },
+  {
+   "q": "다음 주 케이스 컨퍼런스 발표해야 하는데 슬라이드 어떻게 만들면 좋을까",
+   "want": [
+    "inservice-presentation",
+    "pptx"
+   ]
+  },
+  {
+   "q": "PDF로 온 진료비 심사 결과 통보서에서 삭감 항목만 뽑아서 엑셀로 정리해줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "환자가 어깨 수술하고 3주째인데 재평가 보고서 써야돼. ROM이랑 MMT 수치는 내가 줄게",
+   "want": [
+    "rehab-assessment-report"
+   ]
+  },
+  {
+   "q": "이 영문 논문 초록 한국어로 번역해줘",
+   "want": [
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "침상에서 휠체어로 옮기는 법 보호자 교육 자료 만들고 싶어",
+   "want": [
+    "caregiver-guide",
+    "patient-handout"
+   ]
+  },
+  {
+   "q": "스쿼트랑 브릿지 동작 그림으로 보여주는 카드 만들어줘",
+   "want": [
+    "exercise-diagram",
+    "home-exercise-program"
+   ]
+  },
+  {
+   "q": "뇌졸중 환자 입원 연장하려면 서류에 뭐라고 써야 인정받을 수 있을까",
+   "want": [
+    "medical-necessity-letter",
+    "insurance-claim-writer"
+   ]
+  },
+  {
+   "q": "한 달 치 환자 청구 명세 엑셀에서 합계 틀린 데 있나 봐줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "환자가 설명을 제대로 이해했는지 확인하는 질문 몇 개 만들어줘",
+   "want": [
+    "patient-education-quiz"
+   ]
+  },
+  {
+   "q": "회전근개 파열 수술 후 재활 가이드라인 요약해줘",
+   "want": [
+    "clinical-guideline-lookup",
+    "evidence-summary"
+   ]
+  },
+  {
+   "q": "중간광근이 어떤 신경 지배인지 헷갈려서 다시 확인하고 싶어",
+   "want": [
+    "anatomy-reference"
+   ]
+  },
+  {
+   "q": "이 증례를 학회지에 내볼까 하는데 어떤 형식으로 써야 해?",
+   "want": [
+    "case-report-writer"
+   ]
+  },
+  {
+   "q": "도수치료 산정 횟수 제한이 어떻게 되더라",
+   "want": [
+    "rehab-fee-schedule",
+    "insurance-claim-writer"
+   ]
+  },
+  {
+   "q": "장기 입원 환자 서류가 너무 많아서 이름만 바꿔서 같은 양식 20장 뽑아야 해",
+   "want": [
+    "form-filler",
+    "docx"
+   ]
+  },
+  {
+   "q": "이 상병명에 맞는 청구 코드 뭐 써야 하는지 모르겠어",
+   "want": [
+    "medical-coding"
+   ]
+  },
+  {
+   "nothing": "x",
+   "q": "",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까 병원 근처에 괜찮은 데 있어?",
+  "요즘 환자 많아서 너무 피곤하다 ㅠㅠ",
+  "7년차면 이직 고민하는 게 정상이지?",
+  "교대근무 끝나고 퇴근하는 중이야",
+  "문서 작성이 너무 귀찮은 하루네",
+  "PDF가 뭐의 약자였지?",
+  "엑셀 단축키 중에 셀 병합이 뭐였더라 그냥 궁금해서",
+  "발표 앞두고 긴장될 때 어떻게 풀어?",
+  "주말에 한강에서 러닝하려는데 날씨 어때?",
+  "환자 보호자분이 오늘 케이크 사다 주셨어 ㅎㅎ"
+ ]
+}

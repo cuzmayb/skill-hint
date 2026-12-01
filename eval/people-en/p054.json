@@ -1,0 +1,270 @@
+{
+ "who": "Philosophy lecturer in Edinburgh; uses Claude as a sparring partner for arguments and to mark-check essay structure",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with tracked changes, comments, headings and footnotes. Use when the user mentions a Word file, a report, or a marked-up document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text from, merge, split and annotate PDF files. Use for reading papers, combining scans, or filling forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and images. Use for lecture slides and conference talks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use for mark sheets, grade tables and any tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research across many sources and produce a cited report. Use for literature surveys and background reading on an unfamiliar topic."
+  },
+  {
+   "name": "argument-reconstruction",
+   "desc": "Reconstruct an argument from prose into numbered premises and a conclusion, flag suppressed premises and mark the inferential steps. Use for analysing a passage from a paper or a student's reasoning."
+  },
+  {
+   "name": "fallacy-check",
+   "desc": "Scan a piece of reasoning for formal and informal fallacies, such as equivocation, begging the question and affirming the consequent, and explain each with the offending line quoted."
+  },
+  {
+   "name": "steelman",
+   "desc": "Rebuild an opposing position in its strongest form before it is criticised. Produces the best version of a view along with the objections it must still answer."
+  },
+  {
+   "name": "objection-generator",
+   "desc": "Generate the strongest objections and replies to a thesis, ranked by how much damage they do. Use when stress-testing a claim or a paper draft."
+  },
+  {
+   "name": "formal-logic",
+   "desc": "Translate natural-language arguments into propositional or first-order logic, build truth tables, and check validity. Outputs LaTeX-ready formulae."
+  },
+  {
+   "name": "latex-paper",
+   "desc": "Write and compile LaTeX documents with BibTeX, theorem environments and journal templates. Fixes compile errors and tidies the bibliography."
+  },
+  {
+   "name": "bibliography-manager",
+   "desc": "Format, deduplicate and check citations and reference lists in Chicago, Harvard or APA style. Imports from BibTeX, RIS and DOIs."
+  },
+  {
+   "name": "research-desk:verify-citations",
+   "desc": "Check that references exist and match their stated authors, year and title against OpenAlex. Use before submitting a paper or handing out a reading list."
+  },
+  {
+   "name": "essay-marker",
+   "desc": "Mark student essays against a rubric: thesis clarity, structure, use of sources and argument quality. Produces feedback comments and a provisional band."
+  },
+  {
+   "name": "essay-structure-check",
+   "desc": "Outline an essay paragraph by paragraph, show how each section supports the thesis, and point to gaps, repetition and weak transitions."
+  },
+  {
+   "name": "feedback-writer",
+   "desc": "Turn rough marking notes into clear, kind and specific written feedback for students, with feed-forward advice for the next assignment."
+  },
+  {
+   "name": "rubric-builder",
+   "desc": "Draft marking rubrics and grade descriptors aligned to learning outcomes, for essays, exams and presentations."
+  },
+  {
+   "name": "exam-question-writer",
+   "desc": "Write essay and short-answer exam questions with marking guides and model answer outlines, at a given course level."
+  },
+  {
+   "name": "lecture-planner",
+   "desc": "Plan a lecture or tutorial session with learning outcomes, timings, discussion prompts and readings."
+  },
+  {
+   "name": "reading-list",
+   "desc": "Build annotated reading lists for a course or topic, split into core and further reading, with one-line summaries for each item."
+  },
+  {
+   "name": "paper-summarizer",
+   "desc": "Summarise an academic paper into its thesis, key moves, and main objections, in a paragraph or in structured notes."
+  },
+  {
+   "name": "plagiarism-screen",
+   "desc": "Compare a student submission against other text and web sources and highlight passages that look copied or closely paraphrased."
+  },
+  {
+   "name": "philosophy-glossary",
+   "desc": "Look up and explain technical terms in philosophy, such as supervenience, qualia, defeasibility and de re, with who introduced them and how usage varies."
+  },
+  {
+   "name": "journal-submission",
+   "desc": "Prepare a manuscript for journal submission: anonymise, check word limits, draft a cover letter and format to house style."
+  },
+  {
+   "name": "peer-review-assistant",
+   "desc": "Draft referee reports for journal submissions: summary, major concerns, minor points and a recommendation."
+  },
+  {
+   "name": "grant-proposal",
+   "desc": "Draft and tighten research funding applications with aims, methods, impact statements and timelines. Suited to UKRI, AHRC and Leverhulme formats."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish emails to students, colleagues and external examiners in a chosen tone."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn a transcript or rough notes of a meeting into minutes with decisions and action items."
+  },
+  {
+   "name": "thought-experiment-designer",
+   "desc": "Design and refine thought experiments and counterexamples to test a principle, with variants that isolate the intuition at work."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you lay out this paragraph from Kripke as numbered premises and a conclusion? i think there's a hidden premise about rigid designation",
+   "want": [
+    "argument-reconstruction"
+   ]
+  },
+  {
+   "q": "a student's essay on free will just feels all over the place. can you tell me what each paragraph is doing and where it loses the thread",
+   "want": [
+    "essay-structure-check",
+    "essay-marker"
+   ]
+  },
+  {
+   "q": "mark this one against the 2:1/first rubric pls, 2000 words on trolley problems",
+   "want": [
+    "essay-marker",
+    "rubric-builder"
+   ]
+  },
+  {
+   "q": "i have 43 scripts to get through by friday. need a spreadsheet to track marks for each component and auto-calc the weighted total",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what's the best thing someone who accepts functionalism could say back to Block's China brain?",
+   "want": [
+    "steelman",
+    "objection-generator"
+   ]
+  },
+  {
+   "q": "is this valid? if p then q, q, therefore p. wait, that's not right is it. can you write it out in symbols and check",
+   "want": [
+    "formal-logic",
+    "fallacy-check"
+   ]
+  },
+  {
+   "q": "my draft on moral luck is going to the journal on monday, can you strip identifying stuff and get the cover letter done",
+   "want": [
+    "journal-submission"
+   ]
+  },
+  {
+   "q": "I need slides for tomorrow's 1st-year lecture on Descartes' meditations, about 25 mins plus questions",
+   "want": [
+    "pptx",
+    "lecture-planner"
+   ]
+  },
+  {
+   "q": "here's a thing i keep coming back to: you can imagine a world physically identical to ours with no consciousness. does that actually show anything? i want to push on it from several angles",
+   "want": [
+    "objection-generator",
+    "thought-experiment-designer",
+    "steelman"
+   ]
+  },
+  {
+   "q": "check my references in the attached bib are real, got burned last time by a made-up one",
+   "want": [
+    "research-desk:verify-citations",
+    "bibliography-manager"
+   ]
+  },
+  {
+   "q": "turn these notes into feedback the student can actually use: weak intro, good use of Parfit, conclusion just repeats, referencing sloppy",
+   "want": [
+    "feedback-writer"
+   ]
+  },
+  {
+   "q": "who first used the word supervenience in this sense and how does Kim differ from Davidson",
+   "want": [
+    "philosophy-glossary"
+   ]
+  },
+  {
+   "q": "external examiner's asked for the exam paper for PHIL10063 by thursday. 3 essay questions on epistemology, need a marking guide too",
+   "want": [
+    "exam-question-writer",
+    "rubric-builder"
+   ]
+  },
+  {
+   "q": "I got a referee request for a paper on epistemic injustice. draft me a report, reject-and-resubmit probably",
+   "want": [
+    "peer-review-assistant"
+   ]
+  },
+  {
+   "q": "something about two of these essays reads weirdly similar, same odd phrasing in the third paragraph. can you look into it",
+   "want": [
+    "plagiarism-screen"
+   ]
+  },
+  {
+   "q": "need a reading list for the honours course on philosophy of mind, core and optional, with a line on each",
+   "want": [
+    "reading-list"
+   ]
+  },
+  {
+   "q": "get me up to speed on the recent debate about moral encroachment, with sources I can cite",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "boil this Williamson paper down to what it argues and the three biggest objections",
+   "want": [
+    "paper-summarizer"
+   ]
+  },
+  {
+   "q": "can you do the footnotes properly in this word doc, they've gone all weird after i pasted from latex",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "write to Dr Marsh and say i can't make the exam board on the 14th but will send comments beforehand. polite but brief",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "split pages 12-30 out of this scanned chapter pdf and send me the text",
+   "want": [
+    "pdf"
+   ]
+  }
+ ],
+ "nothing": [
+  "morning. rainy again in Edinburgh, naturally",
+  "ok that explanation of the sorites paradox was helpful, thanks",
+  "whats the capital of Australia again, blanking",
+  "how many words is a typical 3rd-year essay supposed to be, I always forget",
+  "my exam board meeting got moved to tuesday so my week is a mess",
+  "i think the argument in that last bit was a bit weak tbh, anyway moving on",
+  "funny how students always call Hume a skeptic about everything",
+  "is it spelled Wittgenstein or Wittgentstein, my brain's gone",
+  "I'm so tired of marking, the essay pile is out of control",
+  "what year did Kant publish the first Critique"
+ ]
+}

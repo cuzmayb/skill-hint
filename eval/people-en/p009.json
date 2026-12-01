@@ -1,0 +1,295 @@
+{
+ "who": "Gameplay programmer at a small UK studio using Unity and C#; uses Claude for shader help, design docs and patch notes",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including headings, tables, tracked changes and comments. Use when the user wants a formatted document such as a design doc or report."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and generate PDF files, including merging, splitting and filling forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and images. Use for pitch decks, milestone reviews and publisher presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, charts and formatting. Use for balance sheets, task trackers and data tables."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report. Use for market research, tech comparisons and competitor studies."
+  },
+  {
+   "name": "unity:shader-graph-helper",
+   "desc": "Help design and debug Unity Shader Graph node setups and explain how to translate them into hand-written shaders for URP and HDRP."
+  },
+  {
+   "name": "unity:hlsl-shader-author",
+   "desc": "Write, review and optimize HLSL/ShaderLab shaders for Unity, including URP lit and unlit shaders, vertex displacement, dissolve, outline and toon effects."
+  },
+  {
+   "name": "unity:csharp-style-review",
+   "desc": "Review Unity C# code for naming, MonoBehaviour lifecycle misuse, GC allocations in Update and common gameplay-code pitfalls."
+  },
+  {
+   "name": "unity:profiler-analysis",
+   "desc": "Interpret Unity Profiler captures, frame debugger output and memory snapshots to find CPU, GPU and GC spikes."
+  },
+  {
+   "name": "unity:scriptable-object-architecture",
+   "desc": "Design data-driven gameplay systems using ScriptableObjects, event channels and addressable assets."
+  },
+  {
+   "name": "unity:editor-tooling",
+   "desc": "Write custom Unity editor windows, property drawers, inspectors and menu items in C# to speed up designer workflows."
+  },
+  {
+   "name": "unity:unit-testing",
+   "desc": "Write and run Unity Test Framework edit mode and play mode tests (NUnit) for gameplay code."
+  },
+  {
+   "name": "game-design-doc",
+   "desc": "Draft and structure game design documents: core loop, mechanics specs, progression, systems breakdowns and feature one-pagers."
+  },
+  {
+   "name": "patch-notes-writer",
+   "desc": "Turn commit logs, changelists and ticket titles into clear player-facing patch notes with sections for new features, balance changes and bug fixes."
+  },
+  {
+   "name": "changelog-generator",
+   "desc": "Generate a changelog from git history, grouping commits by type and producing markdown release notes."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Help with git branching, rebasing, merge conflict resolution and Git LFS setup for large game assets."
+  },
+  {
+   "name": "game-balance-calculator",
+   "desc": "Model damage, health, XP curves and economy numbers in tables, and suggest balance tweaks based on formulas."
+  },
+  {
+   "name": "gamedev-math",
+   "desc": "Explain and implement vector math, quaternions, easing curves, steering behaviours and collision maths for games."
+  },
+  {
+   "name": "ai-behavior-trees",
+   "desc": "Design enemy and NPC AI with behavior trees, state machines and utility AI, with C# implementations."
+  },
+  {
+   "name": "steam-store-copy",
+   "desc": "Write store page descriptions, short pitches, trailer scripts and press release copy for Steam and other storefronts."
+  },
+  {
+   "name": "playtest-feedback-analyzer",
+   "desc": "Summarize and cluster playtest survey responses and Discord feedback into themes, severity and action items."
+  },
+  {
+   "name": "bug-report-triage",
+   "desc": "Turn messy bug reports into reproducible tickets with steps, expected vs actual, platform and severity."
+  },
+  {
+   "name": "csv-data-cleaner",
+   "desc": "Clean, deduplicate and reshape CSV and JSON data, such as analytics exports and localization tables."
+  },
+  {
+   "name": "localization-helper",
+   "desc": "Manage localization string tables, check for missing keys and placeholders, and draft translations for game text."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Create Mermaid flowcharts, state diagrams and sequence diagrams for documentation of systems and gameplay flows."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Summarize meeting transcripts into decisions, action items and owners."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my dissolve shader looks banded on the edges, using a noise tex and step. how do i get a smooth glowing edge in urp",
+   "want": [
+    "unity:hlsl-shader-author",
+    "unity:shader-graph-helper"
+   ]
+  },
+  {
+   "q": "can you convert this shader graph into actual hlsl? we need it for a custom pass and graph is too limiting",
+   "want": [
+    "unity:shader-graph-helper",
+    "unity:hlsl-shader-author"
+   ]
+  },
+  {
+   "q": "game is dropping to 40fps on switch every few seconds, i've got a profiler capture, the gc.alloc column is huge in Update",
+   "want": [
+    "unity:profiler-analysis",
+    "unity:csharp-style-review"
+   ]
+  },
+  {
+   "q": "write up the design doc for the grappling hook, core loop, how it feels, edge cases with moving platforms",
+   "want": [
+    "game-design-doc",
+    "docx"
+   ]
+  },
+  {
+   "q": "here's the git log since 0.8.2, make patch notes for the discord",
+   "want": [
+    "patch-notes-writer",
+    "changelog-generator"
+   ]
+  },
+  {
+   "q": "need the release notes grouped by fixes / features from the last 60 commits",
+   "want": [
+    "changelog-generator",
+    "patch-notes-writer"
+   ]
+  },
+  {
+   "q": "my enemy keeps getting stuck chasing the player around a pillar, how should i structure its decision making so it can patrol, chase and give up",
+   "want": [
+    "ai-behavior-trees"
+   ]
+  },
+  {
+   "q": "can u check this monobehaviour for anything dumb, i think i'm doing getcomponent every frame",
+   "want": [
+    "unity:csharp-style-review"
+   ]
+  },
+  {
+   "q": "i keep hardcoding weapon stats into prefabs and it's a mess. whats a better way so designers can tweak without touching code",
+   "want": [
+    "unity:scriptable-object-architecture"
+   ]
+  },
+  {
+   "q": "make a custom inspector so designers can preview the spawn waves in the editor",
+   "want": [
+    "unity:editor-tooling"
+   ]
+  },
+  {
+   "q": "i want tests for my health component, taking damage, dying, healing past max",
+   "want": [
+    "unity:unit-testing"
+   ]
+  },
+  {
+   "q": "xp to level curve: want level 1-50 with early levels fast and late ones grindy, put it in a table so i can see the numbers",
+   "want": [
+    "game-balance-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "camera smoothing feels jittery, i'm lerping with a fixed t every frame. what should it be instead",
+   "want": [
+    "gamedev-math"
+   ]
+  },
+  {
+   "q": "we got 200 survey responses from the demo, can you find the main complaints",
+   "want": [
+    "playtest-feedback-analyzer"
+   ]
+  },
+  {
+   "q": "tester wrote 'game crashed after the boss thing lol' can you turn that into a proper ticket",
+   "want": [
+    "bug-report-triage"
+   ]
+  },
+  {
+   "q": "put together a deck for the publisher meeting thursday, milestone 3 progress and what's next",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "write the steam short description and the long blurb, its a cosy farming game with cats",
+   "want": [
+    "steam-store-copy"
+   ]
+  },
+  {
+   "q": "do a draw of the dialogue state flow as a diagram so the writer can follow it",
+   "want": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "compare the main options for netcode in unity for a 4 player coop game, netcode for gameobjects vs mirror vs fishnet, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "our localization csv has duplicated keys and some {0} placeholders missing in the french column",
+   "want": [
+    "localization-helper",
+    "csv-data-cleaner"
+   ]
+  },
+  {
+   "q": "whats the difference between lerp and slerp again",
+   "want": []
+  },
+  {
+   "q": "ugh just spent 3 hours on a stupid null ref, it was a missing inspector reference",
+   "want": []
+  },
+  {
+   "q": "thanks that worked",
+   "want": []
+  },
+  {
+   "q": "what year did unity 6 come out",
+   "want": []
+  },
+  {
+   "q": "should i get a mechanical keyboard or is that just a waste of money",
+   "want": []
+  },
+  {
+   "q": "we had a meeting this morning and the whole thing was about the pub deadline, im exhausted",
+   "want": []
+  },
+  {
+   "q": "the patch went live last night and nobody has complained yet, fingers crossed",
+   "want": []
+  },
+  {
+   "q": "my pdf reader keeps crashing on the mac, any idea why",
+   "want": []
+  },
+  {
+   "q": "i'm thinking of calling the boss enemy 'the hollow warden', is that too edgy lol",
+   "want": []
+  },
+  {
+   "q": "how many hours is a normal crunch week in uk games, just curious",
+   "want": []
+  },
+  {
+   "q": "the shader compile takes forever on my laptop, is that normal for a 16gb machine",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the difference between lerp and slerp again",
+  "ugh just spent 3 hours on a stupid null ref, it was a missing inspector reference",
+  "thanks that worked",
+  "what year did unity 6 come out",
+  "should i get a mechanical keyboard or is that just a waste of money",
+  "we had a meeting this morning and the whole thing was about the pub deadline, im exhausted",
+  "the patch went live last night and nobody has complained yet, fingers crossed",
+  "my pdf reader keeps crashing on the mac, any idea why",
+  "i'm thinking of calling the boss enemy 'the hollow warden', is that too edgy lol",
+  "how many hours is a normal crunch week in uk games, just curious"
+ ]
+}

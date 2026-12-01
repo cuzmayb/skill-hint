@@ -1,0 +1,289 @@
+{
+ "who": "Children's book illustrator in Cape Town; uses Claude for query letters, story feedback and contracts explained in plain English",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including tracked changes, comments and formatting. Use when the user wants to draft or revise a Word file such as a letter, manuscript or contract."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and annotate PDF files. Use for any task that involves a PDF as input or output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, images and speaker notes. Use when creating slide decks or pitch presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use for budgets, trackers and tabular data in .xlsx or .csv."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and produce a cited report on a topic. Use for market scans, background research and fact-finding that needs many sources."
+  },
+  {
+   "name": "query-letter-writer",
+   "desc": "Draft and polish query letters to literary agents and publishers for picture books and middle grade. Covers hook, pitch paragraph, comp titles and bio, and follows submission guidelines."
+  },
+  {
+   "name": "publisher-submission-tracker",
+   "desc": "Track which agents and publishers received which manuscript or portfolio, with dates, response times and follow-up reminders. Keeps a submissions log in a spreadsheet."
+  },
+  {
+   "name": "picture-book-critique",
+   "desc": "Give structured feedback on picture book manuscripts: pacing across 32 pages, page turns, word count, read-aloud rhythm, and the balance between text and illustration."
+  },
+  {
+   "name": "story-structure-coach",
+   "desc": "Analyse plot, character arc and emotional beats in children's stories and suggest revisions. Works for picture books, early readers and chapter books."
+  },
+  {
+   "name": "contract-plain-english",
+   "desc": "Explain publishing, licensing and illustration contracts in plain language. Flags clauses about advances, royalties, rights, exclusivity, reversion and payment terms."
+  },
+  {
+   "name": "royalty-advance-calculator",
+   "desc": "Estimate earnings from advances, royalty rates, split royalties and flat fees on illustration projects. Compares offers and shows when a book earns out."
+  },
+  {
+   "name": "copyright-licensing-guide",
+   "desc": "Explain copyright, work-for-hire, moral rights and licence scopes for illustrators, including how South African and international law treat artwork ownership."
+  },
+  {
+   "name": "illustration-brief-analyzer",
+   "desc": "Turn an art director's or author's brief into a checklist of deliverables, spreads, sizes, deadlines and revision rounds, and point out vague or risky requirements."
+  },
+  {
+   "name": "portfolio-curator",
+   "desc": "Choose and sequence portfolio pieces for a target publisher or art director, and write short captions. Suggests gaps to fill with new samples."
+  },
+  {
+   "name": "artist-bio-writer",
+   "desc": "Write short and long artist bios, about-page text and author-illustrator statements in the right tone for agents, schools and festivals."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Create professional invoices and quotes for freelance work with line items, currency, VAT and payment terms. Exports to PDF or Word."
+  },
+  {
+   "name": "freelance-pricing",
+   "desc": "Work out day rates, per-spread pricing and quotes for illustration commissions, taking in usage rights, revisions and rush fees."
+  },
+  {
+   "name": "print-ready-files",
+   "desc": "Check artwork for print: resolution, colour mode (RGB vs CMYK), bleed, trim, gutter and safe margins for children's book formats. Gives a pre-flight list for printers."
+  },
+  {
+   "name": "color-palette-builder",
+   "desc": "Build harmonious colour palettes from a mood, reference image or story setting, with hex codes and notes on contrast and printing shifts."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Write and polish professional emails, follow-ups and replies. Adjusts tone from friendly to formal."
+  },
+  {
+   "name": "social-media-planner",
+   "desc": "Plan posts, captions and hashtags for Instagram and other platforms, with a content calendar for showing process and book launches."
+  },
+  {
+   "name": "school-visit-planner",
+   "desc": "Plan author and illustrator school visits and workshops: age-appropriate activities, run sheet, materials list and an outreach email to teachers."
+  },
+  {
+   "name": "grant-application-helper",
+   "desc": "Draft arts council and creative grant applications: project description, budget narrative and timeline. Checks against funder criteria."
+  },
+  {
+   "name": "translation-localizer",
+   "desc": "Translate and localise text between English, Afrikaans, isiXhosa and other languages while keeping tone and rhyme suitable for children."
+  },
+  {
+   "name": "reading-level-checker",
+   "desc": "Check vocabulary and sentence length against reading levels and age bands for children's texts, and flag words that are too hard."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Summarise calls and meeting transcripts into decisions and action items."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got an offer from a uk publisher for my first picture book, can you read this pdf and tell me what the 'first refusal' bit means",
+   "want": [
+    "contract-plain-english",
+    "pdf"
+   ]
+  },
+  {
+   "q": "they want all rights worldwide forever for a flat fee. is that normal or should i panic",
+   "want": [
+    "contract-plain-english",
+    "copyright-licensing-guide"
+   ]
+  },
+  {
+   "q": "i've sent my dummy to 14 agents since march and i've lost track of who i need to nudge",
+   "want": [
+    "publisher-submission-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write me a query letter for my rhyming book about a penguin who's scared of water, 450 words, for an agent who likes quirky",
+   "want": [
+    "query-letter-writer"
+   ]
+  },
+  {
+   "q": "can you tell me if the pacing in my manuscript works? the middle sags and i don't know where to cut",
+   "want": [
+    "picture-book-critique",
+    "story-structure-coach"
+   ]
+  },
+  {
+   "q": "publisher says 8% royalty split with the author and a 3000 rand advance. how many copies until i see anything more",
+   "want": [
+    "royalty-advance-calculator"
+   ]
+  },
+  {
+   "q": "art director sent a long email about the spreads, can you pull out what exactly i have to deliver and by when",
+   "want": [
+    "illustration-brief-analyzer"
+   ]
+  },
+  {
+   "q": "need to tell a school in stellenbosch i can do a drawing workshop for grade 2s, what should i plan",
+   "want": [
+    "school-visit-planner"
+   ]
+  },
+  {
+   "q": "my files are all rgb at 150dpi and the printer asked for something about bleed, what do i do",
+   "want": [
+    "print-ready-files"
+   ]
+  },
+  {
+   "q": "what should i charge for 12 spreads plus cover, client is a small press, they want worldwide rights",
+   "want": [
+    "freelance-pricing",
+    "copyright-licensing-guide"
+   ]
+  },
+  {
+   "q": "make an invoice for the bakery logo job, R4500, 14 days terms",
+   "want": [
+    "invoice-generator"
+   ]
+  },
+  {
+   "q": "i'm applying to a publisher's illustrator showcase, which 10 pieces from my folder list should go in? they like warm and animal characters",
+   "want": [
+    "portfolio-curator"
+   ]
+  },
+  {
+   "q": "write a short bio for the back of the book, i'm in cape town, love inks and watercolour, two cats",
+   "want": [
+    "artist-bio-writer"
+   ]
+  },
+  {
+   "q": "is this word too hard for 4 year olds: 'enormous'? the whole text is attached",
+   "want": [
+    "reading-level-checker"
+   ]
+  },
+  {
+   "q": "can you do the afrikaans version of this rhyme so it still scans",
+   "want": [
+    "translation-localizer"
+   ]
+  },
+  {
+   "q": "need a palette for a story set in a karoo desert at dusk, soft not garish",
+   "want": [
+    "color-palette-builder"
+   ]
+  },
+  {
+   "q": "arts council deadline is friday, help me with the budget part of the application",
+   "want": [
+    "grant-application-helper"
+   ]
+  },
+  {
+   "q": "put together a month of instagram posts leading up to my book launch",
+   "want": [
+    "social-media-planner"
+   ]
+  },
+  {
+   "q": "write a polite follow up to the agent who requested the full 6 weeks ago and went quiet",
+   "want": [
+    "email-drafter",
+    "publisher-submission-tracker"
+   ]
+  },
+  {
+   "q": "find out what the typical advance is for debut picture book illustrators in the uk and us, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "ok that was a long day",
+   "want": []
+  },
+  {
+   "q": "what's the capital of new zealand again",
+   "want": []
+  },
+  {
+   "q": "my cat just walked across the keyboard and sent a half sentence lol",
+   "want": []
+  },
+  {
+   "q": "how many ml in a cup",
+   "want": []
+  },
+  {
+   "q": "just finished the final spread for the whale book!! so happy",
+   "want": []
+  },
+  {
+   "q": "the printer in my studio keeps jamming, any idea why",
+   "want": []
+  },
+  {
+   "q": "i signed up for a free trial of procreate dreams, any tips on getting started",
+   "want": []
+  },
+  {
+   "q": "tell me a fun fact about octopuses for my kid",
+   "want": []
+  },
+  {
+   "q": "what time is it in london when it's 3pm in cape town",
+   "want": []
+  },
+  {
+   "q": "load shedding again, working by candlelight on the draft",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "ok that was a long day",
+  "what's the capital of new zealand again",
+  "my cat just walked across the keyboard and sent a half sentence lol",
+  "how many ml in a cup",
+  "just finished the final spread for the whale book!! so happy",
+  "the printer in my studio keeps jamming, any idea why",
+  "i signed up for a free trial of procreate dreams, any tips on getting started",
+  "tell me a fun fact about octopuses for my kid",
+  "what time is it in london when it's 3pm in cape town",
+  "load shedding again, working by candlelight on the draft"
+ ]
+}

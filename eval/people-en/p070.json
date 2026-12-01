@@ -1,0 +1,330 @@
+{
+ "who": "Technical writer at a cloud company in Seattle; uses Claude to turn engineer notes into docs and to check docs against a style guide",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx), including headings, tables, tracked changes, comments, and styles. Use when the user wants to produce or modify a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, fill forms, merge, split, and inspect PDF files. Use for any task involving reading or producing PDFs."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and images. Use when creating or revising slide decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and charts. Use for tabular data, trackers, and inventories in .xlsx or .csv."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source web research pass on a topic and produce a cited summary. Use for competitive comparisons, background on unfamiliar technologies, and fact gathering."
+  },
+  {
+   "name": "style-guide-check",
+   "desc": "Check a document against a style guide such as the Microsoft Writing Style Guide or Google developer documentation style guide. Flags voice, tense, capitalization, terminology, and word-choice violations with suggested fixes."
+  },
+  {
+   "name": "api-docs-writer",
+   "desc": "Turn endpoint specs, OpenAPI files, or engineer notes into reference documentation for REST APIs, including parameters, request and response examples, and error codes."
+  },
+  {
+   "name": "openapi-lint",
+   "desc": "Validate OpenAPI and Swagger specs, find missing descriptions, inconsistent naming, and undocumented responses. Use before generating API reference docs."
+  },
+  {
+   "name": "release-notes",
+   "desc": "Draft customer-facing release notes and changelogs from commit logs, PR titles, Jira tickets, or engineer summaries. Groups changes into features, fixes, and deprecations."
+  },
+  {
+   "name": "tutorial-builder",
+   "desc": "Write step-by-step how-to guides and tutorials with prerequisites, numbered steps, expected output, and troubleshooting sections."
+  },
+  {
+   "name": "concept-doc-writer",
+   "desc": "Write conceptual and overview documentation that explains what a service is, when to use it, and how its parts fit together."
+  },
+  {
+   "name": "code-sample-verifier",
+   "desc": "Run and test code snippets in docs (Python, JavaScript, Bash, Go, CLI commands) to make sure they work as written. Reports failing samples and outdated flags."
+  },
+  {
+   "name": "cli-reference-gen",
+   "desc": "Generate command-line reference pages from --help output and man pages, with synopsis, options tables, and examples."
+  },
+  {
+   "name": "terminology-glossary",
+   "desc": "Build and maintain a glossary of product and technical terms, detect inconsistent usage across a doc set, and propose canonical terms."
+  },
+  {
+   "name": "link-checker",
+   "desc": "Crawl documentation pages or markdown files and report broken, redirected, or stale links and anchors."
+  },
+  {
+   "name": "markdown-docs-lint",
+   "desc": "Lint markdown and MDX docs with markdownlint and Vale rules. Fixes heading hierarchy, list formatting, code fence languages, and front matter."
+  },
+  {
+   "name": "diagram-maker",
+   "desc": "Create architecture diagrams, sequence diagrams, and flowcharts from a description using Mermaid or PlantUML."
+  },
+  {
+   "name": "info-architecture",
+   "desc": "Plan documentation site structure, navigation, and content types. Audits a doc set for gaps, duplicates, and orphan pages, and proposes a table of contents."
+  },
+  {
+   "name": "content-audit",
+   "desc": "Inventory existing docs and score them for freshness, accuracy, and completeness. Produces a spreadsheet of pages that need updates or retirement."
+  },
+  {
+   "name": "sme-interview-prep",
+   "desc": "Prepare questions for subject matter expert interviews and turn raw interview transcripts or meeting notes into structured draft content."
+  },
+  {
+   "name": "error-message-writer",
+   "desc": "Write and review UI strings, error messages, and CLI output text so they are clear, actionable, and consistent in tone."
+  },
+  {
+   "name": "localization-prep",
+   "desc": "Review docs for translation readiness: idioms, ambiguous phrasing, long sentences, hard-coded strings, and screenshot text. Prepares content for localization vendors."
+  },
+  {
+   "name": "accessibility-docs-check",
+   "desc": "Check documentation for accessibility: alt text, heading structure, link text, color contrast in screenshots, and plain-language readability scores."
+  },
+  {
+   "name": "screenshot-annotator",
+   "desc": "Add callouts, numbered markers, and highlights to product screenshots for use in tutorials and guides."
+  },
+  {
+   "name": "git-docs-workflow",
+   "desc": "Handle docs-as-code tasks: branch, commit, open pull requests on a docs repo, resolve merge conflicts in markdown, and respond to review comments."
+  },
+  {
+   "name": "jira-ticket-triage",
+   "desc": "Summarize Jira tickets and doc requests, extract acceptance criteria, and draft docs tasks from engineering tickets."
+  },
+  {
+   "name": "aws-service-reference",
+   "desc": "Look up cloud service concepts, limits, quotas, and region availability for AWS, Azure, and GCP to ground documentation in correct facts."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails and Slack messages, such as review requests to engineers or status updates to managers."
+  },
+  {
+   "name": "meeting-notes-summarizer",
+   "desc": "Summarize meeting transcripts into decisions, action items, and open questions."
+  },
+  {
+   "name": "readability-editor",
+   "desc": "Edit prose for clarity and concision: shorten sentences, convert passive to active, remove jargon, and tighten paragraphs without changing meaning."
+  }
+ ],
+ "cases": [
+  {
+   "q": "here are my notes from the networking team about the new VPC peering endpoint, can you turn them into a proper api reference page",
+   "want": [
+    "api-docs-writer"
+   ]
+  },
+  {
+   "q": "can you check this draft against the google dev docs style guide? i keep getting dinged for passive voice and title case headings",
+   "want": [
+    "style-guide-check"
+   ]
+  },
+  {
+   "q": "the spec file for the quota API got updated, is anything missing descriptions before i start writing",
+   "want": [
+    "openapi-lint"
+   ]
+  },
+  {
+   "q": "write release notes for 4.12 from this list of PR titles. customers care about the new autoscaling options and the deprecation of v1 endpoints",
+   "want": [
+    "release-notes"
+   ]
+  },
+  {
+   "q": "i have a 40 min recording transcript with the storage eng, need to turn it into a draft how-to",
+   "want": [
+    "sme-interview-prep",
+    "tutorial-builder"
+   ]
+  },
+  {
+   "q": "do all the bash snippets in this getting started page actually still run? the cli changed last sprint",
+   "want": [
+    "code-sample-verifier"
+   ]
+  },
+  {
+   "q": "we call it 'instance' in some pages and 'VM' in others and 'virtual machine' in a third. help me figure out which to standardize on",
+   "want": [
+    "terminology-glossary"
+   ]
+  },
+  {
+   "q": "which links in the /networking folder are dead",
+   "want": [
+    "link-checker"
+   ]
+  },
+  {
+   "q": "need a sequence diagram showing how the token refresh flow works between the client, auth service and gateway",
+   "want": [
+    "diagram-maker"
+   ]
+  },
+  {
+   "q": "our docs site nav is a mess. 300 pages and nobody can find anything. where do i even start",
+   "want": [
+    "info-architecture",
+    "content-audit"
+   ]
+  },
+  {
+   "q": "make a spreadsheet of every page in the db docs with last updated date and owner so we can decide what to retire",
+   "want": [
+    "content-audit",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "this error message says 'Operation failed. Error code 0x80'. help me rewrite so a user knows what to do",
+   "want": [
+    "error-message-writer"
+   ]
+  },
+  {
+   "q": "sending this to the translation vendor on friday, anything in here likely to trip them up?",
+   "want": [
+    "localization-prep"
+   ]
+  },
+  {
+   "q": "can you open a PR on the docs repo with these three file changes and a decent commit message",
+   "want": [
+    "git-docs-workflow"
+   ]
+  },
+  {
+   "q": "what's the default max number of lambda concurrent executions per region and does it differ from azure functions",
+   "want": [
+    "aws-service-reference",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "cut this paragraph down, it's way too wordy and half the sentences start with 'it is possible to'",
+   "want": [
+    "readability-editor"
+   ]
+  },
+  {
+   "q": "generate a cli reference page from this --help output for the new 'cloudctl' tool",
+   "want": [
+    "cli-reference-gen"
+   ]
+  },
+  {
+   "q": "turn this word doc of review comments from the PM into a list of changes i need to make",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "write an overview page explaining what our event bus service is and when you'd pick it over the queue service",
+   "want": [
+    "concept-doc-writer"
+   ]
+  },
+  {
+   "q": "summarize this PDF whitepaper on zero trust so i can pull key points into our security overview",
+   "want": [
+    "pdf",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "ugh the review thread on that PR has 14 comments, what do i actually need to fix",
+   "want": [
+    "git-docs-workflow"
+   ]
+  },
+  {
+   "q": "can you put numbered markers on these console screenshots for step 3 and 4",
+   "want": [
+    "screenshot-annotator"
+   ]
+  },
+  {
+   "q": "draft a message asking the engineer to confirm the retry behavior before i publish, keep it friendly",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "summarize this jira ticket and tell me what docs it needs",
+   "want": [
+    "jira-ticket-triage"
+   ]
+  },
+  {
+   "q": "need to make a 10 slide deck for the docs team offsite on our migration to docs-as-code",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "fix the heading levels and code fence languages in these md files",
+   "want": [
+    "markdown-docs-lint"
+   ]
+  },
+  {
+   "q": "are my alt texts and link names ok for accessibility? we got flagged in an audit",
+   "want": [
+    "accessibility-docs-check"
+   ]
+  },
+  {
+   "q": "write the step by step guide for creating a bucket with a lifecycle rule, with prerequisites and what the output should look like",
+   "want": [
+    "tutorial-builder"
+   ]
+  },
+  {
+   "q": "summarize the action items from this standup transcript",
+   "want": [
+    "meeting-notes-summarizer"
+   ]
+  },
+  {
+   "q": "compare how azure and gcp document their private endpoint setup, i want to see what they cover that we dont",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "read through this PDF spec and tell me which sections changed in v2",
+   "want": [
+    "pdf"
+   ]
+  }
+ ],
+ "nothing": [
+  "what time is it in seattle right now vs london",
+  "lol my coffee machine broke, monday is cancelled",
+  "is 'on-premise' or 'on-premises' correct in general english, just curious",
+  "thanks that was helpful",
+  "how do you spell 'occurrence'",
+  "i'm so tired of meetings today, three back to back and none had an agenda",
+  "what's the capital of australia",
+  "my manager said the release is slipping a week, no idea why",
+  "good morning! hope your weekend was good",
+  "remind me what a tuple is in python, my brain is fried"
+ ]
+}

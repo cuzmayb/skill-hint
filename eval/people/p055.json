@@ -1,0 +1,295 @@
+{
+ "who": "천문학 연구자, 관측 데이터 처리. 파이썬 패키지 사용법과 논문 초록 정리",
+ "skills": [
+  {
+   "name": "astropy-helper",
+   "desc": "Guides use of the astropy package: units, coordinates, time scales, tables, and FITS I/O. Helps write correct code for coordinate transforms and unit conversions."
+  },
+  {
+   "name": "fits-data-inspector",
+   "desc": "Inspect FITS files: print headers, list HDUs, check WCS keywords, and summarize image or table extensions. Flags missing or inconsistent header cards."
+  },
+  {
+   "name": "photometry-pipeline",
+   "desc": "Build aperture and PSF photometry workflows with photutils: background estimation, source detection, aperture sums, and error propagation."
+  },
+  {
+   "name": "astroquery-catalog-search",
+   "desc": "Query SIMBAD, VizieR, Gaia, and MAST through astroquery. Cone searches, cross-matching catalogs, and downloading archive data."
+  },
+  {
+   "name": "ccd-reduction",
+   "desc": "CCD image reduction steps with ccdproc: bias, dark, flat-field correction, cosmic ray rejection, and image combination."
+  },
+  {
+   "name": "spectral-analysis",
+   "desc": "Fit and analyze 1D spectra with specutils and astropy.modeling: continuum normalization, line fitting, equivalent widths, and redshift estimation."
+  },
+  {
+   "name": "lightcurve-analysis",
+   "desc": "Work with time-series photometry using lightkurve: detrending, periodograms (Lomb-Scargle, BLS), folding, and transit or variability searches."
+  },
+  {
+   "name": "matplotlib-astro-plots",
+   "desc": "Make publication-quality astronomy figures with matplotlib: WCS axes, color-magnitude diagrams, image mosaics, and consistent LaTeX styling."
+  },
+  {
+   "name": "numpy-scipy-numerics",
+   "desc": "Help with numpy and scipy: vectorization, array indexing, curve fitting, interpolation, optimization, and statistics for data arrays."
+  },
+  {
+   "name": "pandas-data-wrangling",
+   "desc": "Clean, merge, and reshape tabular data with pandas. Handles CSV and catalog tables, groupby, missing values, and dtype issues."
+  },
+  {
+   "name": "mcmc-fitting",
+   "desc": "Bayesian parameter estimation with emcee and dynesty: write likelihood and priors, run samplers, check convergence, and make corner plots."
+  },
+  {
+   "name": "arxiv-abstract-summarizer",
+   "desc": "논문 초록(abstract)을 읽고 한국어로 3~4줄 요약합니다. 연구 목적, 방법, 주요 결과, 한계를 구분해서 정리합니다."
+  },
+  {
+   "name": "paper-reading-notes",
+   "desc": "Turn a paper into structured reading notes: research question, data, method, key results, caveats, and follow-up references."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Survey a topic across many papers: group by theme, compare methods and results, and draft a related-work section with citations."
+  },
+  {
+   "name": "bibtex-manager",
+   "desc": "Fix, deduplicate, and format BibTeX entries. Converts between ADS, arXiv, and journal citation styles and checks missing fields."
+  },
+  {
+   "name": "latex-paper-writing",
+   "desc": "Write and debug LaTeX manuscripts for AAS journals and MNRAS: tables, figures, cross-references, and compile errors."
+  },
+  {
+   "name": "jupyter-notebook-helper",
+   "desc": "Clean up and debug Jupyter notebooks: restart-safe cell ordering, memory issues, converting notebooks to scripts, and nbconvert."
+  },
+  {
+   "name": "python-env-setup",
+   "desc": "파이썬 환경 설정 도우미. conda/pip 가상환경 생성, 패키지 버전 충돌 해결, 의존성 고정(requirements, environment.yml)."
+  },
+  {
+   "name": "hpc-slurm-jobs",
+   "desc": "Write and debug SLURM batch scripts for cluster runs: job arrays, resource requests, module loading, and parallel data processing."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents (.docx): headings, tables, tracked changes, and formatted reports."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, and split PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx): slides, layouts, speaker notes, and figures."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx): formulas, formatting, charts, and data cleanup."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research on a topic with source gathering, cross-checking, and a cited written report."
+  },
+  {
+   "name": "observing-proposal-writer",
+   "desc": "관측 제안서 작성 지원. 과학적 정당화, 기술적 타당성(노출 시간, S/N 계산), 목표 천체 목록을 정리해 제안서 초안을 만듭니다."
+  },
+  {
+   "name": "data-archive-organizer",
+   "desc": "Organize raw observation files and reduced products: consistent naming, directory layout, metadata manifests, and checksum verification."
+  }
+ ],
+ "cases": [
+  {
+   "q": "astropy에서 SkyCoord로 ICRS를 galactic으로 바꾸는 법 좀 알려줘",
+   "want": [
+    "astropy-helper"
+   ]
+  },
+  {
+   "q": "이 FITS 파일 헤더에 WCS가 제대로 들어있는지 확인해줄래?",
+   "want": [
+    "fits-data-inspector",
+    "astropy-helper"
+   ]
+  },
+  {
+   "q": "이미지에서 별 찾아서 flux 뽑고 싶은데 어디서부터 해야 해",
+   "want": [
+    "photometry-pipeline"
+   ]
+  },
+  {
+   "q": "Gaia DR3랑 2MASS를 1초 반경으로 크로스매칭하고 싶어요",
+   "want": [
+    "astroquery-catalog-search",
+    "astropy-helper"
+   ]
+  },
+  {
+   "q": "어제 찍은 raw 프레임에서 바이어스랑 플랫 보정까지 하는 스크립트 짜줘",
+   "want": [
+    "ccd-reduction"
+   ]
+  },
+  {
+   "q": "스펙트럼에서 Halpha 선 가우시안으로 피팅하고 EW 구해야 함",
+   "want": [
+    "spectral-analysis"
+   ]
+  },
+  {
+   "q": "TESS 데이터로 주기 신호가 있는지 보고 싶은데 Lomb-Scargle 돌려볼까요",
+   "want": [
+    "lightcurve-analysis"
+   ]
+  },
+  {
+   "q": "이 논문 초록 한국어로 짧게 정리해줘. We present a spectroscopic survey of...",
+   "want": [
+    "arxiv-abstract-summarizer",
+    "paper-reading-notes"
+   ]
+  },
+  {
+   "q": "이 논문 읽고 데이터, 방법, 결과 순서로 노트 만들어줘",
+   "want": [
+    "paper-reading-notes",
+    "arxiv-abstract-summarizer"
+   ]
+  },
+  {
+   "q": "posterior가 잘 수렴했는지 모르겠고 corner plot도 그려야 돼",
+   "want": [
+    "mcmc-fitting"
+   ]
+  },
+  {
+   "q": "bib 파일에 중복 항목 있는 것 같은데 정리 좀",
+   "want": [
+    "bibtex-manager"
+   ]
+  },
+  {
+   "q": "MNRAS 템플릿에서 표가 페이지 밖으로 넘어가요. 어떻게 고치죠?",
+   "want": [
+    "latex-paper-writing"
+   ]
+  },
+  {
+   "q": "클러스터에서 파일 300개를 병렬로 처리하고 싶은데 어떻게 돌려야 해?",
+   "want": [
+    "hpc-slurm-jobs"
+   ]
+  },
+  {
+   "q": "conda 환경 만들었더니 numpy 버전이 계속 충돌해서 import가 안 돼",
+   "want": [
+    "python-env-setup"
+   ]
+  },
+  {
+   "q": "관측 수천 개 파일 이름이 엉망인데 규칙 정해서 폴더별로 정리하고 싶다",
+   "want": [
+    "data-archive-organizer"
+   ]
+  },
+  {
+   "q": "이번 사이클 망원경 시간 신청서 초안 잡아야 하는데 노출 시간 근거 어떻게 쓰지",
+   "want": [
+    "observing-proposal-writer"
+   ]
+  },
+  {
+   "q": "최근 5년간 은하단 중력렌즈 질량 추정 연구 흐름을 정리해서 related work로 쓰고 싶어",
+   "want": [
+    "literature-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "색등급도 그릴 때 y축 뒤집고 축 라벨 LaTeX로 넣는 법",
+   "want": [
+    "matplotlib-astro-plots"
+   ]
+  },
+  {
+   "q": "다음 주 랩미팅 발표 슬라이드 만들어야 돼",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 PDF 논문에서 Table 2만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "코드가 너무 복잡해진 것 같은데 좀 단순하게 정리해줄 수 있어?",
+   "want": [
+    "simplify"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까",
+   "nothing": true,
+   "want": []
+  },
+  {
+   "q": "오늘 관측 날씨 안 좋아서 기분이 별로야",
+   "want": []
+  },
+  {
+   "q": "허블 상수가 지금 대략 얼마였지?",
+   "want": []
+  },
+  {
+   "q": "FITS가 무슨 약자였더라",
+   "want": []
+  },
+  {
+   "q": "스펙트럼 얘기 나온 김에, 어제 세미나 발표자 말투가 너무 빨랐어 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "논문 초록 제출 마감이 금요일인데 벌써 목요일이네 시간 진짜 빨리 간다",
+   "want": []
+  },
+  {
+   "q": "photometry라는 단어 발음이 어떻게 돼?",
+   "want": []
+  },
+  {
+   "q": "cluster 하면 보통 은하단이 먼저 떠오르지 않아?",
+   "want": []
+  },
+  {
+   "q": "지도교수님이 오늘 학회 가셔서 연구실이 조용하네",
+   "want": []
+  },
+  {
+   "q": "python 3.12가 언제 나왔는지 기억나?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을까",
+  "오늘 관측 날씨 안 좋아서 기분이 별로야",
+  "허블 상수가 지금 대략 얼마였지?",
+  "FITS가 무슨 약자였더라",
+  "스펙트럼 얘기 나온 김에, 어제 세미나 발표자 말투가 너무 빨랐어 ㅋㅋ",
+  "논문 초록 제출 마감이 금요일인데 벌써 목요일이네 시간 진짜 빨리 간다",
+  "photometry라는 단어 발음이 어떻게 돼?",
+  "cluster 하면 보통 은하단이 먼저 떠오르지 않아?",
+  "지도교수님이 오늘 학회 가셔서 연구실이 조용하네",
+  "python 3.12가 언제 나왔는지 기억나?"
+ ]
+}

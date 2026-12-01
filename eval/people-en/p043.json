@@ -1,0 +1,303 @@
+{
+ "who": "NHS GP in Glasgow; uses Claude to draft referral letters, summarise guidelines and tidy consultation notes",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents, including letters, templates and reports. Handles headings, tables, tracked changes and letterhead."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Useful for guidelines, forms and scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations from an outline or notes, with consistent layouts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts and pivot-style summaries."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-step web research task and return a cited report. Good for comparing sources and summarising evidence on a topic."
+  },
+  {
+   "name": "clinical-referral-letter",
+   "desc": "Draft concise, well-structured referral letters from a clinical summary, covering reason for referral, relevant history, medications, examination findings and specific questions for the specialist."
+  },
+  {
+   "name": "urgent-referral-triage",
+   "desc": "Help decide urgency of a referral (urgent suspected cancer, urgent, routine) and write the justification the receiving service needs, following common pathway criteria."
+  },
+  {
+   "name": "consultation-note-tidy",
+   "desc": "Turn rough consultation jottings or a transcript into a clean SOAP-style note with history, examination, impression and plan. Keeps abbreviations standard and the wording brief."
+  },
+  {
+   "name": "soap-notes",
+   "desc": "Format free-text clinical encounters into Subjective, Objective, Assessment and Plan sections."
+  },
+  {
+   "name": "guideline-summariser",
+   "desc": "Summarise clinical guidelines such as NICE or SIGN into a one-page practical digest with key recommendations, thresholds and red flags."
+  },
+  {
+   "name": "bnf-drug-lookup",
+   "desc": "Look up drug dosing, interactions, contraindications and renal or hepatic adjustments in a BNF-style format. Flags where to verify against the current BNF."
+  },
+  {
+   "name": "medication-review",
+   "desc": "Structured polypharmacy review for older patients: indications, duplications, anticholinergic burden, STOPP/START criteria and deprescribing suggestions."
+  },
+  {
+   "name": "patient-leaflet-writer",
+   "desc": "Write plain-English patient information and after-visit advice at a reading age of about 9-12, with safety-netting wording."
+  },
+  {
+   "name": "fit-note-and-certificates",
+   "desc": "Draft fit notes (Statement of Fitness for Work), sickness certificates and supporting letters for employers, DWP and insurers."
+  },
+  {
+   "name": "qof-audit-helper",
+   "desc": "Plan and write up QOF indicators, clinical audits and quality improvement cycles, with search criteria, standards and re-audit design."
+  },
+  {
+   "name": "significant-event-analysis",
+   "desc": "Structure a significant event analysis or learning event report with timeline, contributing factors, reflections and action plan."
+  },
+  {
+   "name": "appraisal-portfolio",
+   "desc": "Write reflective entries for GP appraisal and revalidation: CPD, learning needs, feedback and PDP items."
+  },
+  {
+   "name": "complaint-response-letter",
+   "desc": "Draft calm, factual replies to patient complaints in line with NHS complaints procedure, with an apologetic but non-admitting tone where appropriate."
+  },
+  {
+   "name": "literature-search",
+   "desc": "Search PubMed and other sources for papers on a clinical question and summarise study design, population and results."
+  },
+  {
+   "name": "paper-critical-appraisal",
+   "desc": "Appraise a trial or cohort study using CASP-style questions: bias, power, applicability, absolute vs relative risk."
+  },
+  {
+   "name": "safeguarding-concern-writer",
+   "desc": "Prepare factual, non-judgemental safeguarding referral text for adults and children, recording what was said and observed."
+  },
+  {
+   "name": "differential-diagnosis",
+   "desc": "Suggest a differential list for a presenting complaint, with red flags and reasonable first-line investigations in primary care."
+  },
+  {
+   "name": "icd-snomed-coder",
+   "desc": "Suggest SNOMED CT and Read codes for problems, procedures and consultation entries so notes can be coded consistently."
+  },
+  {
+   "name": "email-triage",
+   "desc": "Sort through an inbox, summarise threads and draft replies in a consistent tone."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn notes or a transcript from a meeting into minutes with decisions, owners and actions."
+  },
+  {
+   "name": "tidy-dictation",
+   "desc": "Clean up speech-to-text output: fix punctuation, remove filler, and correct medical terms and names."
+  },
+  {
+   "name": "teaching-session-planner",
+   "desc": "Plan tutorials and teaching sessions for GP trainees and medical students, with learning objectives, case-based discussion and short quizzes."
+  },
+  {
+   "name": "practice-rota-planner",
+   "desc": "Build and adjust GP practice rotas, on-call and locum cover in a spreadsheet, balancing sessions and leave."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you write a referral to cardiology for a 62M with exertional chest tightness, abnormal ECG, on atorva 40 and ramipril. wants rapid access chest pain clinic",
+   "want": [
+    "clinical-referral-letter"
+   ]
+  },
+  {
+   "q": "tidy up these notes from this morning: 45f c/o 3/52 LBP, no red flags, neuro intact, tried paracetamol, plan physio + review 2/52",
+   "want": [
+    "consultation-note-tidy",
+    "soap-notes"
+   ]
+  },
+  {
+   "q": "give me a one page summary of the latest NICE hypertension guideline, mainly the BP thresholds and target for over 80s",
+   "want": [
+    "guideline-summariser"
+   ]
+  },
+  {
+   "q": "82 year old on 14 regular meds, falls and dizzy. help me work out what to stop",
+   "want": [
+    "medication-review"
+   ]
+  },
+  {
+   "q": "she's got a 2 week history of dysphagia and weight loss, 68yo, do i need 2ww or can this go routine",
+   "want": [
+    "urgent-referral-triage"
+   ]
+  },
+  {
+   "q": "patient wants a letter for his employer saying he can't do heavy lifting for 6 weeks after hernia repair",
+   "want": [
+    "fit-note-and-certificates",
+    "docx"
+   ]
+  },
+  {
+   "q": "need to write up a patient complaint reply, she says i dismissed her symptoms last month. keep it factual and not defensive",
+   "want": [
+    "complaint-response-letter"
+   ]
+  },
+  {
+   "q": "can you do a handout for patients newly diagnosed with type 2 diabetes, simple language",
+   "want": [
+    "patient-leaflet-writer"
+   ]
+  },
+  {
+   "q": "my appraisal is due in january and i need a reflection on the missed UTI case from September",
+   "want": [
+    "appraisal-portfolio",
+    "significant-event-analysis"
+   ]
+  },
+  {
+   "q": "is there any good evidence for SGLT2 in HFpEF? want the main trials and what they showed",
+   "want": [
+    "literature-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "read this PDF of the SIGN asthma guideline and pull out the stepwise treatment bits",
+   "want": [
+    "pdf",
+    "guideline-summariser"
+   ]
+  },
+  {
+   "q": "what's the max dose of clarithromycin if egfr is 25 and she's on a statin",
+   "want": [
+    "bnf-drug-lookup"
+   ]
+  },
+  {
+   "q": "we want to check how many of our AF patients are anticoagulated and haven't been reviewed in 12 months. how do i set this up as an audit",
+   "want": [
+    "qof-audit-helper"
+   ]
+  },
+  {
+   "q": "build me a spreadsheet to track the locum cover for the next 3 months, 6 partners and 2 salaried",
+   "want": [
+    "practice-rota-planner",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "I need slides for Thursday's practice meeting on the new frailty template, about 8 slides",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "my dictation came out a mess, 'metformin' became 'met foreman' and no full stops. can you fix this",
+   "want": [
+    "tidy-dictation"
+   ]
+  },
+  {
+   "q": "child came in with bruising on the thigh, mum's story keeps changing. help me word the concern to social work",
+   "want": [
+    "safeguarding-concern-writer"
+   ]
+  },
+  {
+   "q": "trainee is sitting in with me next week, want something for a 30 min tutorial on interpreting abnormal LFTs",
+   "want": [
+    "teaching-session-planner"
+   ]
+  },
+  {
+   "q": "29yo with pleuritic chest pain and mild SOB after a flight, what else should i think of besides PE",
+   "want": [
+    "differential-diagnosis"
+   ]
+  },
+  {
+   "q": "what are the snomed codes for chronic kidney disease stage 3b with proteinuria",
+   "want": [
+    "icd-snomed-coder"
+   ]
+  },
+  {
+   "q": "can you critically appraise this trial on colchicine after MI, is the effect size actually meaningful",
+   "want": [
+    "paper-critical-appraisal"
+   ]
+  },
+  {
+   "q": "morning, long clinic today, 22 patients and a home visit",
+   "want": []
+  },
+  {
+   "q": "what's the capital of Slovakia",
+   "want": []
+  },
+  {
+   "q": "my PDF viewer keeps crashing on my work laptop, any idea why",
+   "want": []
+  },
+  {
+   "q": "I had a really good meeting with the practice manager about the new phone system",
+   "want": []
+  },
+  {
+   "q": "how do you spell 'pneumothorax'",
+   "want": []
+  },
+  {
+   "q": "my spreadsheet of holiday dates is all in the wrong order lol, ill sort it myself",
+   "want": []
+  },
+  {
+   "q": "thanks, that's helpful",
+   "want": []
+  },
+  {
+   "q": "whats the difference between a cohort and a case control study, just quick",
+   "want": []
+  },
+  {
+   "q": "the referral i sent last week got bounced back by the hospital, so annoying",
+   "want": []
+  },
+  {
+   "q": "how long does it take to walk from Central Station to the Royal Infirmary",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "morning, long clinic today, 22 patients and a home visit",
+  "what's the capital of Slovakia",
+  "my PDF viewer keeps crashing on my work laptop, any idea why",
+  "I had a really good meeting with the practice manager about the new phone system",
+  "how do you spell 'pneumothorax'",
+  "my spreadsheet of holiday dates is all in the wrong order lol, ill sort it myself",
+  "thanks, that's helpful",
+  "whats the difference between a cohort and a case control study, just quick",
+  "the referral i sent last week got bounced back by the hospital, so annoying",
+  "how long does it take to walk from Central Station to the Royal Infirmary"
+ ]
+}

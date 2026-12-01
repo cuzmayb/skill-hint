@@ -1,0 +1,262 @@
+{
+ "who": "모의해킹 전문가, 보안 컨설팅 회사 7년차. 취약점 보고서 초안과 코드 감사",
+ "skills": [
+  {
+   "name": "vuln-report-writer",
+   "desc": "Drafts penetration test vulnerability reports with title, severity, affected asset, reproduction steps, impact, and remediation. Follows a consulting-firm finding template."
+  },
+  {
+   "name": "cvss-calculator",
+   "desc": "Computes CVSS v3.1 and v4.0 base scores and vector strings from a described vulnerability, and explains each metric choice."
+  },
+  {
+   "name": "취약점-보고서-초안",
+   "desc": "모의해킹 결과를 고객사 제출용 보고서 형식(요약, 상세 취약점, 조치 방안)으로 정리한다. 위험도 등급과 재현 절차 문장을 다듬어 준다."
+  },
+  {
+   "name": "code-audit-java",
+   "desc": "Static code review of Java/Spring applications for injection, deserialization, authz bypass, and unsafe file handling. Traces user input from controller to sink."
+  },
+  {
+   "name": "code-audit-php",
+   "desc": "Audits PHP codebases for SQL injection, LFI/RFI, type juggling, and unsafe unserialize. Maps sources to sinks and reports file:line."
+  },
+  {
+   "name": "semgrep-rules",
+   "desc": "Writes and tests custom Semgrep rules for finding vulnerable code patterns, with taint-mode examples and rule test files."
+  },
+  {
+   "name": "codeql-query-helper",
+   "desc": "Helps author CodeQL queries and databases for data-flow and taint analysis across Java, JavaScript, and Python repos."
+  },
+  {
+   "name": "owasp-top10-checklist",
+   "desc": "Walks through OWASP Top 10 and ASVS test cases for a web application and records pass/fail per item with evidence notes."
+  },
+  {
+   "name": "burp-extension-dev",
+   "desc": "Scaffolds Burp Suite extensions in Python (Jython) or Java Montoya API, including scanner checks, intruder payload generators, and session handling."
+  },
+  {
+   "name": "sqli-payload-lab",
+   "desc": "Suggests SQL injection test payloads by DBMS and context (error, blind, time-based, out-of-band) for authorized testing only."
+  },
+  {
+   "name": "xss-payload-lab",
+   "desc": "Generates context-aware XSS test payloads and filter-bypass ideas for reflected, stored, and DOM cases in authorized engagements."
+  },
+  {
+   "name": "api-pentest",
+   "desc": "Tests REST and GraphQL APIs for BOLA, mass assignment, rate limiting, and JWT flaws. Produces request/response evidence for the report."
+  },
+  {
+   "name": "jwt-analyzer",
+   "desc": "Decodes and attacks JWTs: alg none, key confusion, weak HS256 secrets, kid injection. Explains what to try next."
+  },
+  {
+   "name": "mobile-app-pentest",
+   "desc": "Android and iOS app security testing guide covering APK decompile, SSL pinning bypass with Frida, insecure storage, and exported components."
+  },
+  {
+   "name": "nmap-recon",
+   "desc": "Plans reconnaissance with nmap, masscan, and httpx, and parses the output into a prioritized list of services to test."
+  },
+  {
+   "name": "ad-attack-paths",
+   "desc": "Active Directory assessment notes: Kerberoasting, AS-REP roasting, ACL abuse, delegation, and BloodHound query interpretation."
+  },
+  {
+   "name": "cloud-sec-review",
+   "desc": "Reviews AWS, Azure, and GCP configs for IAM overprivilege, public storage, metadata service exposure, and weak network rules."
+  },
+  {
+   "name": "mitre-attack-mapper",
+   "desc": "Maps findings and attack steps to MITRE ATT&CK techniques and CWE/CAPEC identifiers for report appendices."
+  },
+  {
+   "name": "cve-lookup",
+   "desc": "Searches NVD and vendor advisories for a CVE or product version, and summarizes affected versions, PoC availability, and fixes."
+  },
+  {
+   "name": "취약점-재현-정리",
+   "desc": "테스트 중 남긴 메모, 요청/응답 로그, 스크린샷 설명을 단계별 재현 절차로 정리한다. 보고서에 그대로 붙일 수 있는 형식으로 출력한다."
+  },
+  {
+   "name": "threat-modeling",
+   "desc": "Builds STRIDE threat models from architecture descriptions, with data flow diagrams in Mermaid and ranked threats."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents with tracked changes, comments, tables, and formatting. Use for reports and deliverables in .docx."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and fill PDF files. Extract text and tables from PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations, layouts, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit spreadsheets with formulas, charts, and formatting. Handles .xlsx and .csv."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that produces a cited summary on a technical topic. Good for comparing tools, techniques, and advisories."
+  },
+  {
+   "name": "korean-business-writing",
+   "desc": "한국어 업무 문서와 이메일을 격식에 맞게 다듬는다. 고객사 대상 공문, 회신 메일, 제안서 문장 톤을 조정한다."
+  },
+  {
+   "name": "remediation-advisor",
+   "desc": "Writes concrete remediation guidance with secure code examples and config fixes for each finding, tailored to the client's stack."
+  },
+  {
+   "name": "retest-tracker",
+   "desc": "Tracks finding status across initial test and retest, and generates a retest results table showing fixed, partially fixed, and open items."
+  },
+  {
+   "name": "engagement-scoping",
+   "desc": "Helps draft pentest scope, rules of engagement, and effort estimates (man-days) from a client's asset list and requirements."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 Spring 컨트롤러 코드 좀 봐줘, 사용자 입력이 어디까지 흘러가는지 추적해서 위험한 곳 찾아줘",
+   "want": [
+    "code-audit-java"
+   ]
+  },
+  {
+   "q": "로그인 응답에 있는 토큰 디코드해보니 alg가 HS256인데 시크릿 약한 거 같아. 뭐부터 해볼까",
+   "want": [
+    "jwt-analyzer"
+   ]
+  },
+  {
+   "q": "이 SQLi 취약점 CVSS 몇 점 나오지? AV:N/AC:L 이고 인증 필요 없고 기밀성 high야",
+   "want": [
+    "cvss-calculator"
+   ]
+  },
+  {
+   "q": "어제 테스트하면서 적어놓은 메모랑 burp 로그 붙여줄게. 재현 단계로 깔끔하게 정리해줘",
+   "want": [
+    "취약점-재현-정리",
+    "vuln-report-writer"
+   ]
+  },
+  {
+   "q": "고객사 제출용 최종 보고서 초안 만들어야 하는데 발견 항목 12개 있어. 요약부터 상세까지 구성해줘",
+   "want": [
+    "취약점-보고서-초안",
+    "vuln-report-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "PHP 쇼핑몰 소스 받았는데 include 쪽에서 경로 조작 되는 데 있는지 확인해줘",
+   "want": [
+    "code-audit-php"
+   ]
+  },
+  {
+   "q": "로그 보니까 서비스가 80, 443, 8080, 8443 열려 있고 그 중 몇 개는 Tomcat 같아. 어디부터 공략할지 우선순위 잡아줘",
+   "want": [
+    "nmap-recon"
+   ]
+  },
+  {
+   "q": "고객이 재점검 요청했어. 지난번 지적 15건 중에 뭐가 고쳐졌는지 표로 만들고 싶어",
+   "want": [
+    "retest-tracker"
+   ]
+  },
+  {
+   "q": "이 취약점 조치 방안 쓸 건데 고객사 스택이 Node.js + Express야. 코드 예시까지 넣어서 써줘",
+   "want": [
+    "remediation-advisor"
+   ]
+  },
+  {
+   "q": "새 프로젝트 견적 받아야 돼. 웹 12개 도메인이랑 모바일 앱 2개인데 공수 몇 맨데이로 잡아야 할까",
+   "want": [
+    "engagement-scoping"
+   ]
+  },
+  {
+   "q": "CVE-2024-시작하는 Confluence 취약점 있었잖아 영향 버전이랑 패치 나왔는지 알려줘",
+   "want": [
+    "cve-lookup"
+   ]
+  },
+  {
+   "q": "이 소스에서 위험한 패턴을 자동으로 잡는 룰 하나 만들어서 다른 프로젝트에도 돌려보고 싶어",
+   "want": [
+    "semgrep-rules"
+   ]
+  },
+  {
+   "q": "안드로이드 앱인데 SSL pinning 때문에 프록시가 안 걸려. 프리다로 우회하는 방법 알려줘",
+   "want": [
+    "mobile-app-pentest"
+   ]
+  },
+  {
+   "q": "AWS 계정 설정 덤프 받았는데 IAM 권한 과다한 곳이나 퍼블릭 S3 있는지 훑어줘",
+   "want": [
+    "cloud-sec-review"
+   ]
+  },
+  {
+   "q": "고객사 담당자한테 보낼 메일인데 취약점 발견 사실을 너무 놀라지 않게 정중하게 써줘야 해",
+   "want": [
+    "korean-business-writing"
+   ]
+  },
+  {
+   "q": "발표용 pptx로 이번 모의해킹 결과 경영진 브리핑 자료 만들어줘. 장표 8장 정도",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 발견 항목들 ATT&CK 기법이랑 CWE 번호 붙여서 부록 표로 만들어줘",
+   "want": [
+    "mitre-attack-mapper"
+   ]
+  },
+  {
+   "q": "도메인 컨트롤러 접근했고 BloodHound 결과 나왔는데 DA까지 가는 경로 해석 좀 해줘",
+   "want": [
+    "ad-attack-paths"
+   ]
+  },
+  {
+   "q": "새로 개발 중인 결제 시스템 아키텍처 설명서 받았어. 어떤 위협이 있을지 구조적으로 뽑아줘",
+   "want": [
+    "threat-modeling"
+   ]
+  },
+  {
+   "q": "이번 변경분 커밋 보안 쪽으로 리뷰 좀 해줘",
+   "want": [
+    "security-review"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을지 추천해줘",
+  "TCP 3-way handshake에서 SYN-ACK 다음 단계가 뭐였지",
+  "어제 밤새 보고서 쓰느라 너무 피곤하다",
+  "정규식 이메일 검증 패턴 하나만 알려줘",
+  "서울에서 부산 KTX 걸리는 시간 얼마야",
+  "리눅스에서 파일 권한 755가 정확히 무슨 뜻이야",
+  "이번 주 금요일에 고객사 미팅 있는데 옷 뭐 입고 갈까",
+  "payload라는 단어 한국어로 뭐라고 번역하는 게 자연스러워",
+  "요즘 report 쓰는 일이 너무 많아서 번아웃 올 것 같네",
+  "파이썬에서 리스트 중복 제거하는 가장 짧은 방법 뭐였지"
+ ]
+}

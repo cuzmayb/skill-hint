@@ -1,0 +1,256 @@
+{
+ "who": "HR generalist at a 200-person firm in Dublin; uses Claude to draft policies, handle sensitive employee emails and plan onboarding",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx), including tracked changes, comments, headers and footers, tables of contents and templates. Use when the user wants a Word file as output."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, fill and extract text or tables from PDF files. Use when working with PDF forms, signed contracts or scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and consistent branding. Use for decks, training slides and all-hands presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets with formulas, pivot tables, charts and conditional formatting. Use for trackers, headcount sheets and data clean-up."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report with a summary of findings and sources. Use for legislation, benchmarking and best-practice reviews."
+  },
+  {
+   "name": "hr:policy-drafter",
+   "desc": "Draft and revise workplace policies such as leave, remote work, code of conduct and disciplinary procedures in clear plain English, with a version history and review date. Follows a consistent policy template."
+  },
+  {
+   "name": "hr:employee-handbook",
+   "desc": "Assemble and maintain a company employee handbook from individual policies, with consistent numbering, cross-references and an acknowledgement page."
+  },
+  {
+   "name": "hr:onboarding-planner",
+   "desc": "Plan new hire onboarding: pre-boarding checklist, first-day schedule, 30-60-90 day plan, buddy assignments and IT/equipment requests."
+  },
+  {
+   "name": "hr:offer-letter",
+   "desc": "Generate offer letters and employment contract cover documents from a role, salary and start date, with standard clauses and probation terms."
+  },
+  {
+   "name": "hr:sensitive-email",
+   "desc": "Draft careful, neutral and empathetic emails for delicate employee situations such as performance concerns, grievances, redundancy notices and return-to-work after absence. Keeps tone factual and avoids admissions of liability."
+  },
+  {
+   "name": "hr:investigation-notes",
+   "desc": "Structure workplace investigation records: witness interview notes, timeline of events, evidence log and a findings report. Keeps notes factual and consistently formatted."
+  },
+  {
+   "name": "hr:performance-review",
+   "desc": "Create performance review forms, self-assessment templates, rating calibration summaries and improvement plans (PIPs)."
+  },
+  {
+   "name": "hr:job-description",
+   "desc": "Write job descriptions and job adverts with responsibilities, requirements and inclusive language. Also helps with salary band wording."
+  },
+  {
+   "name": "hr:interview-kit",
+   "desc": "Build structured interview question sets, scoring rubrics and candidate comparison sheets for consistent hiring decisions."
+  },
+  {
+   "name": "hr:exit-offboarding",
+   "desc": "Plan employee departures: resignation acknowledgement, exit interview questions, handover checklist, final pay items and equipment return."
+  },
+  {
+   "name": "hr:ireland-employment-law",
+   "desc": "Reference guide to Irish employment law including the Workplace Relations Commission process, Organisation of Working Time Act, Unfair Dismissals Acts, statutory leave, minimum notice and the Code of Practice on grievance and discipline."
+  },
+  {
+   "name": "hr:gdpr-hr-data",
+   "desc": "Check HR data handling against GDPR: employee records retention, subject access requests, lawful basis, DPIA prompts and redaction of personal data in documents."
+  },
+  {
+   "name": "hr:survey-analysis",
+   "desc": "Analyse employee engagement and pulse survey results, group free-text comments into themes and summarise scores by team."
+  },
+  {
+   "name": "hr:payroll-checker",
+   "desc": "Cross-check payroll inputs such as hours, overtime, leave balances and starters/leavers against a spreadsheet and flag discrepancies."
+  },
+  {
+   "name": "hr:benefits-comparison",
+   "desc": "Compare pension, health insurance and other benefit providers side by side with cost per employee and a recommendation summary."
+  },
+  {
+   "name": "hr:training-plan",
+   "desc": "Design learning and development plans, mandatory training calendars (health and safety, GDPR, manager training) and course feedback forms."
+  },
+  {
+   "name": "hr:meeting-minutes",
+   "desc": "Turn rough notes or transcripts of HR meetings, disciplinary hearings and one-to-ones into clean minutes with action points and owners."
+  },
+  {
+   "name": "comms:internal-announcement",
+   "desc": "Write company-wide announcements, newsletters and intranet posts about policy changes, new joiners and org updates in a friendly, clear tone."
+  },
+  {
+   "name": "comms:email-polish",
+   "desc": "Rewrite and tighten emails for tone, clarity and brevity. Good for quick replies and awkward messages."
+  },
+  {
+   "name": "translate-summarise",
+   "desc": "Summarise long documents, threads or reports into short bullet points or an executive brief."
+  },
+  {
+   "name": "calendar-planner",
+   "desc": "Find meeting slots, schedule interviews and build a plan for events like induction days or training sessions."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Create flowcharts and process diagrams, for example approval workflows, grievance procedures or onboarding steps."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need to write a remote working policy for the team, we're hybrid 3 days in. can you draft it",
+   "want": [
+    "hr:policy-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "new starter joining monday 14th, sales exec. can you set up her first week and who she'll shadow",
+   "want": [
+    "hr:onboarding-planner"
+   ]
+  },
+  {
+   "q": "one of our managers wants to raise concerns about a guy who keeps turning up late and missing targets. need an email to him thats fair and doesnt say anything we regret later",
+   "want": [
+    "hr:sensitive-email"
+   ]
+  },
+  {
+   "q": "employee has been out on sick leave for 5 months, want to write to her about coming back, how do I word it",
+   "want": [
+    "hr:sensitive-email",
+    "hr:ireland-employment-law"
+   ]
+  },
+  {
+   "q": "how much notice do we have to give someone with 6 yrs service if we're letting them go for redundancy",
+   "want": [
+    "hr:ireland-employment-law"
+   ]
+  },
+  {
+   "q": "got a SAR from an ex employee asking for everything we hold on him, what do i need to redact and how long do I have",
+   "want": [
+    "hr:gdpr-hr-data"
+   ]
+  },
+  {
+   "q": "turn these scribbled notes from the disciplinary hearing yesterday into proper minutes pls",
+   "want": [
+    "hr:meeting-minutes",
+    "hr:investigation-notes"
+   ]
+  },
+  {
+   "q": "here are the interviews with 3 witnesses about the complaint, put them in order and make a timeline",
+   "want": [
+    "hr:investigation-notes"
+   ]
+  },
+  {
+   "q": "the engagement survey results came back, 142 responses with loads of comments. what are the main themes",
+   "want": [
+    "hr:survey-analysis"
+   ]
+  },
+  {
+   "q": "can you check my payroll sheet for march, the overtime numbers look off",
+   "want": [
+    "hr:payroll-checker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "make a pdf of the signed contracts into one file and pull out the start dates",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "Job ad for a Payroll Administrator, mid level, Dublin city centre, 45-52k",
+   "want": [
+    "hr:job-description"
+   ]
+  },
+  {
+   "q": "I'm interviewing for a finance analyst next week, need a list of questions and a way to score the 4 candidates",
+   "want": [
+    "hr:interview-kit"
+   ]
+  },
+  {
+   "q": "put together a short deck for the new managers training on giving feedback",
+   "want": [
+    "pptx",
+    "hr:training-plan"
+   ]
+  },
+  {
+   "q": "someone resigned this morning, whats the checklist for her last 4 weeks",
+   "want": [
+    "hr:exit-offboarding"
+   ]
+  },
+  {
+   "q": "draw me the flow for our grievance procedure so staff can see the steps",
+   "want": [
+    "mermaid-diagrams",
+    "hr:policy-drafter"
+   ]
+  },
+  {
+   "q": "compare the 3 pension quotes we got from Irish Life, Zurich and Aon",
+   "want": [
+    "hr:benefits-comparison",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "announce to all staff that we're moving to a 4.5 day week in the summer, keep it upbeat",
+   "want": [
+    "comms:internal-announcement"
+   ]
+  },
+  {
+   "q": "look up what the latest guidance is on the right to request remote work in Ireland and give me a report with sources",
+   "want": [
+    "deep-research",
+    "hr:ireland-employment-law"
+   ]
+  },
+  {
+   "q": "can you update this review template so it has a self assessment section and a PIP page",
+   "want": [
+    "hr:performance-review",
+    "docx"
+   ]
+  }
+ ],
+ "nothing": [
+  "whats the difference between a pension and a PRSA again",
+  "ugh long week, the grievance meeting ran 3 hrs",
+  "what time is it in Dublin when its 9am in New York",
+  "I've got an onboarding session in 10 mins, wish me luck",
+  "just a quick one, how do you spell redundancy in plural",
+  "thanks, that email went out fine",
+  "do you know a good place for team lunch near Grand Canal Dock",
+  "is it ok to say 'policy' and 'procedure' interchangeably in normal conversation",
+  "my manager asked about the survey on the way out, I said I'd get back to him later",
+  "how many bank holidays are there in ireland in december"
+ ]
+}

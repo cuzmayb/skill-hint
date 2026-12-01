@@ -1,0 +1,263 @@
+{
+ "who": "스타트업 공동창업자 겸 풀스택 개발자, 30대. 혼자 MVP를 만들며 거의 모든 일을 맡김",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) including headings, tables, tracked changes, and formatting. Use when the user wants a Word file as input or output."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split, and fill PDF files. Use whenever a PDF is the input or the deliverable."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint decks (.pptx): slides, layouts, speaker notes, and charts. Use for any presentation file request."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit spreadsheets (.xlsx/.csv) with formulas, pivot-style summaries, and charts. Use when the main output is a spreadsheet."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic, cross-check sources, and produce a cited report. Use for market scans, competitor analysis, and technical comparisons."
+  },
+  {
+   "name": "frontend-design",
+   "desc": "Build distinctive, production-grade web UI with React and Tailwind, avoiding generic AI aesthetics. Use when creating pages, components, or landing pages."
+  },
+  {
+   "name": "webapp-testing",
+   "desc": "Test local web apps with Playwright: take screenshots, inspect console logs, and verify UI flows end to end."
+  },
+  {
+   "name": "nextjs-patterns",
+   "desc": "Best practices for Next.js App Router: server components, route handlers, caching, middleware, and data fetching. Use when building or reviewing Next.js code."
+  },
+  {
+   "name": "supabase-postgres",
+   "desc": "Design Postgres schemas, write migrations, RLS policies, and tune queries on Supabase. Use for any database modeling, SQL, or row-level security work."
+  },
+  {
+   "name": "stripe-integration",
+   "desc": "Implement Stripe Checkout, subscriptions, webhooks, and customer portal with idempotent handlers and test-mode verification."
+  },
+  {
+   "name": "api-design",
+   "desc": "REST and GraphQL API design guidance: resource naming, pagination, error formats, versioning, and OpenAPI specs."
+  },
+  {
+   "name": "tdd-workflow",
+   "desc": "Test-driven development loop with Vitest/Jest: write a failing test, implement, refactor. Use when adding features or fixing bugs with coverage targets."
+  },
+  {
+   "name": "systematic-debugging",
+   "desc": "Structured debugging process: reproduce, isolate, form hypotheses, and verify the root cause before changing code. Use for any bug, test failure, or unexpected behavior."
+  },
+  {
+   "name": "docker-deploy",
+   "desc": "Write Dockerfiles and compose files, set up CI/CD with GitHub Actions, and deploy to Fly.io, Vercel, or AWS. Covers env vars, health checks, and rollbacks."
+  },
+  {
+   "name": "github-ops",
+   "desc": "Handle GitHub issues, pull requests, branches, releases, and Actions workflows through the gh CLI."
+  },
+  {
+   "name": "cold-email",
+   "desc": "Write and iterate on cold outreach emails and follow-up sequences for B2B prospects, with subject line variants and personalization hooks."
+  },
+  {
+   "name": "investor-update",
+   "desc": "Draft monthly investor update emails and board memos covering metrics, wins, misses, runway, and asks."
+  },
+  {
+   "name": "pitch-deck",
+   "desc": "Structure and write a startup pitch deck: problem, solution, traction, market, team, and the ask. Pairs with pptx for the final file."
+  },
+  {
+   "name": "landing-copy",
+   "desc": "Write conversion-focused landing page copy, headlines, CTAs, and pricing page text for SaaS products."
+  },
+  {
+   "name": "seo-audit",
+   "desc": "Audit a site for technical SEO and content gaps, suggest keywords, meta tags, and structured data."
+  },
+  {
+   "name": "product-spec",
+   "desc": "Turn a rough idea into a PRD with user stories, scope cuts, acceptance criteria, and an MVP milestone plan."
+  },
+  {
+   "name": "사용자-인터뷰-정리",
+   "desc": "사용자 인터뷰 녹취나 메모를 읽고 핵심 인사이트, 페인포인트, 후속 질문으로 정리한다. 고객 개발 단계에서 쓴다."
+  },
+  {
+   "name": "한글-계약서-검토",
+   "desc": "투자계약서, 용역계약서, 근로계약서 등 한국어 계약서의 위험 조항과 누락 항목을 짚어 준다. 법률 자문을 대체하지 않는다."
+  },
+  {
+   "name": "정부지원사업-작성",
+   "desc": "예비창업패키지, 초기창업패키지, TIPS 등 정부지원사업 사업계획서 항목별 초안과 예산표 작성을 돕는다."
+  },
+  {
+   "name": "카카오-알림톡-연동",
+   "desc": "카카오 알림톡, 친구톡 발송 API 연동과 템플릿 심사 규격 맞추기를 안내한다. 국내 결제, 본인인증 연동 패턴도 포함한다."
+  },
+  {
+   "name": "analytics-events",
+   "desc": "Design product analytics event schemas and funnels for PostHog or Mixpanel, and write SQL to read retention and activation metrics."
+  },
+  {
+   "name": "security-checklist",
+   "desc": "Checklist for auth, secrets handling, input validation, CORS, rate limiting, and dependency risks in web apps before launch."
+  },
+  {
+   "name": "typescript-review",
+   "desc": "Review TypeScript code for type safety, error handling, async pitfalls, and idiomatic patterns; suggests refactors with minimal diffs."
+  }
+ ],
+ "cases": [
+  {
+   "q": "랜딩페이지 히어로 섹션 새로 짜야 하는데 지금 거 너무 밋밋해. React랑 Tailwind로 좀 있어 보이게 만들어줘",
+   "want": [
+    "frontend-design"
+   ]
+  },
+  {
+   "q": "유저 테이블이랑 구독 테이블 관계 어떻게 잡을지 모르겠어요. 본인 데이터만 읽게 하는 것도 걸어야 함",
+   "want": [
+    "supabase-postgres"
+   ]
+  },
+  {
+   "q": "결제 성공했는데 구독 상태가 안 바뀌는 사람이 있어. 웹훅이 두 번 오는 것 같기도 하고",
+   "want": [
+    "stripe-integration",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "다음 주 투자자 미팅에 쓸 자료 만들어야 해. 우리 서비스 문제 정의부터 시장 규모까지 흐름 잡아줘",
+   "want": [
+    "pitch-deck",
+    "pptx"
+   ]
+  },
+  {
+   "q": "이번 달 업데이트 메일 써야 하는데 MAU 늘었고 번레이트도 좀 올랐어. 솔직하게 쓰되 너무 어둡지 않게",
+   "want": [
+    "investor-update"
+   ]
+  },
+  {
+   "q": "예창패 사업계획서 사업화 전략 항목 초안 좀 써줘. 우린 B2B SaaS고 시드 전이야",
+   "want": [
+    "정부지원사업-작성"
+   ]
+  },
+  {
+   "q": "투자사에서 계약서 초안 보냈는데 청산우선권이랑 희석방지 조항 이상한 거 없는지 봐줘",
+   "want": [
+    "한글-계약서-검토"
+   ]
+  },
+  {
+   "q": "고객 5명 인터뷰한 메모 붙여넣을게. 공통으로 불편해하는 거 뽑아줘",
+   "want": [
+    "사용자-인터뷰-정리"
+   ]
+  },
+  {
+   "q": "가입 후 첫 주에 이탈하는 사람이 많은데 어느 단계에서 빠지는지 볼 수 있게 이벤트 설계해줘",
+   "want": [
+    "analytics-events"
+   ]
+  },
+  {
+   "q": "이 PR 올리기 전에 한번 봐줘. any 너무 많이 쓴 거 같아서 찝찝함",
+   "want": [
+    "typescript-review",
+    "code-review"
+   ]
+  },
+  {
+   "q": "배포 자동화하고 싶어. main에 머지되면 알아서 올라가고 안 되면 롤백되게",
+   "want": [
+    "docker-deploy"
+   ]
+  },
+  {
+   "q": "런칭 전에 보안상 놓친 거 없는지 훑어봐줘. 로그인이랑 API 키 쪽 위주로",
+   "want": [
+    "security-checklist",
+    "security-review"
+   ]
+  },
+  {
+   "q": "경쟁사 3곳 가격 정책이랑 기능 비교표 만들어서 보고서로 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "MVP에서 뭘 빼야 할지 모르겠다. 기능 목록 14개인데 한 달 안에 끝내야 돼",
+   "want": [
+    "product-spec"
+   ]
+  },
+  {
+   "q": "알림톡 템플릿이 계속 반려돼. 어떻게 써야 통과해?",
+   "want": [
+    "카카오-알림톡-연동"
+   ]
+  },
+  {
+   "q": "구글에서 우리 사이트가 안 잡혀. 뭐부터 손봐야 하는지 점검해줘",
+   "want": [
+    "seo-audit"
+   ]
+  },
+  {
+   "q": "콜드메일 보냈는데 답장이 거의 없어. 제목이랑 본문 다시 써볼래? 타겟은 물류 스타트업 대표",
+   "want": [
+    "cold-email"
+   ]
+  },
+  {
+   "q": "로컬에서 결제 페이지 눌러보면서 콘솔 에러 나는지 확인해줘",
+   "want": [
+    "webapp-testing"
+   ]
+  },
+  {
+   "q": "고객사가 보내준 견적서 pdf에서 표만 뽑아서 엑셀로 옮겨줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "서버 컴포넌트에서 데이터 가져오는 부분 캐싱이 이상하게 동작해. 새로고침해도 옛날 값이 나와",
+   "want": [
+    "nextjs-patterns",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "이 함수 너무 길고 복잡해진 것 같은데 좀 줄여줄 수 있어?",
+   "want": [
+    "simplify"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 커피 세 잔째인데 아직도 졸리다",
+  "TIPS 말고 스타트업 하는 사람들 보통 몇 시에 퇴근해?",
+  "Postgres 15랑 16 차이 간단히 한 줄로만 알려줘",
+  "방금 배포한 거 잘 올라간 것 같아. 고마워",
+  "pitch 연습하다가 목이 쉬었어 ㅋㅋ",
+  "우리 공동창업자가 오늘 병원 가서 혼자 일하는 중",
+  "TypeScript 처음 만든 사람이 누구였지?",
+  "내일 점심 뭐 먹을까, 강남역 근처로 추천해줘",
+  "이번 주 업데이트 마무리하고 일찍 자야겠다",
+  "landing 하면 비행기 착륙도 landing이잖아, 한국어로는 뭐라고 해?"
+ ]
+}

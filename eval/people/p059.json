@@ -1,0 +1,282 @@
+{
+ "who": "영어학원 강사 30대. 지문 독해 문제와 학부모 상담 문자 작성",
+ "skills": [
+  {
+   "name": "reading-passage-generator",
+   "desc": "Generate original English reading passages at a target CEFR level or Lexile range with controlled vocabulary and length. Supports topics, genres, and difficulty tuning for ESL learners."
+  },
+  {
+   "name": "comprehension-question-builder",
+   "desc": "Create multiple-choice, true/false, and short-answer comprehension questions from an English passage, including inference, main idea, and vocabulary-in-context items with answer keys."
+  },
+  {
+   "name": "수능-영어-문항-변형",
+   "desc": "수능·모의고사 영어 독해 지문을 바탕으로 빈칸 추론, 순서 배열, 문장 삽입, 요지·주제 문항을 새로 변형해 출제합니다. 정답과 해설까지 함께 만듭니다."
+  },
+  {
+   "name": "vocabulary-list-maker",
+   "desc": "Extract key vocabulary from a text and produce a word list with definitions, example sentences, and Korean translations. Outputs a ready-to-print vocab sheet."
+  },
+  {
+   "name": "grammar-exercise-generator",
+   "desc": "Produce grammar drills such as fill-in-the-blank, error correction, and sentence transformation on a chosen grammar point (tenses, relative clauses, conditionals, etc.)."
+  },
+  {
+   "name": "학부모-상담-문자",
+   "desc": "학부모에게 보내는 상담·안내 문자를 정중하고 간결하게 작성합니다. 학생 성적 안내, 결석 연락, 수강료 안내, 면담 일정 조율 등 상황별 문구를 제공합니다."
+  },
+  {
+   "name": "parent-communication-tone-checker",
+   "desc": "Review a draft message to parents and adjust its tone to be polite, empathetic, and clear. Flags blunt phrasing and suggests softer alternatives."
+  },
+  {
+   "name": "student-progress-report",
+   "desc": "Write individualized progress reports for students summarizing strengths, weaknesses, and next-step recommendations based on test scores and teacher notes."
+  },
+  {
+   "name": "lesson-plan-designer",
+   "desc": "Design a structured lesson plan for a 50-90 minute class with warm-up, presentation, practice, and wrap-up stages, including timing and materials."
+  },
+  {
+   "name": "수업-자료-ppt",
+   "desc": "수업용 슬라이드를 만들어 줍니다. 문법 설명, 단어 복습, 독해 해설 등을 깔끔한 PPT 구성으로 정리합니다."
+  },
+  {
+   "name": "essay-feedback-writer",
+   "desc": "Give constructive feedback on student English essays: grammar errors, organization, vocabulary, and a suggested score with rubric-based comments."
+  },
+  {
+   "name": "speaking-test-rubric",
+   "desc": "Create scoring rubrics and sample prompts for English speaking and interview tests, covering fluency, pronunciation, accuracy, and content."
+  },
+  {
+   "name": "level-test-designer",
+   "desc": "Build placement and level tests for new students covering grammar, vocabulary, and reading, with scoring bands that map to class levels."
+  },
+  {
+   "name": "gradebook-sheet",
+   "desc": "Create and maintain class gradebooks, attendance sheets, and score statistics in spreadsheets with formulas for averages, rankings, and trends."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including worksheets, handouts, and letters with headings, tables, and page layout."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and create PDF files. Useful for processing scanned exam papers and printable worksheets."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, themes, images, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts, and pivot tables."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a topic and produce a cited report. Useful for educational trends, curriculum comparisons, and exam policy changes."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "한국어와 영어 사이의 자연스러운 번역을 제공합니다. 문맥과 어투를 살려 지문, 안내문, 이메일을 번역하고 번역투 표현을 다듬습니다."
+  },
+  {
+   "name": "toeic-toefl-question-generator",
+   "desc": "Generate TOEIC Part 5-7 and TOEFL-style reading questions with realistic distractors, explanations, and difficulty labels."
+  },
+  {
+   "name": "answer-explanation-writer",
+   "desc": "문제집의 정답 해설을 학생 눈높이에 맞춰 작성합니다. 오답이 되는 이유와 풀이 팁을 포함합니다."
+  },
+  {
+   "name": "worksheet-layout-formatter",
+   "desc": "Format questions and passages into a print-ready exam sheet with numbering, answer lines, and header fields for name, date, and score."
+  },
+  {
+   "name": "marketing-copywriter",
+   "desc": "Write promotional copy for academies: enrollment flyers, blog posts, SNS captions, and open-class announcements in a friendly, persuasive voice."
+  },
+  {
+   "name": "class-schedule-planner",
+   "desc": "Plan weekly class timetables, assign teachers and classrooms, and detect scheduling conflicts for a small academy."
+  }
+ ],
+ "cases": [
+  {
+   "q": "중2 애들용으로 환경 주제 지문 하나 써줘. 500단어 정도, 너무 어렵지 않게",
+   "want": [
+    "reading-passage-generator"
+   ]
+  },
+  {
+   "q": "방금 만든 지문으로 객관식 5문제랑 서술형 2문제 만들어줘",
+   "want": [
+    "comprehension-question-builder"
+   ]
+  },
+  {
+   "q": "이 모의고사 지문 가지고 빈칸 추론이랑 순서 배열 문제로 바꿔서 내줘",
+   "want": [
+    "수능-영어-문항-변형"
+   ]
+  },
+  {
+   "q": "지민이 어머님께 이번 달 단어시험 점수 떨어졌다고 걱정 안 하시게 문자 좀 써줘",
+   "want": [
+    "학부모-상담-문자",
+    "parent-communication-tone-checker"
+   ]
+  },
+  {
+   "q": "내일 결석한다고 연락 없던 학생 어머님께 보낼 문자 초안 부탁",
+   "want": [
+    "학부모-상담-문자"
+   ]
+  },
+  {
+   "q": "이 문자 좀 딱딱한 것 같은데 부드럽게 고쳐줄래?\n\"수강료가 3일째 미납입니다. 확인 부탁드립니다.\"",
+   "want": [
+    "parent-communication-tone-checker",
+    "학부모-상담-문자"
+   ]
+  },
+  {
+   "q": "이 지문에서 나온 중요 단어 20개 뽑아서 뜻이랑 예문 붙여서 프린트할 수 있게 정리해줘",
+   "want": [
+    "vocabulary-list-maker",
+    "worksheet-layout-formatter"
+   ]
+  },
+  {
+   "q": "관계대명사 헷갈려하는 애들 연습문제 15개만 만들어줘",
+   "want": [
+    "grammar-exercise-generator"
+   ]
+  },
+  {
+   "q": "다음 주 월수금반 수업 계획 짜야 하는데 90분 수업으로 독해 중심으로 구성해줘",
+   "want": [
+    "lesson-plan-designer"
+   ]
+  },
+  {
+   "q": "이번 학기 기말 끝나고 학생별로 한 학기 학습 리포트 써야 하는데 점수랑 메모 줄 테니까 정리해줘",
+   "want": [
+    "student-progress-report"
+   ]
+  },
+  {
+   "q": "학생이 쓴 에세이 첨삭해줘. 문법 틀린 거 위주로 보고 점수도 매겨줘",
+   "want": [
+    "essay-feedback-writer"
+   ]
+  },
+  {
+   "q": "신입생 반 배정하려고 보는 레벨테스트 만들어야 해. 30분짜리로",
+   "want": [
+    "level-test-designer"
+   ]
+  },
+  {
+   "q": "토익 파트7 스타일로 이메일 지문 문제 세트 만들어줘",
+   "want": [
+    "toeic-toefl-question-generator",
+    "comprehension-question-builder"
+   ]
+  },
+  {
+   "q": "반 학생 40명 성적 엑셀에 넣고 평균이랑 등수 자동으로 나오게 해줘",
+   "want": [
+    "gradebook-sheet",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "문제 다 만들었는데 시험지 형태로 번호 매기고 이름 쓰는 칸 넣어서 인쇄할 수 있게 해줘",
+   "want": [
+    "worksheet-layout-formatter",
+    "docx"
+   ]
+  },
+  {
+   "q": "다음 주 오픈 클래스 홍보 문구 인스타에 올릴 거 써줘",
+   "want": [
+    "marketing-copywriter"
+   ]
+  },
+  {
+   "q": "이 정답 해설 좀 중학생이 이해하게 쉽게 써줄래? 왜 3번이 답이 아닌지도 넣어서",
+   "want": [
+    "answer-explanation-writer"
+   ]
+  },
+  {
+   "q": "이 영어 안내문 학부모님들이 읽기 편하게 한국어로 옮겨줘",
+   "want": [
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "올해 수능 영어 출제 경향 바뀐 거 있는지 조사해서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "스피킹 인터뷰 테스트 채점 기준표 만들어야 되는데 도와줘",
+   "want": [
+    "speaking-test-rubric"
+   ]
+  },
+  {
+   "q": "오늘 수업 진짜 힘들었다ㅠㅠ 애들이 너무 떠들어서",
+   "want": []
+  },
+  {
+   "q": "'ubiquitous' 발음 어떻게 해?",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹을까 고민이야. 학원 근처에 괜찮은 곳 추천해줄 수 있어?",
+   "want": []
+  },
+  {
+   "q": "I'd like to ask what the difference between 'since' and 'for' is, 간단히만 알려줘",
+   "want": []
+  },
+  {
+   "q": "다음 주 월요일이 공휴일이던가?",
+   "want": []
+  },
+  {
+   "q": "학부모 총회 때 입을 옷이 고민이네, 너무 튀지 않는 색이 뭐가 좋을까",
+   "want": []
+  },
+  {
+   "q": "요즘 애들 독해력이 예전만 못한 것 같아서 마음이 좀 그래",
+   "want": []
+  },
+  {
+   "q": "문제 풀다가 눈 아파서 좀 쉬는 중이야",
+   "want": []
+  },
+  {
+   "q": "엑셀 단축키 중에 셀 복사하는 건 뭐였지? ctrl이랑 뭐였는데",
+   "want": []
+  },
+  {
+   "q": "우리 학원 수강료 올리면 학생들 많이 빠져나갈까 걱정이야. 일단 그냥 생각 중",
+   "want": []
+  },
+  {
+   "q": "영국 영어랑 미국 영어 철자 차이 중에 colour/color 말고 또 뭐 있어?",
+   "want": []
+  },
+  {
+   "q": "수업 끝나고 퇴근했어. 오늘 하루도 수고했다",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

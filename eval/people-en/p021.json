@@ -1,0 +1,291 @@
+{
+ "who": "SEO specialist at a UK ecommerce agency; uses Claude for keyword clustering, meta descriptions and content audits",
+ "skills": [
+  {
+   "name": "keyword-clustering",
+   "desc": "Group large keyword lists into topical clusters by semantic similarity and search intent. Outputs cluster names, parent topics, and a suggested target page for each group."
+  },
+  {
+   "name": "search-intent-classifier",
+   "desc": "Label keywords as informational, commercial, transactional or navigational by looking at SERP features and query patterns. Useful before mapping keywords to page types."
+  },
+  {
+   "name": "meta-description-writer",
+   "desc": "Write meta descriptions and title tags within pixel and character limits, with a clear hook and call to action. Supports batch generation from a CSV of URLs."
+  },
+  {
+   "name": "seo-content-audit",
+   "desc": "Audit existing pages for thin content, keyword cannibalisation, outdated information and missing headings. Produces a prioritised keep, update, merge or prune list."
+  },
+  {
+   "name": "technical-seo-audit",
+   "desc": "Check crawlability, indexation, canonicals, redirects, hreflang, robots.txt and sitemap issues from a crawl export. Returns issues ranked by impact and effort."
+  },
+  {
+   "name": "screaming-frog-analyzer",
+   "desc": "Parse Screaming Frog exports (internal_all, response codes, inlinks) and summarise problems such as 404s, redirect chains, missing titles and orphan pages."
+  },
+  {
+   "name": "gsc-performance-analysis",
+   "desc": "Analyse Google Search Console exports for clicks, impressions, CTR and position changes. Finds striking-distance keywords, declining pages and queries with CTR below benchmark."
+  },
+  {
+   "name": "ga4-reporting",
+   "desc": "Turn GA4 exports into organic traffic, landing page and conversion summaries. Handles year-on-year comparisons and flags tracking anomalies."
+  },
+  {
+   "name": "schema-markup-generator",
+   "desc": "Generate valid JSON-LD structured data for Product, FAQ, BreadcrumbList, Organization and Article pages. Checks output against schema.org requirements and Google rich result rules."
+  },
+  {
+   "name": "product-description-writer",
+   "desc": "Write unique, SEO-friendly ecommerce product descriptions from a spreadsheet of attributes, keeping to a given tone of voice and avoiding duplicate copy across variants."
+  },
+  {
+   "name": "category-page-copy",
+   "desc": "Draft category and collection page intros, buying guides and supporting copy aimed at commercial keywords, with internal link suggestions."
+  },
+  {
+   "name": "internal-linking-planner",
+   "desc": "Suggest internal links between pages using topical relevance, anchor text variety and link equity flow. Output is a sheet of source URL, target URL and anchor."
+  },
+  {
+   "name": "backlink-gap-analysis",
+   "desc": "Compare referring domains against competitors from Ahrefs or Semrush exports and shortlist link prospects by authority and relevance."
+  },
+  {
+   "name": "competitor-serp-analysis",
+   "desc": "Review the top results for a keyword set to identify content formats, word counts, headings and SERP features competitors use, then recommend how to differentiate."
+  },
+  {
+   "name": "content-brief-generator",
+   "desc": "Create SEO content briefs with target keyword, secondary terms, suggested H2s, questions to answer, word count and internal link targets."
+  },
+  {
+   "name": "redirect-mapping",
+   "desc": "Map old URLs to new ones for site migrations using URL similarity and content match. Flags unmapped pages and redirect chains before launch."
+  },
+  {
+   "name": "seo-reporting",
+   "desc": "Build monthly client SEO reports with plain-English commentary on wins, drops and next steps. Pulls together rankings, traffic and technical updates."
+  },
+  {
+   "name": "local-seo-optimizer",
+   "desc": "Optimise Google Business Profile content, location pages and local citations for UK multi-location retailers."
+  },
+  {
+   "name": "ecommerce-cro-review",
+   "desc": "Review product and checkout pages for conversion blockers such as weak CTAs, trust signals, shipping info and page speed, and suggest A/B test ideas."
+  },
+  {
+   "name": "copy-editor-uk",
+   "desc": "Proofread and edit copy to British English spelling, tone and style. Fixes grammar, trims waffle and keeps brand voice consistent."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and return a sourced report with citations. Good for industry, market and competitor background."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets including formulas, pivot-style summaries, formatting and charts. Use for any .xlsx or CSV deliverable."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes and comments. Use for client-ready audits, proposals and briefs."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks with layouts, charts and speaker notes. Use for client presentations and quarterly reviews."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDFs, fill forms and merge or split files. Use for client reports, contracts and exported audits."
+  },
+  {
+   "name": "google-ads-search-terms",
+   "desc": "Analyse Google Ads search term reports to find negative keywords, wasted spend and terms worth targeting organically."
+  },
+  {
+   "name": "faq-generator",
+   "desc": "Produce FAQ sections from People Also Ask data and customer questions, formatted for on-page use and FAQ schema."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a list of 4,200 keywords for a garden furniture client, need them sorted into groups that make sense for site structure",
+   "want": [
+    "keyword-clustering"
+   ]
+  },
+  {
+   "q": "can you write meta descriptions for these 60 product category urls, under 155 chars, uk english",
+   "want": [
+    "meta-description-writer"
+   ]
+  },
+  {
+   "q": "client's blog has loads of old posts, half of them probably compete with each other. which do we kill, merge or refresh?",
+   "want": [
+    "seo-content-audit"
+   ]
+  },
+  {
+   "q": "here's the screaming frog crawl, what's the worst stuff on there",
+   "want": [
+    "screaming-frog-analyzer",
+    "technical-seo-audit"
+   ]
+  },
+  {
+   "q": "pull out keywords sitting at position 8-15 in this GSC export so we can push them onto page 1",
+   "want": [
+    "gsc-performance-analysis"
+   ]
+  },
+  {
+   "q": "organic is down 22% yoy on this account and i need to work out where it went",
+   "want": [
+    "gsc-performance-analysis",
+    "ga4-reporting"
+   ]
+  },
+  {
+   "q": "need product schema json-ld for a trainers page with price, availability and reviews",
+   "want": [
+    "schema-markup-generator"
+   ]
+  },
+  {
+   "q": "i've got a spreadsheet with 300 skus, colour, material, size. write descriptions that won't all sound the same",
+   "want": [
+    "product-description-writer"
+   ]
+  },
+  {
+   "q": "we're moving the client from magento to shopify next month, 8k urls, need the 301 map sorted",
+   "want": [
+    "redirect-mapping"
+   ]
+  },
+  {
+   "q": "write the monthly report for the pet food client, traffic up 14%, two keywords dropped, we fixed the canonical issue",
+   "want": [
+    "seo-reporting"
+   ]
+  },
+  {
+   "q": "which pages should link to our new 'running shoes for flat feet' guide and what anchors?",
+   "want": [
+    "internal-linking-planner"
+   ]
+  },
+  {
+   "q": "who's linking to our three biggest competitors but not us? ahrefs export attached",
+   "want": [
+    "backlink-gap-analysis"
+   ]
+  },
+  {
+   "q": "brief for a writer on 'how to clean a leather sofa', include h2s and what to answer",
+   "want": [
+    "content-brief-generator",
+    "faq-generator"
+   ]
+  },
+  {
+   "q": "can you look at what's ranking top 10 for 'mens waterproof jackets' and tell me how we beat them",
+   "want": [
+    "competitor-serp-analysis"
+   ]
+  },
+  {
+   "q": "turn this audit into a client-ready word doc with the findings table",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "need a 10 slide deck for tomorrow's quarterly review with the traffic charts",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "can you check this copy for americanisms, it's going to a uk client",
+   "want": [
+    "copy-editor-uk"
+   ]
+  },
+  {
+   "q": "make a sheet of the top 500 queries with ctr, flag the ones below 2%",
+   "want": [
+    "xlsx",
+    "gsc-performance-analysis"
+   ]
+  },
+  {
+   "q": "do a bit of background on the uk mattress market, whos winning online and why, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "these checkout pages feel leaky, no idea why people drop off. any ideas to test?",
+   "want": [
+    "ecommerce-cro-review"
+   ]
+  },
+  {
+   "q": "is it worth adding the whole word 'sustainable' to every title tag or is that overkill",
+   "want": []
+  },
+  {
+   "q": "morning, how's it going",
+   "want": []
+  },
+  {
+   "q": "what's the difference between a 301 and a 302 again",
+   "want": []
+  },
+  {
+   "q": "meeting with the client moved to thursday so i've got a free afternoon",
+   "want": []
+  },
+  {
+   "q": "my keyword research tool subscription is going up again, annoying",
+   "want": []
+  },
+  {
+   "q": "how many characters is a tweet these days",
+   "want": []
+  },
+  {
+   "q": "the last audit took me forever, never again lol",
+   "want": []
+  },
+  {
+   "q": "who owns semrush",
+   "want": []
+  },
+  {
+   "q": "my manager keeps asking for a report every week, i'm so tired of it",
+   "want": []
+  },
+  {
+   "q": "what year did google launch the panda update",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "is it worth adding the whole word 'sustainable' to every title tag or is that overkill",
+  "morning, how's it going",
+  "what's the difference between a 301 and a 302 again",
+  "meeting with the client moved to thursday so i've got a free afternoon",
+  "my keyword research tool subscription is going up again, annoying",
+  "how many characters is a tweet these days",
+  "the last audit took me forever, never again lol",
+  "who owns semrush",
+  "my manager keeps asking for a report every week, i'm so tired of it",
+  "what year did google launch the panda update"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "who": "Tech YouTuber in Chennai with 80k subscribers; uses Claude for video scripts, title tests and comment replies",
+ "skills": [
+  {
+   "name": "youtube-script-writer",
+   "desc": "Writes full YouTube video scripts with a hook, retention beats, b-roll cues and a call to action. Use when drafting or restructuring a video script for a tech channel."
+  },
+  {
+   "name": "video-hook-lab",
+   "desc": "Generates and ranks opening hooks for the first 30 seconds of a video. Tests curiosity gaps, stakes and pattern interrupts against audience retention goals."
+  },
+  {
+   "name": "title-thumbnail-tester",
+   "desc": "Produces batches of video title variants and thumbnail text pairings, scored for clickability, clarity and curiosity. Helps plan A/B title tests."
+  },
+  {
+   "name": "comment-reply-assistant",
+   "desc": "Drafts friendly, on-brand replies to YouTube comments in the creator's voice. Handles questions, praise, criticism and trolls, and flags comments worth pinning."
+  },
+  {
+   "name": "audience-sentiment-analyzer",
+   "desc": "Reads a batch of comments or survey responses and summarizes themes, sentiment, repeated questions and requests for future videos."
+  },
+  {
+   "name": "youtube-analytics-review",
+   "desc": "Interprets YouTube Studio exports such as CTR, average view duration, retention curves and traffic sources, and suggests what to change in the next upload."
+  },
+  {
+   "name": "video-seo-keywords",
+   "desc": "Finds search keywords, tags and chapter names for YouTube videos. Writes description text with timestamps and links that ranks in search and suggested."
+  },
+  {
+   "name": "content-calendar-planner",
+   "desc": "Plans a weekly or monthly upload schedule with video topics, shorts, community posts and publishing slots, balanced across series."
+  },
+  {
+   "name": "shorts-repurposer",
+   "desc": "Turns a long video script or transcript into vertical short-form clips: picks moments, writes captions and on-screen text for Shorts and Reels."
+  },
+  {
+   "name": "tech-review-outline",
+   "desc": "Builds a structured outline for gadget and software reviews: specs, benchmarks, pros and cons, comparisons and a verdict, with a fair-testing checklist."
+  },
+  {
+   "name": "spec-sheet-comparer",
+   "desc": "Compares phones, laptops and other gadgets side by side from spec sheets and produces tables with price, performance and value notes, including INR pricing."
+  },
+  {
+   "name": "sponsor-brief-writer",
+   "desc": "Drafts sponsorship pitches, integration scripts and brand email replies. Helps negotiate rates and deliverables for creator deals."
+  },
+  {
+   "name": "tamil-english-translator",
+   "desc": "Translates and localizes text between English, Tamil and Tanglish. Useful for subtitles, community posts and dubbing scripts."
+  },
+  {
+   "name": "subtitle-srt-editor",
+   "desc": "Cleans, retimes and formats subtitle files (SRT, VTT) and auto-generated transcripts, fixing line breaks, timing and tech term spellings."
+  },
+  {
+   "name": "podcast-show-notes",
+   "desc": "Turns a transcript into show notes, chapter markers, key quotes and a short summary."
+  },
+  {
+   "name": "newsletter-writer",
+   "desc": "Writes weekly email newsletters and community updates with a clear structure, links and a subscribe call to action."
+  },
+  {
+   "name": "social-post-generator",
+   "desc": "Creates posts for X, Instagram and LinkedIn to promote a new video, with hashtags and variants for different tones."
+  },
+  {
+   "name": "fact-check-sources",
+   "desc": "Verifies technical claims, product specs and release dates against primary sources before they go into a script. Lists the sources and flags unverified items."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-step web research on a topic and returns a cited report with sources and open questions."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Creates, reads and edits Excel spreadsheets, including formulas, pivot tables and charts. Use for any .xlsx or .csv work."
+  },
+  {
+   "name": "docx",
+   "desc": "Creates and edits Word documents with headings, tables and tracked changes."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds and edits PowerPoint slide decks, for example sponsor media kits and pitch presentations."
+  },
+  {
+   "name": "pdf",
+   "desc": "Reads, extracts and fills PDF files such as contracts, invoices and brand briefs."
+  },
+  {
+   "name": "invoice-tracker",
+   "desc": "Generates invoices for brand deals and tracks payments, GST and TDS for freelance creator income in India."
+  },
+  {
+   "name": "contract-reviewer",
+   "desc": "Reads brand deal and agency contracts and flags exclusivity, usage rights, payment terms and termination clauses in plain language."
+  },
+  {
+   "name": "brand-voice-guide",
+   "desc": "Captures a creator's tone, catchphrases and style rules, and keeps scripts, replies and posts consistent with them."
+  },
+  {
+   "name": "ffmpeg-helper",
+   "desc": "Writes ffmpeg commands for trimming, converting, compressing and extracting audio or frames from video files."
+  },
+  {
+   "name": "thumbnail-brief-writer",
+   "desc": "Writes detailed thumbnail briefs for a designer or image tool: composition, expression, text, colours and contrast tips."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a script for my review of the new nothing phone, around 10 min, i want it to feel punchy not like a spec dump",
+   "want": [
+    "youtube-script-writer",
+    "tech-review-outline"
+   ]
+  },
+  {
+   "q": "first 30 sec of my video keeps losing people, can u give me like 8 different openings to try",
+   "want": [
+    "video-hook-lab"
+   ]
+  },
+  {
+   "q": "give me 10 title options for the m4 macbook air vs pro video, i'm gonna run an a/b test",
+   "want": [
+    "title-thumbnail-tester"
+   ]
+  },
+  {
+   "q": "got 200 comments on yesterdays video, reply to the top questions in my usual tone pls",
+   "want": [
+    "comment-reply-assistant",
+    "brand-voice-guide"
+   ]
+  },
+  {
+   "q": "what are people asking for in the comments of my last 3 videos? want to pick next topic",
+   "want": [
+    "audience-sentiment-analyzer"
+   ]
+  },
+  {
+   "q": "here's my studio export, ctr dropped from 6.2 to 4.1 and avg view duration is 3:40 on a 12 min video. what went wrong",
+   "want": [
+    "youtube-analytics-review"
+   ]
+  },
+  {
+   "q": "write description with timestamps and tags for my video on best budget laptops under 50k",
+   "want": [
+    "video-seo-keywords"
+   ]
+  },
+  {
+   "q": "help me plan october uploads, 2 long videos and 4 shorts a week, i also have a sponsored slot on the 15th",
+   "want": [
+    "content-calendar-planner"
+   ]
+  },
+  {
+   "q": "cut this transcript into 5 shorts, tell me which moments are best and write the captions",
+   "want": [
+    "shorts-repurposer"
+   ]
+  },
+  {
+   "q": "compare galaxy s25 fe, oneplus 13r and pixel 9a in a table with indian prices",
+   "want": [
+    "spec-sheet-comparer",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "boat emailed me about a 2 video deal, they offer 40k per video. write a reply, i want at least 65k",
+   "want": [
+    "sponsor-brief-writer"
+   ]
+  },
+  {
+   "q": "can you make tamil subtitles for this script, casual tanglish style",
+   "want": [
+    "tamil-english-translator",
+    "subtitle-srt-editor"
+   ]
+  },
+  {
+   "q": "the auto captions have all my tech words wrong (snapdragon, amoled etc), clean up this srt",
+   "want": [
+    "subtitle-srt-editor"
+   ]
+  },
+  {
+   "q": "read this agency contract pdf and tell me if there's anything dodgy, esp exclusivity",
+   "want": [
+    "contract-reviewer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "make an invoice for the realme deal, 80k plus gst, and tell me how much tds will be cut",
+   "want": [
+    "invoice-tracker"
+   ]
+  },
+  {
+   "q": "is it true the snapdragon 8 elite 2 launches in september? need to check before i put it in the script",
+   "want": [
+    "fact-check-sources",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "compress this 4k clip to under 200mb and pull the audio as mp3",
+   "want": [
+    "ffmpeg-helper"
+   ]
+  },
+  {
+   "q": "write a post for x and instagram announcing my new video on ai laptops",
+   "want": [
+    "social-post-generator"
+   ]
+  },
+  {
+   "q": "need a media kit deck for brands, 80k subs, audience stats, past collabs, rate card",
+   "want": [
+    "pptx",
+    "sponsor-brief-writer"
+   ]
+  },
+  {
+   "q": "design brief for the thumbnail of my 'i switched to linux for 30 days' video, my designer needs it",
+   "want": [
+    "thumbnail-brief-writer"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the capital of australia",
+  "ugh my editor is late again today",
+  "good morning!",
+  "how many days until diwali this year",
+  "my script is due tomorrow and i'm so tired, thanks for the help earlier",
+  "just finished uploading the video, feeling good about it",
+  "is the weather in chennai going to be rainy this week",
+  "btw my sponsor pitch went well yesterday, they replied really fast",
+  "what does RAM stand for again",
+  "i read an article about youtube comments being hidden by default, weird change"
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "who": "Retired civil engineer, 72, in Cornwall, learning Claude by himself; uses it for family history research, garden planning and letters to the council",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents (.docx) with proper formatting, headings, tables and letterheads. Use when the user wants a formal letter, report or document in Word format."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge and split PDF files. Use when the user needs to work with a PDF such as a scanned form, planning notice or council report."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use for budgets, tables of data, schedules and calculations in .xlsx files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations with slides, layouts and speaker notes. Use when the user wants slides for a talk or society meeting."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source web research pass on a question and produce a cited summary. Use for questions that need several sources compared and checked."
+  },
+  {
+   "name": "council-letter-writer",
+   "desc": "Draft firm but courteous letters to local councils, planning officers and councillors. Covers objections, complaints, freedom of information requests and follow-ups, with clear structure and reference numbers."
+  },
+  {
+   "name": "planning-objection-drafter",
+   "desc": "Write planning application objections that cite material planning considerations, local plan policies and national guidance. Helps structure grounds of objection and avoid non-material points."
+  },
+  {
+   "name": "foi-request-helper",
+   "desc": "Prepare Freedom of Information and Environmental Information Regulations requests to public bodies, and draft internal review appeals when replies are refused or late."
+  },
+  {
+   "name": "genealogy-tree-builder",
+   "desc": "Organise ancestors, spouses and children into a family tree, flag date conflicts and generate GEDCOM files. Use to record and check lineage for family history projects."
+  },
+  {
+   "name": "census-record-transcriber",
+   "desc": "Transcribe and tabulate entries from historical census returns, parish registers and baptism or burial records, keeping the original spelling and noting illegible words."
+  },
+  {
+   "name": "handwriting-reader",
+   "desc": "Help decipher old handwriting from photographs of wills, letters, registers and certificates, suggesting readings for hard words and listing alternatives."
+  },
+  {
+   "name": "family-history-research-planner",
+   "desc": "Plan next steps for a genealogy line, suggesting record sets, archives and search strategies to break through brick walls, and logging what has been searched."
+  },
+  {
+   "name": "cornish-surname-lookup",
+   "desc": "Explain the origin and variants of Cornish and West Country surnames and place names, and suggest spelling variants to try when searching records."
+  },
+  {
+   "name": "family-history-writeup",
+   "desc": "Turn research notes into readable family history narratives and chapters for relatives, with footnotes and source citations."
+  },
+  {
+   "name": "garden-planner",
+   "desc": "Plan garden beds, borders and vegetable plots with plant spacing, aspect, soil and succession planting. Includes a monthly task calendar for a mild coastal climate."
+  },
+  {
+   "name": "planting-calendar",
+   "desc": "Build sowing, planting and harvest calendars for vegetables, fruit and flowers based on region and frost dates. Outputs a month-by-month schedule."
+  },
+  {
+   "name": "plant-problem-diagnoser",
+   "desc": "Identify garden pests, diseases and nutrient deficiencies from a description or photo, and suggest organic and chemical remedies."
+  },
+  {
+   "name": "drainage-and-earthworks-calc",
+   "desc": "Calculate surface water run-off, pipe sizes, gradients, soakaway volumes and earthwork quantities. Useful for civil and civil-engineering style questions on drainage, retaining walls and levels."
+  },
+  {
+   "name": "site-survey-notes",
+   "desc": "Turn rough site measurements, levels and sketches into tidy survey notes and tables with units checked and converted."
+  },
+  {
+   "name": "unit-converter",
+   "desc": "Convert between imperial and metric units, including feet and inches, acres, hectares, chains, tons and cubic yards, and show the working."
+  },
+  {
+   "name": "map-and-grid-reference",
+   "desc": "Work with Ordnance Survey grid references, coordinates and historical map sheets, converting between formats and describing locations."
+  },
+  {
+   "name": "plain-english-editor",
+   "desc": "Edit text for clarity, tone and grammar in British English. Shortens long sentences and removes jargon from letters and documents."
+  },
+  {
+   "name": "proofread-uk",
+   "desc": "Proofread documents for spelling, punctuation and British conventions, listing each correction and the reason for it."
+  },
+  {
+   "name": "pdf-form-filler",
+   "desc": "Fill in PDF forms such as application forms and declarations, checking each field and flagging anything needing a signature."
+  },
+  {
+   "name": "scan-to-text-ocr",
+   "desc": "Extract text from scanned pages and photographs of printed documents, newspaper cuttings and typed records, then clean up the output."
+  },
+  {
+   "name": "photo-organiser",
+   "desc": "Sort, rename and caption folders of old family photographs and scans, grouping by date, place and people."
+  },
+  {
+   "name": "tech-helper",
+   "desc": "Step-by-step help with computer and phone problems for beginners: files, email, printers, browsers and passwords, explained without jargon."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and reply to emails in a chosen tone, from brief notes. Suitable for family, societies, tradespeople and officials."
+  },
+  {
+   "name": "local-history-archives-finder",
+   "desc": "Locate record offices, online archives and local history societies that hold records for a given place or period, with notes on how to request access."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need to write to the council about the pothole outside number 14 that's been there since march, can you make it sound firm but polite",
+   "want": [
+    "council-letter-writer"
+   ]
+  },
+  {
+   "q": "someone has applied to put 3 houses on the field behind our lane. how do i object properly, what counts and what doesnt",
+   "want": [
+    "planning-objection-drafter"
+   ]
+  },
+  {
+   "q": "the council hasnt answered my letter in 8 weeks and i want to ask for the records of their road resurfacing spend",
+   "want": [
+    "foi-request-helper",
+    "council-letter-writer"
+   ]
+  },
+  {
+   "q": "i have a 1881 census page photo for my great grandfather, can you put the household into a table",
+   "want": [
+    "census-record-transcriber"
+   ]
+  },
+  {
+   "q": "found my great grandmothers will but cant read half of it, the writing is awful. attached the photo",
+   "want": [
+    "handwriting-reader"
+   ]
+  },
+  {
+   "q": "got stuck on the Trevithick line, born around 1820 in Redruth and then nothing. where do i look next",
+   "want": [
+    "family-history-research-planner",
+    "cornish-surname-lookup"
+   ]
+  },
+  {
+   "q": "i have 40 pages of notes on my mothers side and want to turn it into something my grandchildren will actually read",
+   "want": [
+    "family-history-writeup"
+   ]
+  },
+  {
+   "q": "could you put these names into a proper tree and tell me if any of the dates dont add up",
+   "want": [
+    "genealogy-tree-builder"
+   ]
+  },
+  {
+   "q": "what should go in the veg beds this month, we get a lot of wind and salt off the sea",
+   "want": [
+    "planting-calendar",
+    "garden-planner"
+   ]
+  },
+  {
+   "q": "leaves on my courgettes have gone white and powdery, whats wrong",
+   "want": [
+    "plant-problem-diagnoser"
+   ]
+  },
+  {
+   "q": "want to redo the back garden, about 12m by 8m, sloping south, heavy clay. raised beds and a bit of lawn",
+   "want": [
+    "garden-planner"
+   ]
+  },
+  {
+   "q": "how big a soakaway would i need for a 40 sq m roof if the soil is clay, roughly",
+   "want": [
+    "drainage-and-earthworks-calc"
+   ]
+  },
+  {
+   "q": "the old deeds say the plot is 2 roods 10 perches, what is that in square metres",
+   "want": [
+    "unit-converter"
+   ]
+  },
+  {
+   "q": "the farm is at SW 7234 4156, can you tell me roughly where that is and find the old tithe map",
+   "want": [
+    "map-and-grid-reference",
+    "local-history-archives-finder"
+   ]
+  },
+  {
+   "q": "this letter is too long and a bit cross. can you tidy it up before i post it",
+   "want": [
+    "plain-english-editor",
+    "proofread-uk"
+   ]
+  },
+  {
+   "q": "ive got the council's consultation form as a pdf, help me fill it in",
+   "want": [
+    "pdf-form-filler",
+    "pdf"
+   ]
+  },
+  {
+   "q": "need a spreadsheet to track what ive spent on the allotment each month",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "im giving a talk to the local history society in march about my grandfather and the mine, need some slides",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "the printer says offline again but its plugged in and the wifi is fine",
+   "want": [
+    "tech-helper"
+   ]
+  },
+  {
+   "q": "i scanned in about 200 old photos from my mothers box, they are all called img0001 etc. can you sort them out",
+   "want": [
+    "photo-organiser"
+   ]
+  },
+  {
+   "q": "good morning, its pouring again here",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the capital of australia, i always forget",
+  "thanks that worked a treat",
+  "is it true that tomatoes shouldnt go in the fridge",
+  "my grandson says i should try the voice thing, what do you think",
+  "ive been going through the census this week and my eyes are tired",
+  "what time does the sun set in december in cornwall",
+  "i had a drainage problem years ago on a bridge job in bodmin, funny what you remember",
+  "who won the 1966 world cup",
+  "the council tax went up again this year, typical",
+  "just a quick one, how do you spell necessary"
+ ]
+}

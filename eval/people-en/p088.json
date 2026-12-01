@@ -1,0 +1,250 @@
+{
+ "who": "Etsy seller of handmade candles in Oregon; uses Claude for product descriptions, tags and customer service replies",
+ "skills": [
+  {
+   "name": "etsy-listing-writer",
+   "desc": "Writes SEO-optimized Etsy listing titles, descriptions and bullet details for handmade products. Follows Etsy's character limits and search conventions."
+  },
+  {
+   "name": "etsy-tag-generator",
+   "desc": "Generates 13 Etsy tags per listing (20 characters max each) from a product description, mixing long-tail phrases with broad search terms."
+  },
+  {
+   "name": "etsy-seo-audit",
+   "desc": "Reviews existing Etsy listings for weak titles, repeated tags and missing attributes, and suggests keyword improvements based on search intent."
+  },
+  {
+   "name": "customer-service-replies",
+   "desc": "Drafts polite, on-brand replies to customer messages about orders, shipping delays, damaged items, refunds and custom requests."
+  },
+  {
+   "name": "review-responder",
+   "desc": "Writes thoughtful public responses to positive and negative shop reviews, keeping a warm tone and turning complaints into goodwill."
+  },
+  {
+   "name": "candle-product-copy",
+   "desc": "Creates sensory product descriptions for candles and wax melts: scent notes, throw, burn time, wax type and wick details."
+  },
+  {
+   "name": "scent-blend-designer",
+   "desc": "Suggests fragrance oil blends and names for candles by season, mood or theme, with top, middle and base note structure and suggested percentages."
+  },
+  {
+   "name": "candle-cost-calculator",
+   "desc": "Calculates per-candle cost of goods from wax, wick, fragrance load, jar and labor, and recommends retail and wholesale pricing with target margins."
+  },
+  {
+   "name": "etsy-fees-profit",
+   "desc": "Breaks down Etsy listing, transaction, payment processing and offsite ads fees to show true profit per sale and per order."
+  },
+  {
+   "name": "candle-safety-labels",
+   "desc": "Drafts warning labels and safety text for candles following ASTM and CPSC guidance, including burn instructions, trim wick and never-leave-unattended notices."
+  },
+  {
+   "name": "shipping-calculator",
+   "desc": "Compares USPS, UPS and Etsy shipping label costs for fragile, heavy packages and suggests packaging and shipping price settings."
+  },
+  {
+   "name": "product-photo-brief",
+   "desc": "Plans product photography shot lists, styling props and lighting setups for handmade goods, and writes alt text for listing photos."
+  },
+  {
+   "name": "instagram-caption-writer",
+   "desc": "Writes Instagram and Pinterest captions, hashtags and short reel scripts to promote handmade products and new launches."
+  },
+  {
+   "name": "email-newsletter",
+   "desc": "Drafts shop newsletters, restock announcements and abandoned-cart emails with subject lines and clear calls to action."
+  },
+  {
+   "name": "seasonal-marketing-planner",
+   "desc": "Builds a seasonal promotion calendar for holidays like Halloween, Black Friday and Mother's Day, with launch dates and Etsy sale ideas."
+  },
+  {
+   "name": "craft-fair-prep",
+   "desc": "Helps plan craft fair and farmers market booths: packing lists, display layout, pricing signage, inventory counts and Square setup."
+  },
+  {
+   "name": "wholesale-pricing",
+   "desc": "Creates wholesale line sheets and tiered pricing for boutiques and gift shops, with minimum order terms and sample policies."
+  },
+  {
+   "name": "shop-policies",
+   "desc": "Writes clear shop policy text: shipping, returns, custom orders, processing times and care instructions, in a friendly tone."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets with formulas, formatting and charts. Use for budgets, inventory sheets and sales tracking."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables and styles. Use for letters, product sheets and written guides."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, fill, merge and create PDF files, including extracting text and tables from invoices, label sheets and receipts."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations with layouts, images and speaker notes."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and returns a cited report. Use for market analysis, supplier comparisons and regulation questions."
+  },
+  {
+   "name": "canva-design",
+   "desc": "Creates and edits Canva designs such as labels, social posts, price cards and packaging inserts from a brief."
+  },
+  {
+   "name": "bookkeeping-sales-tax",
+   "desc": "Organizes small-business income and expenses for tax time, categorizes transactions and explains sales tax and Schedule C basics for online sellers."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you write me a listing title and description for my new cedar & smoke soy candle, 8oz amber jar",
+   "want": [
+    "etsy-listing-writer",
+    "candle-product-copy"
+   ]
+  },
+  {
+   "q": "need 13 tags for this listing, the one for the lavender honey soy candle",
+   "want": [
+    "etsy-tag-generator"
+   ]
+  },
+  {
+   "q": "a customer says her candle arrived with a cracked jar and she wants her money back. how do i answer her",
+   "want": [
+    "customer-service-replies"
+   ]
+  },
+  {
+   "q": "someone left me 2 stars saying the scent was too weak. ugh. what do i say publicly",
+   "want": [
+    "review-responder",
+    "customer-service-replies"
+   ]
+  },
+  {
+   "q": "i want to make a fall line, something cozy like cider and woodsmoke but not the usual pumpkin spice. ideas for what to blend?",
+   "want": [
+    "scent-blend-designer"
+   ]
+  },
+  {
+   "q": "how much does each candle actually cost me if wax is $3.20/lb, jar is $1.85, 8% fragrance load, wick 0.30",
+   "want": [
+    "candle-cost-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "i sold a $34 candle and after everything etsy took out i feel like i made nothing. where does it all go",
+   "want": [
+    "etsy-fees-profit"
+   ]
+  },
+  {
+   "q": "what warnings do i need printed on my jar labels so im not liable if something happens",
+   "want": [
+    "candle-safety-labels"
+   ]
+  },
+  {
+   "q": "my 3 candle box is 4 lbs, cheapest way to get it from oregon to florida?",
+   "want": [
+    "shipping-calculator"
+   ]
+  },
+  {
+   "q": "my photos look flat and yellow, how should i set up shots for the winter collection",
+   "want": [
+    "product-photo-brief"
+   ]
+  },
+  {
+   "q": "write a reel script for pouring a batch of candles, something short and cozy",
+   "want": [
+    "instagram-caption-writer"
+   ]
+  },
+  {
+   "q": "i havent emailed my list in a month, draft something about the holiday restock",
+   "want": [
+    "email-newsletter",
+    "seasonal-marketing-planner"
+   ]
+  },
+  {
+   "q": "what should i be doing and when for valentines day sales, starting now",
+   "want": [
+    "seasonal-marketing-planner"
+   ]
+  },
+  {
+   "q": "i have a booth at the Portland holiday market in 3 weeks, what do i need to bring",
+   "want": [
+    "craft-fair-prep"
+   ]
+  },
+  {
+   "q": "a gift shop in Bend wants to carry my candles. what do i charge them and how many do they have to order",
+   "want": [
+    "wholesale-pricing"
+   ]
+  },
+  {
+   "q": "my listings barely get views, can you look at my shop and tell me whats wrong with the titles and tags",
+   "want": [
+    "etsy-seo-audit"
+   ]
+  },
+  {
+   "q": "make me a spreadsheet to track wax and jar inventory with reorder alerts",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "find out if oregon has any rules for selling candles online, and whether i need a business license or anything",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "here's my 1099-K from etsy, help me figure out what to deduct for taxes this year",
+   "want": [
+    "bookkeeping-sales-tax"
+   ]
+  },
+  {
+   "q": "design a little thank you card to put in each order, kraft paper look, with my logo spot",
+   "want": [
+    "canva-design"
+   ]
+  },
+  {
+   "q": "pull the line items out of this supplier invoice pdf and put them in a table",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that was perfect",
+  "what's the capital of oregon again",
+  "i'm so tired, 40 candles to pour tonight",
+  "is it going to rain in Portland tomorrow",
+  "what does ASTM stand for",
+  "lol my cat knocked over a whole jar of lavender fragrance oil",
+  "my shipping label printer is jammed again, any idea why thermal printers do that",
+  "my wax delivery got here today, 50 lbs of soy",
+  "ok i'm going to take a break, back in an hour",
+  "how many ounces are in a pound"
+ ]
+}

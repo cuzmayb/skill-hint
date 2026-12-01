@@ -1,0 +1,269 @@
+{
+ "who": "심리학 연구원. 설문 설계, 통계 분석 방법 상담, 연구윤리 서류 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, tracked changes, and comments. Use when the user mentions a Word file or needs a formatted report or form."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and fill PDF files. Use for any task where a PDF is the input or output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations, including slide layouts, speaker notes, and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read, and edit Excel spreadsheets with formulas, formatting, and charts. Handles .xlsx and .csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source literature and web research, cross-check claims, and produce a cited report."
+  },
+  {
+   "name": "survey-design",
+   "desc": "Design questionnaires and survey instruments: item wording, response scales, ordering, skip logic, and bias checks. Covers Likert scales, reverse-coded items, and pilot testing."
+  },
+  {
+   "name": "scale-validation",
+   "desc": "Plan and report psychometric validation of a measure: EFA/CFA, Cronbach's alpha, McDonald's omega, test-retest, measurement invariance, and convergent/discriminant validity."
+  },
+  {
+   "name": "stats-advisor",
+   "desc": "Recommend and explain statistical methods for psychological data: t-tests, ANOVA, regression, mixed models, SEM, mediation, and moderation. Checks assumptions and suggests alternatives when they fail."
+  },
+  {
+   "name": "power-analysis",
+   "desc": "Compute sample size and statistical power for planned studies using G*Power-style logic or simulation. Reports effect size assumptions and sensitivity analyses."
+  },
+  {
+   "name": "r-stats",
+   "desc": "Write and debug R code for data cleaning, analysis, and plots using tidyverse, lme4, lavaan, psych, and ggplot2."
+  },
+  {
+   "name": "spss-syntax",
+   "desc": "Generate and explain SPSS syntax and menu paths for common analyses, recoding, and output interpretation."
+  },
+  {
+   "name": "irb-application",
+   "desc": "Draft IRB / ethics committee application materials: study protocol summary, risk-benefit statement, recruitment plan, data management, and vulnerable population safeguards."
+  },
+  {
+   "name": "informed-consent",
+   "desc": "Write participant information sheets and consent forms in plain language, including assent forms for minors, debriefing text, and withdrawal procedures."
+  },
+  {
+   "name": "연구윤리-서류",
+   "desc": "생명윤리위원회(IRB) 심의 신청서, 연구계획서, 동의서 설명문, 심의 면제 신청 문서를 한국 기관 양식에 맞춰 작성하고 점검합니다."
+  },
+  {
+   "name": "apa-citation",
+   "desc": "Format references and in-text citations in APA 7th edition, and fix reference lists copied from other styles."
+  },
+  {
+   "name": "paper-writing",
+   "desc": "Help write and revise manuscript sections for psychology journals: introduction, method, results, discussion, with APA-style reporting of statistics."
+  },
+  {
+   "name": "논문-검토",
+   "desc": "논문 초안의 논리 흐름, 통계 보고 오류, 방법론 약점을 점검하고 심사자 관점의 코멘트를 작성합니다."
+  },
+  {
+   "name": "preregistration",
+   "desc": "Write preregistration documents for OSF or AsPredicted: hypotheses, design, exclusion criteria, and analysis plan."
+  },
+  {
+   "name": "open-science-data",
+   "desc": "Prepare data and code for sharing: codebooks, de-identification, README files, and OSF repository structure."
+  },
+  {
+   "name": "qualitative-coding",
+   "desc": "Support thematic analysis and content coding of interview or open-ended survey responses: codebook building, inter-rater agreement (Cohen's kappa), and theme summaries."
+  },
+  {
+   "name": "meta-analysis",
+   "desc": "Plan and run meta-analyses: search strategy, PRISMA flow, effect size extraction, heterogeneity, and publication bias tests."
+  },
+  {
+   "name": "qualtrics-builder",
+   "desc": "Turn a questionnaire draft into Qualtrics-ready structure: blocks, randomization, display logic, embedded data, and QSF import notes."
+  },
+  {
+   "name": "research-methods-review",
+   "desc": "Review a study design for threats to internal and external validity, confounds, and sampling problems before data collection."
+  },
+  {
+   "name": "한글-설문지-번안",
+   "desc": "해외 척도를 한국어로 번안하고 역번역, 문항 적합성 검토, 전문가 검토 절차 문서를 만듭니다."
+  },
+  {
+   "name": "conference-abstract",
+   "desc": "Draft and trim conference abstracts and poster text to word limits, with structured background, method, results, and implications."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft polite professional emails in Korean or English, such as to reviewers, participants, collaborators, and ethics offices."
+  },
+  {
+   "name": "grant-proposal",
+   "desc": "Draft research grant proposals: specific aims, significance, approach, timeline, and budget justification."
+  },
+  {
+   "name": "data-viz-figures",
+   "desc": "Make publication-quality figures for psychology papers: interaction plots, raincloud plots, path diagrams, and forest plots."
+  }
+ ],
+ "cases": [
+  {
+   "q": "내일까지 IRB 심의 신청서 써야 되는데 연구 개요만 있고 아직 하나도 못 썼어요. 같이 초안 잡아주실래요?",
+   "want": [
+    "irb-application",
+    "연구윤리-서류"
+   ]
+  },
+  {
+   "q": "참여자한테 줄 설명문이랑 동의서 쉬운 말로 만들어줘. 대상은 대학생이고 설문 15분짜리야",
+   "want": [
+    "informed-consent",
+    "연구윤리-서류"
+   ]
+  },
+  {
+   "q": "중학생 대상 연구라서 부모 동의서랑 아동용 설명문 따로 필요한데 어떻게 쓰면 돼요?",
+   "want": [
+    "informed-consent",
+    "연구윤리-서류"
+   ]
+  },
+  {
+   "q": "이 척도 문항 12개인데 요인분석 돌리고 신뢰도까지 보고하려고요. 어떤 순서로 하는 게 좋을까요",
+   "want": [
+    "scale-validation",
+    "stats-advisor"
+   ]
+  },
+  {
+   "q": "매개효과랑 조절효과 같이 보고 싶은데 표본이 200명이에요. 어떤 분석이 맞을지 상담 좀",
+   "want": [
+    "stats-advisor"
+   ]
+  },
+  {
+   "q": "효과크기 d=0.4 정도 예상하고 있고 집단 비교인데 몇 명 모집해야 해요?",
+   "want": [
+    "power-analysis"
+   ]
+  },
+  {
+   "q": "lavaan으로 CFA 돌렸더니 모델이 수렴을 안 해요. 코드 좀 봐주세요",
+   "want": [
+    "r-stats",
+    "scale-validation"
+   ]
+  },
+  {
+   "q": "SPSS에서 역코딩 문항 한번에 바꾸는 방법 알려줘",
+   "want": [
+    "spss-syntax"
+   ]
+  },
+  {
+   "q": "영어로 된 우울 척도를 한국 청소년용으로 쓰고 싶은데 번안 절차를 어떻게 밟아야 하죠?",
+   "want": [
+    "한글-설문지-번안"
+   ]
+  },
+  {
+   "q": "응답자가 어느 문항에서 한 번 아니라고 하면 뒤 문항을 건너뛰게 하고 싶은데 큐알트릭스에서 어떻게 설정해요",
+   "want": [
+    "qualtrics-builder"
+   ]
+  },
+  {
+   "q": "설문 초안 첨부했어요. 문항 문구가 유도적인지, 보기 척도는 괜찮은지 봐주세요",
+   "want": [
+    "survey-design"
+   ]
+  },
+  {
+   "q": "reference list가 엉망이에요. 저널마다 형식 섞여 있는데 APA로 통일해야 해요",
+   "want": [
+    "apa-citation"
+   ]
+  },
+  {
+   "q": "연구 시작하기 전에 가설이랑 분석 계획을 미리 공개해두고 싶은데 OSF에 뭘 적어야 돼?",
+   "want": [
+    "preregistration"
+   ]
+  },
+  {
+   "q": "인터뷰 녹취 20건 분석해야 하는데 코드북 만들고 두 사람이 코딩해서 일치도 보려고요",
+   "want": [
+    "qualitative-coding"
+   ]
+  },
+  {
+   "q": "이 PDF 논문 핵심 결과만 정리해줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "심사위원이 방법론이 약하다고 했어요. 제 논문 초안 읽고 어디가 문제인지 짚어주세요",
+   "want": [
+    "논문-검토",
+    "research-methods-review"
+   ]
+  },
+  {
+   "q": "학회 초록 250단어 제한인데 지금 380단어예요. 줄여주세요",
+   "want": [
+    "conference-abstract"
+   ]
+  },
+  {
+   "q": "상호작용 효과를 그래프로 보여주고 싶어요. 논문에 넣을 만한 그림으로요",
+   "want": [
+    "data-viz-figures",
+    "r-stats"
+   ]
+  },
+  {
+   "q": "마음챙김과 불안 관계 연구 최근 5년 선행연구를 쭉 훑어서 정리해줄 수 있어요?",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "데이터 공개하려는데 이름이나 학번 같은 거 지우고 코드북도 만들어야 해요",
+   "want": [
+    "open-science-data"
+   ]
+  },
+  {
+   "q": "윤리위원회 담당자한테 보완 요청 답변 메일 써야 하는데 정중하게 초안 부탁해요",
+   "want": [
+    "email-drafter",
+    "연구윤리-서류"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 학과 세미나 몇 시였지? 헷갈리네",
+  "p값이 0.05 넘으면 그냥 포기하는 게 맞는 걸까 하는 생각이 요즘 자꾸 들어요 ㅎㅎ",
+  "설문 돌리고 나니까 속이 시원하다. 이제 좀 쉬어야지",
+  "Likert라는 말을 처음 만든 사람이 누구예요?",
+  "교수님이 논문 언제까지 쓰냐고 자꾸 물어보셔서 스트레스네요",
+  "동의서에 서명하는 거 보면 가끔 사람들이 읽지도 않고 하는 것 같지 않아요?",
+  "서울에서 대전 KTX 얼마나 걸려?",
+  "어제 본 영화에서 심리학자가 너무 비현실적으로 나오더라고요",
+  "R 처음 배울 때 진짜 힘들었는데 요즘은 좀 익숙해졌어요",
+  "연구실 에어컨이 또 고장났어 짜증나"
+ ]
+}

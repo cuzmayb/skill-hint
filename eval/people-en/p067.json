@@ -1,0 +1,306 @@
+{
+ "who": "Investigative journalist at a regional UK paper; uses Claude to sift document dumps, build timelines and check draft wording for legal risk",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with tracked changes, comments, headings and tables. Use when the user wants a Word file produced or revised."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use for any task where a PDF is the input or the output."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Open, build and analyse Excel spreadsheets and CSV files, with formulas, pivot-style summaries and charts."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and images."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic, cross-check sources and produce a cited report with a list of what is confirmed and what is uncertain."
+  },
+  {
+   "name": "foi-request-drafter",
+   "desc": "Draft Freedom of Information Act and Environmental Information Regulations requests for UK public bodies. Helps word the request to avoid section 12 cost limits and common exemptions, and drafts internal review appeals."
+  },
+  {
+   "name": "defamation-risk-check",
+   "desc": "Review draft copy against UK defamation law (Defamation Act 2013): serious harm, truth, honest opinion, public interest defence. Flags risky statements of fact about named people or companies and suggests safer wording."
+  },
+  {
+   "name": "legal-read-through",
+   "desc": "Pre-publication legal read of a news story for libel, contempt of court, privacy, reporting restrictions and data protection issues, with a line-by-line risk table."
+  },
+  {
+   "name": "contempt-and-reporting-restrictions",
+   "desc": "Check copy against the Contempt of Court Act 1981, youth court anonymity, section 4(2) postponement orders, sexual offence anonymity and injunctions. Use before reporting live criminal or family proceedings."
+  },
+  {
+   "name": "document-dump-triage",
+   "desc": "Sort a large leaked or disclosed batch of files: deduplicate, classify by type and sender, extract names, dates and amounts, and rank which documents deserve a close read."
+  },
+  {
+   "name": "timeline-builder",
+   "desc": "Turn documents, emails and notes into a dated chronology with sources for each entry, flagging gaps, conflicts between sources and events that cannot be dated."
+  },
+  {
+   "name": "entity-network-map",
+   "desc": "Extract people, companies and organisations from documents and map the links between them (directors, owners, payments, shared addresses) as a table or graph."
+  },
+  {
+   "name": "companies-house-lookup",
+   "desc": "Look up UK company records: directors, persons with significant control, filing history, accounts, charges and dissolved companies. Helps spot linked directorships and shell structures."
+  },
+  {
+   "name": "fact-check-sheet",
+   "desc": "Break a draft article into individual factual claims and build a verification sheet recording the source, how it was checked, who confirmed it and what is still unverified."
+  },
+  {
+   "name": "source-protection-opsec",
+   "desc": "Advice on protecting confidential sources and leaked material: secure messaging, metadata stripping, document watermark checks, safe storage and what to avoid logging."
+  },
+  {
+   "name": "metadata-scrubber",
+   "desc": "Inspect and remove metadata from documents and images (author, edit history, GPS, tracked changes, hidden text) before sharing or publishing."
+  },
+  {
+   "name": "transcript-cleaner",
+   "desc": "Clean up audio or call transcripts: fix speaker labels and timestamps, pull out quotes with time codes, and mark unclear passages."
+  },
+  {
+   "name": "quote-verifier",
+   "desc": "Check quotes in a draft against recordings, transcripts and notes to confirm wording, context and attribution."
+  },
+  {
+   "name": "right-of-reply-letter",
+   "desc": "Draft right-of-reply letters to individuals and organisations named in a story, setting out allegations fairly, with a deadline, in line with IPSO and Ofcom codes."
+  },
+  {
+   "name": "ipso-editors-code",
+   "desc": "Check a story against the IPSO Editors' Code of Practice: accuracy, privacy, harassment, children, public interest exceptions, with notes on likely complaints."
+  },
+  {
+   "name": "court-records-search",
+   "desc": "Guide to finding court listings, judgments and case files in England and Wales and Scotland, including BAILII, the Find Case Law service and how to request documents from court."
+  },
+  {
+   "name": "data-journalism-cleaner",
+   "desc": "Clean messy public datasets (spending files, council payments, planning records): fix dates, merge name variants, find outliers and produce summary tables for a story."
+  },
+  {
+   "name": "council-spending-analyser",
+   "desc": "Analyse local authority spending over £500 files and contract registers: find repeated suppliers, split invoices just under thresholds and unusual payment patterns."
+  },
+  {
+   "name": "pitch-and-headline-writer",
+   "desc": "Draft story pitches, headlines, standfirsts and web summaries in house style, with options of different lengths."
+  },
+  {
+   "name": "interview-prep",
+   "desc": "Prepare an interview plan: background brief on the interviewee, question list ordered from safe to hard, and documents to put in front of them."
+  },
+  {
+   "name": "ocr-scanned-documents",
+   "desc": "Run OCR on scanned or photographed documents and handwritten letters, fix common recognition errors and output searchable text."
+  },
+  {
+   "name": "translate-foreign-docs",
+   "desc": "Translate foreign-language documents and messages into English with notes on ambiguous terms and legal or technical vocabulary."
+  },
+  {
+   "name": "email-draft-helper",
+   "desc": "Draft and polish emails: replies to readers, chasing press offices, polite but firm follow-ups."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got 4,000 files from a source on a usb stick, mostly pdfs and outlook exports. where do i even start",
+   "want": [
+    "document-dump-triage"
+   ]
+  },
+  {
+   "q": "can you put together a chronology of what happened at the care home from these emails and the inspection reports, with where each date came from",
+   "want": [
+    "timeline-builder"
+   ]
+  },
+  {
+   "q": "does this para say anything we could get sued over? 'Mr Hallam siphoned off council cash through his brother's firm'",
+   "want": [
+    "defamation-risk-check",
+    "legal-read-through"
+   ]
+  },
+  {
+   "q": "need to ask the county council for every email between the chief exec and the developer since jan 2024 but not get hit with the cost limit",
+   "want": [
+    "foi-request-drafter"
+   ]
+  },
+  {
+   "q": "who are the directors of Pennine Haulage Ltd and have any of them been on companies that went bust",
+   "want": [
+    "companies-house-lookup"
+   ]
+  },
+  {
+   "q": "the trial is still going on, can i report what the defendant's ex said on the stand or is that a problem",
+   "want": [
+    "contempt-and-reporting-restrictions",
+    "legal-read-through"
+   ]
+  },
+  {
+   "q": "i have a spreadsheet of every payment the council made last year, 90k rows. find anything weird like the same supplier getting lots of payments just under 25k",
+   "want": [
+    "council-spending-analyser",
+    "xlsx",
+    "data-journalism-cleaner"
+   ]
+  },
+  {
+   "q": "my source sent me a word doc, i want to make sure nothing in it can lead back to them before i show my editor",
+   "want": [
+    "metadata-scrubber",
+    "source-protection-opsec"
+   ]
+  },
+  {
+   "q": "turn my draft into a list of every claim that needs checking, who confirmed it and what's still open",
+   "want": [
+    "fact-check-sheet"
+   ]
+  },
+  {
+   "q": "write the letter to the housing association giving them the chance to respond, they've got till friday",
+   "want": [
+    "right-of-reply-letter"
+   ]
+  },
+  {
+   "q": "here's a 40 min recording of the whistleblower call, tidy it up and pull the best quotes with times",
+   "want": [
+    "transcript-cleaner",
+    "quote-verifier"
+   ]
+  },
+  {
+   "q": "how do i find out if there's a county court judgment against this builder",
+   "want": [
+    "court-records-search",
+    "companies-house-lookup"
+   ]
+  },
+  {
+   "q": "these scans are crap handwritten letters from the 80s, can you get text out of them",
+   "want": [
+    "ocr-scanned-documents"
+   ]
+  },
+  {
+   "q": "is the way we've named the 15 year old in this piece ok under the code",
+   "want": [
+    "ipso-editors-code",
+    "contempt-and-reporting-restrictions"
+   ]
+  },
+  {
+   "q": "map out how all these shell companies connect, same address keeps coming up",
+   "want": [
+    "entity-network-map",
+    "companies-house-lookup"
+   ]
+  },
+  {
+   "q": "need a headline and standfirst for the bin lorry contracts story, a few options, shortish",
+   "want": [
+    "pitch-and-headline-writer"
+   ]
+  },
+  {
+   "q": "got a pile of german property filings, what do they actually say",
+   "want": [
+    "translate-foreign-docs"
+   ]
+  },
+  {
+   "q": "prepping for the sit down with the ex-leader of the council on thursday, what should i ask and what do i show him",
+   "want": [
+    "interview-prep"
+   ]
+  },
+  {
+   "q": "can you find everything public on this developer's past planning disputes and give me a sourced summary of what's solid and what's rumour",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "turn the findings into a 10 slide deck for the editorial conference",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "send me the annotated version of the contract as a word file with my comments in the margin",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "morning. long night, the printers were late again",
+   "want": []
+  },
+  {
+   "q": "whats the difference between libel and slander again, just curious",
+   "want": []
+  },
+  {
+   "q": "what time does the high court open in the morning",
+   "want": []
+  },
+  {
+   "q": "ugh the council press office never replies to emails",
+   "want": []
+  },
+  {
+   "q": "my editor says the story is looking good, just a bit of a timeline issue with the print deadline",
+   "want": []
+  },
+  {
+   "q": "is it spelt 'judgement' or 'judgment' in house style, i never remember",
+   "want": []
+  },
+  {
+   "q": "just saw a pdf of the menu at the pub, they've got a new pie",
+   "want": []
+  },
+  {
+   "q": "remind me who the home secretary is right now",
+   "want": []
+  },
+  {
+   "q": "i think i'll go for a run before the meeting, my head is full of spreadsheets",
+   "want": []
+  },
+  {
+   "q": "thanks, that was useful",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "morning. long night, the printers were late again",
+  "whats the difference between libel and slander again, just curious",
+  "what time does the high court open in the morning",
+  "ugh the council press office never replies to emails",
+  "my editor says the story is looking good, just a bit of a timeline issue with the print deadline",
+  "is it spelt 'judgement' or 'judgment' in house style, i never remember",
+  "just saw a pdf of the menu at the pub, they've got a new pie",
+  "remind me who the home secretary is right now",
+  "i think i'll go for a run before the meeting, my head is full of spreadsheets",
+  "thanks, that was useful"
+ ]
+}

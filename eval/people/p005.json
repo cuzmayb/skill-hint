@@ -1,0 +1,283 @@
+{
+ "who": "데이터 엔지니어 8년차, 파이프라인과 SQL 최적화. Airflow DAG 디버깅이 대부분",
+ "skills": [
+  {
+   "name": "airflow-dag-debugger",
+   "desc": "Diagnose failing Airflow DAGs by reading task logs, scheduler state, and dependency graphs. Finds the root cause of stuck, skipped, or zombie tasks and proposes a fix."
+  },
+  {
+   "name": "airflow-dag-authoring",
+   "desc": "Write and refactor Airflow DAGs using TaskFlow API, dynamic task mapping, and sensors. Follows idempotency and retry best practices."
+  },
+  {
+   "name": "sql-query-optimizer",
+   "desc": "Analyze slow SQL queries with EXPLAIN plans and suggest index, join order, and rewrite improvements. Supports Postgres, BigQuery, Snowflake, and Spark SQL."
+  },
+  {
+   "name": "explain-plan-reader",
+   "desc": "Read and interpret query execution plans (EXPLAIN ANALYZE) and point out full scans, skewed joins, and spill-to-disk operations."
+  },
+  {
+   "name": "dbt-model-builder",
+   "desc": "Create dbt models, tests, and sources with proper ref() lineage and documentation. Generates schema.yml and incremental model scaffolds."
+  },
+  {
+   "name": "데이터-품질-점검",
+   "desc": "파이프라인 적재 결과의 null 비율, 중복, 스키마 변경, 건수 급감을 점검하는 데이터 품질 체크 쿼리와 리포트를 만들어 줍니다."
+  },
+  {
+   "name": "spark-job-tuner",
+   "desc": "Tune PySpark jobs: fix data skew, choose partition counts, broadcast joins, and reduce shuffle. Reads Spark UI metrics and event logs."
+  },
+  {
+   "name": "data-pipeline-design",
+   "desc": "Design batch and streaming data pipelines with ingestion, transformation, and serving layers. Produces architecture diagrams and tradeoff notes."
+  },
+  {
+   "name": "backfill-planner",
+   "desc": "Plan safe historical backfills for partitioned tables: date range chunking, idempotent overwrite, and downstream impact checks."
+  },
+  {
+   "name": "kafka-stream-debug",
+   "desc": "Troubleshoot Kafka consumer lag, rebalances, offset resets, and schema registry errors in streaming pipelines."
+  },
+  {
+   "name": "데이터-계보-추적",
+   "desc": "테이블과 컬럼 단위 lineage를 따라가며 이 테이블이 깨지면 어떤 하위 리포트와 DAG가 영향받는지 정리해 줍니다."
+  },
+  {
+   "name": "log-analyzer",
+   "desc": "Parse large log files, group repeated stack traces, and summarize error timelines and the first failing event."
+  },
+  {
+   "name": "python-pytest-helper",
+   "desc": "Write pytest unit tests and fixtures for data transformation code, including mocks for database and S3 clients."
+  },
+  {
+   "name": "terraform-infra",
+   "desc": "Write and review Terraform for cloud data infrastructure such as S3, IAM, Redshift, and managed Airflow environments."
+  },
+  {
+   "name": "cron-timezone-helper",
+   "desc": "Convert and verify cron expressions and schedule intervals across timezones and DST, including Airflow logical date semantics."
+  },
+  {
+   "name": "runbook-writer",
+   "desc": "Turn incident notes into a structured runbook or postmortem with timeline, root cause, impact, and action items."
+  },
+  {
+   "name": "데이터-카탈로그-문서화",
+   "desc": "테이블 컬럼 설명, 오너, 갱신 주기를 정리해 데이터 사전 문서를 작성합니다. 사내 위키에 올릴 형식으로 출력합니다."
+  },
+  {
+   "name": "sql-formatter-lint",
+   "desc": "Format and lint SQL files with consistent style, flag anti-patterns such as SELECT * and implicit joins."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, and split PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with layouts, charts, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read, and edit Excel spreadsheets (.xlsx) with formulas, pivot-style summaries, and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Good for comparing tools, versions, and best practices."
+  },
+  {
+   "name": "git-commit-helper",
+   "desc": "Write clear commit messages and PR descriptions from a diff, following conventional commits."
+  },
+  {
+   "name": "slack-incident-notify",
+   "desc": "Draft concise Slack incident and status updates for pipeline failures, with impact, ETA, and next steps."
+  }
+ ],
+ "cases": [
+  {
+   "q": "어젯밤 새벽 3시 DAG이 또 failed인데 로그 좀 같이 봐줄래? task가 up_for_retry에서 계속 멈춰있어",
+   "want": [
+    "airflow-dag-debugger",
+    "log-analyzer"
+   ]
+  },
+  {
+   "q": "이 쿼리 돌리는 데 40분 걸려요. EXPLAIN 결과 붙일 테니까 어디가 병목인지 봐주세요",
+   "want": [
+    "sql-query-optimizer",
+    "explain-plan-reader"
+   ]
+  },
+  {
+   "q": "sensor가 reschedule 모드인데도 worker slot을 계속 잡고 있는 것 같아. 왜 그럴까",
+   "want": [
+    "airflow-dag-debugger"
+   ]
+  },
+  {
+   "q": "작년 3월부터 지금까지 orders 파티션 테이블 다시 채워야 하는데 어떻게 나눠서 돌리는 게 안전할까?",
+   "want": [
+    "backfill-planner"
+   ]
+  },
+  {
+   "q": "스케줄이 KST 오전 9시인데 execution_date가 왜 전날로 찍히는지 모르겠어요",
+   "want": [
+    "cron-timezone-helper",
+    "airflow-dag-debugger"
+   ]
+  },
+  {
+   "q": "오늘 적재된 테이블 row 수가 평소의 절반이야. 뭐부터 확인해야 해?",
+   "want": [
+    "데이터-품질-점검"
+   ]
+  },
+  {
+   "q": "dynamic task mapping으로 파일 목록마다 task 만들고 싶은데 DAG 코드 짜줘",
+   "want": [
+    "airflow-dag-authoring"
+   ]
+  },
+  {
+   "q": "join에서 특정 key에만 데이터가 몰려서 executor 하나가 계속 OOM 나요",
+   "want": [
+    "spark-job-tuner"
+   ]
+  },
+  {
+   "q": "이 dim_user 테이블 스키마 바꾸면 어디까지 영향 가는지 정리해줘",
+   "want": [
+    "데이터-계보-추적"
+   ]
+  },
+  {
+   "q": "장애 났던 거 정리해서 postmortem 문서 만들어야 돼. 메모는 내가 줄 게",
+   "want": [
+    "runbook-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "consumer group lag이 계속 쌓이는데 rebalance가 자꾸 일어나는 것 같아",
+   "want": [
+    "kafka-stream-debug"
+   ]
+  },
+  {
+   "q": "팀 채널에 지금 파이프라인 지연 중이라고 공유해야 하는데 문구 좀 잡아줘",
+   "want": [
+    "slack-incident-notify"
+   ]
+  },
+  {
+   "q": "이번 분기 데이터 웨어하우스를 Snowflake에서 BigQuery로 옮기는 거 장단점 비교해서 보고서 써줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이 변환 함수 테스트 코드 좀 짜줘. S3랑 DB는 mock 처리하고",
+   "want": [
+    "python-pytest-helper"
+   ]
+  },
+  {
+   "q": "이 PDF 안에 있는 테이블 스키마 명세 csv로 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "방금 수정한 diff 보고 커밋 메시지 써줘",
+   "want": [
+    "git-commit-helper"
+   ]
+  },
+  {
+   "q": "신규 수집 파이프라인 설계해야 하는데 CDC로 갈지 배치로 갈지 고민이야. 구조 한번 잡아보자",
+   "want": [
+    "data-pipeline-design"
+   ]
+  },
+  {
+   "q": "매출 mart 모델에 incremental 적용하고 unique, not_null 테스트도 붙여줘",
+   "want": [
+    "dbt-model-builder"
+   ]
+  },
+  {
+   "q": "컬럼 설명이랑 오너 정리한 데이터 사전 위키용으로 만들어줘",
+   "want": [
+    "데이터-카탈로그-문서화"
+   ]
+  },
+  {
+   "q": "주간 파이프라인 SLA 지표 엑셀로 정리해서 차트도 넣어줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "airflow 2.9에서 3.0으로 올릴 때 뭐가 바뀌는지 궁금한데 한 번만 알려줄래?",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹지 ㅋㅋ 오늘 비 와서 나가기 귀찮다",
+   "want": []
+  },
+  {
+   "q": "방금 DAG 배포 끝났어. 이제 퇴근한다",
+   "want": []
+  },
+  {
+   "q": "postgres에서 varchar 최대 길이가 몇이었지?",
+   "want": []
+  },
+  {
+   "q": "어제 slack 알림이 너무 많이 와서 좀 짜증났어",
+   "want": []
+  },
+  {
+   "q": "PDF는 원래 이렇게 용량이 큰 건가? 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "8년차인데 요즘 번아웃 오는 것 같다. 이직 고민 중임",
+   "want": []
+  },
+  {
+   "q": "git rebase랑 merge 차이가 뭐였더라",
+   "want": []
+  },
+  {
+   "q": "오늘 회의에서 로그 수집 주기 얘기 나왔는데 다음 주에 다시 이야기하기로 했어",
+   "want": []
+  },
+  {
+   "q": "파이썬 3.12에서 f-string 중첩 쌍따옴표 되는 거 맞지?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "airflow 2.9에서 3.0으로 올릴 때 뭐가 바뀌는지 궁금한데 한 번만 알려줄래?",
+  "점심 뭐 먹지 ㅋㅋ 오늘 비 와서 나가기 귀찮다",
+  "방금 DAG 배포 끝났어. 이제 퇴근한다",
+  "postgres에서 varchar 최대 길이가 몇이었지?",
+  "어제 slack 알림이 너무 많이 와서 좀 짜증났어",
+  "PDF는 원래 이렇게 용량이 큰 건가? 그냥 궁금해서",
+  "8년차인데 요즘 번아웃 오는 것 같다. 이직 고민 중임",
+  "git rebase랑 merge 차이가 뭐였더라",
+  "오늘 회의에서 로그 수집 주기 얘기 나왔는데 다음 주에 다시 이야기하기로 했어",
+  "파이썬 3.12에서 f-string 중첩 쌍따옴표 되는 거 맞지?"
+ ]
+}

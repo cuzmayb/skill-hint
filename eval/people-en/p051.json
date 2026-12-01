@@ -1,0 +1,255 @@
+{
+ "who": "Field linguist in Canberra documenting Aboriginal languages; uses Claude for glossing help, corpus queries and consent form wording",
+ "skills": [
+  {
+   "name": "elan-eaf-tools",
+   "desc": "Read, edit and convert ELAN .eaf annotation files: list tiers, merge tiers, fix time alignments, batch-rename controlled vocabularies and export to CSV or Toolbox. Use when working with time-aligned transcriptions of recordings."
+  },
+  {
+   "name": "flex-toolbox-interlinear",
+   "desc": "Work with FLEx (.fwdata/.flextext) and Toolbox (.db/.sfm) interlinear texts. Check glossing consistency, find unparsed or unglossed morphemes, and clean up lexicon entries."
+  },
+  {
+   "name": "leipzig-glossing",
+   "desc": "Format and check interlinear glossed examples against the Leipzig Glossing Rules. Aligns morpheme breaks with glosses, standardizes abbreviations (ERG, ABS, NOM, 1SG) and flags mismatched hyphen counts."
+  },
+  {
+   "name": "lexicon-builder",
+   "desc": "Build and maintain a bilingual dictionary from field wordlists. Merge duplicate headwords, sort by sense, add parts of speech and example sentences, and export to a dictionary format."
+  },
+  {
+   "name": "phonology-notes",
+   "desc": "Help analyse phoneme inventories, minimal pairs, allophony and syllable structure from wordlists and recordings. Produces tidy IPA charts and write-ups of contrasts."
+  },
+  {
+   "name": "ipa-transcribe",
+   "desc": "Convert between orthography and IPA, normalize Unicode IPA characters and diacritics, and check practical orthography mappings for consistency."
+  },
+  {
+   "name": "corpus-query",
+   "desc": "Search annotated corpora with regex or CQL-style queries over tokens, glosses and tags. Count frequencies, build concordances and KWIC lines, and export result tables."
+  },
+  {
+   "name": "praat-textgrid",
+   "desc": "Inspect and edit Praat TextGrid files, extract segment durations and formant measurements from annotated audio, and convert TextGrids to tables."
+  },
+  {
+   "name": "paradigm-tables",
+   "desc": "Generate and check morphological paradigm tables such as verb conjugations, case marking and pronoun sets from glossed data, with gaps clearly marked."
+  },
+  {
+   "name": "consent-forms",
+   "desc": "Draft plain-language participant information sheets and consent forms for community research, including options for oral consent, recording permissions and restricted access to materials."
+  },
+  {
+   "name": "ethics-application",
+   "desc": "Prepare human research ethics (HREC) applications and amendments. Structures risk, consent, data management and community benefit sections to the institution's template."
+  },
+  {
+   "name": "indigenous-data-governance",
+   "desc": "Guidance on CARE principles, OCAP-style approaches and Indigenous cultural and intellectual property when planning data collection, access levels and return of materials to communities."
+  },
+  {
+   "name": "archive-deposit",
+   "desc": "Prepare deposits for language archives such as PARADISEC or AIATSIS. Check file naming, metadata fields, access conditions and formats, and produce a deposit manifest."
+  },
+  {
+   "name": "metadata-cataloguing",
+   "desc": "Create and validate session and item metadata for recordings and texts: speakers, dates, locations, genres, access levels, and IMDI or OLAC-style fields."
+  },
+  {
+   "name": "grant-writing",
+   "desc": "Draft and tighten research grant applications and fieldwork funding proposals. Builds aims, methods, timelines, budgets and impact statements to match funder criteria."
+  },
+  {
+   "name": "latex-linguistics",
+   "desc": "Typeset linguistics papers in LaTeX with gb4e, expex and tikz-qtree. Set up glossed examples, trees, tables and a BibTeX bibliography, and fix compile errors."
+  },
+  {
+   "name": "citation-check",
+   "desc": "Verify references and BibTeX entries against OpenAlex and Crossref, flag wrong years and authors, and normalize citation style for linguistics journals."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source literature or background investigation on a topic and return a structured, cited report with open questions."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including headings, tables, tracked changes and comments."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, fill forms, merge or split pages, and produce PDF output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, images and tables."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and clean spreadsheets, apply formulas, pivot tables and charts, and import or export CSV."
+  },
+  {
+   "name": "transcription-cleanup",
+   "desc": "Tidy rough transcripts from audio: fix speaker labels, standardize timestamps, mark unclear passages and overlapping speech, and split into utterances for annotation."
+  },
+  {
+   "name": "fieldwork-planner",
+   "desc": "Plan a field trip: session schedules, elicitation checklists, equipment lists, travel logistics, and a daily log template for recording sessions and consultations."
+  },
+  {
+   "name": "elicitation-materials",
+   "desc": "Design elicitation prompts, picture-based tasks, questionnaires and wordlist templates (such as Swadesh or semantic-domain lists) for eliciting grammar and vocabulary."
+  },
+  {
+   "name": "typology-lookup",
+   "desc": "Look up cross-linguistic comparison data, such as WALS features, Glottolog classification and language codes, to situate a language in its family and areal context."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you check my gloss lines in this chapter, i think a few have different numbers of hyphens in the morpheme line vs the gloss",
+   "want": [
+    "leipzig-glossing"
+   ]
+  },
+  {
+   "q": "I've got an .eaf with 4 tiers from last week's session and I need the transcription tier and the translation tier exported side by side in a csv",
+   "want": [
+    "elan-eaf-tools"
+   ]
+  },
+  {
+   "q": "write me a participant info sheet in really plain english for an elder who doesn't read much, with a section on whether she's ok being recorded and who can hear it later",
+   "want": [
+    "consent-forms"
+   ]
+  },
+  {
+   "q": "how many tokens in the corpus have ERG on a noun directly followed by a verb with a 3SG object? regex or whatever works",
+   "want": [
+    "corpus-query"
+   ]
+  },
+  {
+   "q": "my uni wants an amendment to the ethics approval because we're adding children's storytelling sessions. help me work out what to write",
+   "want": [
+    "ethics-application"
+   ]
+  },
+  {
+   "q": "need to get these 40 hours of recordings ready for PARADISEC, file names are a mess",
+   "want": [
+    "archive-deposit",
+    "metadata-cataloguing"
+   ]
+  },
+  {
+   "q": "the community wants some of the ceremony recordings restricted to initiated men only. how should i set that up so it's respectful and actually enforceable",
+   "want": [
+    "indigenous-data-governance",
+    "archive-deposit",
+    "consent-forms"
+   ]
+  },
+  {
+   "q": "convert this word list to IPA from the practical orthography, ng is the velar nasal, rr is a trill, and check i haven't mixed up the combining diacritics",
+   "want": [
+    "ipa-transcribe"
+   ]
+  },
+  {
+   "q": "do we have a contrast between the laminal and apical stops? here are the minimal pairs i collected",
+   "want": [
+    "phonology-notes"
+   ]
+  },
+  {
+   "q": "I need to turn my 2000-entry wordlist into a proper dictionary, lots of dupes with slightly different spellings",
+   "want": [
+    "lexicon-builder"
+   ]
+  },
+  {
+   "q": "flex keeps showing ??? for a bunch of words in my texts. which ones are unparsed?",
+   "want": [
+    "flex-toolbox-interlinear"
+   ]
+  },
+  {
+   "q": "draft the methods and budget section for my fieldwork grant, 6 months in the community, two return trips",
+   "want": [
+    "grant-writing",
+    "fieldwork-planner"
+   ]
+  },
+  {
+   "q": "can you make a table of all the person-number forms of the verb 'to go' in the past tense from my notes, and mark which ones i haven't elicited yet",
+   "want": [
+    "paradigm-tables"
+   ]
+  },
+  {
+   "q": "my gb4e example breaks with an undefined control sequence after the \\glt line, no idea why",
+   "want": [
+    "latex-linguistics"
+   ]
+  },
+  {
+   "q": "can you make sure all the references in my bib file are real and the years are right before i submit",
+   "want": [
+    "citation-check"
+   ]
+  },
+  {
+   "q": "put together a 15 min slide deck for the community meeting on what we found, pictures big and not too much text",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "what's been published on switch reference in Pama-Nyungan languages? need a proper overview with sources",
+   "want": [
+    "deep-research",
+    "typology-lookup"
+   ]
+  },
+  {
+   "q": "i'm heading out to remote NT for three weeks, help me think through what to pack and what sessions to plan each day",
+   "want": [
+    "fieldwork-planner"
+   ]
+  },
+  {
+   "q": "extract the vowel durations from this textgrid for all the tokens tagged V",
+   "want": [
+    "praat-textgrid"
+   ]
+  },
+  {
+   "q": "this transcript from the recorder is full of [?] and people talking over each other, can you tidy it up into utterances i can import for annotation",
+   "want": [
+    "transcription-cleanup",
+    "elan-eaf-tools"
+   ]
+  },
+  {
+   "q": "convert the signed consent scan PDFs into one file and pull out the dates",
+   "want": [
+    "pdf"
+   ]
+  }
+ ],
+ "nothing": [
+  "hi! hope your morning is going ok, mine's started slow",
+  "what's the capital of Western Australia again, blanking",
+  "just finished a long session with Aunty, my head is fried. going to make tea",
+  "how long does it take to drive from Canberra to Alice Springs roughly",
+  "i need to reply to an email from my supervisor, she wants to meet thursday. what's a polite way to say thursday afternoon works",
+  "my laptop fan is really loud today, is that normal when it's been recording audio all morning",
+  "I left the consent form on the desk at home lol",
+  "is it spelled 'orthography' or 'orthagraphy'",
+  "thinking about getting a new zoom recorder, any thoughts on whether to wait for the sales",
+  "remind me what year the Mabo decision was"
+ ]
+}

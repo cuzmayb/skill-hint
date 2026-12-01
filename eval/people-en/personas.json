@@ -1,0 +1,402 @@
+[
+ {
+  "id": "p001",
+  "who": "Backend engineer at a US fintech, 8 years in Go and Postgres; uses Claude for code review, incident write-ups and migration planning"
+ },
+ {
+  "id": "p002",
+  "who": "Freelance React/TypeScript front-end developer in Manchester, UK; uses Claude to scaffold components, debug CSS and write client estimates"
+ },
+ {
+  "id": "p003",
+  "who": "iOS developer in Toronto building a fitness app in Swift; uses Claude for SwiftUI questions, App Store copy and crash log triage"
+ },
+ {
+  "id": "p004",
+  "who": "Android developer in Bengaluru, 3 years of Kotlin at a food-delivery startup; uses Claude to explain legacy code and write unit tests"
+ },
+ {
+  "id": "p005",
+  "who": "Data engineer in Sydney running Spark and Airflow pipelines; uses Claude to debug DAGs, optimise SQL and document data models"
+ },
+ {
+  "id": "p006",
+  "who": "ML engineer in Hyderabad training PyTorch recommendation models; uses Claude to read papers, fix training loops and draft experiment reports"
+ },
+ {
+  "id": "p007",
+  "who": "Site reliability engineer in Dublin managing Kubernetes clusters; uses Claude for Terraform reviews, runbooks and postmortems"
+ },
+ {
+  "id": "p008",
+  "who": "Embedded firmware engineer in Munich writing C for motor controllers; uses Claude to read datasheets and explain register maps and RTOS bugs"
+ },
+ {
+  "id": "p009",
+  "who": "Gameplay programmer at a small UK studio using Unity and C#; uses Claude for shader help, design docs and patch notes"
+ },
+ {
+  "id": "p010",
+  "who": "Application security engineer in Austin; uses Claude to triage scanner findings, review pull requests for vulnerabilities and write remediation guidance"
+ },
+ {
+  "id": "p011",
+  "who": "Bootcamp graduate in Lagos with a first full-stack job in Node and React; uses Claude as a patient tutor and for explaining error messages"
+ },
+ {
+  "id": "p012",
+  "who": "Staff engineer in Vancouver writing Rust systems code; uses Claude for design critiques, unsafe-code audits and RFC drafts"
+ },
+ {
+  "id": "p013",
+  "who": "QA automation engineer in Manila using Playwright; uses Claude to generate test cases from specs and to write bug reports"
+ },
+ {
+  "id": "p014",
+  "who": "Solo indie hacker in Melbourne shipping a Next.js SaaS; uses Claude for everything from schema design to landing page copy and support replies"
+ },
+ {
+  "id": "p015",
+  "who": "WordPress and PHP agency developer in Cape Town; uses Claude to fix plugin conflicts, write WooCommerce snippets and explain issues to clients"
+ },
+ {
+  "id": "p016",
+  "who": "Senior UX designer at a US health-tech company; uses Claude to synthesise user interview notes, write microcopy and draft design critiques"
+ },
+ {
+  "id": "p017",
+  "who": "Freelance graphic designer in Bristol doing branding for cafes; uses Claude for naming ideas, client emails and brief summaries"
+ },
+ {
+  "id": "p018",
+  "who": "Motion designer in Montreal making explainer videos; uses Claude to write storyboards, voiceover scripts and After Effects expressions"
+ },
+ {
+  "id": "p019",
+  "who": "Interior designer in Perth; uses Claude to write client proposals, supplier emails and mood board descriptions"
+ },
+ {
+  "id": "p020",
+  "who": "Industrial designer in Pune working on consumer appliances; uses Claude for material research, patent summaries and design rationale write-ups"
+ },
+ {
+  "id": "p021",
+  "who": "SEO specialist at a UK ecommerce agency; uses Claude for keyword clustering, meta descriptions and content audits"
+ },
+ {
+  "id": "p022",
+  "who": "Performance marketer in Chicago managing paid social budgets; uses Claude to analyse campaign exports, write ad variants and weekly reports"
+ },
+ {
+  "id": "p023",
+  "who": "Brand manager at a packaged-goods company in Mumbai; uses Claude for market research summaries, campaign briefs and agency feedback"
+ },
+ {
+  "id": "p024",
+  "who": "Lifecycle email marketer in Brisbane; uses Claude to draft sequences, subject line tests and segmentation logic"
+ },
+ {
+  "id": "p025",
+  "who": "Social media manager for a small agency in Calgary; uses Claude to plan content calendars, write captions and reply to comments in brand voice"
+ },
+ {
+  "id": "p026",
+  "who": "PR consultant in London handling tech clients; uses Claude for press releases, journalist pitch lists and media monitoring summaries"
+ },
+ {
+  "id": "p027",
+  "who": "Sales development rep at a SaaS company in Denver, 24 years old; uses Claude to research accounts and personalise cold emails"
+ },
+ {
+  "id": "p028",
+  "who": "Enterprise account executive in New York selling cybersecurity software; uses Claude for call prep, mutual action plans and RFP answers"
+ },
+ {
+  "id": "p029",
+  "who": "Pre-sales solutions consultant in Gurgaon; uses Claude to turn customer requirements into architecture slides and demo scripts"
+ },
+ {
+  "id": "p030",
+  "who": "Account manager at a logistics software firm in Singapore; uses Claude to summarise renewal risk and write QBR decks"
+ },
+ {
+  "id": "p031",
+  "who": "CPA running a small tax practice in Ohio; uses Claude to explain IRS rules to clients, draft engagement letters and check spreadsheet formulas"
+ },
+ {
+  "id": "p032",
+  "who": "Financial analyst at a UK retailer; uses Claude for variance commentary, Excel formulas and board pack narratives"
+ },
+ {
+  "id": "p033",
+  "who": "Bookkeeper in Adelaide serving tradespeople on Xero; uses Claude to categorise odd transactions and write plain-English summaries for clients"
+ },
+ {
+  "id": "p034",
+  "who": "First-year investment banking analyst in Boston; uses Claude to summarise filings, check model logic and tidy pitchbook text"
+ },
+ {
+  "id": "p035",
+  "who": "Chartered accountant in Chennai specialising in GST and income tax; uses Claude to interpret notifications and draft replies to tax notices"
+ },
+ {
+  "id": "p036",
+  "who": "Actuary at an insurer in Toronto; uses Claude to document pricing models, explain results to non-technical staff and review R code"
+ },
+ {
+  "id": "p037",
+  "who": "Solicitor in Leeds doing residential conveyancing; uses Claude to draft client letters and summarise title documents"
+ },
+ {
+  "id": "p038",
+  "who": "Paralegal at a Houston litigation firm; uses Claude to summarise depositions, build chronologies and draft discovery requests"
+ },
+ {
+  "id": "p039",
+  "who": "In-house counsel at a Canadian mining company; uses Claude to review contracts against a playbook and summarise regulatory changes"
+ },
+ {
+  "id": "p040",
+  "who": "Immigration lawyer in Sydney; uses Claude to organise client evidence, draft submissions and explain visa pathways in plain language"
+ },
+ {
+  "id": "p041",
+  "who": "Patent attorney in Delhi; uses Claude for prior art summaries, claim drafting ideas and responses to examination reports"
+ },
+ {
+  "id": "p042",
+  "who": "ICU nurse in Phoenix, 11 years of experience; uses Claude to simplify patient education leaflets and prepare for certification exams"
+ },
+ {
+  "id": "p043",
+  "who": "NHS GP in Glasgow; uses Claude to draft referral letters, summarise guidelines and tidy consultation notes"
+ },
+ {
+  "id": "p044",
+  "who": "Internal medicine resident in Ottawa; uses Claude for differential diagnosis practice, journal club summaries and presentation outlines"
+ },
+ {
+  "id": "p045",
+  "who": "Community pharmacist in Auckland-trained, now working in Brisbane; uses Claude to check interaction questions and write counselling scripts"
+ },
+ {
+  "id": "p046",
+  "who": "Physiotherapist in Kochi; uses Claude to create home exercise plans and patient handouts"
+ },
+ {
+  "id": "p047",
+  "who": "Medical student in Accra; uses Claude to quiz on pharmacology, explain pathways and make revision schedules"
+ },
+ {
+  "id": "p048",
+  "who": "Biochemistry PhD student in Boston; uses Claude for protocol troubleshooting, literature summaries and thesis chapter edits"
+ },
+ {
+  "id": "p049",
+  "who": "Astrophysics postdoc in Cambridge, UK; uses Claude to debug Python analysis code and draft grant and paper sections"
+ },
+ {
+  "id": "p050",
+  "who": "Medieval historian in Toronto; uses Claude to transcribe and translate Latin passages, organise archive notes and tighten article drafts"
+ },
+ {
+  "id": "p051",
+  "who": "Field linguist in Canberra documenting Aboriginal languages; uses Claude for glossing help, corpus queries and consent form wording"
+ },
+ {
+  "id": "p052",
+  "who": "Development economist in Delhi; uses Claude to write Stata and R code, check regression specs and summarise working papers"
+ },
+ {
+  "id": "p053",
+  "who": "Sociology professor in Ohio, 58, not very technical; uses Claude to draft syllabi, summarise readings and write recommendation letters"
+ },
+ {
+  "id": "p054",
+  "who": "Philosophy lecturer in Edinburgh; uses Claude as a sparring partner for arguments and to mark-check essay structure"
+ },
+ {
+  "id": "p055",
+  "who": "Climate scientist in Melbourne; uses Claude to wrangle NetCDF data in Python, draft methods sections and explain findings to journalists"
+ },
+ {
+  "id": "p056",
+  "who": "Archaeologist at a UK commercial unit; uses Claude to write site reports, clean up context sheets data and draft planning documents"
+ },
+ {
+  "id": "p057",
+  "who": "High school English teacher in Atlanta; uses Claude to make lesson plans, rubrics and differentiated reading questions"
+ },
+ {
+  "id": "p058",
+  "who": "Primary school teacher in Birmingham, UK; uses Claude for topic plans, parent newsletters and report card comments"
+ },
+ {
+  "id": "p059",
+  "who": "English teacher at a language school in Hanoi; uses Claude to write graded reading passages and conversation exercises"
+ },
+ {
+  "id": "p060",
+  "who": "University lecturer in Nairobi teaching statistics; uses Claude to create problem sets, explain concepts and mark sample answers"
+ },
+ {
+  "id": "p061",
+  "who": "Special education teacher in Winnipeg; uses Claude to adapt materials, draft IEP goals and write communication with parents"
+ },
+ {
+  "id": "p062",
+  "who": "Second-year computer science undergraduate in Kolkata; uses Claude to understand algorithms, debug assignments and prepare for coding interviews"
+ },
+ {
+  "id": "p063",
+  "who": "16-year-old GCSE student in Leicester; uses Claude to explain maths and chemistry and to build revision timetables"
+ },
+ {
+  "id": "p064",
+  "who": "Law student in Sydney; uses Claude to outline cases, quiz on contract law and critique moot arguments"
+ },
+ {
+  "id": "p065",
+  "who": "MBA student in Philadelphia; uses Claude for case prep, recruiting emails and summarising reading packs"
+ },
+ {
+  "id": "p066",
+  "who": "Master's student in public health in Kumasi; uses Claude to learn SPSS, structure a dissertation and polish English"
+ },
+ {
+  "id": "p067",
+  "who": "Investigative journalist at a regional UK paper; uses Claude to sift document dumps, build timelines and check draft wording for legal risk"
+ },
+ {
+  "id": "p068",
+  "who": "Crime novelist in Vermont, 61; uses Claude for plot continuity checks, character sheets and line edits, never for drafting prose"
+ },
+ {
+  "id": "p069",
+  "who": "Freelance copywriter in Cape Town writing for SaaS companies; uses Claude for headline options, tone matching and client brief intake"
+ },
+ {
+  "id": "p070",
+  "who": "Technical writer at a cloud company in Seattle; uses Claude to turn engineer notes into docs and to check docs against a style guide"
+ },
+ {
+  "id": "p071",
+  "who": "Aspiring screenwriter in Los Angeles working a day job as a production assistant; uses Claude for beat sheets, dialogue punch-ups and coverage-style feedback"
+ },
+ {
+  "id": "p072",
+  "who": "Freelance translator in Valencia working Spanish to English on legal and tourism texts; uses Claude for terminology lists and second-opinion drafts"
+ },
+ {
+  "id": "p073",
+  "who": "Localization manager at a mobile game company in Warsaw; uses Claude to review translations, write glossaries and QA string files"
+ },
+ {
+  "id": "p074",
+  "who": "HR generalist at a 200-person firm in Dublin; uses Claude to draft policies, handle sensitive employee emails and plan onboarding"
+ },
+ {
+  "id": "p075",
+  "who": "Technical recruiter in Gurugram; uses Claude to write job descriptions, screen resumes against criteria and craft outreach messages"
+ },
+ {
+  "id": "p076",
+  "who": "Supply chain planner at a Midwest US manufacturer; uses Claude to explain forecasting methods, clean up spreadsheets and write S&OP summaries"
+ },
+ {
+  "id": "p077",
+  "who": "Warehouse manager in Johannesburg, not technical; uses Claude to write shift procedures, safety toolbox talks and supplier follow-ups"
+ },
+ {
+  "id": "p078",
+  "who": "Procurement officer at a Malaysian electronics firm in Penang; uses Claude to compare quotes, draft tenders and negotiate emails"
+ },
+ {
+  "id": "p079",
+  "who": "Mechanical engineer at an Australian mining equipment maker; uses Claude for tolerance stack-ups, FMEA drafts and failure analysis reports"
+ },
+ {
+  "id": "p080",
+  "who": "Electrical engineer in Bangalore designing PCBs; uses Claude to read datasheets, check schematic logic and write test plans"
+ },
+ {
+  "id": "p081",
+  "who": "Civil engineer in Leeds reviewing drainage designs; uses Claude to summarise standards, write calculation notes and tidy site reports"
+ },
+ {
+  "id": "p082",
+  "who": "Quality engineer at a pharmaceutical plant in New Jersey; uses Claude to draft deviation reports, SOP revisions and CAPA summaries"
+ },
+ {
+  "id": "p083",
+  "who": "Architect at a mid-size practice in Vancouver; uses Claude to summarise building codes, write design statements and planning submissions"
+ },
+ {
+  "id": "p084",
+  "who": "Urban planner for a council in Queensland; uses Claude to summarise public consultation responses and draft policy reports"
+ },
+ {
+  "id": "p085",
+  "who": "Real estate agent in Dallas; uses Claude to write listings, follow-up texts and neighbourhood guides for buyers"
+ },
+ {
+  "id": "p086",
+  "who": "Property manager of 60 rental flats in Glasgow; uses Claude to draft tenant letters, maintenance triage and rent review notices"
+ },
+ {
+  "id": "p087",
+  "who": "Owner of a family bakery in Ontario, 52, learning as she goes; uses Claude for menus, social posts, supplier emails and scaling recipes"
+ },
+ {
+  "id": "p088",
+  "who": "Etsy seller of handmade candles in Oregon; uses Claude for product descriptions, tags and customer service replies"
+ },
+ {
+  "id": "p089",
+  "who": "Plumbing business owner in Leeds with four vans; uses Claude to write quotes, answer reviews and understand regulations"
+ },
+ {
+  "id": "p090",
+  "who": "Restaurant owner in Mombasa; uses Claude to plan menus, compute food costs and write staff rosters and ads"
+ },
+ {
+  "id": "p091",
+  "who": "Tech YouTuber in Chennai with 80k subscribers; uses Claude for video scripts, title tests and comment replies"
+ },
+ {
+  "id": "p092",
+  "who": "Independent podcaster in Brooklyn hosting an interview show; uses Claude to prep guest research, produce show notes and pull quotes"
+ },
+ {
+  "id": "p093",
+  "who": "Film composer in London; uses Claude for cue sheets, licensing questions and drafting emails to directors"
+ },
+ {
+  "id": "p094",
+  "who": "Children's book illustrator in Cape Town; uses Claude for query letters, story feedback and contracts explained in plain English"
+ },
+ {
+  "id": "p095",
+  "who": "Pastor of a mid-sized church in Tennessee; uses Claude to outline sermons from passages, write newsletters and organise small group guides"
+ },
+ {
+  "id": "p096",
+  "who": "Grant writer for an environmental nonprofit in Nairobi; uses Claude to adapt proposals to funder guidelines and build logframes"
+ },
+ {
+  "id": "p097",
+  "who": "UK civil servant in a policy team at a government department; uses Claude to summarise consultation responses and draft briefing notes"
+ },
+ {
+  "id": "p098",
+  "who": "Public librarian in Minneapolis; uses Claude to design programming, write grant applications and answer tricky reference questions"
+ },
+ {
+  "id": "p099",
+  "who": "Homeschooling mother of three in Perth; uses Claude to plan units, create worksheets and manage the family budget"
+ },
+ {
+  "id": "p100",
+  "who": "Retired civil engineer, 72, in Cornwall, learning Claude by himself; uses it for family history research, garden planning and letters to the council"
+ }
+]

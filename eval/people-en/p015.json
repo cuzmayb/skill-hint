@@ -1,0 +1,308 @@
+{
+ "who": "WordPress and PHP agency developer in Cape Town; uses Claude to fix plugin conflicts, write WooCommerce snippets and explain issues to clients",
+ "skills": [
+  {
+   "name": "wordpress-plugin-debugging",
+   "desc": "Diagnose WordPress plugin conflicts, fatal errors and white screens. Walks through isolating the offending plugin, reading debug.log, and checking hook priority and enqueue order."
+  },
+  {
+   "name": "woocommerce-snippets",
+   "desc": "Write WooCommerce customisations using hooks and filters: checkout fields, cart fees, order statuses, product tabs and email templates. Produces code suitable for a child theme or functions.php."
+  },
+  {
+   "name": "woocommerce:payment-gateways",
+   "desc": "Build and troubleshoot WooCommerce payment gateway integrations, including webhooks, refund handling and test-mode setup for Stripe, PayFast and Peach Payments."
+  },
+  {
+   "name": "php-code-review",
+   "desc": "Review PHP code against WordPress coding standards, flagging escaping, nonce, sanitisation and capability issues, plus PSR-12 style problems."
+  },
+  {
+   "name": "wp-security-hardening",
+   "desc": "Audit and harden a WordPress site: file permissions, login protection, XSS and SQL injection risks, outdated plugins, and malware cleanup steps."
+  },
+  {
+   "name": "wp-performance-tuning",
+   "desc": "Speed up slow WordPress and WooCommerce sites. Covers query profiling, object caching, image optimisation, Core Web Vitals and CDN setup."
+  },
+  {
+   "name": "wp-cli-helper",
+   "desc": "Generate WP-CLI commands for search-replace, database exports, plugin updates, cron events and bulk user or product operations on WordPress sites."
+  },
+  {
+   "name": "gutenberg-block-dev",
+   "desc": "Create custom Gutenberg blocks with block.json, React edit components and server-side rendering. Covers theme.json and block patterns."
+  },
+  {
+   "name": "acf-custom-fields",
+   "desc": "Set up Advanced Custom Fields: field groups, repeaters, flexible content, options pages and template output code."
+  },
+  {
+   "name": "wp-migration-planner",
+   "desc": "Plan and run WordPress site migrations between hosts, including staging to live, domain changes, serialized data handling, DNS cutover and rollback."
+  },
+  {
+   "name": "client-communication",
+   "desc": "Rewrite technical explanations into plain-language updates for non-technical clients. Drafts incident summaries, quotes explanations and polite scope-change emails."
+  },
+  {
+   "name": "sql-query-helper",
+   "desc": "Write and optimise MySQL queries against the WordPress database schema: wp_posts, wp_postmeta, wp_options and WooCommerce order tables, including HPOS."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Help with git branching, resolving merge conflicts, deploying plugin or theme repos, and writing clear commit messages."
+  },
+  {
+   "name": "theme-child-builder",
+   "desc": "Scaffold WordPress child themes and starter themes with correct enqueueing, template overrides and functions.php structure."
+  },
+  {
+   "name": "seo-technical-audit",
+   "desc": "Audit WordPress site SEO: schema markup, sitemaps, canonical tags, redirects, Yoast and Rank Math settings, and crawl issues."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including proposals, reports and formatted letters."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from and generate PDF files. Handles forms, merging and splitting."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Good for quotes, hour trackers and CSV cleanup."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations from an outline, with layouts, speaker notes and consistent styling."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Do multi-source web research on a topic and produce a cited report. Useful for comparing tools, plugins and approaches."
+  },
+  {
+   "name": "invoice-and-quote-writer",
+   "desc": "Draft project quotes, retainer proposals and invoices for freelancers and agencies, with line items, VAT and payment terms."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails, follow-ups and support replies in a chosen tone."
+  },
+  {
+   "name": "regex-helper",
+   "desc": "Build and explain regular expressions for search-replace, redirects and log parsing, with test cases."
+  },
+  {
+   "name": "htaccess-nginx-rules",
+   "desc": "Write and debug .htaccess and nginx rewrite rules, redirects, caching headers and HTTPS enforcement for WordPress hosting."
+  },
+  {
+   "name": "javascript-debugging",
+   "desc": "Debug front-end JavaScript and jQuery issues on WordPress sites, including console errors, AJAX calls and script conflicts."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client site is showing a white screen after i updated elementor and woocommerce this morning, no idea which one did it",
+   "want": [
+    "wordpress-plugin-debugging"
+   ]
+  },
+  {
+   "q": "need a snippet to add a R50 handling fee at checkout only when cart total is under R500",
+   "want": [
+    "woocommerce-snippets"
+   ]
+  },
+  {
+   "q": "payfast ITN keeps coming back as failed on the live site but sandbox works fine",
+   "want": [
+    "woocommerce:payment-gateways",
+    "wordpress-plugin-debugging"
+   ]
+  },
+  {
+   "q": "can u check this function for escaping and nonce problems before i send it to the client",
+   "want": [
+    "php-code-review",
+    "wp-security-hardening"
+   ]
+  },
+  {
+   "q": "site got hacked, there's weird php files in uploads and google is flagging it",
+   "want": [
+    "wp-security-hardening"
+   ]
+  },
+  {
+   "q": "shop page takes 8 seconds to load with 4000 products, what do i do",
+   "want": [
+    "wp-performance-tuning",
+    "sql-query-helper"
+   ]
+  },
+  {
+   "q": "how do i swap the old domain for the new one in the db without breaking serialized stuff",
+   "want": [
+    "wp-cli-helper",
+    "wp-migration-planner"
+   ]
+  },
+  {
+   "q": "i need a custom testimonial block the client can edit in the editor",
+   "want": [
+    "gutenberg-block-dev"
+   ]
+  },
+  {
+   "q": "write me a quote for a 5 page brochure site plus woocommerce with 50 products, in rands incl vat",
+   "want": [
+    "invoice-and-quote-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "client is angry that the checkout broke after their host updated php. help me explain it without sounding like i'm blaming them",
+   "want": [
+    "client-communication",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "moving a site from a shared host to a vps on saturday night, give me a checklist",
+   "want": [
+    "wp-migration-planner"
+   ]
+  },
+  {
+   "q": "merge conflict in functions.php between my branch and the dev branch, how do i sort it out",
+   "want": [
+    "git-workflow"
+   ]
+  },
+  {
+   "q": "redirect all old /shop/product-category/ urls to /product-category/ with 301s",
+   "want": [
+    "htaccess-nginx-rules",
+    "seo-technical-audit"
+   ]
+  },
+  {
+   "q": "query to find all orders with a certain meta key but the site uses HPOS now",
+   "want": [
+    "sql-query-helper"
+   ]
+  },
+  {
+   "q": "jquery ajax add to cart button is doing nothing, console says uncaught typeerror",
+   "want": [
+    "javascript-debugging"
+   ]
+  },
+  {
+   "q": "make me a spreadsheet to track hours per client this month with a total per week",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "compare wp rocket vs litespeed cache vs w3 total cache for woocommerce and give me a sourced writeup",
+   "want": [
+    "deep-research",
+    "wp-performance-tuning"
+   ]
+  },
+  {
+   "q": "client sent a pdf with their brand guidelines, can you pull out the hex colours and fonts",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "set up a repeater for team members with photo, name, role and show it on the about page",
+   "want": [
+    "acf-custom-fields"
+   ]
+  },
+  {
+   "q": "can you go through my last branch diff and tell me if anything looks risky",
+   "want": [
+    "code-review",
+    "php-code-review"
+   ]
+  },
+  {
+   "q": "loadshedding killed my connection halfway through, anyway where were we",
+   "want": []
+  },
+  {
+   "q": "what's the difference between wp_options autoload yes and no, quick one",
+   "want": []
+  },
+  {
+   "q": "morning! coffee first then i'll look at the staging site",
+   "want": []
+  },
+  {
+   "q": "is it spelled 'sanitise' or 'sanitize' in en-za",
+   "want": []
+  },
+  {
+   "q": "my git is a mess today lol, 3 clients all wanting things by friday",
+   "want": []
+  },
+  {
+   "q": "thanks that worked, plugin conflict gone",
+   "want": []
+  },
+  {
+   "q": "how long is the flight from cape town to joburg",
+   "want": []
+  },
+  {
+   "q": "the client keeps saying the site feels slow but honestly i think they just have bad wifi",
+   "want": []
+  },
+  {
+   "q": "do you know what year woocommerce 8 came out",
+   "want": []
+  },
+  {
+   "q": "i'm taking a long weekend, remind me to not touch any production sites on friday",
+   "want": []
+  },
+  {
+   "q": "what time is it in london right now",
+   "want": []
+  },
+  {
+   "q": "my email inbox is out of control",
+   "want": []
+  },
+  {
+   "q": "ok that's the third time this week a plugin update broke something, rant over",
+   "want": []
+  },
+  {
+   "q": "quick sanity check, is 15% vat in south africa",
+   "want": []
+  },
+  {
+   "q": "feeling a bit burnt out on php tbh",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "loadshedding killed my connection halfway through, anyway where were we",
+  "what's the difference between wp_options autoload yes and no, quick one",
+  "morning! coffee first then i'll look at the staging site",
+  "is it spelled 'sanitise' or 'sanitize' in en-za",
+  "my git is a mess today lol, 3 clients all wanting things by friday",
+  "thanks that worked, plugin conflict gone",
+  "how long is the flight from cape town to joburg",
+  "the client keeps saying the site feels slow but honestly i think they just have bad wifi",
+  "do you know what year woocommerce 8 came out",
+  "ok that's the third time this week a plugin update broke something, rant over"
+ ]
+}

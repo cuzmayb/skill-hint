@@ -1,0 +1,275 @@
+{
+ "who": "브랜드 마케팅 팀장 12년차, 화장품 회사. 캠페인 기획서와 보도자료 검토",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and review Word documents with tracked changes, comments, and consistent formatting. Use when working with .docx files such as proposals, briefs, and reports."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations, slide layouts, speaker notes, and templates. Use when creating or modifying .pptx decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, pivot tables, and charts. Use for budgets, trackers, and data sheets in .xlsx or .csv."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and extract content from PDF files, including forms and tables. Use whenever a PDF is involved."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that produces a cited report on a topic, market, or competitor. Use for in-depth investigations that need verified sources."
+  },
+  {
+   "name": "campaign-brief",
+   "desc": "Draft a structured marketing campaign brief covering objective, target audience, key message, channels, KPIs, budget, and timeline."
+  },
+  {
+   "name": "press-release-writer",
+   "desc": "Write and polish press releases (보도자료) with a strong headline, lead paragraph, quotes, boilerplate, and media contact. Follows wire-service style."
+  },
+  {
+   "name": "press-release-review",
+   "desc": "보도자료 초안을 검토해 팩트 오류, 과장 표현, 오탈자, 기사화 가능성을 점검하고 수정안을 제시합니다."
+  },
+  {
+   "name": "ad-claim-checker",
+   "desc": "화장품 광고·표시 문구가 화장품법과 표시광고법 기준에 맞는지 점검합니다. 효능·효과 표현, 최상급 표현, 의약품 오인 표현을 찾아 대체 문구를 제안합니다."
+  },
+  {
+   "name": "cosmetics-regulatory",
+   "desc": "Reference for cosmetics labeling and claims rules (MFDS Korea, EU Cosmetics Regulation, FDA). Checks functional cosmetics claims, ingredient naming (INCI), and required label elements."
+  },
+  {
+   "name": "brand-voice",
+   "desc": "Apply and audit a brand's tone of voice, vocabulary, and style guide across copy. Flags off-brand wording and rewrites text to match."
+  },
+  {
+   "name": "copywriting",
+   "desc": "Write headlines, taglines, product descriptions, and ad copy in multiple tones. Generates variations for A/B testing."
+  },
+  {
+   "name": "카피-다듬기",
+   "desc": "광고 카피, 슬로건, SNS 문구를 타깃과 톤에 맞게 여러 버전으로 다듬어 줍니다."
+  },
+  {
+   "name": "competitor-analysis",
+   "desc": "Analyze competitor brands: positioning, pricing, product lineup, messaging, and campaign activity. Outputs a comparison matrix and gaps."
+  },
+  {
+   "name": "market-research",
+   "desc": "Size markets, segment consumers, and summarize category trends with sources. Useful for beauty and personal care market overviews."
+  },
+  {
+   "name": "consumer-insight",
+   "desc": "소비자 리뷰, 설문 응답, 인터뷰 자료에서 인사이트와 페르소나를 도출합니다. 구매 동기와 불만 요인을 정리합니다."
+  },
+  {
+   "name": "social-media-planner",
+   "desc": "Plan social content calendars for Instagram, YouTube, and TikTok, including post concepts, hashtags, and posting cadence."
+  },
+  {
+   "name": "influencer-brief",
+   "desc": "Create influencer and KOL collaboration briefs with deliverables, do/don't guidelines, disclosure requirements, and approval flow."
+  },
+  {
+   "name": "kpi-dashboard",
+   "desc": "Build marketing performance reports and dashboards from campaign data: reach, CTR, conversion, ROAS, and sales lift. Summarizes results with charts."
+  },
+  {
+   "name": "budget-planner",
+   "desc": "Allocate and track campaign budgets across channels and vendors. Produces spend plans, variance analysis, and forecast tables."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting recordings or rough notes into minutes with decisions, action items, owners, and deadlines."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and reply to professional emails with the right tone, from vendor negotiations to press and agency outreach."
+  },
+  {
+   "name": "translate-localize",
+   "desc": "Translate and localize marketing copy between Korean, English, Japanese, and Chinese while preserving brand tone and local nuance."
+  },
+  {
+   "name": "crisis-comms",
+   "desc": "Prepare crisis communication responses: holding statements, Q&A, escalation steps, and tone guidance for product or PR incidents."
+  },
+  {
+   "name": "media-list",
+   "desc": "Build and maintain press and journalist lists by beat and outlet, and track outreach status and coverage."
+  },
+  {
+   "name": "slide-storyline",
+   "desc": "기획서나 보고용 PPT의 스토리라인을 잡고, 슬라이드별 핵심 메시지와 구성안을 제안합니다."
+  },
+  {
+   "name": "canva-design",
+   "desc": "Create and edit visual designs in Canva such as posters, social posts, and presentations from a brief."
+  },
+  {
+   "name": "proofread-ko",
+   "desc": "한국어 문서의 맞춤법, 띄어쓰기, 문장 호흡, 어색한 번역투를 교정합니다. 보고서와 보도자료 문체에 맞게 다듬습니다."
+  },
+  {
+   "name": "gmail:search",
+   "desc": "Search and read Gmail threads and attachments to find vendor, agency, and press correspondence."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 신제품 보도자료 초안 좀 봐줘. 과장된 표현 없는지랑 기자가 쓸만한지 같이 확인해줘",
+   "want": [
+    "press-release-review"
+   ]
+  },
+  {
+   "q": "'피부 나이 10년 되돌리는 크림'이라는 문구 이대로 써도 되나? 법적으로 걸릴까 봐 걱정",
+   "want": [
+    "ad-claim-checker",
+    "cosmetics-regulatory"
+   ]
+  },
+  {
+   "q": "내년 상반기 립 신제품 런칭 캠페인 기획서 뼈대부터 잡아야 되는데 어떻게 시작하지",
+   "want": [
+    "campaign-brief"
+   ]
+  },
+  {
+   "q": "경쟁사 A브랜드가 이번 달에 뭘 내놨는지, 가격이랑 메시지는 어떤지 한번 정리해줄래요?",
+   "want": [
+    "competitor-analysis",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "올리브영 리뷰 엑셀로 뽑아놨는데 사람들이 뭐 때문에 사고 뭐 때문에 불만인지 알고 싶어",
+   "want": [
+    "consumer-insight",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "대표님 보고용 PPT 만들어야 하는데 장표를 어떤 흐름으로 가야 설득력 있을까요",
+   "want": [
+    "slide-storyline",
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 기획서 워드 파일에 수정 내용 변경 추적으로 남기면서 고쳐줘",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "인플루언서 10명한테 보낼 협업 가이드 만들어야 해. 광고 표기 같은 것도 들어가야 하고",
+   "want": [
+    "influencer-brief"
+   ]
+  },
+  {
+   "q": "지난주 캠페인 결과 데이터 보고 ROAS랑 CTR 정리해서 리포트 만들어줘",
+   "want": [
+    "kpi-dashboard",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "어제 대행사 미팅 녹취 풀어놨는데 결정사항이랑 누가 뭐 하기로 했는지만 뽑아줘",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "제품 불량 이슈가 SNS에서 퍼지기 시작했어. 일단 공식 입장문부터 어떻게 나가야 할지 도와줘",
+   "want": [
+    "crisis-comms"
+   ]
+  },
+  {
+   "q": "이 PDF 시장조사 보고서에서 한국 스킨케어 시장 규모 표만 뽑아줘",
+   "want": [
+    "pdf",
+    "market-research"
+   ]
+  },
+  {
+   "q": "일본 출시용으로 이 슬로건 현지 느낌 살려서 바꿔줄 수 있어?",
+   "want": [
+    "translate-localize",
+    "copywriting"
+   ]
+  },
+  {
+   "q": "다음 달 인스타 콘텐츠 일정 짜야 하는데 주 3회 올린다고 치고 아이디어 좀",
+   "want": [
+    "social-media-planner"
+   ]
+  },
+  {
+   "q": "보도자료 문장이 너무 번역투 같아서 어색한데 읽기 편하게 다듬어줘",
+   "want": [
+    "proofread-ko",
+    "press-release-review"
+   ]
+  },
+  {
+   "q": "우리 브랜드 톤이랑 안 맞는 표현이 이 카피에 있는지 봐줘",
+   "want": [
+    "brand-voice"
+   ]
+  },
+  {
+   "q": "뷰티 담당 기자들 리스트 정리해서 지난번에 누구한테 보냈는지 관리하고 싶어",
+   "want": [
+    "media-list"
+   ]
+  },
+  {
+   "q": "이번 캠페인 예산을 매체별로 나눠서 집행 계획표 만들어줘. 초과된 항목도 보이게",
+   "want": [
+    "budget-planner",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "EU에 수출하려는데 라벨에 꼭 들어가야 하는 성분 표기 규정이 뭔지 정리해줘",
+   "want": [
+    "cosmetics-regulatory",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "에이전시 담당자한테 일정 지연 항의하는 메일인데 너무 세지 않게 써주세요",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "인스타용 이벤트 포스터 시안 하나 뽑아줘. 여름 톤으로",
+   "want": [
+    "canva-design"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까? 회의가 길어져서 배고프다",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 오후 회의 몇 시였지? 기억이 안 나네",
+  "캠페인 얘기 나온 김에, 어제 본 광고 진짜 웃기더라 ㅋㅋ",
+  "보도자료 쓰는 거 너무 지겹다 요즘",
+  "팀원이 갑자기 퇴사한다는데 어떻게 얘기하는 게 좋을까",
+  "엑셀 단축키 중에 셀 병합 단축키 뭐였죠? 갑자기 생각이 안 나서",
+  "한국에서 화장품 수출 1위 국가가 어디야?",
+  "주말에 PDF 말고 책이나 좀 읽어야겠다",
+  "브랜드 이름 짓다가 머리 아파서 잠깐 쉴게요",
+  "경쟁사 사장님 인터뷰 기사 봤는데 인상 깊더라",
+  "슬라이드 넘기다 손목이 아픈데 스트레칭 뭐가 좋아?"
+ ]
+}

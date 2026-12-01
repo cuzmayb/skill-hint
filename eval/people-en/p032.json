@@ -1,0 +1,293 @@
+{
+ "who": "Financial analyst at a UK retailer; uses Claude for variance commentary, Excel formulas and board pack narratives",
+ "skills": [
+  {
+   "name": "xlsx",
+   "desc": "Create, edit and analyze Excel workbooks including formulas, pivot tables, formatting and charts. Use when working with .xlsx or .csv spreadsheet files."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes and consistent styles. Use when producing or revising .docx files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes. Use when creating slide decks or updating existing .pptx files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split and extract text and tables from PDF files. Use when the task involves a PDF document."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and return a cited report. Use for market scans, competitor analysis and questions that need many sources."
+  },
+  {
+   "name": "finance:variance-analysis",
+   "desc": "Break down budget vs actual and prior-period variances into price, volume, mix and timing drivers, and draft the explanatory commentary. Use for monthly management accounts and flash reports."
+  },
+  {
+   "name": "finance:board-pack",
+   "desc": "Draft board and ExCo reporting narratives: executive summary, KPI commentary, risks and outlook. Keeps tone concise and consistent with prior packs."
+  },
+  {
+   "name": "finance:forecast-model",
+   "desc": "Build rolling forecasts and scenario models with driver-based assumptions, sensitivities and best/base/worst cases. Use for reforecasts, LBE and budget builds."
+  },
+  {
+   "name": "finance:journal-entries",
+   "desc": "Prepare accruals, prepayments, reclasses and month-end journals with supporting calculations and balanced debit/credit lines."
+  },
+  {
+   "name": "finance:reconciliation",
+   "desc": "Reconcile ledger balances to sub-ledgers, bank statements and intercompany accounts, and list unmatched items with suggested resolutions."
+  },
+  {
+   "name": "finance:close-checklist",
+   "desc": "Track month-end close tasks, owners, deadlines and dependencies, and flag items at risk of missing the timetable."
+  },
+  {
+   "name": "retail-kpis",
+   "desc": "Calculate and explain retail metrics such as LFL sales, sales density per sq ft, GM%, shrink, basket size, conversion and footfall. Use when analysing store or online trading performance."
+  },
+  {
+   "name": "retail-trading-commentary",
+   "desc": "Write weekly trading commentary for retail: sales vs LY, category performance, weather and promo impacts, and store estate trends."
+  },
+  {
+   "name": "excel-formula-helper",
+   "desc": "Write, debug and explain Excel formulas including XLOOKUP, SUMIFS, INDEX/MATCH, LET, dynamic arrays and array formulas. Use when a formula errors or needs to be built."
+  },
+  {
+   "name": "power-query-m",
+   "desc": "Write and troubleshoot Power Query M code and data transformations for cleaning, appending and merging tables in Excel and Power BI."
+  },
+  {
+   "name": "sql-query-writer",
+   "desc": "Write and optimise SQL for pulling sales, stock and finance data from data warehouses. Explains joins, window functions and aggregations."
+  },
+  {
+   "name": "data-viz-finance",
+   "desc": "Design clear financial charts such as waterfalls, bridges, variance bars and trend lines, with guidance on labelling and colour for board audiences."
+  },
+  {
+   "name": "uk-gaap-ifrs",
+   "desc": "Answer questions on UK GAAP, FRS 102 and IFRS accounting treatment, including IFRS 16 leases, impairment, inventory valuation and revenue recognition."
+  },
+  {
+   "name": "uk-tax-vat",
+   "desc": "Explain UK VAT, corporation tax, business rates and retail-specific tax rules, with pointers to HMRC guidance."
+  },
+  {
+   "name": "margin-bridge",
+   "desc": "Build gross margin and EBITDA bridges between periods, splitting movements into volume, rate, mix, cost price, markdown and FX effects."
+  },
+  {
+   "name": "inventory-analysis",
+   "desc": "Analyse stock levels, weeks of cover, ageing, provisions and stock turn, and highlight slow-moving or overstocked lines."
+  },
+  {
+   "name": "budget-commentary-review",
+   "desc": "Proof-read and tighten finance commentary: check numbers tie to source tables, remove waffle, and fix inconsistent wording."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails and replies, including chasing budget holders and summarising for senior stakeholders."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into minutes with decisions and action owners."
+  },
+  {
+   "name": "annual-report-reader",
+   "desc": "Summarise annual reports and results announcements, pulling out segment data, KPIs, guidance and risk statements for peer benchmarking."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you write the commentary for the P&L variance this month? sales are 2.3m under budget and gross margin is 90bps down, i have the numbers in a table",
+   "want": [
+    "finance:variance-analysis"
+   ]
+  },
+  {
+   "q": "why does my sumifs return 0 when the date column is clearly in range",
+   "want": [
+    "excel-formula-helper",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need to turn these notes into the CFO section for the board pack, keep it to half a page",
+   "want": [
+    "finance:board-pack"
+   ]
+  },
+  {
+   "q": "LFL was +1.8% but total sales +4.2%, how do i explain the gap from new stores",
+   "want": [
+    "retail-kpis",
+    "retail-trading-commentary"
+   ]
+  },
+  {
+   "q": "build me a bridge from last year's gross margin to this year, we had markdown, mix and freight",
+   "want": [
+    "margin-bridge",
+    "data-viz-finance"
+   ]
+  },
+  {
+   "q": "need to accrue for the agency invoice we haven't received, about 45k, what's the journal",
+   "want": [
+    "finance:journal-entries"
+   ]
+  },
+  {
+   "q": "i have two csv exports with different headers that i need to stack and clean every week, is there a way to not do it by hand",
+   "want": [
+    "power-query-m"
+   ]
+  },
+  {
+   "q": "how should we treat the dilapidations provision on the store leases under ifrs 16",
+   "want": [
+    "uk-gaap-ifrs"
+   ]
+  },
+  {
+   "q": "can you check the numbers in this commentary match the table below, i keep finding mismatches",
+   "want": [
+    "budget-commentary-review"
+   ]
+  },
+  {
+   "q": "stock cover on homeware is up to 22 weeks, which lines should i be worried about",
+   "want": [
+    "inventory-analysis"
+   ]
+  },
+  {
+   "q": "draft a reply to the ops director who's disputing his cost centre overspend, polite but firm",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "pull the sales by category and week from the warehouse for the last 13 weeks, tables are sales_fact and dim_product",
+   "want": [
+    "sql-query-writer"
+   ]
+  },
+  {
+   "q": "summarise this PDF of the supplier's results, mainly interested in their guidance",
+   "want": [
+    "pdf",
+    "annual-report-reader"
+   ]
+  },
+  {
+   "q": "turn this into a 6 slide deck for exco, trading update and risks",
+   "want": [
+    "pptx",
+    "finance:board-pack"
+   ]
+  },
+  {
+   "q": "do a reforecast scenario if consumer demand drops 3% in Q4, with a downside and upside",
+   "want": [
+    "finance:forecast-model"
+   ]
+  },
+  {
+   "q": "the bank rec is out by 1,240.55 and i can't find it, here's the listing",
+   "want": [
+    "finance:reconciliation",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what's the deadline list look like for period 9 close, who is behind",
+   "want": [
+    "finance:close-checklist"
+   ]
+  },
+  {
+   "q": "does the new delivery charge change our vat position",
+   "want": [
+    "uk-tax-vat"
+   ]
+  },
+  {
+   "q": "find out how Next and M&S are talking about margin guidance for the year and give me a short report with sources",
+   "want": [
+    "deep-research",
+    "annual-report-reader"
+   ]
+  },
+  {
+   "q": "make the cost bridge chart look less ugly, labels overlap and the colours are all over",
+   "want": [
+    "data-viz-finance",
+    "dataviz"
+   ]
+  },
+  {
+   "q": "turn the rough notes from today's budget review into minutes with actions",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "morning, have you seen the weather forecast for the weekend",
+   "want": []
+  },
+  {
+   "q": "ugh month end again, coffee needed",
+   "want": []
+  },
+  {
+   "q": "what does LFL stand for exactly",
+   "want": []
+  },
+  {
+   "q": "thanks that worked",
+   "want": []
+  },
+  {
+   "q": "is it normal that excel keeps crashing when i open the shared workbook, probably just the network",
+   "want": []
+  },
+  {
+   "q": "i'm off friday so the board pack is going to someone else this month",
+   "want": []
+  },
+  {
+   "q": "what's the capital of australia, pub quiz tomorrow",
+   "want": []
+  },
+  {
+   "q": "my manager said the budget meeting got moved to 3pm",
+   "want": []
+  },
+  {
+   "q": "just got an email about a new forecast template from the group team, will read later",
+   "want": []
+  },
+  {
+   "q": "how long is a typical lunch break in the uk, asking for a colleague",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "morning, have you seen the weather forecast for the weekend",
+  "ugh month end again, coffee needed",
+  "what does LFL stand for exactly",
+  "thanks that worked",
+  "is it normal that excel keeps crashing when i open the shared workbook, probably just the network",
+  "i'm off friday so the board pack is going to someone else this month",
+  "what's the capital of australia, pub quiz tomorrow",
+  "my manager said the budget meeting got moved to 3pm",
+  "just got an email about a new forecast template from the group team, will read later",
+  "how long is a typical lunch break in the uk, asking for a colleague"
+ ]
+}

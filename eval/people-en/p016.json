@@ -1,0 +1,257 @@
+{
+ "who": "Senior UX designer at a US health-tech company; uses Claude to synthesise user interview notes, write microcopy and draft design critiques",
+ "skills": [
+  {
+   "name": "interview-synthesis",
+   "desc": "Turns raw user interview notes and transcripts into themes, affinity clusters, insight statements and quotes with evidence. Use when synthesising qualitative research across participants."
+  },
+  {
+   "name": "affinity-mapping",
+   "desc": "Groups sticky-note style observations into clusters and labels each cluster with a theme. Produces a hierarchy from raw observations up to insights."
+  },
+  {
+   "name": "persona-builder",
+   "desc": "Creates research-based personas and proto-personas from interview data, including goals, pain points, behaviours and context of use."
+  },
+  {
+   "name": "journey-mapper",
+   "desc": "Builds customer journey maps with stages, actions, thoughts, emotions and opportunity areas from research notes or a described flow."
+  },
+  {
+   "name": "ux-microcopy",
+   "desc": "Writes and edits interface text such as buttons, labels, error messages, empty states, tooltips and confirmation dialogs. Follows a defined voice and keeps strings short."
+  },
+  {
+   "name": "content-style-guide",
+   "desc": "Applies a content style guide for tone, voice, terminology and capitalisation across product copy. Flags inconsistent terms and suggests approved wording."
+  },
+  {
+   "name": "plain-language-health",
+   "desc": "Rewrites clinical and medical text at a 6th to 8th grade reading level for patients, with readability scoring. Keeps meaning accurate and avoids jargon."
+  },
+  {
+   "name": "design-critique",
+   "desc": "Drafts structured design critiques of screens, flows or prototypes covering hierarchy, clarity, consistency and usability, with specific actionable feedback."
+  },
+  {
+   "name": "heuristic-evaluation",
+   "desc": "Runs a Nielsen-style heuristic evaluation of an interface description or screenshots and rates each issue by severity."
+  },
+  {
+   "name": "accessibility-audit",
+   "desc": "Checks designs and copy against WCAG 2.2 AA: contrast, focus order, labels, alt text, target size, and screen reader behaviour. Lists failures with fixes."
+  },
+  {
+   "name": "hipaa-compliance-check",
+   "desc": "Reviews research artefacts and product flows for PHI exposure and HIPAA concerns, such as identifiable patient details in notes, recordings and screenshots."
+  },
+  {
+   "name": "research-plan",
+   "desc": "Drafts a UX research plan with goals, research questions, method, participants, screener, timeline and risks."
+  },
+  {
+   "name": "discussion-guide",
+   "desc": "Writes moderated interview and usability test discussion guides with warm-up, tasks, probes and wrap-up questions that avoid leading the participant."
+  },
+  {
+   "name": "survey-design",
+   "desc": "Designs survey questionnaires with unbiased wording, scales, skip logic and analysis notes. Includes SUS and NPS templates."
+  },
+  {
+   "name": "usability-report",
+   "desc": "Compiles usability test findings into a report with task success, severity-rated issues, quotes and recommended fixes."
+  },
+  {
+   "name": "figma:design-handoff",
+   "desc": "Prepares design specs and handoff notes for engineers from Figma frames, including states, spacing, redlines and edge cases."
+  },
+  {
+   "name": "figma:design-system-audit",
+   "desc": "Audits a Figma file for component usage, detached instances, token drift and naming inconsistencies against the design system."
+  },
+  {
+   "name": "design-principles-writer",
+   "desc": "Helps a team draft and refine product design principles with examples and anti-examples."
+  },
+  {
+   "name": "ux-writing-localization",
+   "desc": "Prepares UI strings for translation: removes concatenation, adds context notes for translators, and checks text expansion."
+  },
+  {
+   "name": "stakeholder-readout",
+   "desc": "Turns research findings into a concise readout for product, engineering and executives, leading with decisions and recommended next steps."
+  },
+  {
+   "name": "prd-review",
+   "desc": "Reviews product requirement docs for gaps, ambiguity and missing user needs, and gives feedback from a design perspective."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with headings, tables, comments and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, fill forms, merge and split documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and images."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets, formulas, pivot-style summaries and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs a multi-step web research task and returns a cited report. Use for competitive analysis, literature scans and market questions."
+  },
+  {
+   "name": "competitive-teardown",
+   "desc": "Analyses competitor products and flows, comparing features, patterns and UX approaches in a side-by-side table."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Cleans up meeting transcripts into summaries, decisions, action items and owners."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i have 9 interview transcripts from nurses using our scheduling tool, can you pull out the main themes with quotes",
+   "want": [
+    "interview-synthesis",
+    "affinity-mapping"
+   ]
+  },
+  {
+   "q": "need a button label and error msg for when a patient's insurance verification fails. keep it under 40 chars for the button",
+   "want": [
+    "ux-microcopy"
+   ]
+  },
+  {
+   "q": "can you rewrite this lab result explanation so a regular person w/o a medical background gets it",
+   "want": [
+    "plain-language-health"
+   ]
+  },
+  {
+   "q": "here's the new medication reminder flow, tell me what's wrong with it before i show the team tmrw",
+   "want": [
+    "design-critique",
+    "heuristic-evaluation"
+   ]
+  },
+  {
+   "q": "run a heuristic eval on the intake form screens, severity ratings pls",
+   "want": [
+    "heuristic-evaluation"
+   ]
+  },
+  {
+   "q": "does this screen pass AA? the grey helper text on white looks light to me",
+   "want": [
+    "accessibility-audit"
+   ]
+  },
+  {
+   "q": "my notes from the patient call have names and a DOB in them, is it ok to paste into the shared research repo?",
+   "want": [
+    "hipaa-compliance-check"
+   ]
+  },
+  {
+   "q": "write a discussion guide for 45 min sessions with caregivers managing a parent's diabetes, don't want to lead them",
+   "want": [
+    "discussion-guide"
+   ]
+  },
+  {
+   "q": "draft the research plan for the q1 portal redesign study, 8 participants, 3 weeks",
+   "want": [
+    "research-plan"
+   ]
+  },
+  {
+   "q": "we have sticky notes from yesterday's workshop, group them somehow and name the groups",
+   "want": [
+    "affinity-mapping"
+   ]
+  },
+  {
+   "q": "make a persona for the 'newly diagnosed' segment using these interviews",
+   "want": [
+    "persona-builder"
+   ]
+  },
+  {
+   "q": "map out what a patient goes through from getting a referral to the first appointment, where do they get frustrated",
+   "want": [
+    "journey-mapper"
+   ]
+  },
+  {
+   "q": "dev is asking for specs on the new appointment card, states, spacing, edge cases etc",
+   "want": [
+    "figma:design-handoff"
+   ]
+  },
+  {
+   "q": "our figma file is a mess, half the buttons are detached from the library. can you check",
+   "want": [
+    "figma:design-system-audit"
+   ]
+  },
+  {
+   "q": "need to build a deck for the exec team on the usability test results, 10 slides max",
+   "want": [
+    "pptx",
+    "stakeholder-readout",
+    "usability-report"
+   ]
+  },
+  {
+   "q": "can you look at how Teladoc and Hims handle the booking flow and compare them to ours",
+   "want": [
+    "competitive-teardown",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "i need these strings ready for the spanish translation, some are glued together in code",
+   "want": [
+    "ux-writing-localization"
+   ]
+  },
+  {
+   "q": "summarise this pdf of the 2025 NNg report on telehealth usability, pull out the key stats",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "put the SUS scores from the 12 participants in a sheet and give me the average and a chart",
+   "want": [
+    "xlsx",
+    "survey-design"
+   ]
+  },
+  {
+   "q": "read this PRD and tell me what a designer would want clarified before we start",
+   "want": [
+    "prd-review"
+   ]
+  }
+ ],
+ "nothing": [
+  "morning! long week, so glad it's friday",
+  "what's the difference between a modal and a dialog, honestly never remember",
+  "my interview with the cardiologist ran over so i'm a bit behind today",
+  "how many days until the end of the quarter",
+  "ok thanks that's what i needed",
+  "i like the tone of that last answer, bit more casual than usual",
+  "who coined the term 'dark patterns'",
+  "the figma plugin keeps crashing on my laptop, any idea what to restart",
+  "i think the survey went fine, response rate was ok",
+  "what's a good name for a golden retriever puppy, my sister just got one"
+ ]
+}

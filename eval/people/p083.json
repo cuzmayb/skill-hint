@@ -1,0 +1,307 @@
+{
+ "who": "품질관리(QC) 담당자, 자동차 부품 공장. 부적합 보고서와 8D 리포트 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, headers/footers and tracked changes. Use when the user wants a report, memo or form as a Word file."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot-style summaries, conditional formatting and charts. Use for data tables, trackers and calculations in .xlsx files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and charts. Use when the user needs slides for a meeting or review."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split and fill PDF files; extract text and tables from them. Use for any task where a PDF is the input or the output."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited summary of findings. Use for market, technical or regulatory investigations that need many sources."
+  },
+  {
+   "name": "8d-report",
+   "desc": "Draft an 8D problem-solving report (D0-D8) from raw defect information. Structures containment, root cause, corrective action and prevention steps in customer-ready form."
+  },
+  {
+   "name": "ncr-writer",
+   "desc": "부적합 보고서(NCR) 작성 도우미. 부적합 내용, 발생 수량, 격리 조치, 처리 방안(폐기/재작업/특채)을 양식에 맞춰 정리한다."
+  },
+  {
+   "name": "fishbone-5why",
+   "desc": "Root cause analysis helper using Ishikawa (fishbone) diagrams and 5-Why chains. Guides the user through man, machine, material, method, measurement and environment causes."
+  },
+  {
+   "name": "rca-toolkit",
+   "desc": "Run structured root cause analysis for manufacturing defects using Pareto, 5-Why, fault tree and is/is-not comparison. Suggests which tool fits the data at hand."
+  },
+  {
+   "name": "spc-control-chart",
+   "desc": "Compute and plot SPC control charts (X-bar/R, I-MR, p, np, c, u) from measurement data, and flag out-of-control points using Western Electric rules."
+  },
+  {
+   "name": "cpk-calculator",
+   "desc": "공정능력지수(Cp, Cpk, Pp, Ppk) 계산 및 해석. 규격 상하한과 측정 데이터를 넣으면 정규성 검정과 함께 결과를 해석해 준다."
+  },
+  {
+   "name": "msa-gauge-rr",
+   "desc": "Measurement system analysis: Gauge R&R (ANOVA and average-range), bias, linearity and attribute agreement. Produces a table and verdict per AIAG MSA guidance."
+  },
+  {
+   "name": "fmea-builder",
+   "desc": "Build and update process and design FMEA worksheets with severity, occurrence, detection ratings and RPN or AIAG-VDA action priority. Links failure modes to control plan items."
+  },
+  {
+   "name": "control-plan",
+   "desc": "Generate a control plan from a PFMEA and process flow, listing characteristics, specs, measurement methods, sample size and reaction plans."
+  },
+  {
+   "name": "ppap-package",
+   "desc": "Assemble PPAP submission documents for automotive customers: PSW, dimensional results, material certs, process flow and control plan checklists by submission level."
+  },
+  {
+   "name": "iatf-16949-audit",
+   "desc": "IATF 16949 및 VDA 6.3 내부 심사 체크리스트와 심사 결과 보고서 작성을 돕는다. 조항별 증빙 요구사항과 부적합 등급 판정을 정리한다."
+  },
+  {
+   "name": "apqp-planner",
+   "desc": "Plan APQP phases with timelines, deliverables and gate reviews for new automotive part launches. Tracks open items per phase."
+  },
+  {
+   "name": "incoming-inspection",
+   "desc": "Create incoming inspection plans and AQL sampling tables (ISO 2859-1 / ANSI Z1.4) and record accept/reject decisions for supplier lots."
+  },
+  {
+   "name": "supplier-scar",
+   "desc": "Write supplier corrective action requests (SCAR) and track supplier responses, due dates and effectiveness verification."
+  },
+  {
+   "name": "drawing-gdt-reader",
+   "desc": "Interpret engineering drawings: GD&T symbols, datums, tolerance stacks and surface finish callouts. Helps turn drawing requirements into inspection characteristics."
+  },
+  {
+   "name": "cmm-report-analyzer",
+   "desc": "CMM 측정 결과 파일(CSV/PDF)을 읽어 공차 이탈 항목을 추리고 요약표를 만든다. 형상공차와 치수 결과를 구분해서 보여 준다."
+  },
+  {
+   "name": "customer-complaint-log",
+   "desc": "Log and triage customer complaints and field returns, classify severity, assign owners and track containment and closure dates in a spreadsheet."
+  },
+  {
+   "name": "quality-kpi-dashboard",
+   "desc": "Build monthly quality dashboards: PPM, scrap rate, first pass yield, COPQ and customer complaint trends, as charts and a summary page."
+  },
+  {
+   "name": "work-instruction",
+   "desc": "작업표준서(SOP/WI)와 검사 기준서를 사진 설명, 주의사항, 판정 기준을 포함해 작성하고 개정 이력을 관리한다."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate technical and quality documents between Korean and English, keeping automotive and QMS terminology consistent. Good for customer-facing reports."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails and replies in Korean or English, with tone options for customers, suppliers and internal teams."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "회의록 작성. 녹취나 메모를 입력하면 안건, 결정사항, 담당자, 기한(Action Item) 형식으로 정리한다."
+  },
+  {
+   "name": "calibration-tracker",
+   "desc": "Track gauge and instrument calibration schedules, due dates and certificates, and generate overdue alerts and calibration history records."
+  },
+  {
+   "name": "lot-traceability",
+   "desc": "Trace a defective lot back through material, process and shipment records to define containment scope and affected quantities."
+  }
+ ],
+ "cases": [
+  {
+   "q": "오늘 라인에서 브라켓 용접 불량 30개 나왔는데 부적합 보고서 양식에 맞춰서 정리해줘",
+   "want": [
+    "ncr-writer"
+   ]
+  },
+  {
+   "q": "고객사에서 클레임 들어왔어. 8D 써야 하는데 D3 임시조치부터 어떻게 채울지 같이 잡아줘",
+   "want": [
+    "8d-report"
+   ]
+  },
+  {
+   "q": "이 불량이 왜 났는지 원인을 체계적으로 파고들고 싶은데, 사람 설비 자재 방법 이런 식으로 나눠서 볼 수 있을까요",
+   "want": [
+    "fishbone-5why",
+    "rca-toolkit"
+   ]
+  },
+  {
+   "q": "샤프트 외경 측정 데이터 50개 있는데 Cpk 얼마 나오는지 봐줘. 규격은 12.00±0.05",
+   "want": [
+    "cpk-calculator"
+   ]
+  },
+  {
+   "q": "X-bar R 관리도 그려줘. 연속 7점 한쪽으로 쏠린 거 있는지도 확인해줘",
+   "want": [
+    "spc-control-chart"
+   ]
+  },
+  {
+   "q": "게이지 R&R 돌려야 하는데 측정자 3명, 부품 10개, 반복 3회 데이터 엑셀에 있어요",
+   "want": [
+    "msa-gauge-rr",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "신규 부품 PFMEA 새로 만들어야 하는데 공정 흐름도는 있어. 심각도 발생도 검출도 매겨서 표로 줘",
+   "want": [
+    "fmea-builder"
+   ]
+  },
+  {
+   "q": "PFMEA 기준으로 관리계획서 뽑아줘. 반응계획까지 들어가게",
+   "want": [
+    "control-plan"
+   ]
+  },
+  {
+   "q": "다음 달 고객사 심사 대비해서 내부 심사 체크리스트 만들어야 돼. 조항별로",
+   "want": [
+    "iatf-16949-audit"
+   ]
+  },
+  {
+   "q": "협력업체에서 들어온 로트가 치수 불량이라 반품하려는데 시정조치 요구서 써서 보내야 해",
+   "want": [
+    "supplier-scar",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "입고 검사 샘플링 몇 개 뽑아야 돼? 로트 크기 1250, 검사수준 II",
+   "want": [
+    "incoming-inspection"
+   ]
+  },
+  {
+   "q": "CMM 결과 CSV 열어서 공차 벗어난 항목만 뽑아줘",
+   "want": [
+    "cmm-report-analyzer"
+   ]
+  },
+  {
+   "q": "도면에 있는 위치도랑 데이텀 기호 해석이 헷갈려서 그런데 검사항목으로 풀어줘",
+   "want": [
+    "drawing-gdt-reader"
+   ]
+  },
+  {
+   "q": "이번 달 PPM이랑 스크랩률 추이 한 장짜리로 정리해서 월간 품질회의에 쓸 거야",
+   "want": [
+    "quality-kpi-dashboard",
+    "pptx"
+   ]
+  },
+  {
+   "q": "어제 회의 내용 메모해둔 거 있는데 액션아이템 담당자랑 기한 넣어서 정리 좀",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "고객한테 보낼 8D 영문 버전 필요해. 한글 초안 번역해줘, 용어는 자동차 쪽으로 맞춰서",
+   "want": [
+    "translate-ko-en",
+    "8d-report"
+   ]
+  },
+  {
+   "q": "불량 나온 로트 어디서부터 어디까지 출하됐는지 추적해서 격리 범위 정해야 해",
+   "want": [
+    "lot-traceability"
+   ]
+  },
+  {
+   "q": "검사용 마이크로미터 교정 만료일 언제인지 쭉 보고 싶어요. 지난 것 있으면 알려주고",
+   "want": [
+    "calibration-tracker"
+   ]
+  },
+  {
+   "q": "PPAP 레벨 3 제출해야 하는데 뭐 준비해야 하는지 체크리스트 줘",
+   "want": [
+    "ppap-package"
+   ]
+  },
+  {
+   "q": "이 PDF 성적서에서 표만 뽑아서 엑셀로 옮기고 싶어",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "IATF 개정 사항이 우리 같은 1차 협력사한테 어떤 영향 있는지 자료 찾아서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "방금 8D 파일 저장했어?",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹을까 오늘 비도 오는데",
+   "want": []
+  },
+  {
+   "q": "Cpk 1.33 기준이 어디서 나온 숫자인지 그냥 궁금해서. 간단히만 알려줘",
+   "want": []
+  },
+  {
+   "q": "어제 부적합 건 때문에 야근했더니 피곤하네ㅠ",
+   "want": []
+  },
+  {
+   "q": "고객 클레임 많이 들어오는 달엔 원래 다들 이렇게 정신없는 거야?",
+   "want": []
+  },
+  {
+   "q": "관리도 영어로 뭐라고 해? control chart 맞지?",
+   "want": []
+  },
+  {
+   "q": "공장 내일 휴무야? 달력 보니까 헷갈리네",
+   "want": []
+  },
+  {
+   "q": "우리 팀 막내가 오늘 첫 출근인데 뭐 챙겨줄 거 없을까",
+   "want": []
+  },
+  {
+   "q": "서랍에 있던 옛날 작업표준서 파일 이름 뭐였지 기억이 안 나네",
+   "want": []
+  },
+  {
+   "q": "이 스프레드시트 너무 느려서 짜증나. 엑셀 말고 다른 프로그램 쓰는 게 나을까?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "방금 8D 파일 저장했어?",
+  "점심 뭐 먹을까 오늘 비도 오는데",
+  "Cpk 1.33 기준이 어디서 나온 숫자인지 그냥 궁금해서. 간단히만 알려줘",
+  "어제 부적합 건 때문에 야근했더니 피곤하네ㅠ",
+  "고객 클레임 많이 들어오는 달엔 원래 다들 이렇게 정신없는 거야?",
+  "관리도 영어로 뭐라고 해? control chart 맞지?",
+  "공장 내일 휴무야? 달력 보니까 헷갈리네",
+  "우리 팀 막내가 오늘 첫 출근인데 뭐 챙겨줄 거 없을까",
+  "서랍에 있던 옛날 작업표준서 파일 이름 뭐였지 기억이 안 나네",
+  "이 스프레드시트 너무 느려서 짜증나. 엑셀 말고 다른 프로그램 쓰는 게 나을까?"
+ ]
+}

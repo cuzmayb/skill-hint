@@ -1,0 +1,302 @@
+{
+ "who": "보험설계사 50대. 약관 쉬운 말 설명과 고객 안내 문자 작성",
+ "skills": [
+  {
+   "name": "insurance-clause-explainer",
+   "desc": "Rewrites insurance policy terms and conditions (약관) into plain language for lay customers. Highlights coverage scope, exclusions, waiting periods, and claim conditions."
+  },
+  {
+   "name": "고객-안내문자",
+   "desc": "보험 고객에게 보내는 안내 문자(갱신, 납입 안내, 청구 방법, 생일·기념일 인사)를 짧고 정중한 톤으로 작성합니다. 글자 수 제한(SMS/LMS)을 고려합니다."
+  },
+  {
+   "name": "claim-guide-writer",
+   "desc": "Creates step-by-step insurance claim guides listing required documents, submission channels, and typical processing times for a given claim type."
+  },
+  {
+   "name": "coverage-gap-analyzer",
+   "desc": "Reviews a customer's existing policies and flags overlapping or missing coverage across life, health, accident, and cancer insurance."
+  },
+  {
+   "name": "보장분석-리포트",
+   "desc": "고객이 가입한 보험 증권을 보고 보장 내용을 정리해 한눈에 보이는 보장 분석표를 만듭니다. 부족한 담보와 중복 담보를 표시합니다."
+  },
+  {
+   "name": "policy-comparison-table",
+   "desc": "Builds side-by-side comparison tables of insurance products: premiums, coverage limits, riders, surrender values, and renewal terms."
+  },
+  {
+   "name": "renewal-reminder-planner",
+   "desc": "Tracks policy renewal and premium due dates and drafts timed reminder schedules and messages for each customer."
+  },
+  {
+   "name": "customer-consultation-notes",
+   "desc": "Turns rough consultation notes into structured customer records: needs, family situation, budget, objections, and next follow-up actions."
+  },
+  {
+   "name": "kakao-message-drafter",
+   "desc": "Drafts short KakaoTalk-style messages with a warm, conversational tone for greetings, follow-ups, and event invitations."
+  },
+  {
+   "name": "insurance-glossary",
+   "desc": "Explains insurance jargon such as 면책기간, 감액, 해지환급금, 갱신형 vs 비갱신형 with simple everyday analogies."
+  },
+  {
+   "name": "고지의무-체크리스트",
+   "desc": "가입 전 고지의무(병력, 직업, 운전 여부 등) 항목을 고객이 이해하기 쉽게 풀어 설명하고 누락 방지용 체크리스트를 만듭니다."
+  },
+  {
+   "name": "insurance-faq-builder",
+   "desc": "Generates FAQ sheets for common customer questions about a product, including cancellation, loans against policy, and claims disputes."
+  },
+  {
+   "name": "sales-script-coach",
+   "desc": "Writes and refines consultation scripts and objection-handling lines for first meetings, phone calls, and referrals."
+  },
+  {
+   "name": "referral-outreach",
+   "desc": "Creates polite outreach and thank-you messages for referral customers and tracks warm-lead follow-up cadence."
+  },
+  {
+   "name": "customer-birthday-greetings",
+   "desc": "Produces seasonal and personal greeting messages (설날, 추석, birthdays) tailored to customer age and relationship."
+  },
+  {
+   "name": "regulation-checker",
+   "desc": "Checks drafted customer messages and brochures against Korean insurance sales rules to avoid misleading or exaggerated claims (불완전판매 방지)."
+  },
+  {
+   "name": "health-insurance-medical-terms",
+   "desc": "Translates diagnosis names, surgery codes, and hospitalization terms into plain explanations to help judge claim eligibility."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and produces a cited report. Useful for market trends, regulation changes, and product background."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents including letters, proposals, and customer handouts."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, and annotate PDF files such as policy documents and application forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build PowerPoint presentations with clean layouts for seminars and customer briefings."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, tables, and charts for customer lists and premium calculations."
+  },
+  {
+   "name": "customer-crm-sheet",
+   "desc": "Maintains a customer contact tracker in a spreadsheet: last contact date, policy status, birthday, and next action reminders."
+  },
+  {
+   "name": "카드뉴스-제작",
+   "desc": "보험 상식이나 이벤트 안내를 카드뉴스 형식의 짧은 슬라이드 문구와 구성으로 만들어 SNS에 올릴 수 있게 합니다."
+  },
+  {
+   "name": "blog-post-writer",
+   "desc": "Writes SEO-friendly blog posts and newsletters explaining insurance topics for general readers."
+  },
+  {
+   "name": "annuity-pension-simulator",
+   "desc": "Explains pension and annuity products with simple payout scenarios, tax treatment, and retirement-income comparisons."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translates between Korean and English, handling insurance documents for foreign residents and overseas clients."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 약관에 있는 '면책기간'이 뭔지 어르신 고객님이 이해하시게 쉽게 풀어줘",
+   "want": [
+    "insurance-clause-explainer",
+    "insurance-glossary"
+   ]
+  },
+  {
+   "q": "내일 보험료 납입일인 고객님들께 보낼 문자 하나 써줘. 너무 딱딱하지 않게",
+   "want": [
+    "고객-안내문자",
+    "renewal-reminder-planner"
+   ]
+  },
+  {
+   "q": "갱신형이랑 비갱신형 차이를 할머니도 알아듣게 비유로 설명해줘",
+   "want": [
+    "insurance-glossary",
+    "insurance-clause-explainer"
+   ]
+  },
+  {
+   "q": "김 사장님 암보험 청구하려는데 뭘 챙겨서 어디로 내야 하는지 정리 좀",
+   "want": [
+    "claim-guide-writer"
+   ]
+  },
+  {
+   "q": "고객이 가입한 보험 3개 증권 올려둘게 겹치는 거랑 빠진 거 보고 싶어",
+   "want": [
+    "coverage-gap-analyzer",
+    "보장분석-리포트",
+    "pdf"
+   ]
+  },
+  {
+   "q": "A사 B사 실손 두 상품 보험료랑 특약 한 장에 비교해서 보여줘",
+   "want": [
+    "policy-comparison-table",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "추석 때 보낼 인사 문자 연령대별로 몇 개 만들어줘",
+   "want": [
+    "customer-birthday-greetings",
+    "고객-안내문자",
+    "kakao-message-drafter"
+   ]
+  },
+  {
+   "q": "오늘 상담한 내용 메모 엉망인데 고객 기록으로 깔끔하게 정리해줘",
+   "want": [
+    "customer-consultation-notes"
+   ]
+  },
+  {
+   "q": "이번 달 생일인 고객 누구누구인지 뽑아서 연락할 사람 표로 만들어줘",
+   "want": [
+    "customer-crm-sheet",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "'비싸서 생각해볼게요' 하는 고객한테 뭐라고 답하면 좋을까",
+   "want": [
+    "sales-script-coach"
+   ]
+  },
+  {
+   "q": "이번에 쓴 안내문 혹시 과장 광고처럼 보이는 부분 있나 봐줘",
+   "want": [
+    "regulation-checker"
+   ]
+  },
+  {
+   "q": "고객이 진단서에 '상세불명의 간질환' 이렇게 나왔다는데 이게 무슨 뜻이야?",
+   "want": [
+    "health-insurance-medical-terms"
+   ]
+  },
+  {
+   "q": "소개해주신 분께 감사 인사 어떻게 드리면 좋을지 문구 좀",
+   "want": [
+    "referral-outreach",
+    "kakao-message-drafter"
+   ]
+  },
+  {
+   "q": "가입할 때 말해야 하는 병력 같은 거 고객한테 빠뜨리지 않게 체크할 목록 만들어줘",
+   "want": [
+    "고지의무-체크리스트"
+   ]
+  },
+  {
+   "q": "올해 바뀐 보험업법이나 금융당국 규제 동향 조사해서 보고서로 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "주말 고객 세미나 때 쓸 PPT 만들어야 해. 주제는 노후 연금 준비",
+   "want": [
+    "pptx",
+    "annuity-pension-simulator"
+   ]
+  },
+  {
+   "q": "인스타에 올릴 치아보험 상식 카드뉴스 문구 5장 분량으로",
+   "want": [
+    "카드뉴스-제작",
+    "blog-post-writer"
+   ]
+  },
+  {
+   "q": "해지하면 얼마 돌려받는지 고객이 자꾸 물어보는데 FAQ 한 장 만들어줘",
+   "want": [
+    "insurance-faq-builder",
+    "insurance-glossary"
+   ]
+  },
+  {
+   "q": "베트남에서 오신 고객님께 보낼 보험 안내문을 영어로 바꿔줘",
+   "want": [
+    "translate-ko-en",
+    "고객-안내문자"
+   ]
+  },
+  {
+   "q": "60세부터 월 얼마 받는지 시뮬레이션해서 간단히 설명해줄 수 있어?",
+   "want": [
+    "annuity-pension-simulator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "오늘 점심 뭐 먹을까 추천 좀",
+   "want": []
+  },
+  {
+   "q": "요즘 허리가 아파서 병원 가야 하나 고민이야",
+   "want": []
+  },
+  {
+   "q": "다음 주 월요일이 며칠이지?",
+   "want": []
+  },
+  {
+   "q": "우리 고객 중에 한 분이 어제 또 전화하셨어. 하소연만 한 시간 들었네",
+   "want": []
+  },
+  {
+   "q": "보험 일 오래 하다 보니 좀 지친다. 응원 한마디만 해줘",
+   "want": []
+  },
+  {
+   "q": "한국 기준금리 지금 몇 퍼센트야?",
+   "want": []
+  },
+  {
+   "q": "어제 본 드라마 결말 어땠는지 아는 사람?",
+   "want": []
+  },
+  {
+   "q": "엑셀 단축키 중에 제일 자주 쓰는 거 뭐였더라 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "카톡 폰트 크기 바꾸는 법 알려줘",
+   "want": []
+  },
+  {
+   "q": "손주 생일 선물로 뭐가 좋을까",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까 추천 좀",
+  "요즘 허리가 아파서 병원 가야 하나 고민이야",
+  "다음 주 월요일이 며칠이지?",
+  "우리 고객 중에 한 분이 어제 또 전화하셨어. 하소연만 한 시간 들었네",
+  "보험 일 오래 하다 보니 좀 지친다. 응원 한마디만 해줘",
+  "한국 기준금리 지금 몇 퍼센트야?",
+  "어제 본 드라마 결말 어땠는지 아는 사람?",
+  "엑셀 단축키 중에 제일 자주 쓰는 거 뭐였더라 그냥 궁금해서",
+  "카톡 폰트 크기 바꾸는 법 알려줘",
+  "손주 생일 선물로 뭐가 좋을까"
+ ]
+}

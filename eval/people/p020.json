@@ -1,0 +1,262 @@
+{
+ "who": "모션그래픽 디자이너 3년차. 스크립트(After Effects 익스프레션) 작성 도움을 받음",
+ "skills": [
+  {
+   "name": "after-effects-expressions",
+   "desc": "Write and debug After Effects expressions (JavaScript engine) for properties like position, scale, opacity, and effect controls. Covers wiggle, loopOut, linear/ease interpolation, valueAtTime, and time-based motion."
+  },
+  {
+   "name": "ae-expression-debugger",
+   "desc": "애프터이펙트 익스프레션 에러 메시지를 읽고 원인을 찾아 고쳐 줍니다. 'Expression disabled', undefined 오류, 레이어 이름 참조 문제 등을 점검합니다."
+  },
+  {
+   "name": "ae-scripting-extendscript",
+   "desc": "Create ExtendScript (.jsx) and ScriptUI panels that automate After Effects: batch rename layers, precompose, import footage, build comps, and render queue tasks."
+  },
+  {
+   "name": "ae-layer-batch-tools",
+   "desc": "Scripts for bulk operations on selected layers in After Effects: offset start times, sequence layers, relink footage, apply presets, and set markers from a CSV."
+  },
+  {
+   "name": "motion-easing-curves",
+   "desc": "Design and explain easing and speed graph choices for animation. Provides cubic-bezier values, overshoot and bounce formulas, and AE keyframe influence/speed settings."
+  },
+  {
+   "name": "motion-storyboard",
+   "desc": "모션그래픽 스토리보드와 스타일프레임 기획을 도와줍니다. 컷 구성, 타이밍, 전환 방식, 콘티 설명 문서를 정리합니다."
+  },
+  {
+   "name": "lottie-export-guide",
+   "desc": "Prepare After Effects compositions for Lottie export with Bodymovin. Lists supported features, common unsupported effects, and optimization tips for JSON file size."
+  },
+  {
+   "name": "cinema4d-redshift-helper",
+   "desc": "Assist with Cinema 4D scenes and Redshift rendering: material setup, lighting, noise reduction, render settings, and Xpresso or Python tags."
+  },
+  {
+   "name": "color-palette-generator",
+   "desc": "Generate harmonious color palettes from a brand, mood, or reference image. Outputs HEX/RGB values, contrast checks, and gradient suggestions."
+  },
+  {
+   "name": "typography-pairing",
+   "desc": "Suggest font pairings and type hierarchy for titles, lower thirds, and captions. Considers legibility at video resolutions and Korean/English mixed text."
+  },
+  {
+   "name": "ffmpeg-video-tools",
+   "desc": "Build ffmpeg command lines to convert, compress, trim, concatenate, and extract frames or audio from video files. Explains codec, bitrate, and container choices."
+  },
+  {
+   "name": "video-export-specs",
+   "desc": "영상 납품 규격을 정리합니다. 유튜브, 인스타그램 릴스, 방송, 옥외 LED 등 매체별 해상도, 프레임레이트, 코덱, 비트레이트 권장값을 안내합니다."
+  },
+  {
+   "name": "premiere-pro-workflow",
+   "desc": "Tips for Premiere Pro and Dynamic Link with After Effects: project organization, proxy workflow, markers, captions, and export presets."
+  },
+  {
+   "name": "creative-brief-writer",
+   "desc": "Turn a client request into a structured creative brief with objectives, audience, deliverables, tone, references, and schedule. Useful for motion and video projects."
+  },
+  {
+   "name": "client-feedback-reply",
+   "desc": "클라이언트 수정 요청 메일이나 메시지에 대한 답장을 정중하게 작성합니다. 수정 범위 협의, 일정 조정, 추가 비용 안내 문구를 포함합니다."
+  },
+  {
+   "name": "invoice-quote-maker",
+   "desc": "Create project quotes and invoices for freelance motion design work. Breaks down per-second pricing, revision rounds, and usage rights into line items."
+  },
+  {
+   "name": "portfolio-reel-planner",
+   "desc": "Plan and critique a motion design showreel or portfolio site: shot selection, ordering, length, music sync, and project case-study descriptions."
+  },
+  {
+   "name": "sound-design-sync",
+   "desc": "Suggest sound effect and music timing for motion graphics. Helps map beats, transients, and BPM to keyframes, including audio-to-keyframe expressions."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) including headings, tables, tracked changes, and formatting."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split pages, and fill forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with layouts, speaker notes, images, and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting, pivot-style summaries, and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report. Good for comparing tools, trends, and technical questions."
+  },
+  {
+   "name": "python-scripting",
+   "desc": "Write and run Python scripts for file automation, data cleanup, image and video batch processing, and API calls."
+  },
+  {
+   "name": "regex-helper",
+   "desc": "Build, test, and explain regular expressions. 파일명 일괄 변경이나 텍스트 패턴 추출에 쓰는 정규식을 만들어 줍니다."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "한국어와 영어 사이의 번역과 문장 다듬기. 포트폴리오 설명, 이메일, 기술 문서를 자연스러운 표현으로 옮깁니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "레이어 위치에 wiggle 걸었는데 시작 프레임에서 튀는 게 싫어서 처음엔 가만히 있다가 점점 흔들리게 하고 싶어요",
+   "want": [
+    "after-effects-expressions"
+   ]
+  },
+  {
+   "q": "익스프레션 쓰니까 'property or method named sliderControl is undefined' 이런 에러 떠요 왜 이러는 거죠?",
+   "want": [
+    "ae-expression-debugger",
+    "after-effects-expressions"
+   ]
+  },
+  {
+   "q": "컴프에 있는 레이어 100개 이름 앞에 번호 붙이고 싶은데 하나씩 하기 너무 귀찮다",
+   "want": [
+    "ae-scripting-extendscript",
+    "ae-layer-batch-tools"
+   ]
+  },
+  {
+   "q": "선택한 레이어들 0.1초씩 간격 두고 순서대로 시작하게 만들어주는 스크립트 짜줘",
+   "want": [
+    "ae-layer-batch-tools",
+    "ae-scripting-extendscript"
+   ]
+  },
+  {
+   "q": "슬라이더로 숫자 카운트 올라가는 텍스트 익스프레션 짜줘. 소수점 한 자리까지",
+   "want": [
+    "after-effects-expressions"
+   ]
+  },
+  {
+   "q": "공이 바닥에 튕기다가 점점 멈추는 모션을 키프레임 없이 익스프레션으로 하고 싶습니다",
+   "want": [
+    "after-effects-expressions",
+    "motion-easing-curves"
+   ]
+  },
+  {
+   "q": "이 애니메이션 끝에서 살짝 넘어갔다가 돌아오는 느낌 내려면 그래프 에디터에서 influence 얼마로 잡아야 돼?",
+   "want": [
+    "motion-easing-curves"
+   ]
+  },
+  {
+   "q": "웹 개발자한테 넘길 건데 AE 작업을 json으로 뽑아서 앱에 넣는다는데 어떻게 준비해야 해요?",
+   "want": [
+    "lottie-export-guide"
+   ]
+  },
+  {
+   "q": "음악 비트에 맞춰서 도형 스케일이 툭툭 튀게 하려면 어떻게 연결하나요",
+   "want": [
+    "sound-design-sync",
+    "after-effects-expressions"
+   ]
+  },
+  {
+   "q": "인스타 릴스랑 옥외 전광판 둘 다 납품해야 하는데 각각 어떤 사이즈로 뽑아야 해요?",
+   "want": [
+    "video-export-specs"
+   ]
+  },
+  {
+   "q": "4K ProRes 파일 용량이 너무 커서 카톡으로 보낼 수 있게 줄이고 싶어요",
+   "want": [
+    "ffmpeg-video-tools"
+   ]
+  },
+  {
+   "q": "클라이언트가 또 수정 요청 보냈는데 이번이 네 번째라 추가 비용 얘기 좀 부드럽게 하고 싶어요. 답장 써줘",
+   "want": [
+    "client-feedback-reply",
+    "invoice-quote-maker"
+   ]
+  },
+  {
+   "q": "15초 광고 모션 의뢰 들어왔는데 견적서 어떻게 짜야 할지 모르겠어요. 수정 2회 포함으로",
+   "want": [
+    "invoice-quote-maker"
+   ]
+  },
+  {
+   "q": "내 쇼릴 길이가 1분 40초인데 너무 긴가? 순서도 좀 봐줬으면 좋겠어",
+   "want": [
+    "portfolio-reel-planner"
+   ]
+  },
+  {
+   "q": "한글이랑 영문 섞인 로어서드 폰트 뭐가 어울려요? 가독성 좋은 걸로",
+   "want": [
+    "typography-pairing"
+   ]
+  },
+  {
+   "q": "레드시프트로 렌더하는데 노이즈가 자꾸 남아요. 샘플 올려도 안 없어져요",
+   "want": [
+    "cinema4d-redshift-helper"
+   ]
+  },
+  {
+   "q": "브랜드 컬러가 보라색 하나뿐인데 서브 컬러 좀 뽑아줘",
+   "want": [
+    "color-palette-generator"
+   ]
+  },
+  {
+   "q": "익스프레션 모음을 정리해서 팀 위키에 올릴 문서로 만들어줘. 워드 파일로",
+   "want": [
+    "docx",
+    "after-effects-expressions"
+   ]
+  },
+  {
+   "q": "모션그래픽 요즘 AI 툴 트렌드 조사해서 정리 좀 해줘. 출처 붙여서",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "렌더 폴더에 파일이 수백 개인데 _v01, _v02 중에서 최신 버전만 남기고 싶어요",
+   "want": [
+    "python-scripting",
+    "regex-helper"
+   ]
+  },
+  {
+   "q": "프로젝트 스토리보드 컷 10개 정도로 15초 오프닝 구성안 같이 짜보자",
+   "want": [
+    "motion-storyboard",
+    "creative-brief-writer"
+   ]
+  },
+  {
+   "q": "오늘 렌더 돌려놨는데 언제 끝나려나 ㅋㅋ",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹지 추천 좀",
+  "오늘 렌더 진짜 오래 걸리네 ㅠㅠ 커피나 마시러 가야겠다",
+  "After Effects 2025 나온 지 얼마나 됐어?",
+  "어제 본 모션그래픽 쇼릴 진짜 멋있더라",
+  "내 맥북 팬 소리 왜 이렇게 커졌지",
+  "이 프로젝트 납품일이 금요일인데 아직 반도 못 했어 하하",
+  "wiggle이라는 단어 영어로 무슨 뜻이야?",
+  "Premiere Pro 단축키 중에 컷 편집이 뭐였더라",
+  "요즘 PDF 뷰어 앱 중에 가벼운 거 뭐 쓰세요? 그냥 궁금해서요",
+  "3년차면 이직 고민할 시기 맞나? 그냥 잡담이야"
+ ]
+}

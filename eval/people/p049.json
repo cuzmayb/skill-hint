@@ -1,0 +1,304 @@
+{
+ "who": "사회학 교수 50대. 질적 연구 코딩 보조와 논문 심사 의견서 초안",
+ "skills": [
+  {
+   "name": "qualitative-coding",
+   "desc": "Assist with open, axial, and selective coding of interview transcripts and field notes. Builds codebooks with definitions, inclusion/exclusion rules, and exemplar quotes, and flags inconsistent code application."
+  },
+  {
+   "name": "질적코딩-보조",
+   "desc": "인터뷰 전사본과 현장노트를 읽고 초기 코드를 제안하며, 코드북 정리와 코드 간 관계 메모를 도와줍니다. 근거 이론과 주제 분석 방식 모두 지원합니다."
+  },
+  {
+   "name": "thematic-analysis",
+   "desc": "Run Braun & Clarke style reflexive thematic analysis: generate initial codes, collate candidate themes, review and name themes, and draft the analytic narrative with supporting extracts."
+  },
+  {
+   "name": "grounded-theory-memo",
+   "desc": "Write analytic memos during grounded theory research. Compares incidents, develops categories, tracks theoretical sampling decisions, and documents constructs for the audit trail."
+  },
+  {
+   "name": "transcript-cleaner",
+   "desc": "Clean raw interview transcripts: normalize speaker labels, fix timestamps, de-identify names and places, and mark pauses and overlaps using a chosen transcription convention."
+  },
+  {
+   "name": "interview-guide-designer",
+   "desc": "Draft semi-structured interview guides with opening, core, and probing questions mapped to research questions. Reviews questions for leading wording and sequencing problems."
+  },
+  {
+   "name": "reviewer-report",
+   "desc": "Draft a structured peer review report for a journal manuscript: summary of contribution, major concerns, minor comments, and a recommendation, in a constructive and collegial tone."
+  },
+  {
+   "name": "논문심사-의견서",
+   "desc": "학술지 투고 논문을 읽고 심사 의견서 초안을 작성합니다. 연구문제, 이론적 틀, 방법론의 타당성, 논증의 일관성을 항목별로 정리하고 수정 요구사항을 제안합니다."
+  },
+  {
+   "name": "methods-critique",
+   "desc": "Evaluate the soundness of qualitative and mixed-methods designs: sampling logic, saturation claims, reflexivity, trustworthiness criteria, and fit between the question and the method."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Search, screen, and synthesize scholarly literature on a topic. Produces annotated bibliographies and thematic summaries organized by debate rather than by author."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a question and return a cited report with findings, disagreements between sources, and open questions."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify that references exist and match their metadata, detect mismatched or fabricated citations, and reformat entries to APA, Chicago, or ASA style."
+  },
+  {
+   "name": "academic-translation",
+   "desc": "Translate between Korean and English academic prose while preserving disciplinary terminology, hedging, and citation formatting. Useful for abstracts and reviewer responses."
+  },
+  {
+   "name": "한영-초록번역",
+   "desc": "국문 논문 초록을 영문 초록으로, 또는 그 반대로 번역합니다. 사회학 용어의 관용적 영문 표현을 우선 사용하고 학술지 분량 제한에 맞춰 다듬습니다."
+  },
+  {
+   "name": "response-to-reviewers",
+   "desc": "Draft point-by-point response letters to reviewer comments. Tracks which comments were accepted, partly accepted, or rebutted, and links each reply to the manuscript revision."
+  },
+  {
+   "name": "social-theory-notes",
+   "desc": "Summarize and compare classical and contemporary sociological theory (Bourdieu, Goffman, Giddens, Foucault, Latour) and help connect concepts to empirical material."
+  },
+  {
+   "name": "survey-analysis",
+   "desc": "Analyze survey data: descriptive statistics, cross-tabs, scale reliability, regression, and plain-language reporting of results with appropriate caveats."
+  },
+  {
+   "name": "research-ethics-irb",
+   "desc": "Prepare IRB applications and informed consent forms. Checks confidentiality, anonymization, data storage, and vulnerable-population provisions in research protocols."
+  },
+  {
+   "name": "연구계획서-작성",
+   "desc": "연구비 신청서와 연구계획서의 연구배경, 연구질문, 방법, 기대효과 항목을 평가 기준에 맞춰 작성하고 분량에 맞게 조정합니다."
+  },
+  {
+   "name": "syllabus-builder",
+   "desc": "Design course syllabi with learning outcomes, weekly reading schedules, assessment rubrics, and policies for undergraduate and graduate sociology courses."
+  },
+  {
+   "name": "lecture-slides",
+   "desc": "Turn lecture notes into slide outlines with key concepts, discussion questions, and case examples suited to a 75-minute class."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents including tracked changes, comments, headings, tables, and footnotes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and annotate PDF files, including pulling text and tables out of scanned articles."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, and consistent styling."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, and charts; useful for code frequency tables and survey data."
+  },
+  {
+   "name": "zotero-library",
+   "desc": "Manage a Zotero reference library: tag items, find duplicates, export BibTeX, and pull annotations from PDFs into notes."
+  },
+  {
+   "name": "field-notes-organizer",
+   "desc": "Organize ethnographic field notes into dated, indexed entries separating observation, interpretation, and personal reflection, with cross-links to emerging codes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 주에 인터뷰 12개 전사본 받았는데 일단 초기 코드부터 뽑아봐 줄 수 있어?",
+   "want": [
+    "qualitative-coding",
+    "질적코딩-보조"
+   ]
+  },
+  {
+   "q": "코드북 만들어야 하는데 각 코드마다 정의랑 포함/배제 기준, 대표 인용문 정리해줘",
+   "want": [
+    "qualitative-coding",
+    "질적코딩-보조"
+   ]
+  },
+  {
+   "q": "축코딩 단계에서 '돌봄 부담'이랑 '관계적 소진' 코드가 자꾸 겹치는데 어떻게 나눌지 같이 보자",
+   "want": [
+    "qualitative-coding",
+    "질적코딩-보조",
+    "grounded-theory-memo"
+   ]
+  },
+  {
+   "q": "이 투고 논문 심사 맡았는데 일단 읽고 의견서 초안 좀 써줘. 방법론 쪽이 좀 약해 보임",
+   "want": [
+    "reviewer-report",
+    "논문심사-의견서",
+    "methods-critique"
+   ]
+  },
+  {
+   "q": "저자가 12명 인터뷰하고 포화에 도달했다고 쓰는데 그게 설득력 있는지 따져봐줘",
+   "want": [
+    "methods-critique",
+    "reviewer-report"
+   ]
+  },
+  {
+   "q": "심사평 받았는데 리뷰어 2가 요구한 거 하나씩 대응하는 답변서 틀 짜줘",
+   "want": [
+    "response-to-reviewers"
+   ]
+  },
+  {
+   "q": "녹음 풀어놓은 파일에 실명이 다 들어 있어서 학생들한테 넘기기 전에 정리해야 돼",
+   "want": [
+    "transcript-cleaner"
+   ]
+  },
+  {
+   "q": "현장 다녀와서 메모가 뒤죽박죽인데 관찰한 거랑 내 해석 섞이지 않게 날짜별로 정리 좀",
+   "want": [
+    "field-notes-organizer"
+   ]
+  },
+  {
+   "q": "영문 초록 써야 하는데 한국어 초록 붙여넣을게. 학술지 투고용으로 다듬어줘",
+   "want": [
+    "academic-translation",
+    "한영-초록번역"
+   ]
+  },
+  {
+   "q": "부르디외 아비투스 개념이랑 고프먼 인상관리를 이 사례에 어떻게 엮을 수 있을지 정리해줘",
+   "want": [
+    "social-theory-notes"
+   ]
+  },
+  {
+   "q": "참고문헌 목록 중에 진짜 존재하지 않는 논문이 섞여 있는지 확인해줘",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "돌봄노동 불평등 연구 최근 5년 흐름을 쟁점별로 묶어서 정리해줘",
+   "want": [
+    "literature-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "학회 발표 15분짜리 슬라이드로 바꿔줘 이 논문 요지를",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "대학원 수업 질적연구방법론 학기 계획서 15주 구성 짜줘",
+   "want": [
+    "syllabus-builder"
+   ]
+  },
+  {
+   "q": "인터뷰 가이드 초안인데 유도질문 있는지 봐주고 순서도 바꿔야 할지 알려줘",
+   "want": [
+    "interview-guide-designer"
+   ]
+  },
+  {
+   "q": "IRB 신청서 쓰는데 동의서에 익명화 부분 어떻게 적어야 하나",
+   "want": [
+    "research-ethics-irb"
+   ]
+  },
+  {
+   "q": "이 PDF 논문 표 3만 뽑아서 엑셀로 옮겨줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "코드별 빈도표 만들어서 인터뷰 참여자 속성별로 교차해서 보고 싶음",
+   "want": [
+    "xlsx",
+    "qualitative-coding"
+   ]
+  },
+  {
+   "q": "테마 후보 5개 나왔는데 Braun과 Clarke 방식으로 검토하고 이름 붙이는 작업 같이 하자",
+   "want": [
+    "thematic-analysis"
+   ]
+  },
+  {
+   "q": "연구비 신청서 연구배경 파트가 너무 길어서 2쪽으로 줄여야 해",
+   "want": [
+    "연구계획서-작성"
+   ]
+  },
+  {
+   "q": "한 사람이 사건마다 다르게 말하는 걸 비교하면서 범주를 잡고 있는데 이 생각을 메모로 남겨두고 싶어",
+   "want": [
+    "grounded-theory-memo"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까 학교 앞에 새로 생긴 칼국수집 가볼까",
+   "want": []
+  },
+  {
+   "q": "푸코가 언제 태어났더라",
+   "want": []
+  },
+  {
+   "q": "오늘 학과 회의 길어서 진이 다 빠졌네",
+   "want": []
+  },
+  {
+   "q": "한국 합계출산율 작년 숫자 아는 대로 말해봐",
+   "want": []
+  },
+  {
+   "q": "내일 오전 수업 휴강 공지 문구만 한 줄로 써줘",
+   "want": []
+  },
+  {
+   "q": "어제 본 설문 결과가 너무 이상해서 놀랐어. 아직 분석은 안 했고 그냥 그렇다고",
+   "want": []
+  },
+  {
+   "q": "이번 학기 심사 의뢰가 너무 많아서 좀 지친다",
+   "want": []
+  },
+  {
+   "q": "코딩 잘하는 대학원생 구하기가 왜 이렇게 어렵지",
+   "want": []
+  },
+  {
+   "q": "'reflexivity'를 한국어로 흔히 뭐라고 해?",
+   "want": []
+  },
+  {
+   "q": "주말에 비 온다던데 학회 답사 일정 괜찮으려나",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을까 학교 앞에 새로 생긴 칼국수집 가볼까",
+  "푸코가 언제 태어났더라",
+  "오늘 학과 회의 길어서 진이 다 빠졌네",
+  "한국 합계출산율 작년 숫자 아는 대로 말해봐",
+  "내일 오전 수업 휴강 공지 문구만 한 줄로 써줘",
+  "어제 본 설문 결과가 너무 이상해서 놀랐어. 아직 분석은 안 했고 그냥 그렇다고",
+  "이번 학기 심사 의뢰가 너무 많아서 좀 지친다",
+  "코딩 잘하는 대학원생 구하기가 왜 이렇게 어렵지",
+  "'reflexivity'를 한국어로 흔히 뭐라고 해?",
+  "주말에 비 온다던데 학회 답사 일정 괜찮으려나"
+ ]
+}

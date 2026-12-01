@@ -1,0 +1,262 @@
+{
+ "who": "Localization manager at a mobile game company in Warsaw; uses Claude to review translations, write glossaries and QA string files",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including tracked changes, comments, tables and styles. Use when the user wants a Word file as input or output."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create and edit Excel spreadsheets and CSV/TSV files with formulas, formatting, filters and pivot-style summaries. Use when the main input or output is a spreadsheet."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use when a task involves a PDF document."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and images. Use when the user asks for a deck or slides."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic, cross-check sources and produce a cited report. Use for market, competitor or technical questions that need more than one search."
+  },
+  {
+   "name": "loc:translation-review",
+   "desc": "Review a translation against its source for accuracy, omissions, mistranslations, register and fluency. Produces a segment-by-segment list of issues with severity and suggested fixes."
+  },
+  {
+   "name": "loc:glossary-builder",
+   "desc": "Build and maintain bilingual or multilingual terminology glossaries from source text, existing translations and style notes. Outputs term, definition, approved translation, forbidden variants and usage notes."
+  },
+  {
+   "name": "loc:string-qa",
+   "desc": "Quality-check localization string files (JSON, XLIFF, PO, RESX, Android XML, iOS strings, CSV) for broken placeholders, missing tags, length overflow, duplicate keys and encoding problems."
+  },
+  {
+   "name": "loc:placeholder-validator",
+   "desc": "Compare source and target strings for variable tokens such as {0}, %s, %1$d, <b> tags and ICU plural syntax, and flag any that are altered, dropped or reordered incorrectly."
+  },
+  {
+   "name": "loc:polish-language-helper",
+   "desc": "Handle Polish-specific localization issues: plural forms, noun case declension, gendered verb forms, formal vs informal address and diacritics."
+  },
+  {
+   "name": "loc:style-guide-writer",
+   "desc": "Draft and refine localization style guides covering tone of voice, formatting, capitalization, punctuation, number and date formats, and do/don't examples per language."
+  },
+  {
+   "name": "loc:linguistic-qa-report",
+   "desc": "Score translation samples using an MQM-style error typology and produce an LQA report with error counts, weighted scores and pass/fail per vendor or translator."
+  },
+  {
+   "name": "loc:tm-cleanup",
+   "desc": "Clean translation memory exports (TMX, XLSX): remove duplicates, fix segmentation, strip stray tags and flag conflicting translations for the same source."
+  },
+  {
+   "name": "loc:vendor-brief",
+   "desc": "Write clear project briefs and handoff notes for external translation vendors, with scope, deadlines, context, references and query handling rules."
+  },
+  {
+   "name": "loc:game-context-notes",
+   "desc": "Create context notes for translators of game text: character voice, UI location, item and skill descriptions, character limits and screenshots references."
+  },
+  {
+   "name": "loc:pseudo-loc",
+   "desc": "Generate pseudo-localized strings to test layout expansion, text overflow, hard-coded text and non-Latin character support before real translations arrive."
+  },
+  {
+   "name": "loc:cultural-sensitivity-check",
+   "desc": "Review game text and art references for culturally sensitive, offensive or non-compliant content in target markets, and suggest alternatives."
+  },
+  {
+   "name": "loc:store-listing-localizer",
+   "desc": "Adapt App Store and Google Play listings, descriptions, keywords and release notes for target markets within character limits."
+  },
+  {
+   "name": "loc:aso-keywords",
+   "desc": "Research and propose localized app store optimization keywords per market, with rough search relevance and competitor usage."
+  },
+  {
+   "name": "loc:loc-kit-prep",
+   "desc": "Prepare localization kits: extract strings, add context and character limits, package files and write handoff instructions for translators."
+  },
+  {
+   "name": "loc:wordcount-estimate",
+   "desc": "Count words and strings across files, apply TM match-band discounts and estimate localization cost and turnaround time per language."
+  },
+  {
+   "name": "loc:bug-report-writer",
+   "desc": "Write clear linguistic bug reports for game builds with string key, screenshot reference, expected text, actual text and severity."
+  },
+  {
+   "name": "loc:subtitle-vo-script",
+   "desc": "Prepare voice-over and subtitle scripts for game cinematics with timing, line length limits, speaker labels and lip-sync notes."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn raw meeting notes or transcripts into a summary with decisions, action items and owners."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails, including replies, follow-ups and vendor negotiation messages, in a requested tone."
+  },
+  {
+   "name": "data-analysis",
+   "desc": "Analyze tabular data, compute statistics, find outliers and produce charts and short written findings."
+  },
+  {
+   "name": "project-tracker",
+   "desc": "Plan projects and track tasks, milestones, owners and deadlines in a simple status table with risks and next steps."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you go through this EN>PL translation of the quest dialogue and tell me what's off? file is attached",
+   "want": [
+    "loc:translation-review"
+   ]
+  },
+  {
+   "q": "need a glossary for our new match-3 game, about 150 terms, EN source and PL/DE/ES targets, with forbidden variants",
+   "want": [
+    "loc:glossary-builder"
+   ]
+  },
+  {
+   "q": "here's the strings.json from the latest build, can u check if anything is broken before I send it to the devs",
+   "want": [
+    "loc:string-qa",
+    "loc:placeholder-validator"
+   ]
+  },
+  {
+   "q": "translators keep deleting the %1$d in the reward popup, find every string where that happened",
+   "want": [
+    "loc:placeholder-validator",
+    "loc:string-qa"
+   ]
+  },
+  {
+   "q": "how should I write '5 gems' in polish, 1 gem, 2 gems, 5 gems, 22 gems, what are the forms",
+   "want": [
+    "loc:polish-language-helper"
+   ]
+  },
+  {
+   "q": "we're going with informal 'ty' for the whole game, write that into a short document with examples for translators",
+   "want": [
+    "loc:style-guide-writer",
+    "loc:polish-language-helper"
+   ]
+  },
+  {
+   "q": "vendor B sent 400 strings, I sampled 60 and found a bunch of issues. make a scorecard with error categories and a pass/fail",
+   "want": [
+    "loc:linguistic-qa-report"
+   ]
+  },
+  {
+   "q": "our TM export from memoQ is a mess, same source has like 3 different translations and there are junk tags everywhere",
+   "want": [
+    "loc:tm-cleanup"
+   ]
+  },
+  {
+   "q": "i have to brief a new german agency tomorrow, they know nothing about our game. help me write what to send them",
+   "want": [
+    "loc:vendor-brief",
+    "loc:game-context-notes"
+   ]
+  },
+  {
+   "q": "the translators don't know where this string shows up or how long it can be. can you add notes for the skill descriptions sheet",
+   "want": [
+    "loc:game-context-notes",
+    "loc:loc-kit-prep"
+   ]
+  },
+  {
+   "q": "the german text keeps spilling out of the buttons, can we test that before translations come in?",
+   "want": [
+    "loc:pseudo-loc"
+   ]
+  },
+  {
+   "q": "we want to launch in saudi arabia, can u check if anything in the story or the art might be a problem",
+   "want": [
+    "loc:cultural-sensitivity-check"
+   ]
+  },
+  {
+   "q": "update is coming out next week, need the play store description and what's new text in french and spanish, 4000 chars max",
+   "want": [
+    "loc:store-listing-localizer"
+   ]
+  },
+  {
+   "q": "which search terms would people in brazil actually use to find a puzzle game like ours",
+   "want": [
+    "loc:aso-keywords",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "how much will it cost to localize the new 38k word update into 6 languages given our TM leverage? finance wants it by friday",
+   "want": [
+    "loc:wordcount-estimate",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "found a mistranslation in the tutorial on the ios build, screenshot attached, need to log it for the devs",
+   "want": [
+    "loc:bug-report-writer"
+   ]
+  },
+  {
+   "q": "cutscene lines need to fit 42 chars per subtitle line, can u split these and add the speaker tags",
+   "want": [
+    "loc:subtitle-vo-script"
+   ]
+  },
+  {
+   "q": "put together the glossary as an excel with one tab per language pls",
+   "want": [
+    "xlsx",
+    "loc:glossary-builder"
+   ]
+  },
+  {
+   "q": "make me a slide deck for the loc kickoff with the schedule and languages for q1",
+   "want": [
+    "pptx",
+    "project-tracker"
+   ]
+  },
+  {
+   "q": "here's the transcript from yesterdays call with the publisher, whats the action items",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "check how other mobile game studios handle live ops loc, whats the usual turnaround and tooling, i need a few sources",
+   "want": [
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the polish word for 'dumpling' again, I forgot",
+  "ugh monday, the build is late again",
+  "is Warsaw warmer in april or may",
+  "thanks, that's all for today",
+  "what time is it in Tokyo when it's 3pm in Warsaw",
+  "which is better for a long flight, a window or aisle seat",
+  "lol the translation of that joke is so bad it's funny",
+  "i'm bored, tell me something interesting about the Polish language",
+  "how many days until christmas",
+  "my coffee machine broke and the project deadline is today, great"
+ ]
+}

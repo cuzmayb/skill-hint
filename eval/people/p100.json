@@ -1,0 +1,272 @@
+{
+ "who": "은퇴한 중학교 교사 67세. 손주 이야기 쓰기, 스마트폰 사용법, 건강 정보 쉽게 풀이",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, and formatting. Use when the user wants a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and extract text from PDF files, and fill PDF forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint slide decks with layouts, images, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, charts, and formatting."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research that gathers sources, cross-checks claims, and writes a cited report on a topic."
+  },
+  {
+   "name": "family-story-writer",
+   "desc": "Help write personal essays and family stories, such as memories of grandchildren, with warm, readable prose. Suggests structure, opening lines, and polishes drafts."
+  },
+  {
+   "name": "손주-이야기-쓰기",
+   "desc": "손주와 있었던 일을 짧은 글이나 일기로 정리해 줍니다. 대화체와 따뜻한 문체로 다듬고 제목도 제안합니다."
+  },
+  {
+   "name": "memoir-builder",
+   "desc": "Turn life memories, old photos, and interview notes into a structured memoir with chapters and a timeline."
+  },
+  {
+   "name": "smartphone-helper",
+   "desc": "Step-by-step guidance for using smartphone features: camera, messaging apps, video calls, settings, and photo sharing. Written for beginners with large-text instructions."
+  },
+  {
+   "name": "스마트폰-사용법-안내",
+   "desc": "카카오톡, 사진, 영상통화, 앱 설치 등 스마트폰 기능을 단계별로 쉽게 알려줍니다. 화면에 보이는 버튼 이름 위주로 설명합니다."
+  },
+  {
+   "name": "app-troubleshooter",
+   "desc": "Diagnose common phone and app problems such as storage full, slow performance, notification issues, and update errors, and walk through fixes."
+  },
+  {
+   "name": "health-explainer",
+   "desc": "Explain medical terms, test results, and health conditions in plain language for non-experts. Not a substitute for medical advice."
+  },
+  {
+   "name": "건강-정보-풀이",
+   "desc": "건강검진 결과, 약 설명서, 병명을 쉬운 우리말로 풀어서 설명합니다. 혈압, 당뇨, 관절 같은 흔한 주제를 다룹니다."
+  },
+  {
+   "name": "medication-organizer",
+   "desc": "Build a daily medication schedule and checklist from a list of prescriptions, including timing relative to meals and reminders."
+  },
+  {
+   "name": "senior-exercise-planner",
+   "desc": "Design gentle weekly exercise routines for older adults, including stretching, walking, and balance work, with safety notes."
+  },
+  {
+   "name": "recipe-planner",
+   "desc": "Plan healthy meals and write simple recipes with ingredient lists, considering low-salt and low-sugar diets."
+  },
+  {
+   "name": "lesson-plan",
+   "desc": "Create lesson plans and activity sheets with objectives, steps, and assessment ideas for school subjects."
+  },
+  {
+   "name": "worksheet-maker",
+   "desc": "Generate printable worksheets and quizzes for children on reading, math, and vocabulary, with answer keys."
+  },
+  {
+   "name": "korean-proofread",
+   "desc": "한국어 문장의 맞춤법, 띄어쓰기, 어색한 표현을 교정하고 고친 이유를 간단히 설명합니다."
+  },
+  {
+   "name": "letter-writer",
+   "desc": "Draft heartfelt letters, cards, and messages for family occasions like birthdays, holidays, and thank-yous."
+  },
+  {
+   "name": "photo-album-captioner",
+   "desc": "Write captions and short stories for photo albums and digital photo books from descriptions of each picture."
+  },
+  {
+   "name": "travel-planner",
+   "desc": "Plan relaxed trips with itineraries, transport options, and accessibility considerations for seniors and families."
+  },
+  {
+   "name": "scam-checker",
+   "desc": "Check suspicious texts, emails, and phone calls for signs of voice phishing and online scams, and explain how to respond safely."
+  },
+  {
+   "name": "blog-post-writer",
+   "desc": "Write and polish blog posts with a clear title, intro, sections, and a friendly closing, suited to personal blogs and cafes."
+  },
+  {
+   "name": "summarizer",
+   "desc": "Summarize long articles, news, and documents into short bullet points or a one-paragraph overview."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate between Korean and English, keeping tone natural, useful for messages with overseas family."
+  },
+  {
+   "name": "calendar-reminders",
+   "desc": "Organize appointments, hospital visits, and family events into a simple schedule with reminders."
+  }
+ ],
+ "cases": [
+  {
+   "q": "어제 손주가 처음으로 '할머니' 하고 불렀는데 너무 감격스러워서 글로 남기고 싶어요. 어떻게 시작하면 좋을까요?",
+   "want": [
+    "family-story-writer",
+    "손주-이야기-쓰기"
+   ]
+  },
+  {
+   "q": "손녀랑 놀이터 갔던 얘기 써놨는데 좀 밋밋해요. 다듬어 주실래요?",
+   "want": [
+    "family-story-writer",
+    "손주-이야기-쓰기",
+    "korean-proofread"
+   ]
+  },
+  {
+   "q": "카톡으로 사진 보내는 법을 까먹었어요 ㅠㅠ 하나씩 알려주세요",
+   "want": [
+    "smartphone-helper",
+    "스마트폰-사용법-안내"
+   ]
+  },
+  {
+   "q": "폰에 저장 공간이 부족하다고 자꾸 떠요. 어떡해야 해요?",
+   "want": [
+    "app-troubleshooter",
+    "smartphone-helper",
+    "스마트폰-사용법-안내"
+   ]
+  },
+  {
+   "q": "건강검진 결과지에 LDL 콜레스테롤 150이라고 나왔는데 이게 높은 건가요? 쉽게 설명해 주세요",
+   "want": [
+    "health-explainer",
+    "건강-정보-풀이"
+   ]
+  },
+  {
+   "q": "병원에서 받은 약이 아침 저녁으로 다섯 가지인데 헷갈려서 표로 정리하고 싶어요",
+   "want": [
+    "medication-organizer",
+    "xlsx",
+    "docx"
+   ]
+  },
+  {
+   "q": "무릎이 안 좋은데 집에서 할 수 있는 가벼운 운동 짜주세요",
+   "want": [
+    "senior-exercise-planner"
+   ]
+  },
+  {
+   "q": "엄마 계좌가 정지됐다고 문자가 왔는데 링크를 눌러도 되나요?",
+   "want": [
+    "scam-checker"
+   ]
+  },
+  {
+   "q": "손주들 사진으로 포토북 만들려는데 사진마다 짧은 문구를 붙여 주세요",
+   "want": [
+    "photo-album-captioner",
+    "손주-이야기-쓰기"
+   ]
+  },
+  {
+   "q": "제가 살아온 이야기를 책 한 권으로 남기고 싶은데 어디서부터 정리해야 할까요",
+   "want": [
+    "memoir-builder"
+   ]
+  },
+  {
+   "q": "이 문장 맞춤법 좀 봐주세요. 손주가 학교에서 상을 받아와서 너무 기특했습니다.",
+   "want": [
+    "korean-proofread"
+   ]
+  },
+  {
+   "q": "다음 주 손자 생일이라 편지를 쓰고 싶어요. 초등학교 3학년이에요",
+   "want": [
+    "letter-writer",
+    "손주-이야기-쓰기"
+   ]
+  },
+  {
+   "q": "당뇨 전단계라는데 저염 저당으로 일주일 식단 좀 짜줘요",
+   "want": [
+    "recipe-planner",
+    "health-explainer"
+   ]
+  },
+  {
+   "q": "손주 초등 2학년 받아쓰기 연습용 프린트물 만들어주세요. 정답지도요",
+   "want": [
+    "worksheet-maker",
+    "docx"
+   ]
+  },
+  {
+   "q": "이 건강 관련 PDF 논문 요약해서 핵심만 알려주세요",
+   "want": [
+    "pdf",
+    "summarizer",
+    "health-explainer"
+   ]
+  },
+  {
+   "q": "제주도 3박 4일 여행 가려는데 걸음이 느려서 무리 없는 일정 짜주세요",
+   "want": [
+    "travel-planner"
+   ]
+  },
+  {
+   "q": "치매 예방에 좋다는 음식이랑 운동에 대해 믿을 만한 자료 찾아서 정리해 줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "병원 예약이 화요일, 손주 재롱잔치가 금요일인데 한눈에 보이게 일정 정리해줘요",
+   "want": [
+    "calendar-reminders"
+   ]
+  },
+  {
+   "q": "미국 사는 사위한테 영어로 안부 메시지 보내고 싶어요",
+   "want": [
+    "translate-ko-en",
+    "letter-writer"
+   ]
+  },
+  {
+   "q": "그동안 쓴 손주 글을 모아서 가족들한테 보여줄 PPT로 만들 수 있을까요?",
+   "want": [
+    "pptx",
+    "손주-이야기-쓰기"
+   ]
+  },
+  {
+   "q": "영상통화 할 때 내 얼굴이 안 나오고 소리도 안 들려요",
+   "want": [
+    "app-troubleshooter",
+    "smartphone-helper",
+    "스마트폰-사용법-안내"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 날씨가 참 좋네요",
+  "아까 시킨 거 잘 받았어요 고마워요",
+  "혈압약 먹고 나서 산책 다녀왔어요",
+  "세종대왕이 한글을 만든 해가 언제였죠?",
+  "우리 손주가 요즘 말이 부쩍 늘었어요 ㅎㅎ",
+  "스마트폰이 너무 비싸서 놀랐어요. 요즘 다 그런가요?",
+  "저 오늘 건강 수업 다녀왔는데 재밌었어요",
+  "서울에서 부산까지 KTX로 얼마나 걸려요?",
+  "올해 겨울은 작년보다 더 춥대요. 여행은 다음에 가야겠어요",
+  "교사 시절 제자한테 연락이 왔는데 편지 받으니 기분이 좋더라구요"
+ ]
+}

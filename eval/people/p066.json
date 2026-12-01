@@ -1,0 +1,301 @@
+{
+ "who": "취업 준비생 20대 후반. 자기소개서 첨삭, 모의 면접, 직무 조사",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with tracked changes, comments, and formatting. Use when working with resumes, cover letters, or any Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and extract text or tables from PDF files. Use when the user needs to inspect or manipulate a PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, and templates. Use for slide decks and portfolio presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, charts, and formatting. Use for tracking data, tables, and calculations in .xlsx files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report. Use for in-depth investigation of companies, industries, or any question needing many sources."
+  },
+  {
+   "name": "cover-letter-reviewer",
+   "desc": "Review and critique cover letters and personal statements for structure, specificity, tone, and fit with the target role. Gives line-by-line suggestions and a rewritten draft."
+  },
+  {
+   "name": "자소서-첨삭",
+   "desc": "자기소개서 문항별 첨삭 도구. 지원동기, 직무역량, 성장과정, 협업 경험 문항에서 구체성과 직무 연결성을 점검하고 글자 수에 맞춰 다듬어 준다."
+  },
+  {
+   "name": "resume-builder",
+   "desc": "Build and polish resumes and CVs with action verbs, quantified achievements, and ATS-friendly formatting. Supports Korean and English resumes."
+  },
+  {
+   "name": "mock-interview",
+   "desc": "Run a realistic mock interview session: asks role-specific questions one at a time, listens to the answer, and gives feedback on content, structure, and delivery."
+  },
+  {
+   "name": "면접-질문-생성기",
+   "desc": "지원 직무와 자소서 내용을 바탕으로 예상 면접 질문과 꼬리질문을 만들어 준다. 인성 면접, 직무 면접, 임원 면접별로 구분해 제공."
+  },
+  {
+   "name": "star-answer-coach",
+   "desc": "Turn raw experiences into structured STAR (Situation, Task, Action, Result) answers for behavioral interview questions. Helps tighten stories to 1-2 minutes."
+  },
+  {
+   "name": "job-posting-analyzer",
+   "desc": "Analyze a job posting to extract required skills, preferred qualifications, keywords, and hidden expectations. Maps them to the candidate's experience."
+  },
+  {
+   "name": "company-research",
+   "desc": "Research a target company: business model, products, recent news, competitors, culture, and financials. Produces a one-page briefing for interview prep."
+  },
+  {
+   "name": "industry-analysis",
+   "desc": "Summarize an industry's size, trends, key players, and risks. Useful for understanding the market before applying to a sector."
+  },
+  {
+   "name": "직무-조사",
+   "desc": "희망 직무의 하는 일, 필요 역량, 커리어 패스, 연봉 수준, 현직자 관점의 장단점을 정리한다. 마케팅, 기획, 개발, 영업 등 직군별 비교 가능."
+  },
+  {
+   "name": "application-tracker",
+   "desc": "Track job applications in a table: company, role, deadline, stage, and next step. Reminds of upcoming document and interview deadlines."
+  },
+  {
+   "name": "portfolio-review",
+   "desc": "Give feedback on portfolios and project write-ups for design, planning, and development roles. Checks storytelling, outcomes, and clarity."
+  },
+  {
+   "name": "salary-negotiation",
+   "desc": "Prepare for offer and salary negotiation: benchmark compensation, draft counteroffer scripts, and compare multiple offers."
+  },
+  {
+   "name": "cold-email-writer",
+   "desc": "Draft concise outreach and follow-up emails to recruiters, alumni, and hiring managers. Adjustable tone and length."
+  },
+  {
+   "name": "linkedin-profile-optimizer",
+   "desc": "Rewrite LinkedIn headline, about section, and experience entries to attract recruiters. Suggests keywords per target role."
+  },
+  {
+   "name": "english-interview-prep",
+   "desc": "Practice English job interviews: common questions, model answers, pronunciation tips, and phrase upgrades for non-native speakers."
+  },
+  {
+   "name": "aptitude-test-practice",
+   "desc": "Generate practice problems for corporate aptitude tests: numerical reasoning, verbal logic, and situational judgment. Includes timed sets and explanations."
+  },
+  {
+   "name": "korean-spellcheck",
+   "desc": "한국어 맞춤법, 띄어쓰기, 어색한 표현을 교정한다. 자기소개서나 이메일 같은 격식 있는 글에 적합."
+  },
+  {
+   "name": "case-interview-coach",
+   "desc": "Coach for consulting and strategy case interviews: market sizing, profitability frameworks, and structured problem solving with live practice cases."
+  },
+  {
+   "name": "presentation-interview-prep",
+   "desc": "Prepare for presentation (PT) interviews: outline a 10-minute talk, anticipate Q&A, and rehearse timing."
+  },
+  {
+   "name": "mindmap-notes",
+   "desc": "Organize scattered thoughts and self-analysis into a mind map. Use for exploring strengths, values, and career direction."
+  },
+  {
+   "name": "career-coach",
+   "desc": "General career guidance for early-career job seekers: choosing a direction, comparing offers, and building a step-by-step plan."
+  }
+ ],
+ "cases": [
+  {
+   "q": "토스 PO 지원동기 문항인데 800자 맞춰서 한번 봐줄래? 너무 뻔한 것 같아서 걱정",
+   "want": [
+    "자소서-첨삭",
+    "cover-letter-reviewer"
+   ]
+  },
+  {
+   "q": "자소서 초안 붙여넣을게. 협업 경험 부분이 좀 밋밋한데 어떻게 살리지",
+   "want": [
+    "자소서-첨삭",
+    "cover-letter-reviewer"
+   ]
+  },
+  {
+   "q": "내일 카카오 1차 면접인데 나한테 질문 하나씩 던져주고 내 대답 어땠는지 말해줘",
+   "want": [
+    "mock-interview"
+   ]
+  },
+  {
+   "q": "내 자소서 보고 면접관이 물어볼 만한 꼬리질문 뽑아줘",
+   "want": [
+    "면접-질문-생성기"
+   ]
+  },
+  {
+   "q": "동아리 회장하면서 갈등 풀었던 얘기를 면접에서 1분 안에 말하고 싶은데 정리 좀",
+   "want": [
+    "star-answer-coach"
+   ]
+  },
+  {
+   "q": "이 공고 뭘 원하는 건지 모르겠어. 우대사항이랑 자격요건 정리해주고 나랑 맞는 부분 짚어줘",
+   "want": [
+    "job-posting-analyzer"
+   ]
+  },
+  {
+   "q": "CJ제일제당 곧 면접 보는데 이 회사 요즘 뭐 하고 있는지 한 장으로 정리해줘",
+   "want": [
+    "company-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "서비스기획 직무가 실제로 하는 일이랑 연봉 수준 알려줘. 현직자 입장에서 힘든 점도",
+   "want": [
+    "직무-조사"
+   ]
+  },
+  {
+   "q": "배터리 소재 산업 요즘 분위기가 어때? 지원하기 전에 시장 크기랑 리스크 좀 알고 싶어",
+   "want": [
+    "industry-analysis",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "지원한 곳이 열두 군데가 넘어서 헷갈려. 마감일이랑 전형 단계 표로 관리하고 싶어",
+   "want": [
+    "application-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "포트폴리오에 넣은 앱 개선 프로젝트 설명이 길기만 하고 임팩트가 안 보여. 피드백 줘",
+   "want": [
+    "portfolio-review"
+   ]
+  },
+  {
+   "q": "최종 합격했는데 제시 연봉이 좀 낮은 것 같아. 협상 어떻게 해야해?",
+   "want": [
+    "salary-negotiation"
+   ]
+  },
+  {
+   "q": "우리 학교 선배한테 커피챗 부탁드리는 메일 써야 하는데 부담 안 되게 쓰고 싶어",
+   "want": [
+    "cold-email-writer"
+   ]
+  },
+  {
+   "q": "영어 면접 있는데 Tell me about yourself 답변 좀 봐줘. 발음 팁도 있으면 좋고",
+   "want": [
+    "english-interview-prep"
+   ]
+  },
+  {
+   "q": "삼성 GSAT 곧 보는데 수리 문제 시간 재면서 풀 수 있게 세트로 만들어줘",
+   "want": [
+    "aptitude-test-practice"
+   ]
+  },
+  {
+   "q": "이력서 PDF 첨부했어. 숫자로 성과 드러나게 다시 써줘",
+   "want": [
+    "resume-builder",
+    "pdf"
+   ]
+  },
+  {
+   "q": "자소서에 띄어쓰기랑 맞춤법 틀린 거 없나 마지막으로 확인해줘",
+   "want": [
+    "korean-spellcheck"
+   ]
+  },
+  {
+   "q": "컨설팅 케이스 면접 처음인데 시장규모 추정 문제 같이 연습해볼래",
+   "want": [
+    "case-interview-coach"
+   ]
+  },
+  {
+   "q": "PT면접 주제 받았는데 10분 발표 구성이랑 예상 질문 정리해줘",
+   "want": [
+    "presentation-interview-prep",
+    "pptx"
+   ]
+  },
+  {
+   "q": "내가 뭘 좋아하는지 뭘 잘하는지 감이 없어. 머릿속 생각들 정리하는 것부터 도와줘",
+   "want": [
+    "mindmap-notes",
+    "career-coach"
+   ]
+  },
+  {
+   "q": "링크드인 소개글 영어로 다시 쓰고 싶은데 리크루터 눈에 띄게 해줘",
+   "want": [
+    "linkedin-profile-optimizer"
+   ]
+  },
+  {
+   "q": "오늘 날씨 진짜 춥다. 면접 보러 가는 날 코트 입어도 되겠지?",
+   "want": []
+  },
+  {
+   "q": "자기소개서 쓰다가 머리 아파서 잠깐 쉬는 중ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "한국에서 신입 평균 연봉 대충 얼마인지 아는 대로만 말해줘",
+   "want": []
+  },
+  {
+   "q": "면접 끝나고 지하철 타고 가는 중인데 왜 이렇게 허무하지",
+   "want": []
+  },
+  {
+   "q": "서류 합격 문자 왔다!! 어제 쓴 보람이 있네",
+   "want": []
+  },
+  {
+   "q": "광화문에서 강남까지 지하철로 얼마나 걸려?",
+   "want": []
+  },
+  {
+   "q": "영어 단어 shortlist 뜻이 정확히 뭐였지?",
+   "want": []
+  },
+  {
+   "q": "스터디 카페 오늘 몇 시까지 하는지 알아?",
+   "want": []
+  },
+  {
+   "q": "포트폴리오 폴더 정리하다가 옛날 과제 나왔는데 웃기다 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "점심에 뭐 먹을지 추천 좀. 면접 끝나고 혼자 먹을 거야",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 날씨 진짜 춥다. 면접 보러 가는 날 코트 입어도 되겠지?",
+  "자기소개서 쓰다가 머리 아파서 잠깐 쉬는 중ㅋㅋ",
+  "한국에서 신입 평균 연봉 대충 얼마인지 아는 대로만 말해줘",
+  "면접 끝나고 지하철 타고 가는 중인데 왜 이렇게 허무하지",
+  "서류 합격 문자 왔다!! 어제 쓴 보람이 있네",
+  "광화문에서 강남까지 지하철로 얼마나 걸려?",
+  "영어 단어 shortlist 뜻이 정확히 뭐였지?",
+  "스터디 카페 오늘 몇 시까지 하는지 알아?",
+  "포트폴리오 폴더 정리하다가 옛날 과제 나왔는데 웃기다 ㅋㅋ",
+  "점심에 뭐 먹을지 추천 좀. 면접 끝나고 혼자 먹을 거야"
+ ]
+}

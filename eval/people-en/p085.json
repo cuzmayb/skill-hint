@@ -1,0 +1,242 @@
+{
+ "who": "Real estate agent in Dallas; uses Claude to write listings, follow-up texts and neighbourhood guides for buyers",
+ "skills": [
+  {
+   "name": "listing-writer",
+   "desc": "Writes MLS-ready property listing descriptions from a property's features, photos notes and price point. Produces a headline, a main description and short bullet highlights."
+  },
+  {
+   "name": "listing-photo-captions",
+   "desc": "Generates captions and alt text for listing photos, room by room. Keeps language fair-housing friendly and consistent with the main listing copy."
+  },
+  {
+   "name": "fair-housing-checker",
+   "desc": "Reviews real estate marketing copy for Fair Housing Act issues such as steering, familial status and protected-class language, and suggests neutral rewrites."
+  },
+  {
+   "name": "buyer-followup-texts",
+   "desc": "Drafts short, friendly SMS and iMessage follow-ups for buyer leads after showings, open houses and missed calls. Matches the agent's tone and keeps messages under 300 characters."
+  },
+  {
+   "name": "lead-nurture-sequence",
+   "desc": "Builds multi-week drip email and text sequences for new, cold and past-client leads, with timing and subject lines."
+  },
+  {
+   "name": "neighborhood-guide",
+   "desc": "Creates buyer-facing neighborhood guides covering schools, commute, dining, parks and housing styles for a given area or zip code."
+  },
+  {
+   "name": "market-report-writer",
+   "desc": "Turns local market stats like median price, days on market, inventory and list-to-sale ratio into a plain-English monthly market update for clients."
+  },
+  {
+   "name": "cma-builder",
+   "desc": "Prepares a comparative market analysis from comps data: adjusts for square footage, lot, condition and upgrades, and recommends a list price range."
+  },
+  {
+   "name": "open-house-kit",
+   "desc": "Produces open house materials: sign-in sheet, flyer copy, social posts and a follow-up message for attendees."
+  },
+  {
+   "name": "offer-comparison",
+   "desc": "Compares multiple purchase offers side by side by price, financing type, earnest money, contingencies, closing date and concessions, and summarizes the tradeoffs for the seller."
+  },
+  {
+   "name": "closing-cost-estimator",
+   "desc": "Estimates buyer and seller closing costs, prorations and net proceeds for Texas transactions, including title, escrow, taxes and commission."
+  },
+  {
+   "name": "mortgage-calculator",
+   "desc": "Calculates monthly payments, PITI, DTI and affordability across down payment, rate and term scenarios, including Texas property tax and insurance estimates."
+  },
+  {
+   "name": "social-media-posts",
+   "desc": "Writes Instagram, Facebook and LinkedIn posts for new listings, sold announcements and market tips, with hashtags and caption variants."
+  },
+  {
+   "name": "email-newsletter",
+   "desc": "Drafts a monthly client newsletter with market highlights, featured listings, local events and a call to action."
+  },
+  {
+   "name": "transaction-checklist",
+   "desc": "Builds a contract-to-close timeline and task checklist with option period, inspection, appraisal, survey and title deadlines for a Texas residential deal."
+  },
+  {
+   "name": "texas-contract-helper",
+   "desc": "Explains clauses and addenda in TREC and TXR residential forms in plain English, and flags items to raise with the broker or attorney."
+  },
+  {
+   "name": "buyer-consult-prep",
+   "desc": "Prepares a buyer consultation outline and presentation: buying process, agency, financing steps and a needs-and-wants questionnaire."
+  },
+  {
+   "name": "showing-tour-planner",
+   "desc": "Plans an efficient showing route across multiple homes, grouping by area and timing, with a short summary sheet per property for the buyer."
+  },
+  {
+   "name": "video-script-writer",
+   "desc": "Writes scripts for listing walkthrough videos, reels and neighborhood tour videos with shot lists and voiceover text."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx), including letters, tables and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge and fill PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, images and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts; clean and analyze tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-step web research on a topic and returns a cited report with sources and a short summary."
+  },
+  {
+   "name": "canva-design",
+   "desc": "Creates designs in Canva such as flyers, social graphics, postcards and brand-kit layouts from a short brief."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a listing for a 3/2 in Lakewood, 1,850 sqft, updated kitchen, big oak in the backyard, pool needs resurfacing. list at 625k. make it sound good but honest",
+   "want": [
+    "listing-writer"
+   ]
+  },
+  {
+   "q": "can you check this listing copy for fair housing problems before i post it. i said 'perfect for young families' and 'quiet adult community'",
+   "want": [
+    "fair-housing-checker"
+   ]
+  },
+  {
+   "q": "my buyers saw 4 houses saturday and the couple went quiet. write a text to check in without being pushy",
+   "want": [
+    "buyer-followup-texts"
+   ]
+  },
+  {
+   "q": "write a guide for first time buyers looking at Plano 75093. schools, commute to Legacy West, where to eat, what the houses look like",
+   "want": [
+    "neighborhood-guide"
+   ]
+  },
+  {
+   "q": "i have 3 offers on my listing in Oak Cliff. one cash at 410, one FHA at 425 with seller concessions, one conventional at 418 with a short option period. help me lay these out for my seller",
+   "want": [
+    "offer-comparison"
+   ]
+  },
+  {
+   "q": "put together comps for 4521 Swiss Ave, here's the data from MLS. i think it should list around 780 but want a range",
+   "want": [
+    "cma-builder"
+   ]
+  },
+  {
+   "q": "what would my seller net on a 540k sale in Dallas county w/ 5.5% total commission and about 180k payoff",
+   "want": [
+    "closing-cost-estimator"
+   ]
+  },
+  {
+   "q": "buyer wants to put 10% down on a 475k house at 6.6%. what's the monthly with taxes and insurance, and would she qualify with 8.2k gross income and 600 in debts",
+   "want": [
+    "mortgage-calculator"
+   ]
+  },
+  {
+   "q": "sunday open house at 2-4 in Lower Greenville. i need a flyer, sign in sheet and something to post on insta",
+   "want": [
+    "open-house-kit",
+    "social-media-posts",
+    "canva-design"
+   ]
+  },
+  {
+   "q": "just went under contract on a house in Garland, close is 12/29. option period is 7 days. what do i need to do and when",
+   "want": [
+    "transaction-checklist"
+   ]
+  },
+  {
+   "q": "client is asking what the third party financing addendum actually means for her, explain it like she's not a lawyer",
+   "want": [
+    "texas-contract-helper"
+   ]
+  },
+  {
+   "q": "how many days on market and median price did Dallas have last month? turn that into something i can send my sphere",
+   "want": [
+    "market-report-writer",
+    "email-newsletter"
+   ]
+  },
+  {
+   "q": "i have a buyer meeting thursday, first time buyers, never done this. what should i cover with them",
+   "want": [
+    "buyer-consult-prep"
+   ]
+  },
+  {
+   "q": "got 6 showings lined up tomorrow in Richardson, Plano and Frisco, different times. can you order them so i'm not driving all over",
+   "want": [
+    "showing-tour-planner"
+   ]
+  },
+  {
+   "q": "need a 45 second reel script for the new construction townhome in Uptown, voiceover and shots",
+   "want": [
+    "video-script-writer"
+   ]
+  },
+  {
+   "q": "past clients from 2022 who haven't heard from me since closing. build me something to stay in touch for the next couple months",
+   "want": [
+    "lead-nurture-sequence"
+   ]
+  },
+  {
+   "q": "caption the photos for this listing, kitchen, primary suite, backyard, front exterior, etc. i'll paste my notes",
+   "want": [
+    "listing-photo-captions"
+   ]
+  },
+  {
+   "q": "turn this seller disclosure pdf into a quick list of red flags for my buyer",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "make me a listing presentation deck for tomorrow, pricing strategy, marketing plan, my recent sales",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "is it worth it for a buyer to wait for rates to drop in 2027? find me what economists and the big housing groups are forecasting for dfw",
+   "want": [
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that worked, sending it now",
+  "whats the capital of montana",
+  "ugh long day, 3 closings and a leaky roof inspection",
+  "can you remind me how to spell 'appraisal' lol i always put two p's wrong",
+  "my client keeps asking about the price of the house next door, i don't know it. should i just tell her to check zillow",
+  "the open house was a bust, only two people came and one was a neighbor",
+  "how long is a mile in km",
+  "i'm sending a text to my broker about the contract, does 'hey, quick question' sound ok as an opener",
+  "what does 'PITI' stand for again",
+  "my newsletter open rate is bad this month, going to grab coffee and think about it"
+ ]
+}

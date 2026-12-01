@@ -1,0 +1,288 @@
+{
+ "who": "Interior designer in Perth; uses Claude to write client proposals, supplier emails and mood board descriptions",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) with headings, tables, tracked changes and consistent styles. Use for reports, letters, proposals and any Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, fill and generate PDF files. Handles form fields, annotations and exporting documents to PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations from an outline, with layouts, speaker notes and image placement. Use for slide decks and pitch presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts and pivot tables. Use for budgets, schedules and data tables."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and return a cited report. Good for comparing products, suppliers, standards and market trends."
+  },
+  {
+   "name": "client-proposal-writer",
+   "desc": "Draft interior design client proposals with scope of work, design concept, fee structure, timeline and terms. Adapts tone for residential or commercial clients."
+  },
+  {
+   "name": "design-brief-builder",
+   "desc": "Turn a client conversation or notes into a structured design brief covering lifestyle, budget, style preferences, must-haves and constraints."
+  },
+  {
+   "name": "mood-board-describer",
+   "desc": "Write evocative mood board and concept descriptions from a palette, materials and reference images. Produces text for client presentations and design boards."
+  },
+  {
+   "name": "supplier-email-drafter",
+   "desc": "Draft polite, clear emails to suppliers, trade showrooms and tradespeople for quotes, lead times, samples, order changes and delays."
+  },
+  {
+   "name": "quote-comparison",
+   "desc": "Compare supplier and contractor quotes side by side, normalising line items, GST, freight and lead times, and flag gaps or outliers."
+  },
+  {
+   "name": "fff-schedule-builder",
+   "desc": "Build furniture, fixtures and finishes (FF&E) schedules with item codes, dimensions, suppliers, finishes, quantities and prices."
+  },
+  {
+   "name": "project-budget-tracker",
+   "desc": "Track interior design project budgets against quotes, deposits, variations and invoices, with running totals and contingency."
+  },
+  {
+   "name": "colour-palette-generator",
+   "desc": "Suggest cohesive colour palettes with paint names and hex values, including complementary accents and undertone checks for different light conditions."
+  },
+  {
+   "name": "material-finish-guide",
+   "desc": "Explain materials and finishes such as stone, timber, laminate, tapware and fabrics, including durability, maintenance, cost and suitability for wet areas."
+  },
+  {
+   "name": "space-planning-notes",
+   "desc": "Help reason through room layouts, circulation, clearances and furniture sizing, and write up the layout rationale for clients and trades."
+  },
+  {
+   "name": "site-measure-notes",
+   "desc": "Convert rough site measurement notes and voice memos into clean tidy dimension lists, room by room, flagging missing measurements."
+  },
+  {
+   "name": "trade-scope-writer",
+   "desc": "Write clear scopes of work and instructions for builders, electricians, painters, joiners and installers, including lighting and power points."
+  },
+  {
+   "name": "lighting-plan-helper",
+   "desc": "Draft lighting schedules and notes covering fitting types, colour temperature, dimming and switching zones for each room."
+  },
+  {
+   "name": "client-update-email",
+   "desc": "Write friendly progress updates and follow-up emails to clients, covering delivery dates, decisions needed and approvals."
+  },
+  {
+   "name": "meeting-notes-summariser",
+   "desc": "Summarise client and site meeting notes into decisions, actions and owners, with a follow-up list."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Generate invoices, deposit requests and payment reminders with GST, itemised fees and bank details."
+  },
+  {
+   "name": "portfolio-case-study",
+   "desc": "Write project case studies and portfolio copy for a website or Instagram, covering the brief, the approach and the result."
+  },
+  {
+   "name": "social-caption-writer",
+   "desc": "Write Instagram and Pinterest captions and hashtags for interior projects, in a warm, on-brand voice."
+  },
+  {
+   "name": "brand-voice-guide",
+   "desc": "Capture and apply a consistent studio tone of voice across proposals, emails and marketing copy."
+  },
+  {
+   "name": "translate-edit",
+   "desc": "Proofread, tighten and adjust the tone of any text, and translate between English and other languages. Useful for polishing emails and documents."
+  },
+  {
+   "name": "calendar-planner",
+   "desc": "Plan project timelines, site visits, install dates and supplier delivery windows into a schedule, and spot clashes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you write up a proposal for the Hartley's, 4 bed renovation in Cottesloe, coastal vibe, budget around 180k",
+   "want": [
+    "client-proposal-writer"
+   ]
+  },
+  {
+   "q": "need to ask the stone supplier whether the calacatta slab can be here by 14 Jan, can you draft something polite",
+   "want": [
+    "supplier-email-drafter"
+   ]
+  },
+  {
+   "q": "here are 3 quotes from joiners for the kitchen, which one is actually cheapest once you include freight and gst",
+   "want": [
+    "quote-comparison"
+   ]
+  },
+  {
+   "q": "mood board for the Nguyen living room: warm clay, oak, boucle, linen curtains. need like 2 paragraphs for the pres",
+   "want": [
+    "mood-board-describer"
+   ]
+  },
+  {
+   "q": "make me an ffe schedule for the master suite, bed, 2 bedsides, lamps, rug, drapes, with codes and supplier columns",
+   "want": [
+    "fff-schedule-builder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "my notes from the site visit are a mess: lounge 5.2 x 3.8 ish, kitchen window 1.8?? can u clean this up",
+   "want": [
+    "site-measure-notes"
+   ]
+  },
+  {
+   "q": "client keeps changing her mind on the tapware and its adding up. where are we on the budget for the Scarborough job",
+   "want": [
+    "project-budget-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "whats a good paint colour to pair with a cool grey stone benchtop, north facing room, dont want it going cold",
+   "want": [
+    "colour-palette-generator"
+   ]
+  },
+  {
+   "q": "is quartz ok around a cooktop or will it scorch",
+   "want": [
+    "material-finish-guide"
+   ]
+  },
+  {
+   "q": "can you tell the sparky where all the power points and pendants go in the dining room, he needs something clear",
+   "want": [
+    "trade-scope-writer",
+    "lighting-plan-helper"
+   ]
+  },
+  {
+   "q": "write a quick update to Sarah letting her know the sofa is delayed 3 weeks and I need her to approve the fabric swap",
+   "want": [
+    "client-update-email"
+   ]
+  },
+  {
+   "q": "just got off a 40 min call with the builder, here's what I scribbled. what do I need to chase",
+   "want": [
+    "meeting-notes-summariser"
+   ]
+  },
+  {
+   "q": "send the Hartleys the deposit invoice for 30% of stage 1 please, fee is 12,500 ex gst",
+   "want": [
+    "invoice-generator"
+   ]
+  },
+  {
+   "q": "I finished the Mosman apartment last month, help me write it up for the website",
+   "want": [
+    "portfolio-case-study"
+   ]
+  },
+  {
+   "q": "need pinterest and insta captions for the new Subiaco dining room reveal",
+   "want": [
+    "social-caption-writer"
+   ]
+  },
+  {
+   "q": "I want to put together a 10 slide pres for a new commercial client, a cafe in Fremantle",
+   "want": [
+    "pptx",
+    "client-proposal-writer"
+   ]
+  },
+  {
+   "q": "find out which Australian brands do FSC certified timber dining tables and what their lead times are like",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "can you make the whole fee proposal pdf and fill in the signature block fields",
+   "want": [
+    "pdf",
+    "docx"
+   ]
+  },
+  {
+   "q": "the brief for the Wilson family is basically in my head. ask me what you need and structure it",
+   "want": [
+    "design-brief-builder"
+   ]
+  },
+  {
+   "q": "does this layout work, 900mm between the island and the fridge wall, two people cooking",
+   "want": [
+    "space-planning-notes"
+   ]
+  },
+  {
+   "q": "morning! hows your day going",
+   "want": []
+  },
+  {
+   "q": "whats the time in perth when its 9am in london",
+   "want": []
+  },
+  {
+   "q": "i feel like i have so many quotes in my inbox this week, bit overwhelmed",
+   "want": []
+  },
+  {
+   "q": "whats the capital of western australia again lol",
+   "want": []
+  },
+  {
+   "q": "my client said the palette is lovely but the cafe is in a rush, just thanks for the help",
+   "want": []
+  },
+  {
+   "q": "spell 'upholstery' for me i always get it wrong",
+   "want": []
+  },
+  {
+   "q": "how many mm in 2.4 metres",
+   "want": []
+  },
+  {
+   "q": "thanks that was great, going to grab a coffee",
+   "want": []
+  },
+  {
+   "q": "the supplier ghosted me again haha. anyway what year did art deco start",
+   "want": []
+  },
+  {
+   "q": "i left the schedule on my desk, ill look when i get in tomorrow",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "morning! hows your day going",
+  "whats the time in perth when its 9am in london",
+  "i feel like i have so many quotes in my inbox this week, bit overwhelmed",
+  "whats the capital of western australia again lol",
+  "my client said the palette is lovely but the cafe is in a rush, just thanks for the help",
+  "spell 'upholstery' for me i always get it wrong",
+  "how many mm in 2.4 metres",
+  "thanks that was great, going to grab a coffee",
+  "the supplier ghosted me again haha. anyway what year did art deco start",
+  "i left the schedule on my desk, ill look when i get in tomorrow"
+ ]
+}

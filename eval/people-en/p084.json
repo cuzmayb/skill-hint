@@ -1,0 +1,257 @@
+{
+ "who": "Urban planner for a council in Queensland; uses Claude to summarise public consultation responses and draft policy reports",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and analyze Word documents with tracked changes, comments, headings, tables of contents and consistent formatting. Use when drafting reports, briefing papers or council agenda items as .docx."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use for planning scheme documents, submissions received as PDF, and gazetted notices."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and charts. Use for council briefing slides, community workshop decks and committee presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, pivot-style summaries, filters and charts. Handles cleaning and tabulating messy tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research across many sources and produce a cited synthesis with a source list. Good for benchmarking policy approaches across jurisdictions."
+  },
+  {
+   "name": "consultation-summariser",
+   "desc": "Summarise large volumes of public submissions into themes, sentiment and representative quotes. Produces a consultation outcomes report with counts per theme and anonymised excerpts."
+  },
+  {
+   "name": "submission-coder",
+   "desc": "Code free-text submissions against a thematic framework, tagging each with topics, position (support, object, neutral) and issues raised. Outputs a spreadsheet-ready coding table."
+  },
+  {
+   "name": "policy-drafter",
+   "desc": "Draft local government policies, strategies and council reports using a standard structure: purpose, scope, policy statement, principles, roles and review. Matches formal public-sector tone."
+  },
+  {
+   "name": "council-report-writer",
+   "desc": "Write officer reports for council meetings with recommendation, executive summary, background, options, financial and legal implications. Follows typical Queensland council report templates."
+  },
+  {
+   "name": "qld-planning-act",
+   "desc": "Reference guide to the Planning Act 2016 (Qld), the Planning Regulation 2017 and development assessment process stages. Helps interpret assessment benchmarks, referral triggers and appeal rights."
+  },
+  {
+   "name": "da-assessment",
+   "desc": "Prepare development application assessment reports against a planning scheme: zoning, overlays, codes, acceptable and performance outcomes, and recommended conditions of approval."
+  },
+  {
+   "name": "planning-scheme-amendment",
+   "desc": "Guide the process of amending a local planning scheme under the Queensland Minister's Guidelines and Rules, including state interest review, public notification and adoption steps."
+  },
+  {
+   "name": "shaping-seq",
+   "desc": "Context on the ShapingSEQ regional plan: growth areas, dwelling targets, regional land use categories and the urban footprint. Use when aligning local policy to South East Queensland regional planning."
+  },
+  {
+   "name": "infrastructure-charges",
+   "desc": "Calculate and explain local government infrastructure charges, charges resolutions, offsets and refunds for developments in Queensland. Includes worked examples by use type."
+  },
+  {
+   "name": "flood-hazard-overlay",
+   "desc": "Interpret flood hazard mapping, defined flood events and flood overlay codes, and summarise their implications for development and land use in coastal and riverine areas."
+  },
+  {
+   "name": "housing-supply-analysis",
+   "desc": "Analyse housing supply, dwelling approvals, vacancy rates and affordability indicators, and draft commentary on housing diversity and the missing middle."
+  },
+  {
+   "name": "gis-map-describer",
+   "desc": "Interpret exported GIS maps, shapefile attribute tables and overlay legends and write plain-English descriptions of what they show. Useful for report figures and captions."
+  },
+  {
+   "name": "abs-census-data",
+   "desc": "Find and interpret Australian Bureau of Statistics Census and population data for local government areas, including projections, household composition and age profiles."
+  },
+  {
+   "name": "plain-english-rewriter",
+   "desc": "Rewrite technical planning and legal text into plain English for community-facing documents, fact sheets and letters, aiming for a clear reading level."
+  },
+  {
+   "name": "community-engagement-plan",
+   "desc": "Design community engagement plans using IAP2 spectrum levels, stakeholder mapping, activities, timelines and evaluation. Suited to planning scheme amendments and place-making projects."
+  },
+  {
+   "name": "survey-analysis",
+   "desc": "Analyze survey responses: cross-tabulate demographics, compute response rates, weight results and write up findings. Handles both Likert-scale and open-text questions."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn meeting notes or transcripts into formal minutes with attendees, apologies, resolutions, action items and owners. Works for committee and working-group meetings."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails and replies to councillors, residents, state agencies and developers. Adjusts tone from formal to conversational and keeps responses concise."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify references and citations in reports, check that links resolve and format a reference list in Harvard style."
+  },
+  {
+   "name": "ministerial-brief",
+   "desc": "Prepare briefing notes for the CEO or mayor with key issues, background, risks and a recommended position on one page. Includes talking points for media or public questions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got 412 submissions on the draft medium density code, can you pull out the main themes and give me counts for each",
+   "want": [
+    "consultation-summariser",
+    "submission-coder"
+   ]
+  },
+  {
+   "q": "need to tag each submission as support / object / neutral and list the issues they raise. spreadsheet i've pasted is below",
+   "want": [
+    "submission-coder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "can you write up the consultation outcomes section for the council report, keep the quotes anonymous",
+   "want": [
+    "consultation-summariser",
+    "council-report-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "draft a policy on short term accommodation in residential zones, standard council format",
+   "want": [
+    "policy-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "this clause in the code is a nightmare to read, can you rewrite it so a resident would understand it",
+   "want": [
+    "plain-english-rewriter"
+   ]
+  },
+  {
+   "q": "what's the process again if council wants to change the planning scheme and the state has to look at it first",
+   "want": [
+    "planning-scheme-amendment",
+    "qld-planning-act"
+   ]
+  },
+  {
+   "q": "need an officer report for the november ordinary meeting recommending approval of the 24 unit townhouse DA with conditions",
+   "want": [
+    "council-report-writer",
+    "da-assessment"
+   ]
+  },
+  {
+   "q": "does the site trigger a referral to SARA? it's on the edge of the koala habitat mapping",
+   "want": [
+    "qld-planning-act"
+   ]
+  },
+  {
+   "q": "how do i work out the charge for a 3 bed dwelling house vs a 2 bed unit under our charges resolution",
+   "want": [
+    "infrastructure-charges"
+   ]
+  },
+  {
+   "q": "mayor wants something one page on the flood study results before tomorrow's briefing",
+   "want": [
+    "ministerial-brief",
+    "flood-hazard-overlay"
+   ]
+  },
+  {
+   "q": "what does our growth look like compared to the dwelling targets for the region",
+   "want": [
+    "shaping-seq",
+    "housing-supply-analysis"
+   ]
+  },
+  {
+   "q": "population by age for the LGA from the last census, and what are they projecting for 2046",
+   "want": [
+    "abs-census-data"
+   ]
+  },
+  {
+   "q": "how have other councils handled granny flat and secondary dwelling controls, want some examples from nsw and vic too",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "turn these workshop notes into proper minutes with actions please",
+   "want": [
+    "meeting-minutes",
+    "docx"
+   ]
+  },
+  {
+   "q": "put together a 10 slide deck for the councillor workshop on the new housing strategy",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "need to plan how we engage with the community on the waterfront masterplan, who do we involve and at what level",
+   "want": [
+    "community-engagement-plan"
+   ]
+  },
+  {
+   "q": "reply to this resident, she's angry about the proposed rezoning next to her street. keep it polite but dont promise anything",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "can you check the reference list in this report, i think a couple of links are dead",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "response rate was 18% and skewed old, how do i weight the survey results by age",
+   "want": [
+    "survey-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "here's the overlay map export, write me a caption and a short para describing what it shows for the report",
+   "want": [
+    "gis-map-describer"
+   ]
+  },
+  {
+   "q": "pdf of 60 pages attached, just get me the table of dwelling approvals by year out of it",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  }
+ ],
+ "nothing": [
+  "morning, bit of a slow start today",
+  "whats the capital of the northern territory",
+  "thanks, that looks fine for now",
+  "i'm meant to be at the community meeting at 6 but running late, such a long day",
+  "is it spelled 'councillor' or 'counselor' for a local government",
+  "my lunch break is in 10 mins so i'll check back after",
+  "the last report i wrote took ages, so tired of redrafting things",
+  "what's the difference between a mayor and a deputy mayor again",
+  "ok that's all the survey i had for today, i'll come back to it tomorrow",
+  "how many days until christmas"
+ ]
+}

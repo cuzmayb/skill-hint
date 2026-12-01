@@ -1,0 +1,247 @@
+{
+ "who": "블록체인 스마트컨트랙트 개발자(Solidity) 3년차. 컨트랙트 감사 체크와 테스트 작성",
+ "skills": [
+  {
+   "name": "solidity-audit-checklist",
+   "desc": "Systematic smart contract security review for Solidity. Walks through reentrancy, access control, integer overflow, oracle manipulation, and signature replay with a severity-rated findings list."
+  },
+  {
+   "name": "foundry-test-writer",
+   "desc": "Write Forge tests for Solidity contracts: unit tests, fuzz tests, invariant tests, and fork tests with vm cheatcodes. Generates setUp, test, and expectRevert patterns."
+  },
+  {
+   "name": "hardhat-ts-tests",
+   "desc": "Write and debug Hardhat tests in TypeScript with ethers v6 and chai matchers. Covers fixtures, time travel, and event assertions."
+  },
+  {
+   "name": "slither-triage",
+   "desc": "Run Slither static analysis and triage the output. Separates true positives from false positives and maps each detector finding to a fix."
+  },
+  {
+   "name": "echidna-invariants",
+   "desc": "프로퍼티 기반 퍼징을 위한 Echidna/Medusa 인베리언트 작성 도우미. 컨트랙트 상태 불변식을 정의하고 반례를 분석한다."
+  },
+  {
+   "name": "gas-optimizer",
+   "desc": "Analyze Solidity code for gas costs: storage packing, calldata vs memory, unchecked blocks, custom errors, and loop optimization. Compares forge snapshot output before and after."
+  },
+  {
+   "name": "openzeppelin-patterns",
+   "desc": "Guidance on using OpenZeppelin contracts correctly: Ownable2Step, AccessControl, ReentrancyGuard, ERC20/721/4626 extensions, and upgradeable variants with initializers."
+  },
+  {
+   "name": "upgradeable-proxy-review",
+   "desc": "Review UUPS, Transparent, and Beacon proxy setups for storage layout collisions, uninitialized implementations, and unsafe upgrade paths. Uses OpenZeppelin upgrades plugin validations."
+  },
+  {
+   "name": "defi-exploit-analysis",
+   "desc": "Analyze historical DeFi exploits (flash loan attacks, price oracle manipulation, governance attacks) and check whether a given contract has the same weakness."
+  },
+  {
+   "name": "audit-report-writer",
+   "desc": "감사 보고서 작성 스킬. 발견 사항을 심각도(Critical/High/Medium/Low/Info), 설명, PoC, 권고 조치 형식으로 정리한다."
+  },
+  {
+   "name": "poc-exploit-writer",
+   "desc": "Write a Foundry proof-of-concept that demonstrates a suspected vulnerability, including attacker contract, setup, and assertion of stolen funds."
+  },
+  {
+   "name": "eip-reader",
+   "desc": "Look up and summarize Ethereum Improvement Proposals and ERC standards (ERC-20, 721, 1155, 4626, 2612, 4337) and check an implementation against the spec."
+  },
+  {
+   "name": "formal-verification-certora",
+   "desc": "Write Certora CVL specs and rules for Solidity contracts, interpret prover counterexamples, and define ghost variables and invariants."
+  },
+  {
+   "name": "onchain-tx-debugger",
+   "desc": "Decode and debug failed or suspicious transactions using cast, Tenderly traces, and Etherscan. Explains revert reasons and call traces."
+  },
+  {
+   "name": "natspec-docs",
+   "desc": "Generate NatSpec comments and README documentation for Solidity contracts: @notice, @dev, @param, @return, plus architecture summary."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research with citations. Good for protocol comparisons, audit report digests, and technical background questions."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, and summarize PDF files, including audit reports and whitepapers."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas and charts. Useful for gas reports, finding trackers, and scope tables."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create PowerPoint presentations from outlines. Good for internal security briefings and audit result walkthroughs."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, and tracked changes."
+  },
+  {
+   "name": "git-pr-helper",
+   "desc": "Write clear commit messages and PR descriptions, split diffs, and summarize changes for reviewers."
+  },
+  {
+   "name": "solidity-refactor",
+   "desc": "컨트랙트 코드 리팩터링 도우미. 중복 로직 제거, 인터페이스 분리, 라이브러리 추출, 가독성 개선을 안전하게 진행한다."
+  },
+  {
+   "name": "deployment-script-writer",
+   "desc": "Write Foundry scripts and Hardhat deploy scripts for multi-chain deployment with verification on Etherscan, constructor args, and post-deploy sanity checks."
+  },
+  {
+   "name": "code4rena-contest-helper",
+   "desc": "Help with competitive audit contests (Code4rena, Sherlock, Cantina): scope triage, finding duplicates, submission formatting, and severity justification."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 Vault 컨트랙트 withdraw 함수에서 외부 호출 먼저 하고 balance 차감하는데 이거 괜찮은 건가? 전체적으로 감사 한번 돌려줘",
+   "want": [
+    "solidity-audit-checklist"
+   ]
+  },
+  {
+   "q": "ERC4626 vault에 대한 forge fuzz 테스트 짜줘. deposit/redeem 반복해도 totalAssets랑 share 가격이 안 깨지는지 보고 싶어",
+   "want": [
+    "foundry-test-writer",
+    "echidna-invariants"
+   ]
+  },
+  {
+   "q": "slither 돌렸더니 detector 40개 나왔는데 뭐가 진짜인지 모르겠다. 정리 좀",
+   "want": [
+    "slither-triage"
+   ]
+  },
+  {
+   "q": "Chainlink 가격 피드 믿고 대출 청산하는 로직인데, 가격 조작되면 어떻게 돼? 비슷한 사고 사례도 있으면 같이",
+   "want": [
+    "defi-exploit-analysis",
+    "solidity-audit-checklist"
+   ]
+  },
+  {
+   "q": "프록시 업그레이드했는데 기존 스토리지 슬롯 값이 이상하게 나와. V2에 변수 중간에 끼워넣은 게 문제일 것 같음",
+   "want": [
+    "upgradeable-proxy-review"
+   ]
+  },
+  {
+   "q": "스테이킹 컨트랙트 보상 계산에서 마지막 블록 처리가 이상한 것 같아. 이거 실제로 털릴 수 있는지 재현 코드 만들어줘",
+   "want": [
+    "poc-exploit-writer"
+   ]
+  },
+  {
+   "q": "이번에 발견한 high 2개 medium 3개 클라이언트한테 보낼 보고서로 정리해야 돼",
+   "want": [
+    "audit-report-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "mainnet fork 떠서 Uniswap V3 풀이랑 연동 테스트 하고 싶은데 어떻게 셋업해?",
+   "want": [
+    "foundry-test-writer"
+   ]
+  },
+  {
+   "q": "어제 이 tx 리버트 났는데 왜 났는지 trace 좀 봐줘 0x3fa9...",
+   "want": [
+    "onchain-tx-debugger"
+   ]
+  },
+  {
+   "q": "storage 변수 순서 바꿔서 슬롯 패킹 하면 가스 얼마나 줄어? forge snapshot 비교해줘",
+   "want": [
+    "gas-optimizer"
+   ]
+  },
+  {
+   "q": "permit 서명 재사용될 수 있는지 확인해줘. nonce랑 deadline이랑 chainId 다 들어가있나",
+   "want": [
+    "solidity-audit-checklist",
+    "eip-reader"
+   ]
+  },
+  {
+   "q": "Certora로 총 공급량이 유저 잔액 합이랑 항상 같다는 걸 증명하고 싶어",
+   "want": [
+    "formal-verification-certora"
+   ]
+  },
+  {
+   "q": "이 컨트랙트 함수들에 주석이 하나도 없는데 문서화 좀 해줘",
+   "want": [
+    "natspec-docs"
+   ]
+  },
+  {
+   "q": "코드4레나 콘테스트 새로 열렸는데 스코프가 너무 커서 어디부터 봐야 할지 모르겠어",
+   "want": [
+    "code4rena-contest-helper"
+   ]
+  },
+  {
+   "q": "ERC-1155 구현이 표준이랑 다른 부분 없는지 체크해줘",
+   "want": [
+    "eip-reader"
+   ]
+  },
+  {
+   "q": "Sepolia, Base, Arbitrum 세 군데에 배포하고 etherscan verify까지 한 번에 되게 스크립트 짜줘",
+   "want": [
+    "deployment-script-writer"
+   ]
+  },
+  {
+   "q": "Hardhat 테스트에서 시간 30일 뒤로 돌리고 이벤트 emit 되는지 확인하는 테스트 작성해줘",
+   "want": [
+    "hardhat-ts-tests"
+   ]
+  },
+  {
+   "q": "이번 PR 설명 좀 써줘. 변경점은 리워드 계산 수정이랑 테스트 추가",
+   "want": [
+    "git-pr-helper"
+   ]
+  },
+  {
+   "q": "작년 감사 보고서 PDF에서 지적된 이슈만 뽑아서 이번 코드에 남아있는지 보고 싶어",
+   "want": [
+    "pdf",
+    "solidity-audit-checklist"
+   ]
+  },
+  {
+   "q": "방금 짠 코드 중복이 너무 많아서 정리하고 싶은데 동작은 그대로 유지해야 돼",
+   "want": [
+    "solidity-refactor",
+    "simplify"
+   ]
+  },
+  {
+   "q": "이 PR 머지하기 전에 보안 쪽만 한번 빠르게 훑어줘",
+   "want": [
+    "security-review"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 추천 좀",
+  "이더리움 머지 이후에 블록 타임이 12초 맞지?",
+  "하 어제 밤새서 audit 마감 맞췄더니 너무 피곤하다",
+  "아까 얘기한 거 gas 얘기는 일단 넘어가자 다음에 하자",
+  "리액트 useEffect 의존성 배열 빈 배열이면 언제 실행돼?",
+  "내 컨트랙트 이름을 뭘로 할까 고민 중인데 Vault 말고 재밌는 이름 있어?",
+  "오늘 날씨 어때?",
+  "영어로 'proof of concept' 이거 한국어로 뭐라고 하는 게 자연스러워?",
+  "테스트 돌려놓고 커피 마시러 갔다 올게",
+  "TypeScript에서 bigint랑 number 섞어 쓰면 에러 나는 이유가 뭐야?"
+ ]
+}

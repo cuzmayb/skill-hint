@@ -1,0 +1,265 @@
+{
+ "who": "ML engineer in Hyderabad training PyTorch recommendation models; uses Claude to read papers, fix training loops and draft experiment reports",
+ "skills": [
+  {
+   "name": "pytorch-training-debugger",
+   "desc": "Diagnose and fix PyTorch training loops: NaN losses, exploding gradients, shape mismatches, device placement bugs and silent data leaks. Walks through the loop step by step and proposes minimal patches."
+  },
+  {
+   "name": "recsys-evaluation",
+   "desc": "Compute and sanity-check offline recommender metrics such as NDCG@K, Recall@K, MAP, MRR, hit rate and AUC, with correct handling of negative sampling and train/test splits."
+  },
+  {
+   "name": "torchrec-helper",
+   "desc": "Build large-scale embedding-table models with TorchRec: sharding plans, EmbeddingBagCollection, KeyedJaggedTensor and distributed training setup."
+  },
+  {
+   "name": "two-tower-retrieval",
+   "desc": "Design and train two-tower candidate retrieval models with in-batch negatives, logQ correction, and ANN index export for serving."
+  },
+  {
+   "name": "sequential-rec-models",
+   "desc": "Reference implementations and tips for SASRec, BERT4Rec, GRU4Rec and transformer-based sequential recommenders, including masking and positional encoding choices."
+  },
+  {
+   "name": "ctr-ranking-models",
+   "desc": "Guidance for CTR and ranking models like DLRM, DeepFM, DCN-v2 and Wide&Deep: feature crossing, embedding dimensions, calibration and loss choices."
+  },
+  {
+   "name": "pytorch-profiler",
+   "desc": "Profile GPU and CPU time in PyTorch jobs with torch.profiler, find dataloader bottlenecks, reduce memory use, and tune mixed precision and torch.compile."
+  },
+  {
+   "name": "ddp-multigpu",
+   "desc": "Set up and debug DistributedDataParallel, FSDP and torchrun jobs across multiple GPUs and nodes, including hangs, NCCL errors and gradient sync issues."
+  },
+  {
+   "name": "experiment-tracking",
+   "desc": "Log runs, hyperparameters and metrics to Weights & Biases or MLflow, compare runs, and build sweep configs."
+  },
+  {
+   "name": "hyperparameter-sweeps",
+   "desc": "Plan and run hyperparameter searches with Optuna or W&B sweeps: search spaces, pruning, and reading results."
+  },
+  {
+   "name": "ablation-study-planner",
+   "desc": "Plan ablation studies and controlled comparisons for model changes, including seeds, confidence intervals and significance tests."
+  },
+  {
+   "name": "experiment-report",
+   "desc": "Draft structured experiment reports with setup, results tables, plots, analysis and next steps from run logs and metrics."
+  },
+  {
+   "name": "paper-reader",
+   "desc": "Read ML papers and produce summaries covering the problem, method, equations, experiments and limitations, with notes on reproducibility."
+  },
+  {
+   "name": "arxiv-search",
+   "desc": "Find and triage arXiv papers by topic, author or citation trail, and keep a reading list."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a topic and return a cited report with findings, disagreements and open questions."
+  },
+  {
+   "name": "pandas-data-wrangling",
+   "desc": "Clean, join and aggregate large tabular datasets with pandas and polars; build interaction logs and feature tables from raw events."
+  },
+  {
+   "name": "feature-store-pipelines",
+   "desc": "Design feature pipelines and offline/online consistency checks for recommendation features, including point-in-time correct joins."
+  },
+  {
+   "name": "ab-test-analysis",
+   "desc": "Analyse online A/B tests: sample size, CUPED, sequential testing, guardrail metrics and readouts for ranking changes."
+  },
+  {
+   "name": "unit-test-ml",
+   "desc": "Write pytest tests for ML code: shape checks, determinism, overfit-one-batch tests and gradient checks."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Branching, rebasing, resolving conflicts and writing clear commit messages and PR descriptions."
+  },
+  {
+   "name": "docker-gpu-envs",
+   "desc": "Write Dockerfiles and conda/uv environments for CUDA and PyTorch, pin versions, and fix driver or library mismatches."
+  },
+  {
+   "name": "slurm-cluster-jobs",
+   "desc": "Write and debug SLURM and Kubernetes batch scripts for GPU training jobs, including array jobs, checkpoints and requeue."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes and formatting."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge and fill PDF files, including text and tables from papers."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint slide decks with layouts, charts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets with formulas, pivot tables and charts."
+  },
+  {
+   "name": "matplotlib-plots",
+   "desc": "Make clean publication-quality plots of training curves, metric comparisons and embedding projections with matplotlib and seaborn."
+  },
+  {
+   "name": "latex-writing",
+   "desc": "Write and fix LaTeX documents, equations, BibTeX entries and tables for papers and reports."
+  }
+ ],
+ "cases": [
+  {
+   "q": "loss goes to nan around step 3k after i switched to bf16, lr is 1e-3 with adam. no idea where to look",
+   "want": [
+    "pytorch-training-debugger"
+   ]
+  },
+  {
+   "q": "my ndcg@10 on movielens jumped from 0.12 to 0.35 after i changed the eval script, feels too good to be true",
+   "want": [
+    "recsys-evaluation"
+   ]
+  },
+  {
+   "q": "can you go through this paper and tell me what they actually changed vs SASRec and whether the gains are believable",
+   "want": [
+    "paper-reader",
+    "sequential-rec-models"
+   ]
+  },
+  {
+   "q": "gpu util sits at 40% and the dataloader seems to be the thing. how do i find out whats slow",
+   "want": [
+    "pytorch-profiler"
+   ]
+  },
+  {
+   "q": "training hangs on the 2nd node with torchrun, last log is NCCL init. 4 nodes 8 gpus each",
+   "want": [
+    "ddp-multigpu"
+   ]
+  },
+  {
+   "q": "write up the results of the last 6 runs as a report for my manager, with a table and what to try next",
+   "want": [
+    "experiment-report"
+   ]
+  },
+  {
+   "q": "need to turn that report into a word doc with proper headings and the tables formatted",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "make a 6 slide deck for tomorrows team sync showing the retrieval recall gains",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "i have 800 embedding tables, some with 50M rows, and they dont fit on one gpu. how should i shard them",
+   "want": [
+    "torchrec-helper"
+   ]
+  },
+  {
+   "q": "negatives in my batch are mostly popular items and recall on the tail is bad. what do i do",
+   "want": [
+    "two-tower-retrieval"
+   ]
+  },
+  {
+   "q": "our new ranker won in the a/b test by 0.8% clicks but guardrail on session length dropped, is this real",
+   "want": [
+    "ab-test-analysis"
+   ]
+  },
+  {
+   "q": "pull the training and validation loss from these wandb csvs and plot them on one figure with log scale",
+   "want": [
+    "matplotlib-plots"
+   ]
+  },
+  {
+   "q": "find me recent papers on generative retrieval for recommendation, like semantic ids and TIGER follow ups",
+   "want": [
+    "arxiv-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "what is the state of the art for long sequence user modeling in industry, who has published what, compare approaches",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "extract the tables from this pdf, I need the baseline numbers from table 3",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "my dockerfile builds but torch says cuda not available inside the container, host has driver 535",
+   "want": [
+    "docker-gpu-envs"
+   ]
+  },
+  {
+   "q": "want to try 5 learning rates and 3 embedding dims, how do i set up the sweep and prune bad ones early",
+   "want": [
+    "hyperparameter-sweeps",
+    "experiment-tracking"
+   ]
+  },
+  {
+   "q": "write a test that checks my model can overfit a single batch, and one for the shapes of the output",
+   "want": [
+    "unit-test-ml"
+   ]
+  },
+  {
+   "q": "features in training look different from what serving sees, probably a join leaking future data",
+   "want": [
+    "feature-store-pipelines"
+   ]
+  },
+  {
+   "q": "should i use dcn-v2 or dlrm for a ranking model with 40 sparse features and 13 dense",
+   "want": [
+    "ctr-ranking-models"
+   ]
+  },
+  {
+   "q": "hi, are you there",
+   "nothing_placeholder": true,
+   "want": []
+  },
+  {
+   "q": "can you give me a pivot of the offline metrics per model version in a spreadsheet with a chart",
+   "want": [
+    "xlsx"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that worked, moving on to lunch",
+  "what's the capital of Telangana again",
+  "the cluster was down all morning so i just read through my backlog",
+  "is python 3.12 faster than 3.11 in general?",
+  "my team lead keeps asking about the report timeline lol",
+  "explain what a softmax is in one line",
+  "i was thinking about the paper i read last night, kind of annoying that nobody shares code",
+  "how many days until diwali this year",
+  "the training run finished overnight, nothing exciting to say",
+  "i switched my git config to use vim as the editor, kinda like it"
+ ]
+}

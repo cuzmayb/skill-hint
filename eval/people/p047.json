@@ -1,0 +1,271 @@
+{
+ "who": "생명과학 박사후연구원, 유전체학. 실험 프로토콜 정리와 R/Python 분석 스크립트",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, tracked changes and comments. Use when the user wants a report, protocol or manuscript as a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and fill PDF files. Use for any task that involves a PDF as input or output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes and images. Use for lab meeting, conference talks and posters."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts; clean up tabular data in .xlsx and .csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research that searches many sources, cross-checks them and writes a cited report on a topic."
+  },
+  {
+   "name": "scientific-writing",
+   "desc": "Draft and revise scientific manuscripts, abstracts, cover letters and grant sections in IMRaD structure with a clear, concise academic tone."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Search PubMed and bioRxiv, screen papers, summarize findings and build a structured literature review with citations."
+  },
+  {
+   "name": "논문-요약",
+   "desc": "논문 PDF나 초록을 읽고 연구 질문, 방법, 주요 결과, 한계점을 한국어로 정리합니다. 랩미팅 저널클럽 발표 준비에 사용."
+  },
+  {
+   "name": "bioinformatics-pipeline",
+   "desc": "Design reproducible genomics pipelines with Snakemake or Nextflow: alignment, variant calling, QC and workflow configuration for HPC clusters."
+  },
+  {
+   "name": "rnaseq-analysis",
+   "desc": "Differential expression analysis for bulk RNA-seq using DESeq2, edgeR or limma-voom, including normalization, PCA, volcano plots and GSEA."
+  },
+  {
+   "name": "single-cell-analysis",
+   "desc": "Process scRNA-seq data with Scanpy or Seurat: QC, normalization, clustering, UMAP, marker genes and cell type annotation."
+  },
+  {
+   "name": "variant-calling",
+   "desc": "Germline and somatic variant calling with GATK, bcftools and DeepVariant; filtering, annotation with VEP or ANNOVAR, and VCF handling."
+  },
+  {
+   "name": "ngs-qc",
+   "desc": "Inspect FASTQ and BAM quality with FastQC, MultiQC, fastp and samtools; trim adapters and diagnose low-quality libraries."
+  },
+  {
+   "name": "r-stats",
+   "desc": "Write and debug R code using tidyverse, ggplot2 and Bioconductor; statistical tests, mixed models and multiple testing correction."
+  },
+  {
+   "name": "python-data-analysis",
+   "desc": "Pandas, NumPy, SciPy and matplotlib/seaborn workflows for data wrangling, statistics and publication-quality figures in Jupyter notebooks."
+  },
+  {
+   "name": "figure-making",
+   "desc": "Prepare publication-ready figures: consistent fonts, colorblind-safe palettes, multi-panel layouts and export to PDF/SVG at journal resolution."
+  },
+  {
+   "name": "protocol-writer",
+   "desc": "Turn rough bench notes into a clear step-by-step lab protocol with reagents, volumes, incubation times, safety notes and troubleshooting tips."
+  },
+  {
+   "name": "실험-프로토콜-정리",
+   "desc": "손으로 적은 실험 노트나 구두 설명을 표준 프로토콜 형식(시약, 버퍼 조성, 단계별 시간, 주의사항)으로 정리합니다."
+  },
+  {
+   "name": "primer-design",
+   "desc": "Design and check PCR, qPCR and CRISPR guide primers: Tm, GC content, specificity with Primer-BLAST, and amplicon size."
+  },
+  {
+   "name": "crispr-guide-design",
+   "desc": "Select sgRNA targets for Cas9/Cas12 knockouts, base editing and CRISPRi, scoring on-target efficiency and off-target risk."
+  },
+  {
+   "name": "genome-browser-tracks",
+   "desc": "Prepare bigWig, BED and GTF tracks for IGV and UCSC genome browser; visualize coverage, peaks and gene models."
+  },
+  {
+   "name": "chipseq-atacseq",
+   "desc": "Analyze ChIP-seq, CUT&Tag and ATAC-seq: peak calling with MACS2, differential binding, motif enrichment and annotation with ChIPseeker."
+  },
+  {
+   "name": "gwas-population-genetics",
+   "desc": "Run GWAS and population structure analysis with PLINK, regenie and PCA; handle LD pruning, imputation and Manhattan/QQ plots."
+  },
+  {
+   "name": "cluster-slurm",
+   "desc": "Write SLURM job scripts, array jobs and resource requests for HPC; debug failed jobs and monitor queue usage."
+  },
+  {
+   "name": "conda-env-manager",
+   "desc": "Create and fix conda, mamba and pip environments for bioinformatics tools; resolve dependency conflicts and export environment.yml."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Git commits, branches and GitHub usage for analysis code; write clear commit messages and recover from mistakes."
+  },
+  {
+   "name": "grant-writer",
+   "desc": "Draft specific aims, significance and approach sections for research grants and postdoc fellowship applications such as NRF and HFSP."
+  },
+  {
+   "name": "reference-manager",
+   "desc": "Format citations and bibliographies in BibTeX or EndNote styles, verify DOIs and fix inconsistent reference lists."
+  },
+  {
+   "name": "논문-교정",
+   "desc": "영문 논문 초안의 문법, 문장 흐름, 시제와 약어 사용을 교정하고 리뷰어 코멘트에 대한 rebuttal letter 작성을 돕습니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 FASTQ 파일들 adapter 제대로 잘렸는지 확인하고 싶은데 어디부터 봐야 해?",
+   "want": [
+    "ngs-qc"
+   ]
+  },
+  {
+   "q": "DESeq2 돌렸더니 padj가 전부 NA로 나오는데 왜 그런지 봐줄래",
+   "want": [
+    "rnaseq-analysis",
+    "r-stats"
+   ]
+  },
+  {
+   "q": "wet lab 후배한테 줄 western blot 프로토콜 정리해야 하는데 내가 적어둔 메모가 엉망이야",
+   "want": [
+    "protocol-writer",
+    "실험-프로토콜-정리"
+   ]
+  },
+  {
+   "q": "샘플 48개 BAM에서 GATK HaplotypeCaller 병렬로 돌릴 스크립트 짜줘",
+   "want": [
+    "variant-calling",
+    "cluster-slurm",
+    "bioinformatics-pipeline"
+   ]
+  },
+  {
+   "q": "Seurat 클러스터링 결과가 너무 잘게 쪼개져요. resolution 말고 뭘 만져야 하나요?",
+   "want": [
+    "single-cell-analysis"
+   ]
+  },
+  {
+   "q": "reviewer 2가 통계 방법이 불충분하다고 했는데 답변 문장 어떻게 써야 할지 모르겠다",
+   "want": [
+    "논문-교정",
+    "scientific-writing"
+   ]
+  },
+  {
+   "q": "다음 주 랩미팅에서 20분 발표해야 돼. 슬라이드 뼈대부터 잡아줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 논문 PDF 읽고 방법이랑 결과만 간단히 정리해줘",
+   "want": [
+    "논문-요약",
+    "pdf"
+   ]
+  },
+  {
+   "q": "peak calling 결과 bed 파일을 IGV에서 보려는데 형식이 안 맞는다고 떠",
+   "want": [
+    "genome-browser-tracks",
+    "chipseq-atacseq"
+   ]
+  },
+  {
+   "q": "서버에서 잡이 계속 PENDING인데 메모리를 너무 크게 요청한 걸까?",
+   "want": [
+    "cluster-slurm"
+   ]
+  },
+  {
+   "q": "Seurat 설치하다가 conda가 의존성 충돌 난다고 계속 실패해",
+   "want": [
+    "conda-env-manager"
+   ]
+  },
+  {
+   "q": "이 primer 세트 qPCR에서 이량체 생길 것 같은데 Tm 한번 확인해줄래요",
+   "want": [
+    "primer-design"
+   ]
+  },
+  {
+   "q": "knockout 하려고 하는 유전자에서 sgRNA 후보 3개만 골라줘, off-target 적은 걸로",
+   "want": [
+    "crispr-guide-design"
+   ]
+  },
+  {
+   "q": "엑셀에 흩어져 있는 샘플 메타데이터 시트 세 개를 하나로 합쳐서 정리해야 해",
+   "want": [
+    "xlsx",
+    "python-data-analysis"
+   ]
+  },
+  {
+   "q": "figure 1 패널 A~D 폰트가 제각각이라 투고 규격에 맞게 통일하고 싶다",
+   "want": [
+    "figure-making"
+   ]
+  },
+  {
+   "q": "HFSP 펠로우십 지원하려는데 specific aims 첫 문단 초안 좀 써줘",
+   "want": [
+    "grant-writer",
+    "scientific-writing"
+   ]
+  },
+  {
+   "q": "요즘 long-read 기반 structural variant 검출 도구들 뭐가 제일 최신인지 조사해줘",
+   "want": [
+    "deep-research",
+    "literature-review"
+   ]
+  },
+  {
+   "q": "PLINK로 LD pruning 한 다음 PCA 그리는데 outlier 샘플이 너무 많아",
+   "want": [
+    "gwas-population-genetics"
+   ]
+  },
+  {
+   "q": "원고 reference 목록에 DOI 빠진 게 많은데 한 번에 맞춰줄 수 있어?",
+   "want": [
+    "reference-manager"
+   ]
+  },
+  {
+   "q": "Methods 섹션을 Word로 내보내서 공저자한테 track changes로 돌려야 해",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "어제 짠 분석 스크립트 커밋하다가 실수로 큰 bam 파일까지 올려버렸어",
+   "want": [
+    "git-workflow"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 먹고 왔더니 졸리네. 오늘 실험은 내일로 미룰까 고민 중",
+  "PCR에서 annealing이 정확히 뭘 하는 단계였지? 갑자기 헷갈려서",
+  "방금 R 세션 날아갔어... 그냥 푸념이야",
+  "human genome이 몇 개 염기쌍이었는지 숫자만 알려줘",
+  "이번 학회 포스터 마감이 언제였더라, 그냥 기억 안 나서 물어봐",
+  "우리 랩 냉동고 -80도가 알람 울렸는데 일단 교수님께 말씀드렸어",
+  "SLURM 서버 점검한다고 공지 왔네, 이틀 쉬어야겠다",
+  "논문 쓰는 게 제일 힘들다 진짜, 실험보다 더 지쳐",
+  "pipeline이라는 말이 영어로 파이프라인 맞지? 발음이 헷갈려",
+  "박사후연구원 비자 갱신은 보통 몇 달 전에 시작해야 해?"
+ ]
+}

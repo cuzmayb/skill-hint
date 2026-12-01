@@ -1,0 +1,262 @@
+{
+ "who": "Warehouse manager in Johannesburg, not technical; uses Claude to write shift procedures, safety toolbox talks and supplier follow-ups",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, numbered lists, headers/footers and tracked changes. Use when the user wants a Word file or a formatted document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, fill and generate PDF files. Use when the user needs to work with PDF documents, forms or exports."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, images and charts. Use when the user wants slides or a deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot-style summaries and charts. Use when the user works with .xlsx or .csv data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a sourced report with citations. Use for market scans, regulation lookups and comparing options."
+  },
+  {
+   "name": "sop-writer",
+   "desc": "Draft standard operating procedures with purpose, scope, responsibilities, step-by-step instructions and revision history. Suited to warehouse, factory and logistics processes."
+  },
+  {
+   "name": "shift-handover-log",
+   "desc": "Produce structured shift handover notes covering open orders, incidents, equipment status, staffing gaps and priorities for the incoming shift."
+  },
+  {
+   "name": "toolbox-talk",
+   "desc": "Write short 5-10 minute safety toolbox talks for the floor, with a key message, real examples, discussion questions and a sign-off sheet."
+  },
+  {
+   "name": "incident-report",
+   "desc": "Write workplace incident and near-miss reports with timeline, root cause, injuries or damage, witnesses and corrective actions."
+  },
+  {
+   "name": "risk-assessment",
+   "desc": "Create hazard identification and risk assessment (HIRA) tables with likelihood, severity, risk rating and control measures."
+  },
+  {
+   "name": "ohs-compliance-za",
+   "desc": "Reference South African OHS Act, Regulations and SANS requirements for workplaces, including forklift, racking, fire and first aid duties. Flags what to check, not legal advice."
+  },
+  {
+   "name": "supplier-followup",
+   "desc": "Draft polite but firm follow-up emails to suppliers about late deliveries, short shipments, damaged goods and outstanding invoices."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Write and rewrite professional emails in a chosen tone, from quick replies to escalations to senior management."
+  },
+  {
+   "name": "inventory-cycle-count",
+   "desc": "Plan cycle counts, build count sheets, reconcile variances against system stock and suggest likely causes of discrepancies."
+  },
+  {
+   "name": "stock-reorder-calc",
+   "desc": "Calculate reorder points, safety stock and economic order quantities from usage and lead-time data."
+  },
+  {
+   "name": "kpi-dashboard",
+   "desc": "Turn warehouse figures such as pick rate, dock-to-stock time, order accuracy and overtime into a clear KPI summary with charts and commentary."
+  },
+  {
+   "name": "training-plan",
+   "desc": "Build onboarding and refresher training plans with schedules, competency checklists and assessment questions for floor staff."
+  },
+  {
+   "name": "roster-planner",
+   "desc": "Plan shift rosters and leave cover, balancing headcount, overtime limits and peak-day demand."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn rough notes or a transcript into clear meeting minutes with decisions, action items, owners and due dates."
+  },
+  {
+   "name": "translate-zulu-sotho",
+   "desc": "Translate and simplify workplace instructions between English, isiZulu, Sesotho and Afrikaans in plain language for floor staff."
+  },
+  {
+   "name": "plain-english",
+   "desc": "Rewrite complicated text in short, simple sentences at a low reading level while keeping the meaning."
+  },
+  {
+   "name": "checklist-maker",
+   "desc": "Create printable checklists for inspections, daily start-up, vehicle and forklift pre-use checks, and housekeeping audits."
+  },
+  {
+   "name": "supplier-scorecard",
+   "desc": "Score suppliers on on-time delivery, quality, pricing and responsiveness, and summarise performance for review meetings."
+  },
+  {
+   "name": "logistics:freight-quote-compare",
+   "desc": "Compare freight and courier quotes side by side by cost, transit time, cover and conditions, and recommend one."
+  },
+  {
+   "name": "logistics:customs-docs",
+   "desc": "Explain import and export documentation such as bills of lading, commercial invoices and SARS customs clearance steps."
+  },
+  {
+   "name": "disciplinary-notes",
+   "desc": "Draft fair, factual records of verbal warnings, counselling sessions and disciplinary hearing notes in line with South African labour practice."
+  },
+  {
+   "name": "speech-polish",
+   "desc": "Tidy up talking points and announcements so they are clear and easy to read out loud to a team."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a procedure for how we receive and check in inbound trucks at the dock, step by step, supervisors keep doing it differently",
+   "want": [
+    "sop-writer",
+    "checklist-maker"
+   ]
+  },
+  {
+   "q": "can you write a toolbox talk on not walking under raised forks, we had a close call monday",
+   "want": [
+    "toolbox-talk",
+    "incident-report"
+   ]
+  },
+  {
+   "q": "supplier delivered 40 pallets short again. write them an email that is firm but not rude",
+   "want": [
+    "supplier-followup",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "the night shift left a mess and i dont know what was done. how do i get a proper note from them each morning",
+   "want": [
+    "shift-handover-log"
+   ]
+  },
+  {
+   "q": "ive got our count results from friday, system says 1200 cartons but we counted 1146. help me figure out where to look",
+   "want": [
+    "inventory-cycle-count"
+   ]
+  },
+  {
+   "q": "how many units should i keep as buffer for the fast moving item if the supplier takes 3 weeks and we sell about 80 a day",
+   "want": [
+    "stock-reorder-calc"
+   ]
+  },
+  {
+   "q": "forklift driver clipped the racking upright on level 2 this morning, nobody hurt. need to write it up for head office",
+   "want": [
+    "incident-report",
+    "ohs-compliance-za"
+   ]
+  },
+  {
+   "q": "do we need a certain number of fire extinguishers per square metre in the warehouse? what does the law say",
+   "want": [
+    "ohs-compliance-za",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "i need to explain the new pallet stacking rule to the guys who mostly speak zulu and sesotho, keep it simple",
+   "want": [
+    "translate-zulu-sotho",
+    "plain-english"
+   ]
+  },
+  {
+   "q": "make me a daily forklift pre-use check sheet i can print and put on a clipboard",
+   "want": [
+    "checklist-maker"
+   ]
+  },
+  {
+   "q": "here are my numbers for last month: pick rate, order accuracy, overtime hours. make something for the monthly meeting with the regional manager",
+   "want": [
+    "kpi-dashboard",
+    "pptx",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "new packer starts monday. what should i cover in his first two weeks",
+   "want": [
+    "training-plan"
+   ]
+  },
+  {
+   "q": "december is crazy, i have 3 people on leave and need cover for the peak days. sort out the roster",
+   "want": [
+    "roster-planner"
+   ]
+  },
+  {
+   "q": "turn these scribbles from the safety committee meeting into something i can send around",
+   "want": [
+    "meeting-minutes",
+    "docx"
+   ]
+  },
+  {
+   "q": "got three courier quotes for the jhb to durban run, which one should i pick",
+   "want": [
+    "logistics:freight-quote-compare"
+   ]
+  },
+  {
+   "q": "what papers must be ready when our container clears at the port",
+   "want": [
+    "logistics:customs-docs"
+   ]
+  },
+  {
+   "q": "one of my pickers was late 4 times this month. i need to record the counselling chat properly",
+   "want": [
+    "disciplinary-notes"
+   ]
+  },
+  {
+   "q": "which of my 5 packaging suppliers are actually performing? i have delivery dates and complaint counts in a sheet",
+   "want": [
+    "supplier-scorecard",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what could go wrong when we start using the new mezzanine for picking and how do we control it",
+   "want": [
+    "risk-assessment",
+    "ohs-compliance-za"
+   ]
+  },
+  {
+   "q": "merge these 3 pdf delivery notes into one file for the auditor",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "morning, rough one today",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "good morning, load shedding again so the dock doors are stuck half open lol",
+  "what's the capital of Zimbabwe",
+  "my supervisor says the racking inspection is due next week, just reminding myself",
+  "thanks, that email worked, supplier called back already",
+  "how long does it take to drive from joburg to durban",
+  "we had a really good shift today, nobody was late and the trucks were all offloaded by noon",
+  "is it spelled 'licence' or 'license' for the forklift one",
+  "my daughter has a school presentation on friday and im nervous for her",
+  "the new guy asked me what a SKU is, whats the quick answer",
+  "i think the sheet i sent yesterday had the wrong date on it, will check later"
+ ]
+}

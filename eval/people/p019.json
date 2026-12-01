@@ -1,0 +1,277 @@
+{
+ "who": "인테리어 디자이너, 소규모 스튜디오 운영. 고객 상담 정리와 자재 비교표 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, headers/footers and tracked changes. Use for reports, proposals, contracts and letters."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and fill PDF files. Use when you need to work with PDF documents such as spec sheets and catalogs."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, images, charts and speaker notes. Use for pitch decks and client presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot-style summaries and charts. Use for budgets, comparison tables and data cleanup."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for market scans, product comparisons and fact-finding that needs many sources."
+  },
+  {
+   "name": "interior:client-intake",
+   "desc": "Structure interior design client consultation notes into a project brief: household, lifestyle, budget, style preferences, must-haves and constraints. Turns messy meeting memos into a clean intake sheet."
+  },
+  {
+   "name": "interior:material-compare",
+   "desc": "Build a side-by-side comparison table of finishing materials (flooring, tile, wallpaper, paint, countertops) covering price per unit, durability, maintenance, VOC grade and lead time."
+  },
+  {
+   "name": "interior:estimate-builder",
+   "desc": "Generate a construction estimate (견적서) by trade: demolition, carpentry, electrical, plumbing, tile, painting, furniture. Calculates quantities, unit prices, overhead and VAT."
+  },
+  {
+   "name": "interior:moodboard",
+   "desc": "Assemble concept moodboards from reference images, color palettes and material swatches. Suggests a coherent style direction such as japandi, modern, natural or vintage."
+  },
+  {
+   "name": "interior:space-planning",
+   "desc": "Propose furniture layouts and circulation for a given floor plan, with clearances, zoning and storage suggestions. Works from dimensions and room usage."
+  },
+  {
+   "name": "interior:lighting-plan",
+   "desc": "Recommend lighting layouts by room: ambient, task and accent fixtures, color temperature (K), lumen levels and dimming. Outputs a fixture list."
+  },
+  {
+   "name": "인테리어:시공일정표",
+   "desc": "공정별 시공 일정표(철거, 설비, 목공, 타일, 도배, 마감)를 작성하고 공정 간 선후관계와 자재 입고일을 맞춰 줍니다. 공사 기간 산정과 지연 리스크 점검에 씁니다."
+  },
+  {
+   "name": "인테리어:상담일지",
+   "desc": "고객 상담 녹취나 메모를 정리해 요구사항, 예산, 취향, 합의 사항, 다음 액션으로 나눈 상담일지를 만듭니다."
+  },
+  {
+   "name": "interior:supplier-email",
+   "desc": "Draft polite, precise emails to material suppliers, fabricators and contractors: sample requests, quote inquiries, delivery changes and defect claims."
+  },
+  {
+   "name": "client-proposal",
+   "desc": "Write a design proposal for a client with scope, concept, deliverables, fees and timeline. Good for first-meeting follow-ups and project pitches."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Summarize meeting recordings or rough notes into decisions, action items and open questions. Use after calls with clients, vendors or team members."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish business emails in Korean or English with the right tone. Handles replies, follow-ups and requests."
+  },
+  {
+   "name": "gmail-triage",
+   "desc": "Search the inbox, summarize threads and draft replies. Helps find past quotes, invoices and client conversations."
+  },
+  {
+   "name": "calendar-planner",
+   "desc": "Check availability and create calendar events, including site visits and client meetings, with reminders."
+  },
+  {
+   "name": "image-gen",
+   "desc": "Generate concept images and style references from text descriptions. Useful for visualizing a room mood or material finish before a real mockup."
+  },
+  {
+   "name": "canva-design",
+   "desc": "Create and edit Canva designs: social posts, brochures, portfolio pages and presentations with brand colors and fonts."
+  },
+  {
+   "name": "invoice-tracker",
+   "desc": "Track invoices, deposits and balance payments per project, flag overdue payments and summarize monthly revenue. Works with spreadsheets."
+  },
+  {
+   "name": "견적비교",
+   "desc": "여러 업체에서 받은 견적서를 항목별로 나란히 비교하고 단가 차이, 누락 항목, 추가 비용 가능성을 짚어 줍니다."
+  },
+  {
+   "name": "portfolio-writer",
+   "desc": "Write project case studies for a design portfolio or website: before/after story, design intent, materials used and results. Suitable for Instagram captions and blog posts too."
+  },
+  {
+   "name": "web-search-summarize",
+   "desc": "Quickly search the web and summarize a few results with links. Lighter than deep research for quick lookups like product specs or regulations."
+  },
+  {
+   "name": "notion-organizer",
+   "desc": "Organize projects, client notes and tasks in Notion databases and pages. Create project trackers and templates."
+  },
+  {
+   "name": "drawing-notes",
+   "desc": "Read architectural drawings and floor plans from PDF or image, extract room dimensions, areas and annotations, and convert pyeong to square meters."
+  }
+ ],
+ "cases": [
+  {
+   "q": "오늘 김OO님 상담한 내용 메모해둔 거 있는데 정리 좀 해줄래요? 예산이랑 취향 위주로요",
+   "want": [
+    "interior:client-intake",
+    "인테리어:상담일지",
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "강마루랑 원목마루, 헤링본 타일 세 개 가격이랑 내구성 한눈에 보게 표로 만들어줘",
+   "want": [
+    "interior:material-compare",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이번 32평 아파트 올수리 견적서 초안 좀 잡아줘. 철거부터 도배까지 공정별로",
+   "want": [
+    "interior:estimate-builder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "A업체랑 B업체 견적이 와서 비교해보고 싶은데 어디가 빠졌는지 봐줘",
+   "want": [
+    "견적비교",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "공사 4주 안에 끝내야 하는데 타일이랑 목공 순서 어떻게 잡아야 할까요",
+   "want": [
+    "인테리어:시공일정표"
+   ]
+  },
+  {
+   "q": "이 도면 PDF에서 방별 면적만 뽑아주세요",
+   "want": [
+    "drawing-notes",
+    "pdf"
+   ]
+  },
+  {
+   "q": "고객이 따뜻한 느낌의 일본풍 원하는데 방향성 잡아서 보드로 만들어줘",
+   "want": [
+    "interior:moodboard",
+    "image-gen",
+    "canva-design"
+   ]
+  },
+  {
+   "q": "거실 조명 색온도 어떻게 가져가면 좋을지 배치까지 같이 알려줘",
+   "want": [
+    "interior:lighting-plan"
+   ]
+  },
+  {
+   "q": "타일 업체에 샘플 보내달라고 정중하게 메일 써줘",
+   "want": [
+    "interior:supplier-email",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "작년에 받았던 대리석 견적 메일 어디 있는지 찾아줘",
+   "want": [
+    "gmail-triage"
+   ]
+  },
+  {
+   "q": "다음주 화요일 현장 실측 일정 잡아줘, 오전 중으로",
+   "want": [
+    "calendar-planner"
+   ]
+  },
+  {
+   "q": "첫 미팅 끝나서 제안서 보내야 해. 컨셉이랑 비용, 일정 들어가게 써줘",
+   "want": [
+    "client-proposal",
+    "docx"
+   ]
+  },
+  {
+   "q": "요즘 친환경 페인트 E0 등급 기준이 뭔지 여러 자료 찾아서 정리해줘",
+   "want": [
+    "deep-research",
+    "web-search-summarize"
+   ]
+  },
+  {
+   "q": "이 카탈로그 PDF에서 벽지 품번이랑 단가만 엑셀로 옮겨줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "계약금 들어온 거랑 잔금 남은 현장 정리해서 이번 달 매출 보여줘",
+   "want": [
+    "invoice-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "신혼부부 거실 리모델링 사례 인스타 글로 써줘. 전후 스토리 위주로",
+   "want": [
+    "portfolio-writer"
+   ]
+  },
+  {
+   "q": "주방 동선이 너무 좁은데 가구 배치 다시 짜줄 수 있어?",
+   "want": [
+    "interior:space-planning"
+   ]
+  },
+  {
+   "q": "고객사 프레젠테이션 자료 만들어야 하는데 슬라이드 구성부터 잡아줘",
+   "want": [
+    "pptx",
+    "canva-design"
+   ]
+  },
+  {
+   "q": "현장별 진행상황 한곳에서 관리하고 싶은데 어떻게 세팅하죠",
+   "want": [
+    "notion-organizer"
+   ]
+  },
+  {
+   "q": "계약서 문구 수정하고 변경 이력 남겨서 워드로 줘",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "안녕 오늘 날씨 진짜 춥다",
+   "want": []
+  },
+  {
+   "q": "견적 얘기 나온 김에 점심 뭐 먹을까",
+   "want": []
+  },
+  {
+   "q": "평수 계산할 때 1평이 몇 제곱미터였지?",
+   "want": []
+  },
+  {
+   "q": "어제 현장 다녀왔더니 너무 피곤하네",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "안녕 오늘 날씨 진짜 춥다",
+  "견적 얘기 나온 김에 점심 뭐 먹을까",
+  "평수 계산할 때 1평이 몇 제곱미터였지?",
+  "어제 현장 다녀왔더니 너무 피곤하네",
+  "타일 색깔 이름 중에 '아이보리'랑 '크림' 영어로 뭐라고 해?",
+  "메일 확인했는데 별거 없더라 ㅋㅋ",
+  "우리 스튜디오 이름 후보 좀 같이 생각해볼래? 너무 길지 않은 걸로",
+  "조명 켜놓고 자면 안 좋다는 게 사실이야?",
+  "PDF 파일 아이콘이 자꾸 안 보이는데 맥 문제인가",
+  "일정이 빡빡해서 요즘 정신이 없다 그냥 푸념이야"
+ ]
+}

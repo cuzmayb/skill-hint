@@ -1,0 +1,287 @@
+{
+ "who": "Primary school teacher in Birmingham, UK; uses Claude for topic plans, parent newsletters and report card comments",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including letters, newsletters, templates and reports. Use when the user wants a Word file with headings, tables, headers/footers or tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split and create PDF files. Use for extracting text from PDFs, filling forms, or producing a print-ready PDF from other content."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with slide layouts, images, speaker notes and consistent themes. Use when the user wants slides, a deck or a presentation file."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting, charts and multiple sheets. Use for trackers, gradebooks, data tables and any spreadsheet work."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a sourced, structured summary. Use when the user needs thorough background research with citations."
+  },
+  {
+   "name": "topic-planner",
+   "desc": "Plan a half-term or termly topic for primary classes: learning objectives, sequence of lessons, key vocabulary, cross-curricular links and assessment points. Aligned to the English National Curriculum."
+  },
+  {
+   "name": "lesson-plan-builder",
+   "desc": "Write detailed single-lesson plans with learning intention, success criteria, starter, main activity, plenary and differentiation for different ability groups. Suitable for KS1 and KS2."
+  },
+  {
+   "name": "report-comments",
+   "desc": "Generate personalised end-of-term and end-of-year pupil report comments from short notes or attainment data. Produces positive, specific, parent-friendly wording and keeps within a character limit."
+  },
+  {
+   "name": "parent-newsletter",
+   "desc": "Draft class or school newsletters and letters home to parents: trips, events, reminders, term updates. Friendly, clear tone with consistent formatting."
+  },
+  {
+   "name": "differentiation-helper",
+   "desc": "Adapt a task or worksheet for lower, middle and higher attainers, SEN pupils and EAL learners. Suggests scaffolds, sentence stems, visual supports and extension challenges."
+  },
+  {
+   "name": "eal-support",
+   "desc": "Create resources for pupils with English as an additional language: simplified texts, word banks, picture vocab cards and bilingual glossaries. Useful for new arrivals and early acquisition stages."
+  },
+  {
+   "name": "worksheet-maker",
+   "desc": "Create printable worksheets and activity sheets for primary maths, English, science and foundation subjects, with answer sheets included."
+  },
+  {
+   "name": "maths-mastery",
+   "desc": "Generate maths mastery resources: fluency questions, reasoning and problem-solving tasks, concrete-pictorial-abstract progressions and varied fluency sets for Years 1-6."
+  },
+  {
+   "name": "phonics-planner",
+   "desc": "Plan phonics sessions and resources for Reception and KS1 following systematic synthetic phonics: phase/phase progressions, decodable sentences, word lists and assessment checks."
+  },
+  {
+   "name": "reading-comprehension",
+   "desc": "Write reading comprehension texts and question sets for KS1 and KS2, including retrieval, inference and vocabulary questions in the style of SATs."
+  },
+  {
+   "name": "assessment-tracker",
+   "desc": "Build termly assessment trackers and class overview sheets showing pupils working towards, at, or above age-related expectations, with simple charts."
+  },
+  {
+   "name": "send-provision-maps",
+   "desc": "Draft SEN support plans, provision maps and One Page Profiles with targets, strategies and review dates. Follows the SEND Code of Practice."
+  },
+  {
+   "name": "safeguarding-notes",
+   "desc": "Help structure factual, objective incident and concern records for the DSL, following school safeguarding procedures. Neutral language, no speculation."
+  },
+  {
+   "name": "trip-risk-assessment",
+   "desc": "Write school trip risk assessments and educational visit forms covering hazards, controls, staffing ratios, transport and emergency procedures."
+  },
+  {
+   "name": "display-designer",
+   "desc": "Design classroom display materials: working walls, vocabulary posters, labels and borders. Outputs printable A4/A3 layouts."
+  },
+  {
+   "name": "canva",
+   "desc": "Create and edit designs in Canva such as posters, flyers, certificates and social media posts from a brief."
+  },
+  {
+   "name": "quiz-generator",
+   "desc": "Make quizzes, retrieval practice starters and low-stakes tests with answer keys. Supports multiple choice, short answer and true/false formats."
+  },
+  {
+   "name": "curriculum-research",
+   "desc": "Look up and summarise National Curriculum programmes of study, Ofsted guidance and DfE documents for primary subjects. Cites the source document and year."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails to parents, colleagues, governors and the local authority. Adjusts tone for sensitive or formal messages."
+  },
+  {
+   "name": "story-starter",
+   "desc": "Generate creative writing prompts, story hooks, model texts and WAGOLL examples for primary pupils, linked to a class text or topic."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a topic plan for year 4 romans next half term, 6 weeks, history led with some dt and art links",
+   "want": [
+    "topic-planner"
+   ]
+  },
+  {
+   "q": "can you write report comments for my class, here's my notes on each kid. keep under 400 characters each",
+   "want": [
+    "report-comments"
+   ]
+  },
+  {
+   "q": "newsletter for friday, we have the trip to the Black Country museum on the 12th, wellies for forest school and the christmas fair is next week",
+   "want": [
+    "parent-newsletter"
+   ]
+  },
+  {
+   "q": "i've got a lad who's just arrived from Romania, speaks almost no english. what can i give him for this week's science lesson on plants",
+   "want": [
+    "eal-support",
+    "differentiation-helper"
+   ]
+  },
+  {
+   "q": "make me a word doc of the year 3 fractions unit with a table for each week",
+   "want": [
+    "docx",
+    "topic-planner"
+   ]
+  },
+  {
+   "q": "lesson plan fractions on a number line year 3, need a LI and success criteria and something for the lower group",
+   "want": [
+    "lesson-plan-builder",
+    "differentiation-helper",
+    "maths-mastery"
+   ]
+  },
+  {
+   "q": "ofsted coming in and i need to know what the NC actually says for geography ks2 locational knowledge",
+   "want": [
+    "curriculum-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "spreadsheet to track who is working towards, expected and greater depth in reading writing maths for all 30",
+   "want": [
+    "assessment-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "One page profile for a pupil with ASD, he gets overwhelmed at transitions and loves trains",
+   "want": [
+    "send-provision-maps"
+   ]
+  },
+  {
+   "q": "write up what the child said at lunchtime today for the DSL, i dont want to put my opinion in it",
+   "want": [
+    "safeguarding-notes"
+   ]
+  },
+  {
+   "q": "risk assessment for the year 5 trip to Cadbury world, 3 adults 60 kids",
+   "want": [
+    "trip-risk-assessment"
+   ]
+  },
+  {
+   "q": "reception phase 3 sessions for next week, digraphs oi and ear",
+   "want": [
+    "phonics-planner"
+   ]
+  },
+  {
+   "q": "a text about the great fire of london with inference questions, year 5 level",
+   "want": [
+    "reading-comprehension"
+   ]
+  },
+  {
+   "q": "quick starter quiz on the water cycle, 10 q's with answers",
+   "want": [
+    "quiz-generator"
+   ]
+  },
+  {
+   "q": "poster for the door saying welcome to year 6, bright colours",
+   "want": [
+    "canva",
+    "display-designer"
+   ]
+  },
+  {
+   "q": "can u turn this letter into a pdf for sending home",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "need a gentle email to a parent whose son keeps hitting others, she's already upset",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "worksheet on column addition with exchanging, answers on the back please",
+   "want": [
+    "worksheet-maker",
+    "maths-mastery"
+   ]
+  },
+  {
+   "q": "vocab display for our rainforest topic, canopy emergent understorey etc, A3",
+   "want": [
+    "display-designer"
+   ]
+  },
+  {
+   "q": "a good model text for a descriptive paragraph on a stormy night, wagoll style for y5",
+   "want": [
+    "story-starter"
+   ]
+  },
+  {
+   "q": "what's a good name for a class hamster",
+   "want": []
+  },
+  {
+   "q": "ugh just got back from playground duty, soaked through",
+   "want": []
+  },
+  {
+   "q": "how many weeks is it till christmas break",
+   "want": []
+  },
+  {
+   "q": "what's the capital of Peru, kid asked me and i blanked",
+   "want": []
+  },
+  {
+   "q": "my report is due friday and i'm already dreading it lol",
+   "want": []
+  },
+  {
+   "q": "the parents evening last night went on forever",
+   "want": []
+  },
+  {
+   "q": "i'm bringing the pdf of my payslip to the bank tomorrow, is a screenshot enough or do they want original",
+   "want": []
+  },
+  {
+   "q": "the newsletter from the council about bin collections changed again, annoying",
+   "want": []
+  },
+  {
+   "q": "what's the difference between affect and effect, can never remember",
+   "want": []
+  },
+  {
+   "q": "do you think a slide of tea and biscuits would improve staff meeting attendance haha",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's a good name for a class hamster",
+  "ugh just got back from playground duty, soaked through",
+  "how many weeks is it till christmas break",
+  "what's the capital of Peru, kid asked me and i blanked",
+  "my report is due friday and i'm already dreading it lol",
+  "the parents evening last night went on forever",
+  "i'm bringing the pdf of my payslip to the bank tomorrow, is a screenshot enough or do they want original",
+  "the newsletter from the council about bin collections changed again, annoying",
+  "what's the difference between affect and effect, can never remember",
+  "do you think a slide of tea and biscuits would improve staff meeting attendance haha"
+ ]
+}

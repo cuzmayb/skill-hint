@@ -1,0 +1,348 @@
+{
+ "who": "Sociology professor in Ohio, 58, not very technical; uses Claude to draft syllabi, summarise readings and write recommendation letters",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, tracked changes, headers and footers. Use when the user wants a Word file as output or needs to modify an existing one."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use when the task involves a PDF as input or output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes and images. Use for lecture decks, conference talks and slide handouts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts. Use when working with tabular data, gradebooks or survey exports in .xlsx or .csv."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web and literature research on a topic and produce a sourced report. Use for background on unfamiliar subjects, state of the literature or fact gathering with citations."
+  },
+  {
+   "name": "syllabus-builder",
+   "desc": "Draft a complete college course syllabus with learning outcomes, weekly schedule, grading breakdown, assignment descriptions and standard university policy language. Works from a course title, level and term length."
+  },
+  {
+   "name": "course-schedule-planner",
+   "desc": "Lay out a semester week by week, placing readings, assignments, exams and holidays on a calendar. Adjusts when class days are lost to closures or breaks."
+  },
+  {
+   "name": "rubric-generator",
+   "desc": "Create grading rubrics for essays, presentations, discussion posts and research papers with criteria, performance levels and point values. Can convert a rubric into a table for Canvas or Word."
+  },
+  {
+   "name": "recommendation-letter",
+   "desc": "Write letters of recommendation for students applying to graduate school, jobs, scholarships or fellowships. Takes notes about the student, the course and the program, and produces a specific, credible letter in the professor's voice."
+  },
+  {
+   "name": "reading-summarizer",
+   "desc": "Summarize an academic article or book chapter into its argument, method, evidence and key findings. Gives a short version for class prep and a longer annotated one on request."
+  },
+  {
+   "name": "lit-review-helper",
+   "desc": "Organize sources into a literature review by theme, point out gaps and disagreements between authors, and draft synthesis paragraphs. Useful for dissertation chapters and journal articles."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references and in-text citations in ASA, APA, Chicago or MLA style, and convert between them. Cleans up messy bibliographies."
+  },
+  {
+   "name": "sociology-theory-guide",
+   "desc": "Explain classical and contemporary sociological theory (Marx, Durkheim, Weber, Du Bois, Bourdieu, Goffman, Collins) in plain language with examples for undergraduates. Helps build lecture notes and discussion questions on theorists."
+  },
+  {
+   "name": "qualitative-coding-assistant",
+   "desc": "Help code interview transcripts and field notes: suggest open and focused codes, build a codebook and pull illustrative quotes by theme. Supports grounded theory and thematic analysis."
+  },
+  {
+   "name": "survey-analysis",
+   "desc": "Clean survey data and run descriptive statistics, cross-tabs, chi-square tests and regression, then write up results in plain English. Handles General Social Survey and similar datasets."
+  },
+  {
+   "name": "irb-protocol-drafter",
+   "desc": "Draft human-subjects research protocols and consent forms for institutional review boards. Covers recruitment, risks, confidentiality and data storage sections."
+  },
+  {
+   "name": "grant-proposal-writer",
+   "desc": "Draft and tighten grant applications for NSF, NEH and private foundations, including specific aims, narrative, broader impacts and budget justification."
+  },
+  {
+   "name": "journal-peer-review",
+   "desc": "Write a constructive referee report for a journal submission, with a summary, major concerns, minor points and a recommendation to the editor. Also helps respond to reviewers on your own manuscript."
+  },
+  {
+   "name": "discussion-question-generator",
+   "desc": "Create seminar and class discussion questions from a reading or topic, at different difficulty levels, with prompts for small-group activities."
+  },
+  {
+   "name": "exam-question-writer",
+   "desc": "Write midterm and final exam questions: multiple choice, short answer and essay, with answer keys and rubrics. Can vary versions to reduce cheating."
+  },
+  {
+   "name": "student-feedback-writer",
+   "desc": "Turn quick notes on a student paper into clear, kind, usable written feedback. Keeps a consistent tone across a stack of papers."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails to students, colleagues, deans and committees, including polite declines, extension replies and meeting requests."
+  },
+  {
+   "name": "tenure-dossier-assistant",
+   "desc": "Prepare materials for tenure, promotion and annual review: teaching statement, research statement, service summary and CV updates."
+  },
+  {
+   "name": "canvas-lms-helper",
+   "desc": "Prepare content for Canvas course sites: module pages, announcements, quiz imports and assignment descriptions formatted for the LMS."
+  },
+  {
+   "name": "census-data-lookup",
+   "desc": "Find and explain US Census and American Community Survey figures for counties, states and demographic groups, such as income, race, education and poverty rates."
+  },
+  {
+   "name": "academic-writing-coach",
+   "desc": "Improve clarity, structure and argument in scholarly prose. Tightens abstracts, fixes passive voice and jargon, and gives line-level edits for articles and book chapters."
+  },
+  {
+   "name": "conference-abstract-writer",
+   "desc": "Write and trim conference paper abstracts and session proposals for ASA, MSS, ESS and similar meetings to fit word limits."
+  },
+  {
+   "name": "transcribe-audio",
+   "desc": "Turn recorded interviews, lectures or focus groups into a cleaned-up written transcript with speaker labels."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you make me a syllabus for intro to soc, 15 weeks, MWF, fall term",
+   "want": [
+    "syllabus-builder"
+   ]
+  },
+  {
+   "q": "I need to write a letter for my student Maria, she's applying to the PhD program at Michigan. she took my race and ethnicity course and got an A, did a great research paper on housing segregation in Columbus",
+   "want": [
+    "recommendation-letter"
+   ]
+  },
+  {
+   "q": "summarise this chapter for me please, I'm teaching it tomorrow and haven't had time to read it",
+   "want": [
+    "reading-summarizer"
+   ]
+  },
+  {
+   "q": "can you put all this in ASA format",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "I have 24 interview transcripts and I don't know where to start with them",
+   "want": [
+    "qualitative-coding-assistant"
+   ]
+  },
+  {
+   "q": "the university is closed for two days in October because of the contractor thing, can you shift everything in my schedule",
+   "want": [
+    "course-schedule-planner"
+   ]
+  },
+  {
+   "q": "write 10 questions for the class to chew on about Durkheim and suicide",
+   "want": [
+    "discussion-question-generator",
+    "sociology-theory-guide"
+   ]
+  },
+  {
+   "q": "the dean wants my tenure packet by january and I'm panicking. where do I even begin",
+   "want": [
+    "tenure-dossier-assistant"
+   ]
+  },
+  {
+   "q": "need a grading rubric for the 8 page paper, 100 points",
+   "want": [
+    "rubric-generator"
+   ]
+  },
+  {
+   "q": "I got a referee report back and reviewer 2 is being rude. help me draft a response",
+   "want": [
+    "journal-peer-review",
+    "academic-writing-coach"
+   ]
+  },
+  {
+   "q": "a student asked for an extension because her mother is in the hospital. write her something kind but firm about the final date",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "I have the GSS file, can you tell me whether education predicts trust in neighbors",
+   "want": [
+    "survey-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what's the poverty rate in Franklin County vs Cuyahoga County",
+   "want": [
+    "census-data-lookup",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "I'm turning my lecture on Weber into slides, about 20 of them",
+   "want": [
+    "pptx",
+    "sociology-theory-guide"
+   ]
+  },
+  {
+   "q": "my abstract for MSS is 340 words and the limit is 250",
+   "want": [
+    "conference-abstract-writer",
+    "academic-writing-coach"
+   ]
+  },
+  {
+   "q": "can you look at this scanned PDF of the old syllabus and pull out the reading list",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "I recorded my focus groups on my phone, how do I get these into text",
+   "want": [
+    "transcribe-audio"
+   ]
+  },
+  {
+   "q": "need to get ready for the committee that approves studies with people, we are interviewing women who left abusive marriages",
+   "want": [
+    "irb-protocol-drafter"
+   ]
+  },
+  {
+   "q": "write up midterm, 40 mc and 3 essays on the stratification unit, with answers",
+   "want": [
+    "exam-question-writer"
+   ]
+  },
+  {
+   "q": "find me what's been written on gentrification and displacement in midwestern cities in the last ten years, with sources",
+   "want": [
+    "deep-research",
+    "lit-review-helper"
+   ]
+  },
+  {
+   "q": "heres my notes on john's paper: strong intro, thin methods, no theory on page 6, good conclusion. make it into feedback i can give him",
+   "want": [
+    "student-feedback-writer"
+   ]
+  },
+  {
+   "q": "I've got twelve articles on gender and care work, group them by theme and tell me where they disagree",
+   "want": [
+    "lit-review-helper"
+   ]
+  },
+  {
+   "q": "put the Canvas module together for week 4, readings and the short quiz",
+   "want": [
+    "canvas-lms-helper"
+   ]
+  },
+  {
+   "q": "the NSF wants a broader impacts section and I've written two sentences. help",
+   "want": [
+    "grant-proposal-writer"
+   ]
+  },
+  {
+   "q": "can you make a Word document of the syllabus with a table for the weekly schedule",
+   "want": [
+    "docx",
+    "syllabus-builder"
+   ]
+  },
+  {
+   "q": "my colleague's book on rural opioid use is out, what's the argument in a nutshell",
+   "want": [
+    "deep-research",
+    "reading-summarizer"
+   ]
+  },
+  {
+   "q": "tighten this paragraph, it feels wordy and my coauthor says too much jargon",
+   "want": [
+    "academic-writing-coach"
+   ]
+  },
+  {
+   "q": "I made a gradebook and want a column that drops the lowest quiz score",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "grading is eating my weekend again",
+   "want": []
+  },
+  {
+   "q": "whats a good name for the sociology club newsletter",
+   "want": []
+  },
+  {
+   "q": "how old was Du Bois when he died",
+   "want": []
+  },
+  {
+   "q": "my laptop keeps saying the storage is full, what should I delete",
+   "want": []
+  },
+  {
+   "q": "thanks, that worked",
+   "want": []
+  },
+  {
+   "q": "do you know a good recipe for pumpkin bread, the department potluck is friday",
+   "want": []
+  },
+  {
+   "q": "what time zone is Columbus in",
+   "want": []
+  },
+  {
+   "q": "my husband says the survey said we should drive to Cleveland on Sunday, ha. is the weather going to be ok",
+   "want": []
+  },
+  {
+   "q": "the students keep saying the exam was unfair lol",
+   "want": []
+  },
+  {
+   "q": "is it ok to call a class 'Social Theory' and 'Sociological Theory' interchangeably in conversation",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "grading is eating my weekend again",
+  "whats a good name for the sociology club newsletter",
+  "how old was Du Bois when he died",
+  "my laptop keeps saying the storage is full, what should I delete",
+  "thanks, that worked",
+  "do you know a good recipe for pumpkin bread, the department potluck is friday",
+  "what time zone is Columbus in",
+  "my husband says the survey said we should drive to Cleveland on Sunday, ha. is the weather going to be ok",
+  "the students keep saying the exam was unfair lol",
+  "is it ok to call a class 'Social Theory' and 'Sociological Theory' interchangeably in conversation"
+ ]
+}

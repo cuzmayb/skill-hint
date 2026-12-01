@@ -1,0 +1,258 @@
+{
+ "who": "Patent attorney in Delhi; uses Claude for prior art summaries, claim drafting ideas and responses to examination reports",
+ "skills": [
+  {
+   "name": "patent-prior-art-search",
+   "desc": "Plan and run prior art searches across patent and non-patent literature. Builds keyword, CPC/IPC class and Boolean strategies, and ranks hits by relevance to a claim set."
+  },
+  {
+   "name": "prior-art-summary",
+   "desc": "Summarise patent publications and papers into a short table of disclosed features, key embodiments and relevant passages. Maps each reference to the features of an invention."
+  },
+  {
+   "name": "claim-drafting",
+   "desc": "Draft independent and dependent patent claims from an invention disclosure. Produces claim sets with proper antecedent basis and varied scope, including method, system and apparatus claims."
+  },
+  {
+   "name": "claim-chart-builder",
+   "desc": "Build claim charts mapping each claim element to passages in a cited reference or a product. Useful for novelty, infringement and invalidity analysis."
+  },
+  {
+   "name": "fer-response-drafter",
+   "desc": "Draft responses to First Examination Reports and hearing notices from the Indian Patent Office. Covers objections under Sections 3, 10, 13 and 25 with argument structure and claim amendments."
+  },
+  {
+   "name": "office-action-response",
+   "desc": "Prepare replies to office actions and examination reports from USPTO, EPO and other offices. Organises rejections, proposed amendments and arguments for novelty and inventive step."
+  },
+  {
+   "name": "section-3-analysis",
+   "desc": "Analyse whether a claimed invention falls under the exclusions in Section 3 of the Indian Patents Act, notably 3(d), 3(k) and 3(i). Cites relevant case law and CRI guidelines."
+  },
+  {
+   "name": "inventive-step-analysis",
+   "desc": "Assess inventive step or obviousness using problem-solution and closest prior art approaches. Drafts arguments on technical effect and motivation to combine."
+  },
+  {
+   "name": "patent-specification-writer",
+   "desc": "Write the full patent specification: field, background, summary, detailed description, drawings description and abstract. Follows Indian Form 2 conventions for provisional and complete specifications."
+  },
+  {
+   "name": "ipo-forms-fees",
+   "desc": "Look up Indian Patent Office forms, due dates and fee schedules for applicants, small entities and startups. Helps with Form 1, 3, 5, 9, 18 and 18A."
+  },
+  {
+   "name": "pct-national-phase",
+   "desc": "Plan PCT national phase entry timelines and requirements for India and other jurisdictions. Tracks 31-month deadlines and required translations."
+  },
+  {
+   "name": "patent-landscape-report",
+   "desc": "Create technology landscape reports from patent data with filing trends, top assignees, and white-space areas. Outputs charts and a summary for clients."
+  },
+  {
+   "name": "freedom-to-operate",
+   "desc": "Structure freedom-to-operate and patentability opinions, including scope, searched databases, claim interpretation and risk rating."
+  },
+  {
+   "name": "case-law-research",
+   "desc": "Find and summarise Indian High Court, IPAB and Supreme Court decisions on patent law. Returns citations, holdings and short relevance notes."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and review Word documents with tracked changes, comments, headings and tables. Use for opinions, specifications and formal letters."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and annotate PDF files, including patent publications and examination reports. Can split, merge and pull out tables."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Build and edit Excel spreadsheets with formulas and formatting. Good for docket sheets, annuity trackers and search result logs."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create PowerPoint presentations from outlines or documents. Useful for client briefings and IP training sessions."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report. Good for technology background and market questions."
+  },
+  {
+   "name": "legal-email-drafter",
+   "desc": "Draft professional emails to clients, inventors and associates in a clear legal tone. Handles status updates, deadline reminders and fee quotes."
+  },
+  {
+   "name": "invention-disclosure-intake",
+   "desc": "Turn inventor interviews and rough notes into a structured invention disclosure. Lists open technical questions to ask the inventor."
+  },
+  {
+   "name": "patent-translation-check",
+   "desc": "Check translations of patent text and claims for term consistency and meaning drift. Flags ambiguous technical terms."
+  },
+  {
+   "name": "docket-deadline-calculator",
+   "desc": "Calculate statutory deadlines from filing, priority and examination dates under Indian and PCT rules. Lists response periods and extensions."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify case citations and patent numbers against public databases. Flags wrong years, courts or publication numbers."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need to find prior art for a drone battery swap mechanism, where do i even start with search strings and CPC classes",
+   "want": [
+    "patent-prior-art-search"
+   ]
+  },
+  {
+   "q": "summarise these 6 patents in a table, what each one discloses vs our feature list",
+   "want": [
+    "prior-art-summary",
+    "claim-chart-builder"
+   ]
+  },
+  {
+   "q": "client sent invention notes, write 3 independent claims, one method one system one CRM, plus dependents",
+   "want": [
+    "claim-drafting"
+   ]
+  },
+  {
+   "q": "FER came in for a ML-based fraud detection app, examiner says 3(k) and lack of inventive step. help me draft the reply",
+   "want": [
+    "fer-response-drafter",
+    "section-3-analysis",
+    "inventive-step-analysis"
+   ]
+  },
+  {
+   "q": "examiner thinks D1 plus D2 makes our claim 1 obvious. how do i argue there's no motivation to combine",
+   "want": [
+    "inventive-step-analysis",
+    "fer-response-drafter",
+    "office-action-response"
+   ]
+  },
+  {
+   "q": "got an EPO communication with Art 54 and 56 objections, structure the reply",
+   "want": [
+    "office-action-response"
+   ]
+  },
+  {
+   "q": "is a new crystalline form of a known drug going to hit 3(d)? find me the key judgments",
+   "want": [
+    "section-3-analysis",
+    "case-law-research"
+   ]
+  },
+  {
+   "q": "map claim 1 elements to D1 paragraphs, i want it as a chart for the hearing",
+   "want": [
+    "claim-chart-builder"
+   ]
+  },
+  {
+   "q": "write the complete spec for the attached disclosure, background, summary, detailed description, abstract",
+   "want": [
+    "patent-specification-writer"
+   ]
+  },
+  {
+   "q": "which forms do i need to file with request for examination for a startup, and what are the fees",
+   "want": [
+    "ipo-forms-fees"
+   ]
+  },
+  {
+   "q": "PCT filed 14 Feb 2024, when does India national phase fall due and what all is needed",
+   "want": [
+    "pct-national-phase",
+    "docket-deadline-calculator"
+   ]
+  },
+  {
+   "q": "client wants to know who is filing most in solid state batteries and where the gaps are",
+   "want": [
+    "patent-landscape-report",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "draft an FTO opinion outline for a medical device launch in india",
+   "want": [
+    "freedom-to-operate"
+   ]
+  },
+  {
+   "q": "find supreme court or delhi HC rulings on computer related inventions in last 5 years",
+   "want": [
+    "case-law-research",
+    "section-3-analysis"
+   ]
+  },
+  {
+   "q": "turn my markup of the opinion into a clean word file with tracked changes for the partner",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "pull the claims table out of this examination report pdf",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "make me a tracker sheet for all annuity dates across 40 matters with reminders column",
+   "want": [
+    "xlsx",
+    "docket-deadline-calculator"
+   ]
+  },
+  {
+   "q": "need 10 slides for an IP awareness session for a startup incubator",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "write to inventor asking for the missing technical details on the sensor arrangement, polite but firm",
+   "want": [
+    "invention-disclosure-intake",
+    "legal-email-drafter"
+   ]
+  },
+  {
+   "q": "hearing is 18 days from the notice date, how long do i have to file written submissions",
+   "want": [
+    "docket-deadline-calculator"
+   ]
+  },
+  {
+   "q": "can you check these case cites i put in my reply before it goes out",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "the japanese translation of our claims says 'coupled' in one place and 'connected' in another, is that a problem",
+   "want": [
+    "patent-translation-check"
+   ]
+  }
+ ],
+ "nothing": [
+  "good morning, long day in court today",
+  "what is the capital of Kerala",
+  "my claim for travel reimbursement got rejected by accounts, so annoying",
+  "the examination of the new intern went well, she's quick",
+  "how many days in february this year",
+  "i'm going to search for a decent lunch place near Saket",
+  "the partner wants the opinion by evening, just letting you know",
+  "what does 'mutatis mutandis' mean",
+  "filing my own income tax return this weekend, any tip on which form",
+  "thanks, that's all for now"
+ ]
+}

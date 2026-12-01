@@ -1,0 +1,252 @@
+{
+ "who": "High school English teacher in Atlanta; uses Claude to make lesson plans, rubrics and differentiated reading questions",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) with headings, tables, headers/footers and tracked changes. Use when the user wants a Word file as output or needs to modify an existing one."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use when the user mentions a PDF or needs to produce one."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes and images. Use when the user asks for a slide deck or .pptx file."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts and pivot-style summaries. Use for any .xlsx or tabular data work."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source web research pass and return a cited summary. Use for questions that need several sources compared and verified."
+  },
+  {
+   "name": "lesson-plan-builder",
+   "desc": "Draft standards-aligned lesson plans with objectives, warm-up, mini-lesson, guided and independent practice, and exit ticket. Supports 45-, 50- and 90-minute blocks."
+  },
+  {
+   "name": "unit-planner",
+   "desc": "Plan multi-week units using backward design: enduring understandings, essential questions, summative assessments, then daily sequence. Outputs a pacing calendar."
+  },
+  {
+   "name": "rubric-generator",
+   "desc": "Create analytic and holistic rubrics for essays, projects and presentations, with clear performance levels and student-friendly language. Can output a one-page checklist version."
+  },
+  {
+   "name": "differentiated-questions",
+   "desc": "Generate reading comprehension questions at multiple tiers (below, on-level, advanced) for a single text, tagged by DOK level and skill. Useful for scaffolding and extension."
+  },
+  {
+   "name": "standards-aligner",
+   "desc": "Map activities and assessments to Georgia Standards of Excellence (GSE), Common Core ELA and AP skills. Returns the standard codes with a short justification."
+  },
+  {
+   "name": "essay-feedback",
+   "desc": "Give structured feedback on student writing: thesis, evidence, analysis, organization and conventions. Produces comments in a warm teacher voice and a suggested score against a supplied rubric."
+  },
+  {
+   "name": "vocab-builder",
+   "desc": "Build vocabulary lists, context-clue practice, word maps and quizzes from a text or topic, including SAT/ACT-level words and Tier 2 academic vocabulary."
+  },
+  {
+   "name": "literature-guide",
+   "desc": "Create study guides for novels, plays and poems: chapter summaries, themes, motifs, character analysis and discussion questions."
+  },
+  {
+   "name": "discussion-protocols",
+   "desc": "Design Socratic seminars, fishbowls, think-pair-share and literature circles with roles, sentence stems and prep handouts."
+  },
+  {
+   "name": "iep-504-accommodations",
+   "desc": "Suggest classroom accommodations and modifications for students with IEPs, 504 plans, ELL and gifted learners. Writes concise plain-language notes for co-teachers."
+  },
+  {
+   "name": "parent-communication",
+   "desc": "Draft emails, progress notes and conference talking points for parents and guardians in a professional, warm tone."
+  },
+  {
+   "name": "quiz-maker",
+   "desc": "Create quizzes, tests and answer keys with multiple choice, short answer and constructed response items. Exports to Google Forms-ready format."
+  },
+  {
+   "name": "grading-spreadsheet",
+   "desc": "Set up gradebook spreadsheets with weighted categories, late-penalty formulas and class averages. Works with CSV exports from Infinite Campus or Google Classroom."
+  },
+  {
+   "name": "ap-lang-prep",
+   "desc": "Prepare students for AP English Language: rhetorical analysis prompts, synthesis essay packets, argument prompts and scoring guides on the 6-point rubric."
+  },
+  {
+   "name": "text-complexity-checker",
+   "desc": "Estimate the Lexile and grade-level complexity of a passage and suggest simplified or enriched versions. Useful for matching texts to reader levels."
+  },
+  {
+   "name": "slides-for-class",
+   "desc": "Turn a lesson plan or text into a clean classroom slide deck with essential questions, do-now prompts and discussion slides."
+  },
+  {
+   "name": "graphic-organizer",
+   "desc": "Generate printable graphic organizers: argument maps, Venn diagrams, character charts, claim-evidence-reasoning tables and plot diagrams."
+  },
+  {
+   "name": "writing-prompt-generator",
+   "desc": "Produce creative, argumentative and analytical writing prompts tied to a text or theme, with optional scaffolds and sentence starters."
+  },
+  {
+   "name": "citation-helper",
+   "desc": "Format and check MLA 9 and APA 7 citations, and build works-cited pages for student research papers."
+  },
+  {
+   "name": "substitute-plans",
+   "desc": "Write clear one-day sub plans with attendance notes, seating info, step-by-step directions and emergency procedures."
+  },
+  {
+   "name": "gdocs-formatter",
+   "desc": "Clean up and format Google Docs handouts with consistent headings, fonts and spacing for printing."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a 50 min lesson on act 3 of macbeth for my 11th graders, with a do now and exit ticket",
+   "want": [
+    "lesson-plan-builder"
+   ]
+  },
+  {
+   "q": "can you make a rubric for the argumentative essay unit, 4 levels, something the kids can actually understand",
+   "want": [
+    "rubric-generator"
+   ]
+  },
+  {
+   "q": "i have a short story, 'the lottery', and i need questions for my struggling readers, my regular kids and the honors group",
+   "want": [
+    "differentiated-questions"
+   ]
+  },
+  {
+   "q": "write me a sub plan for tomorrow, i'm out sick and the class is in period 3 and 5",
+   "want": [
+    "substitute-plans"
+   ]
+  },
+  {
+   "q": "which GSE standards does this socratic seminar cover? ELAGSE11-12RL1 and some speaking ones i think",
+   "want": [
+    "standards-aligner",
+    "discussion-protocols"
+   ]
+  },
+  {
+   "q": "here's a student's rhetorical analysis paragraph. tell me what's weak and give feedback i can paste in the comments",
+   "want": [
+    "essay-feedback"
+   ]
+  },
+  {
+   "q": "mom of one of my students emailed upset about a D on the midterm, help me write a calm reply",
+   "want": [
+    "parent-communication"
+   ]
+  },
+  {
+   "q": "i want to plan the whole 6 week unit on the harlem renaissance starting from what they should understand at the end",
+   "want": [
+    "unit-planner"
+   ]
+  },
+  {
+   "q": "turn this lesson plan into slides for monday",
+   "want": [
+    "slides-for-class",
+    "pptx"
+   ]
+  },
+  {
+   "q": "my gradebook export from infinite campus is a mess, need weighted categories and a late penalty of 10% a day",
+   "want": [
+    "grading-spreadsheet",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "is this passage too hard for my 9th graders? how do i bring it down a notch without ruining it",
+   "want": [
+    "text-complexity-checker"
+   ]
+  },
+  {
+   "q": "my new student just moved from honduras and reads at maybe a 3rd grade level in english. what can i do in class for him",
+   "want": [
+    "iep-504-accommodations"
+   ]
+  },
+  {
+   "q": "fix my works cited for this research paper, half is mla 8 and half is apa i think",
+   "want": [
+    "citation-helper"
+   ]
+  },
+  {
+   "q": "i want the kids to debate whether Gatsby is a tragic hero, how do i structure it so everyone talks",
+   "want": [
+    "discussion-protocols"
+   ]
+  },
+  {
+   "q": "make a 20 question test on to kill a mockingbird chapters 1-11 with an answer key",
+   "want": [
+    "quiz-maker"
+   ]
+  },
+  {
+   "q": "need 15 SAT words from this chapter plus a quick matching quiz",
+   "want": [
+    "vocab-builder"
+   ]
+  },
+  {
+   "q": "find what recent research says about whether annotating texts improves comprehension for teenagers, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "can you put together a study guide for Their Eyes Were Watching God for the kids, themes and motifs and such",
+   "want": [
+    "literature-guide"
+   ]
+  },
+  {
+   "q": "i need a CER chart the students can fill in for the evidence unit, printable",
+   "want": [
+    "graphic-organizer"
+   ]
+  },
+  {
+   "q": "turn this word doc handout into something that looks consistent, the fonts are all over the place and i need to print it tonight",
+   "want": [
+    "docx",
+    "gdocs-formatter"
+   ]
+  },
+  {
+   "q": "ugh it's only tuesday",
+   "nothing_placeholder": true,
+   "want": []
+  }
+ ],
+ "nothing": [
+  "ugh it's only tuesday",
+  "what year was The Great Gatsby published again",
+  "what's a good name for a class pet, we have a fish",
+  "thanks that worked great",
+  "my planning period got moved again so annoying",
+  "who wrote the poem 'Ode on a Grecian Urn'",
+  "does the word 'rubric' come from latin?",
+  "i'm so tired of grading, i have 140 essays this week lol",
+  "how many days until winter break",
+  "what's the difference between affect and effect, quick"
+ ]
+}

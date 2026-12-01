@@ -1,0 +1,260 @@
+{
+ "who": "UK civil servant in a policy team at a government department; uses Claude to summarise consultation responses and draft briefing notes",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and review Word documents (.docx) with tracked changes, comments, headings and styles. Use when producing briefing notes, submissions or any formatted document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge and split PDF files. Use when working with consultation response PDFs or published reports."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations from an outline or source material. Handles slide layouts, speaker notes and templates."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyse Excel spreadsheets with formulas, pivot-style summaries and charts. Use for tabulating data, coding responses and cleaning CSV exports."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Useful for background reading and evidence gathering."
+  },
+  {
+   "name": "consultation-analysis",
+   "desc": "Analyse public consultation responses: code them into themes, count how many respondents raised each point and draw out representative quotes. Produces a summary suitable for a government response document."
+  },
+  {
+   "name": "theme-coding",
+   "desc": "Apply a coding frame to free-text survey or consultation answers, flag ambiguous responses and keep an audit trail of how each was coded."
+  },
+  {
+   "name": "briefing-note",
+   "desc": "Draft a ministerial or senior official briefing note with a clear issue, recommendation, background, options and next steps in civil service house style."
+  },
+  {
+   "name": "submission-to-minister",
+   "desc": "Write a submission to a minister covering recommendation, timing, financial and legal implications, handling and communications lines."
+  },
+  {
+   "name": "parliamentary-questions",
+   "desc": "Draft replies to written parliamentary questions and prepare Q&A for oral questions and debates, with lines to take and background."
+  },
+  {
+   "name": "policy-options-appraisal",
+   "desc": "Structure an options appraisal with criteria, costs, benefits, risks and delivery considerations, in the style of the Green Book."
+  },
+  {
+   "name": "impact-assessment",
+   "desc": "Help draft an impact assessment including problem under consideration, rationale for intervention, monetised and non-monetised costs and benefits, and small and micro business assessment."
+  },
+  {
+   "name": "legislation-lookup",
+   "desc": "Find and summarise UK primary and secondary legislation, explanatory notes and commencement details from legislation.gov.uk."
+  },
+  {
+   "name": "hansard-search",
+   "desc": "Search Hansard for what ministers and MPs have said on a subject, with dates, speakers and links to the debate."
+  },
+  {
+   "name": "stakeholder-mapping",
+   "desc": "Map stakeholders by influence and interest, list known positions and draft an engagement plan."
+  },
+  {
+   "name": "plain-english-editor",
+   "desc": "Rewrite text in plain English: shorter sentences, active voice, no jargon, with a readability check. Suited to gov.uk content and public-facing documents."
+  },
+  {
+   "name": "govuk-content-style",
+   "desc": "Check and rewrite content against the GOV.UK style guide, including capitalisation, numbers, dates, acronyms and headings."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn raw notes or a transcript into clear minutes with decisions, actions, owners and deadlines."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and tidy professional emails for colleagues, stakeholders and external organisations, with the right tone and a clear ask."
+  },
+  {
+   "name": "foi-response",
+   "desc": "Help prepare Freedom of Information responses: check exemptions, draft the response and note the public interest test."
+  },
+  {
+   "name": "stats-summary",
+   "desc": "Summarise official statistics and datasets, describe trends, caveat sampling and confidence intervals, and suggest wording for publication."
+  },
+  {
+   "name": "evidence-review",
+   "desc": "Review a body of academic and grey literature on a policy question, rate the strength of evidence and summarise findings with citations."
+  },
+  {
+   "name": "reference-checker",
+   "desc": "Check that citations and references in a document are real and match their sources, and format them consistently."
+  },
+  {
+   "name": "risk-register",
+   "desc": "Create and maintain a risk register with likelihood, impact, owners, mitigations and RAG ratings."
+  },
+  {
+   "name": "timeline-planner",
+   "desc": "Build a delivery timeline or Gantt-style plan working back from a fixed date such as a publication, laying of regulations or recess."
+  },
+  {
+   "name": "comms-lines",
+   "desc": "Prepare press lines, reactive Q&A and social media text for a policy announcement, and flag risks."
+  },
+  {
+   "name": "speech-writer",
+   "desc": "Draft speeches and speaking notes for ministers and senior officials, with a clear structure and tone."
+  },
+  {
+   "name": "obsidian-notes",
+   "desc": "Search and write notes in a personal Obsidian vault, linking related notes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got 2,400 responses to the consultation on the licensing reforms, can you help me work out the main themes and how many people raised each",
+   "want": [
+    "consultation-analysis",
+    "theme-coding"
+   ]
+  },
+  {
+   "q": "here's the coding frame we agreed, can you apply it to these free text answers in the csv and flag anything that doesn't fit",
+   "want": [
+    "theme-coding",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need a briefing note for the SoS on tomorrow's meeting with the LGA, one side ideally, recommendation first",
+   "want": [
+    "briefing-note",
+    "docx"
+   ]
+  },
+  {
+   "q": "can you summarise this 80 page response from the CBI, pulling out their position on questions 4 to 9",
+   "want": [
+    "pdf",
+    "consultation-analysis"
+   ]
+  },
+  {
+   "q": "the minister wants to know whether to go ahead with option 2 before recess, draft the submission",
+   "want": [
+    "submission-to-minister"
+   ]
+  },
+  {
+   "q": "PQ came in this morning asking how many prosecutions there were under the 2019 regs, need a draft reply by 3",
+   "want": [
+    "parliamentary-questions",
+    "stats-summary"
+   ]
+  },
+  {
+   "q": "what has the Commons said on this in the last two years, who spoke and what lines did ministers take",
+   "want": [
+    "hansard-search"
+   ]
+  },
+  {
+   "q": "can you check section 12 of the Environmental Permitting regs is still in force and not been amended",
+   "want": [
+    "legislation-lookup"
+   ]
+  },
+  {
+   "q": "we've got three delivery options and i need to compare them properly on cost, risk and deliverability for the board paper",
+   "want": [
+    "policy-options-appraisal",
+    "impact-assessment"
+   ]
+  },
+  {
+   "q": "rewrite this paragraph so a member of the public could understand it, it's full of jargon",
+   "want": [
+    "plain-english-editor",
+    "govuk-content-style"
+   ]
+  },
+  {
+   "q": "turn these notes from the stakeholder workshop into minutes with actions and who owns them",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "someone's asked us under FOI for all correspondence with the trade body, what can we withhold",
+   "want": [
+    "foi-response"
+   ]
+  },
+  {
+   "q": "make a slide deck for the away day from this summary, about 8 slides",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "who are the groups most likely to oppose this and how do we handle them before we announce",
+   "want": [
+    "stakeholder-mapping",
+    "comms-lines"
+   ]
+  },
+  {
+   "q": "i need press lines and a reactive Q&A ready for when the response is published on thursday",
+   "want": [
+    "comms-lines"
+   ]
+  },
+  {
+   "q": "regs have to be laid by 14 Jan and we need clearance from legal and No10 first, can you work back and give me a plan",
+   "want": [
+    "timeline-planner"
+   ]
+  },
+  {
+   "q": "find me the evidence on whether fixed penalty notices actually change behaviour, with proper sources",
+   "want": [
+    "evidence-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "can you check all the citations in this draft are real, i think a couple might be wrong",
+   "want": [
+    "reference-checker"
+   ]
+  },
+  {
+   "q": "write up the risks on the programme with owners and a RAG rating",
+   "want": [
+    "risk-register"
+   ]
+  },
+  {
+   "q": "draft speaking notes for the minister at the select committee, 10 mins, friendly tone",
+   "want": [
+    "speech-writer"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the difference between a statutory instrument and an act, just a quick reminder",
+  "ugh the train was cancelled again so i'm working from home today",
+  "thanks that's really helpful",
+  "what's the capital of australia",
+  "the consultation closed on friday so things are a bit quieter now",
+  "is it ok to say 'per cent' or should i write the symbol, can't remember",
+  "my manager said the minister is relaxed about the timeline, so no rush",
+  "how do you spell 'accommodation', always get the double letters wrong",
+  "just a heads up the briefing meeting got moved to 2pm",
+  "what time is it in london when it's 9am in new york"
+ ]
+}

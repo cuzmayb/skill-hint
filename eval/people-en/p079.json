@@ -1,0 +1,257 @@
+{
+ "who": "Mechanical engineer at an Australian mining equipment maker; uses Claude for tolerance stack-ups, FMEA drafts and failure analysis reports",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents with headings, tables, tracked changes, captions and templates. Use for reports, procedures and formal write-ups."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, annotate and fill PDF files. Extract text and tables from datasheets, drawings and supplier documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks with layouts, charts, images and speaker notes. Good for design reviews and customer presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, pivot tables, charts and formatting. Handles data cleanup and calculation workbooks."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Useful for literature review, standards comparisons and supplier surveys."
+  },
+  {
+   "name": "tolerance-stackup",
+   "desc": "Perform 1D tolerance stack-up analysis using worst-case, RSS and Monte Carlo methods. Reads dimension chains and outputs contribution percentages and Cpk estimates."
+  },
+  {
+   "name": "gdt-checker",
+   "desc": "Review GD&T callouts on drawings against ASME Y14.5 and ISO 1101. Flags ambiguous datum schemes, missing modifiers and conflicting feature control frames."
+  },
+  {
+   "name": "fmea-builder",
+   "desc": "Draft design and process FMEAs using AIAG-VDA action priority. Suggests failure modes, effects, causes and controls from a function list and rates severity, occurrence and detection."
+  },
+  {
+   "name": "fmea-review",
+   "desc": "Audit an existing FMEA for gaps, inconsistent ratings, weak detection controls and missing recommended actions. Returns a prioritized comment list."
+  },
+  {
+   "name": "failure-analysis-report",
+   "desc": "Structure a failure investigation report covering background, observations, fractography findings, root cause and corrective actions. Follows 8D and 5-why formats."
+  },
+  {
+   "name": "root-cause-5why",
+   "desc": "Guide a 5-why and Ishikawa fishbone analysis for a breakdown or nonconformance. Helps separate symptoms from causes and checks logic at each level."
+  },
+  {
+   "name": "fatigue-life-calc",
+   "desc": "Estimate fatigue life of welded and machined parts using S-N curves, Goodman and Miner's rule. Supports AS 4100 and BS 7608 detail categories."
+  },
+  {
+   "name": "weld-check",
+   "desc": "Check weld size, throat and capacity for fillet and butt welds against AS/NZS 1554 and AWS D1.1. Produces hand-calc style output with references."
+  },
+  {
+   "name": "bolted-joint-calc",
+   "desc": "Calculate preload, torque, joint stiffness and separation margin for bolted connections per VDI 2230. Covers pin joints and flange bolt groups."
+  },
+  {
+   "name": "material-lookup",
+   "desc": "Look up mechanical properties for steels, alloys and wear plates such as AS/NZS 3678, Hardox and 4140. Returns yield, UTS, hardness and typical heat treatments."
+  },
+  {
+   "name": "fea-report-helper",
+   "desc": "Turn Ansys or Abaqus result exports into a review-ready summary with mesh checks, boundary condition notes, stress plots captions and pass/fail against allowables."
+  },
+  {
+   "name": "standards-finder",
+   "desc": "Find the relevant Australian, ISO and AS/NZS standards for a design question, such as AS 4024 machine safety or AS 1403 conveyor drives, and summarize the key clauses."
+  },
+  {
+   "name": "machine-safety-risk",
+   "desc": "Prepare risk assessments for mining machinery under AS 4024.1 and ISO 12100, including hazard identification, risk scoring and control hierarchy."
+  },
+  {
+   "name": "engineering-calc-sheet",
+   "desc": "Write clear hand-calculation sheets with assumptions, units, formulas and results ready for checking. Keeps unit consistency and flags unit errors."
+  },
+  {
+   "name": "ecn-writer",
+   "desc": "Draft engineering change notices and change requests with reason for change, affected parts, impact and approval fields."
+  },
+  {
+   "name": "bom-compare",
+   "desc": "Compare two BOM exports and list added, removed and changed parts with quantity and revision differences. Output as a table or spreadsheet."
+  },
+  {
+   "name": "supplier-ncr",
+   "desc": "Draft non-conformance reports and supplier corrective action requests with defect description, photos list, containment and requested response date."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn rough notes or a transcript into clear meeting minutes with actions, owners and due dates."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails, from quick replies to firm follow-ups, matching the tone you ask for."
+  },
+  {
+   "name": "unit-convert",
+   "desc": "Convert between metric and imperial engineering units and check dimensional consistency of formulas. Handles stress, torque, flow and thread sizes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a 6 part stack on the bearing housing to shaft shoulder, need worst case and rss, gap has to stay between 0.05 and 0.35",
+   "want": [
+    "tolerance-stackup"
+   ]
+  },
+  {
+   "q": "can you do a monte carlo on this chain, i think the rss is too optimistic",
+   "want": [
+    "tolerance-stackup"
+   ]
+  },
+  {
+   "q": "look at my drawing callouts, i reckon the datum B is ambiguous and the position tol is on the wrong feature",
+   "want": [
+    "gdt-checker"
+   ]
+  },
+  {
+   "q": "need a first draft dfmea for the new idler roller assembly, we use AP not RPN now",
+   "want": [
+    "fmea-builder"
+   ]
+  },
+  {
+   "q": "here's the pfmea from last year, tell me what's missing before the audit",
+   "want": [
+    "fmea-review"
+   ]
+  },
+  {
+   "q": "conveyor pulley shaft snapped at the keyway last week, writing up the report, can you set out the structure",
+   "want": [
+    "failure-analysis-report"
+   ]
+  },
+  {
+   "q": "the bucket pin keeps wearing out in 3 months, how do we dig down to why",
+   "want": [
+    "root-cause-5why",
+    "failure-analysis-report"
+   ]
+  },
+  {
+   "q": "boom lug weld cracked after about 2 million cycles, cat D detail, was it expected?",
+   "want": [
+    "fatigue-life-calc",
+    "weld-check"
+   ]
+  },
+  {
+   "q": "6mm fillet both sides, 300 long, 250kN load, does it pass 1554",
+   "want": [
+    "weld-check"
+   ]
+  },
+  {
+   "q": "m24 10.9 bolts on the gearbox flange, what torque and will the joint separate under the overload",
+   "want": [
+    "bolted-joint-calc"
+   ]
+  },
+  {
+   "q": "whats the yield and hardness of hardox 450 vs 400 for liner plate",
+   "want": [
+    "material-lookup"
+   ]
+  },
+  {
+   "q": "ansys results came back, need to write this up for the design review with the allowables check",
+   "want": [
+    "fea-report-helper",
+    "docx"
+   ]
+  },
+  {
+   "q": "which standards apply to guarding on a crusher feeder in WA",
+   "want": [
+    "standards-finder",
+    "machine-safety-risk"
+   ]
+  },
+  {
+   "q": "need to do the risk assessment for the new walkway access on the haul truck body",
+   "want": [
+    "machine-safety-risk"
+   ]
+  },
+  {
+   "q": "write up my hand calcs for the lifting lug so the checker can follow it",
+   "want": [
+    "engineering-calc-sheet"
+   ]
+  },
+  {
+   "q": "we're changing the wear liner thickness from 20 to 25, need the paperwork for the change",
+   "want": [
+    "ecn-writer"
+   ]
+  },
+  {
+   "q": "rev C and rev D bom exports attached, what changed",
+   "want": [
+    "bom-compare",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "castings from the foundry came in with porosity again, need to formally hit them up for a corrective action",
+   "want": [
+    "supplier-ncr",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "turn this scrappy list from this morning's design review into proper minutes with who does what",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "can you pull the torque and tolerance tables out of this supplier datasheet pdf",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "need a 10 slide deck on the root cause findings for the site manager, keep it simple",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "anyone published good work on wear in manganese steel crusher liners, want a proper lit review with refs",
+   "want": [
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "whats a good name for a work dog, thinking kelpie",
+  "my report is due friday and im already behind lol",
+  "how long is the drive from perth to kalgoorlie",
+  "the stack of papers on my desk is getting ridiculous",
+  "is it normal for a failure to be called a 'fail' in aussie slang or is that just me",
+  "thanks that was helpful, back to it",
+  "what does FMEA stand for again, i always blank when someone asks me in a meeting",
+  "is it worth getting a standing desk",
+  "i had a tolerance for the site heat but not anymore, 44 degrees today",
+  "remind me whats the capital of western australia, bet im overthinking it"
+ ]
+}

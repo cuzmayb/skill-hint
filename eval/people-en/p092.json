@@ -1,0 +1,260 @@
+{
+ "who": "Independent podcaster in Brooklyn hosting an interview show; uses Claude to prep guest research, produce show notes and pull quotes",
+ "skills": [
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic or person and returns a cited briefing with source links and a confidence note. Use for background reading, fact gathering and comparing accounts."
+  },
+  {
+   "name": "guest-dossier",
+   "desc": "Builds a one-page prep dossier on an interview guest: bio, career timeline, recent projects, past interviews, controversies and open questions. Pulls from web search and the guest's own publications."
+  },
+  {
+   "name": "interview-question-writer",
+   "desc": "Drafts open-ended interview questions arranged in a conversational arc, with follow-up probes and a strong opener and closer. Tailors tone to the host's style and the guest's background."
+  },
+  {
+   "name": "show-notes",
+   "desc": "Turns a podcast transcript into show notes: episode summary, timestamped chapter list, links mentioned and a guest bio. Outputs in markdown or ready to paste into a podcast host."
+  },
+  {
+   "name": "pull-quotes",
+   "desc": "Finds the most quotable lines in a transcript and formats them as pull quotes with speaker and timestamp. Good for social cards, newsletters and episode pages."
+  },
+  {
+   "name": "transcript-cleaner",
+   "desc": "Cleans raw auto-generated transcripts: fixes speaker labels, removes filler words and false starts, corrects names and jargon, and keeps timestamps intact."
+  },
+  {
+   "name": "podcast-audiogram",
+   "desc": "Plans short vertical clips from an episode: picks segments, writes captions and on-screen text, and sets cut points for Reels, TikTok and Shorts."
+  },
+  {
+   "name": "newsletter-writer",
+   "desc": "Drafts an email newsletter issue from an episode or topic with a subject line, preview text, body sections and a call to action. Matches an existing voice when given samples."
+  },
+  {
+   "name": "social-post-writer",
+   "desc": "Writes platform-specific social posts for episode launches and teasers on X, Instagram, LinkedIn and Threads. Offers several hooks and hashtags per post."
+  },
+  {
+   "name": "sponsor-outreach",
+   "desc": "Writes pitch emails and follow-ups to potential podcast sponsors, with a short media kit summary covering audience, downloads and past partners."
+  },
+  {
+   "name": "ad-read-writer",
+   "desc": "Writes host-read sponsor ad scripts in the show's voice, sized to 15, 30 or 60 seconds, with talking points and a required disclosure line."
+  },
+  {
+   "name": "guest-outreach-email",
+   "desc": "Drafts personal booking emails and follow-ups to potential guests, with a short pitch of the show and proposed scheduling options."
+  },
+  {
+   "name": "episode-title-brainstorm",
+   "desc": "Generates episode titles, descriptions and SEO-friendly summaries for podcast directories, with several options at different tones."
+  },
+  {
+   "name": "audio-edit-notes",
+   "desc": "Turns a rough listen into an edit list: cut points, noise flags, level problems and sections to tighten, written for an editor or for the host's own DAW session."
+  },
+  {
+   "name": "fact-check",
+   "desc": "Checks claims made in an episode or draft against reliable sources and flags those that are wrong, disputed or unverifiable, with links to evidence."
+  },
+  {
+   "name": "release-calendar",
+   "desc": "Plans a publishing schedule for episodes, social posts and newsletters across weeks, with recording, editing and release dates laid out."
+  },
+  {
+   "name": "podcast-analytics-report",
+   "desc": "Analyzes download and listener data exports from hosting platforms and summarizes growth, top episodes, drop-off and audience geography with charts."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Formats source lists and references in APA, MLA or Chicago style, and checks that links and publication details are complete."
+  },
+  {
+   "name": "docx",
+   "desc": "Creates and edits Word documents with headings, tables, comments and tracked changes. Use when the user wants a .docx file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Reads, extracts and fills PDF files, and combines or splits them. Use for any task involving PDF content."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds PowerPoint presentations with layouts, images and speaker notes. Use when the user wants a slide deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Creates and edits Excel spreadsheets with formulas, formatting and charts. Use for budgets, trackers and data tables."
+  },
+  {
+   "name": "invoice-tracker",
+   "desc": "Tracks freelance income, sponsor invoices and expenses, flags overdue payments and summarizes quarterly totals for taxes."
+  },
+  {
+   "name": "contract-reviewer",
+   "desc": "Reads contracts such as sponsorship deals, guest releases and licensing agreements, and flags unusual clauses, exclusivity and payment terms in plain language."
+  },
+  {
+   "name": "audiobook-style-summary",
+   "desc": "Summarizes a book into key ideas, chapter-by-chapter notes and discussion points. Useful for prepping to interview an author."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a raw otter transcript from yesterday's recording, speaker names are all mixed up and theres a ton of ums. can you tidy it",
+   "want": [
+    "transcript-cleaner"
+   ]
+  },
+  {
+   "q": "interviewing a climate journalist on thursday. who is she and what has she written lately",
+   "want": [
+    "guest-dossier",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "need 12 questions for a first-time author guest, start easy and build toward the stuff she's nervous about",
+   "want": [
+    "interview-question-writer"
+   ]
+  },
+  {
+   "q": "here's the transcript for ep 84, make me show notes with chapters",
+   "want": [
+    "show-notes"
+   ]
+  },
+  {
+   "q": "find me the 5 best lines from this convo, something i can put on a card",
+   "want": [
+    "pull-quotes"
+   ]
+  },
+  {
+   "q": "turn this episode into three 40 second vertical clips for reels, tell me where to cut",
+   "want": [
+    "podcast-audiogram"
+   ]
+  },
+  {
+   "q": "write a friday email to my list about the new episode with the chef",
+   "want": [
+    "newsletter-writer"
+   ]
+  },
+  {
+   "q": "i need a 30 sec read for a mattress company sponsor, keep it sounding like me",
+   "want": [
+    "ad-read-writer"
+   ]
+  },
+  {
+   "q": "drafting an email to try to book a sociologist who just published a book, she's pretty big so keep it short and warm",
+   "want": [
+    "guest-outreach-email"
+   ]
+  },
+  {
+   "q": "spotify downloads csv attached, which episodes did best and where do people stop listening",
+   "want": [
+    "podcast-analytics-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "my guest said unemployment was at 3.4% in 2023 and that the city lost 200k jobs after the pandemic. is that right",
+   "want": [
+    "fact-check",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "sponsor sent over a 6 page agreement, anything in here i should worry about before i sign",
+   "want": [
+    "contract-reviewer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "which sponsors still owe me money and what did i make last quarter",
+   "want": [
+    "invoice-tracker"
+   ]
+  },
+  {
+   "q": "lay out the next 8 weeks, i record mondays, editor needs 5 days, and i want to drop every other thursday",
+   "want": [
+    "release-calendar"
+   ]
+  },
+  {
+   "q": "give me 10 title options for the episode about the bodega owner, nothing clickbaity",
+   "want": [
+    "episode-title-brainstorm"
+   ]
+  },
+  {
+   "q": "listened back to the rough cut. the first 10 mins drag, theres a siren at 22:15 and my levels are hot in the second half. write it up for my editor",
+   "want": [
+    "audio-edit-notes"
+   ]
+  },
+  {
+   "q": "interviewing the author of that big book on the history of salt next week, need the key ideas and what to ask about each chapter",
+   "want": [
+    "audiobook-style-summary",
+    "interview-question-writer"
+   ]
+  },
+  {
+   "q": "put my sources for the research doc in chicago style",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "make a media kit slide deck for sponsors, 8 slides, include audience numbers",
+   "want": [
+    "pptx",
+    "sponsor-outreach"
+   ]
+  },
+  {
+   "q": "write a few posts to announce tomorrow's episode, X and instagram, different vibe each",
+   "want": [
+    "social-post-writer"
+   ]
+  },
+  {
+   "q": "save this prep as a word doc w/ headings so i can print it for the booth",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "whats the best mic position for a small room, my guest sounds boomy",
+   "nothing": true,
+   "want": []
+  },
+  {
+   "q": "ugh just got back from the studio, long day lol",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "is it ok to say 'um' sometimes or should i just leave it in the final cut",
+  "what's the capital of Uruguay again",
+  "my sponsor mentioned a new campaign for their app, im kinda excited about it",
+  "thinking of buying a new laptop for editing, any thoughts on m4 vs m3",
+  "how long should an average podcast episode be",
+  "i keep getting nervous before the interview starts, any tips on calming down",
+  "the guest cancelled so i'm just gonna take a walk and clear my head",
+  "what time zone is Lisbon in",
+  "my newsletter open rate has been kinda weird lately but i don't wanna dig into it right now",
+  "thanks, that was helpful"
+ ]
+}

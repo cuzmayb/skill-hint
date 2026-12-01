@@ -1,0 +1,305 @@
+{
+ "who": "Master's student in public health in Kumasi; uses Claude to learn SPSS, structure a dissertation and polish English",
+ "skills": [
+  {
+   "name": "spss-guide",
+   "desc": "Step-by-step help with IBM SPSS Statistics: data entry, variable view setup, recoding, descriptive statistics, t-tests, ANOVA, chi-square, correlation and regression. Explains menu paths and how to read the output tables."
+  },
+  {
+   "name": "spss-syntax-writer",
+   "desc": "Generates and debugs SPSS syntax (.sps) for data cleaning, transformations, and analyses. Use when you want reproducible command-based workflows instead of point-and-click."
+  },
+  {
+   "name": "biostatistics-helper",
+   "desc": "Chooses appropriate statistical tests for health data and interprets p-values, confidence intervals, odds ratios and relative risks. Covers parametric and non-parametric methods."
+  },
+  {
+   "name": "epidemiology-methods",
+   "desc": "Guides study design and measures of association in epidemiology: cohort, case-control, cross-sectional, incidence, prevalence, bias and confounding."
+  },
+  {
+   "name": "sample-size-calculator",
+   "desc": "Calculates required sample size for surveys and analytic studies using Cochran, Kish-Leslie and power-based formulas. Explains assumptions such as margin of error, design effect and non-response."
+  },
+  {
+   "name": "questionnaire-designer",
+   "desc": "Designs and reviews survey questionnaires for health research: question wording, response scales, skip logic, coding frames and pretesting. Flags leading or double-barreled questions."
+  },
+  {
+   "name": "dissertation-structure",
+   "desc": "Plans the structure of a thesis or dissertation: chapter outline, section headings, word budgets per chapter and a writing timeline. Suited to master's level research projects."
+  },
+  {
+   "name": "research-proposal-writer",
+   "desc": "Helps draft a research proposal: background, problem statement, objectives, research questions, hypotheses, methodology and work plan."
+  },
+  {
+   "name": "literature-review",
+   "desc": "Searches for, organises and synthesises academic literature into a narrative or thematic review. Builds comparison matrices and identifies research gaps."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-step web research on a topic and returns a sourced report with citations. Good for background reading and fact-finding."
+  },
+  {
+   "name": "citation-manager",
+   "desc": "Formats in-text citations and reference lists in APA 7, Vancouver, Harvard and other styles. Checks that every citation has a matching reference entry."
+  },
+  {
+   "name": "reference-checker",
+   "desc": "Verifies that references are real and correctly attributed by checking titles, authors, years and DOIs against scholarly databases."
+  },
+  {
+   "name": "academic-english-polish",
+   "desc": "Edits academic writing for grammar, clarity, tone and concision while keeping the author's meaning. Suggests stronger wording and fixes common non-native English errors."
+  },
+  {
+   "name": "paraphrase-and-plagiarism",
+   "desc": "Helps rewrite passages in your own words and explains how to avoid plagiarism and self-plagiarism. Gives tips for acceptable paraphrasing and quoting."
+  },
+  {
+   "name": "abstract-writer",
+   "desc": "Writes structured abstracts (background, methods, results, conclusion) and plain-language summaries for papers, theses and conference submissions."
+  },
+  {
+   "name": "ethics-application",
+   "desc": "Drafts research ethics application materials: participant information sheets, informed consent forms, confidentiality and data protection statements for IRB or ethics committee submission."
+  },
+  {
+   "name": "public-health-policy",
+   "desc": "Summarises and analyses public health policy and programmes, with attention to Ghana and sub-Saharan Africa, including NHIS, primary health care and WHO frameworks."
+  },
+  {
+   "name": "qualitative-analysis",
+   "desc": "Supports qualitative research: interview guides, coding, thematic analysis, framework analysis and reporting of themes with supporting quotes."
+  },
+  {
+   "name": "data-cleaning",
+   "desc": "Finds and fixes problems in survey datasets: missing values, duplicates, outliers, inconsistent coding and mislabelled variables. Produces a cleaning log."
+  },
+  {
+   "name": "charts-and-tables",
+   "desc": "Turns results into clean tables and charts for a thesis: APA-style tables, bar charts, forest plots and cross-tabulations, with sensible captions."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets: formulas, formatting, pivot-style summaries, and cleaning tabular data. Works with .xlsx and .csv files."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, footnotes, tracked changes and a table of contents. Useful for formatting reports and theses."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from and summarise PDF files such as journal articles and reports."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds PowerPoint presentations from an outline or document, with layout, speaker notes and consistent styling. Good for defence and seminar slides."
+  },
+  {
+   "name": "presentation-coach",
+   "desc": "Helps prepare for thesis defences, seminars and proposal presentations: slide structure, timing, anticipated examiner questions and rehearsal feedback."
+  },
+  {
+   "name": "study-planner",
+   "desc": "Builds a realistic study and writing schedule around deadlines, supervisor meetings and coursework, and breaks big tasks into weekly goals."
+  },
+  {
+   "name": "dhs-data-guide",
+   "desc": "Explains how to use Demographic and Health Survey (DHS) and Ghana Statistical Service datasets: weights, clusters, strata, recode files and indicator definitions."
+  },
+  {
+   "name": "global-health-glossary",
+   "desc": "Explains public health terms, abbreviations and indicators (DALY, MMR, ANC, NHIS, OPD, HIV prevalence) in plain language, with typical definitions and sources."
+  }
+ ],
+ "cases": [
+  {
+   "q": "how do i run a chi square in spss for gender and malaria status? i keep getting lost in the menus",
+   "want": [
+    "spss-guide"
+   ]
+  },
+  {
+   "q": "can you give me the syntax to recode age into 4 groups and then run frequencies",
+   "want": [
+    "spss-syntax-writer",
+    "spss-guide"
+   ]
+  },
+  {
+   "q": "my supervisor wants chapter 4 to be results and discussion together, how should i arrange my whole dissertation and how many words per chapter",
+   "want": [
+    "dissertation-structure"
+   ]
+  },
+  {
+   "q": "please check my paragraph for grammar and make it sound more academic: The result show that most of the mother's dont attend ANC early becuase of distance.",
+   "want": [
+    "academic-english-polish"
+   ]
+  },
+  {
+   "q": "i have 4500 women in the district, how many do i need to interview with 5% margin of error and 10% non response",
+   "want": [
+    "sample-size-calculator"
+   ]
+  },
+  {
+   "q": "p value is 0.03 but the confidence interval for the odds ratio goes from 0.9 to 3.2. is that significant or not",
+   "want": [
+    "biostatistics-helper"
+   ]
+  },
+  {
+   "q": "i have my results from the logistic regression in spss, how do i put them in a nice table for my thesis",
+   "want": [
+    "charts-and-tables",
+    "spss-guide"
+   ]
+  },
+  {
+   "q": "is this reference real? Mensah K, 2019, determinants of antenatal care utilisation in Ashanti region, i cant find it on google",
+   "want": [
+    "reference-checker"
+   ]
+  },
+  {
+   "q": "turn my 3 page proposal into slides for monday, 10 minutes only",
+   "want": [
+    "pptx",
+    "presentation-coach"
+   ]
+  },
+  {
+   "q": "i have 6 weeks before submission and still no chapter 3 or 5. help me make a plan",
+   "want": [
+    "study-planner",
+    "dissertation-structure"
+   ]
+  },
+  {
+   "q": "need a consent form and participant info sheet for my interviews with nurses at Komfo Anokye",
+   "want": [
+    "ethics-application"
+   ]
+  },
+  {
+   "q": "my dataset has some people with age 250 and lots of blank cells in income, what should i do before analysis",
+   "want": [
+    "data-cleaning",
+    "spss-guide"
+   ]
+  },
+  {
+   "q": "write the abstract for my dissertation, i'll paste the chapters below",
+   "want": [
+    "abstract-writer"
+   ]
+  },
+  {
+   "q": "how do i use the weight variable in the ghana dhs when doing prevalence of stunting",
+   "want": [
+    "dhs-data-guide",
+    "spss-guide"
+   ]
+  },
+  {
+   "q": "convert these references to vancouver style please",
+   "want": [
+    "citation-manager"
+   ]
+  },
+  {
+   "q": "summarise this pdf article for me, i have to read it before class tomorrow",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "what is the difference between a cohort and a case control study, which one fits my topic on hypertension risk factors",
+   "want": [
+    "epidemiology-methods"
+   ]
+  },
+  {
+   "q": "i want to rewrite this sentence from the paper so it isn't copied, turnitin gave me 28%",
+   "want": [
+    "paraphrase-and-plagiarism"
+   ]
+  },
+  {
+   "q": "find me recent studies on community health workers and immunisation coverage in Africa and group them by theme",
+   "want": [
+    "literature-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "i recorded 12 interviews, how do i start coding them and get themes",
+   "want": [
+    "qualitative-analysis"
+   ]
+  },
+  {
+   "q": "what does ANC4 and OPD attendance mean in the NHIS annual report",
+   "want": [
+    "global-health-glossary",
+    "public-health-policy"
+   ]
+  },
+  {
+   "q": "hi good morning",
+   "want": []
+  },
+  {
+   "q": "my laptop is so slow today, spss keeps crashing lol",
+   "want": []
+  },
+  {
+   "q": "what is the capital of Burkina Faso",
+   "want": []
+  },
+  {
+   "q": "i just submitted chapter 2 to my supervisor, now waiting",
+   "want": []
+  },
+  {
+   "q": "thanks that was helpful",
+   "want": []
+  },
+  {
+   "q": "my friend said the spreadsheet she sent me has the whole class list, is that normal for a group",
+   "want": []
+  },
+  {
+   "q": "the presentation by the minister yesterday was long and boring",
+   "want": []
+  },
+  {
+   "q": "how many days are in february this year",
+   "want": []
+  },
+  {
+   "q": "i have a questionnaire for tomorrow's class tutorial, do you think it will rain in kumasi",
+   "want": []
+  },
+  {
+   "q": "is it ok to take a break for a week before i start writing again, i feel burnt out",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "hi good morning",
+  "my laptop is so slow today, spss keeps crashing lol",
+  "what is the capital of Burkina Faso",
+  "i just submitted chapter 2 to my supervisor, now waiting",
+  "thanks that was helpful",
+  "my friend said the spreadsheet she sent me has the whole class list, is that normal for a group",
+  "the presentation by the minister yesterday was long and boring",
+  "how many days are in february this year",
+  "i have a questionnaire for tomorrow's class tutorial, do you think it will rain in kumasi",
+  "is it ok to take a break for a week before i start writing again, i feel burnt out"
+ ]
+}

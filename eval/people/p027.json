@@ -1,0 +1,303 @@
+{
+ "who": "자동차 딜러 영업사원 30대. 차량 비교 설명 자료와 후속 연락 메시지",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with headings, tables and formatting. Use when producing proposals, quotes, or any formatted document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, merge, split and fill PDF files. Use for brochures, spec sheets and contracts delivered as PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, images and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, charts and pivot tables."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research and produce a cited report on a topic, product or market question."
+  },
+  {
+   "name": "car-spec-compare",
+   "desc": "Compare vehicles side by side across price, engine, fuel economy, safety rating, options and trims. Produces a clear comparison table for customers."
+  },
+  {
+   "name": "trim-option-guide",
+   "desc": "Explain trim levels and optional packages, which options are worth the extra cost, and how they change the final price."
+  },
+  {
+   "name": "차량-비교표",
+   "desc": "경쟁 차종(예: 쏘렌토 vs 싼타페, 그랜저 vs K8)을 가격, 연비, 공간, 옵션, 유지비 기준으로 비교해 고객에게 보여줄 표로 정리합니다."
+  },
+  {
+   "name": "lease-vs-installment",
+   "desc": "Compare financing paths for a car purchase: lump sum, installment, lease and rental. Calculates monthly payment, total cost, residual value and interest."
+  },
+  {
+   "name": "견적서-작성",
+   "desc": "차량 가격, 취득세, 공채, 탁송료, 프로모션 할인 등을 반영한 구매 견적서를 만듭니다. 고객별 조건에 맞춰 금액을 계산합니다."
+  },
+  {
+   "name": "ev-subsidy-calc",
+   "desc": "Estimate electric vehicle national and local subsidies, tax breaks and charger installation costs by region and model."
+  },
+  {
+   "name": "trade-in-valuation",
+   "desc": "Estimate a used car's trade-in price from model year, mileage, condition and market listings, and explain the range to the customer."
+  },
+  {
+   "name": "follow-up-message",
+   "desc": "Draft polite, personalized follow-up messages to customers after a showroom visit or test drive, via KakaoTalk, SMS or email. Adjusts tone and timing."
+  },
+  {
+   "name": "카톡-문자-작성",
+   "desc": "고객에게 보낼 카카오톡이나 문자 메시지를 상황별로 작성합니다. 출고 안내, 프로모션 소식, 안부 인사, 계약 독촉 없는 부드러운 재연락 문구를 포함합니다."
+  },
+  {
+   "name": "customer-crm-notes",
+   "desc": "Turn raw call or visit notes into structured CRM entries: customer needs, budget, vehicles considered, objections, next action and date."
+  },
+  {
+   "name": "objection-handling",
+   "desc": "Prepare responses to common sales objections such as price, competitor discounts, waiting for the new model, or spouse approval."
+  },
+  {
+   "name": "test-drive-scheduler",
+   "desc": "Plan test drive appointments, prepare a route and checklist, and write confirmation and reminder messages."
+  },
+  {
+   "name": "delivery-checklist",
+   "desc": "Create a pre-delivery inspection and handover checklist covering registration, insurance, accessories, tinting and explaining vehicle features."
+  },
+  {
+   "name": "monthly-sales-report",
+   "desc": "Summarize monthly sales performance: contracts, deliveries, conversion rate by lead source, target gap and next-month plan."
+  },
+  {
+   "name": "월간-실적-정리",
+   "desc": "이번 달 계약 건수, 출고 건수, 목표 대비 달성률을 표로 정리하고 부족한 부분을 분석해 다음 달 계획을 제안합니다."
+  },
+  {
+   "name": "promo-tracker",
+   "desc": "Track manufacturer promotions, inventory discounts and incentive deadlines, and summarize which ones apply to which customer."
+  },
+  {
+   "name": "sns-content-writer",
+   "desc": "Write short posts for Instagram, blog and YouTube about new arrivals, deliveries and car tips, with hashtags and caption variations."
+  },
+  {
+   "name": "customer-referral-campaign",
+   "desc": "Design a referral and anniversary contact plan for past buyers, including message timing for insurance renewal, service and replacement."
+  },
+  {
+   "name": "insurance-maintenance-faq",
+   "desc": "Answer common customer questions about car insurance, warranty, scheduled maintenance, and running costs in plain language."
+  },
+  {
+   "name": "presentation-polish",
+   "desc": "Improve slide decks for clarity: tighten wording, fix layout, and make the story easier to follow for a customer audience."
+  },
+  {
+   "name": "web-fetch-summary",
+   "desc": "Fetch a web page such as a manufacturer press release or review article and summarize the key points."
+  },
+  {
+   "name": "한글-문서-변환",
+   "desc": "hwp, hwpx 문서를 읽거나 docx, pdf로 변환합니다. 관공서 서식이나 계약 관련 한글 파일을 다룰 때 사용합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "내일 오시는 고객님이 쏘렌토 하이브리드랑 싼타페 하이브리드 고민 중인데 보여드릴 비교 자료 만들어줘",
+   "want": [
+    "car-spec-compare",
+    "차량-비교표"
+   ]
+  },
+  {
+   "q": "그랜저 캘리그래피랑 K8 시그니처 가격 차이가 얼마나 되는지 표로 한눈에 보고 싶어",
+   "want": [
+    "차량-비교표",
+    "car-spec-compare"
+   ]
+  },
+  {
+   "q": "어제 시승 다녀가신 분한테 카톡으로 부담 안 되게 연락드리고 싶은데 문구 좀 써줘",
+   "want": [
+    "follow-up-message",
+    "카톡-문자-작성"
+   ]
+  },
+  {
+   "q": "출고 3일 남았다고 알려드리는 문자 짧게 부탁",
+   "want": [
+    "카톡-문자-작성",
+    "follow-up-message"
+   ]
+  },
+  {
+   "q": "이 고객 아이오닉6 사고 싶다는데 서울 기준으로 보조금 받으면 실구매가 얼마쯤 나와?",
+   "want": [
+    "ev-subsidy-calc",
+    "견적서-작성"
+   ]
+  },
+  {
+   "q": "현금으로 사는 거랑 할부 60개월이랑 리스랑 총 얼마씩 드는지 계산해서 보여드리고 싶어요",
+   "want": [
+    "lease-vs-installment"
+   ]
+  },
+  {
+   "q": "고객이 지금 타는 2019년식 투싼 8만km인데 중고 매입가 대충 얼마 정도 불러야 할까",
+   "want": [
+    "trade-in-valuation"
+   ]
+  },
+  {
+   "q": "오늘 통화한 고객 메모 정리해줘. 예산 4천 정도, 아내랑 상의하고 연락 준다고 함, 경쟁사 견적 받아본 상태",
+   "want": [
+    "customer-crm-notes"
+   ]
+  },
+  {
+   "q": "다른 데서 더 싸게 준다고 하시는 분한테 뭐라고 대답해야 할지 모르겠다",
+   "want": [
+    "objection-handling"
+   ]
+  },
+  {
+   "q": "신형 나올 때까지 기다린다는 고객 설득하는 멘트 좀 준비해줘",
+   "want": [
+    "objection-handling"
+   ]
+  },
+  {
+   "q": "이번 달 계약 12건 출고 9건인데 목표 15건이었어. 정리해서 팀장님께 보고할 수 있게 해줘",
+   "want": [
+    "monthly-sales-report",
+    "월간-실적-정리",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "견적서 만들어줘. 차값 4,280만원에 취득세랑 공채 탁송 다 넣고 프로모션 100만원 빼서",
+   "want": [
+    "견적서-작성"
+   ]
+  },
+  {
+   "q": "차 인도하는 날 빠뜨리면 안 되는 거 체크리스트로 뽑아줄래",
+   "want": [
+    "delivery-checklist"
+   ]
+  },
+  {
+   "q": "작년에 차 사신 분들한테 보험 갱신 시기 맞춰서 연락할 계획 짜고 싶어",
+   "want": [
+    "customer-referral-campaign"
+   ]
+  },
+  {
+   "q": "이번 달 제조사 프로모션 뭐 있는지 정리해서 어떤 고객한테 맞는지 알려줘",
+   "want": [
+    "promo-tracker"
+   ]
+  },
+  {
+   "q": "신차 입고됐다고 인스타에 올릴 글 써줘 해시태그도 같이",
+   "want": [
+    "sns-content-writer"
+   ]
+  },
+  {
+   "q": "시승 예약 토요일 오전 11시로 잡혔는데 고객한테 확인 메시지랑 코스 준비 도와줘",
+   "want": [
+    "test-drive-scheduler"
+   ]
+  },
+  {
+   "q": "고객한테 보여줄 PPT 있는데 글자 너무 많아서 보기 힘들어. 좀 깔끔하게 다듬어줘",
+   "want": [
+    "presentation-polish",
+    "pptx"
+   ]
+  },
+  {
+   "q": "카니발 하이브리드 실제 오너들 후기랑 단점이 뭐가 많이 나오는지 조사해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "고객이 보내준 브로슈어 PDF에서 옵션 가격만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "스마트스트림 엔진이랑 터보 차이 고객이 물어보면 쉽게 설명할 수 있게 정리해줘",
+   "want": [
+    "insurance-maintenance-faq",
+    "car-spec-compare",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "오늘 점심 뭐 먹을지 모르겠다",
+   "want": []
+  },
+  {
+   "q": "요즘 차 시장 분위기 어때? 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "아 오늘 고객이 세 명이나 노쇼했어 진짜 힘 빠진다",
+   "want": []
+  },
+  {
+   "q": "전기차 충전 케이블 길이 보통 몇 미터야",
+   "want": []
+  },
+  {
+   "q": "내일 아침 9시 회의라서 알람 맞춰야 되는데",
+   "want": []
+  },
+  {
+   "q": "엑셀에서 합계 단축키 뭐였지",
+   "want": []
+  },
+  {
+   "q": "우리 지점 이번 주 시승 차량 세차 맡겼어 끝나면 연락 온대",
+   "want": []
+  },
+  {
+   "q": "고객 비교 끝나고 나서 팀원들이랑 저녁 회식 하기로 했어",
+   "want": []
+  },
+  {
+   "q": "후속 조치 잘 하라고 팀장님이 또 말씀하시네 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "한 달 지나니까 월급날이 벌써 다가오네",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을지 모르겠다",
+  "요즘 차 시장 분위기 어때? 그냥 궁금해서",
+  "아 오늘 고객이 세 명이나 노쇼했어 진짜 힘 빠진다",
+  "전기차 충전 케이블 길이 보통 몇 미터야",
+  "내일 아침 9시 회의라서 알람 맞춰야 되는데",
+  "엑셀에서 합계 단축키 뭐였지",
+  "우리 지점 이번 주 시승 차량 세차 맡겼어 끝나면 연락 온대",
+  "고객 비교 끝나고 나서 팀원들이랑 저녁 회식 하기로 했어",
+  "후속 조치 잘 하라고 팀장님이 또 말씀하시네 ㅋㅋ",
+  "한 달 지나니까 월급날이 벌써 다가오네"
+ ]
+}

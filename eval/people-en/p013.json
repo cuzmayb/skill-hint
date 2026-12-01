@@ -1,0 +1,277 @@
+{
+ "who": "QA automation engineer in Manila using Playwright; uses Claude to generate test cases from specs and to write bug reports",
+ "skills": [
+  {
+   "name": "playwright-test-writer",
+   "desc": "Generate Playwright Test specs in TypeScript from acceptance criteria or manual test steps. Uses page objects, role-based locators and web-first assertions."
+  },
+  {
+   "name": "playwright-debugger",
+   "desc": "Diagnose flaky or failing Playwright tests from traces, videos and CI logs. Suggests fixes for timing, selector and auth-state problems."
+  },
+  {
+   "name": "test-case-generator",
+   "desc": "Turn a product spec, user story or PRD into structured test cases covering positive, negative, boundary and edge scenarios. Outputs a table with ID, preconditions, steps and expected results."
+  },
+  {
+   "name": "bug-report-writer",
+   "desc": "Write clear, reproducible bug reports from rough notes, screenshots or console logs. Includes title, environment, steps to reproduce, expected vs actual result and severity."
+  },
+  {
+   "name": "qa:regression-planner",
+   "desc": "Build a regression suite plan by mapping code changes or release notes to impacted features. Prioritizes tests by risk and suggests smoke vs full-run scopes."
+  },
+  {
+   "name": "api-test-designer",
+   "desc": "Design REST and GraphQL API test scenarios and write Playwright APIRequestContext or Postman checks. Covers status codes, schema validation, auth and negative payloads."
+  },
+  {
+   "name": "test-data-factory",
+   "desc": "Generate realistic test data such as users, addresses, payment cards and CSV fixtures, including Philippine-format names, phone numbers and addresses. Supports faker scripts and edge-case values."
+  },
+  {
+   "name": "gherkin-writer",
+   "desc": "Convert test cases or requirements into Gherkin feature files with Given/When/Then scenarios and scenario outlines for BDD frameworks."
+  },
+  {
+   "name": "jira-ticket-formatter",
+   "desc": "Format bug reports, test findings and task notes into Jira-ready tickets with fields for priority, components, labels and acceptance criteria."
+  },
+  {
+   "name": "ci-pipeline-helper",
+   "desc": "Create and troubleshoot GitHub Actions and GitLab CI workflows for running Playwright tests in parallel with sharding, artifacts and retries."
+  },
+  {
+   "name": "accessibility-auditor",
+   "desc": "Run through WCAG 2.2 checklists and axe-core results to find accessibility issues in a web page. Produces findings with severity and fix suggestions."
+  },
+  {
+   "name": "performance-test-scripter",
+   "desc": "Write k6 and Lighthouse-based performance checks for page load and API endpoints. Helps define thresholds and interpret results."
+  },
+  {
+   "name": "visual-regression-setup",
+   "desc": "Set up screenshot comparison testing with Playwright toHaveScreenshot, including masking dynamic regions and managing baselines across browsers."
+  },
+  {
+   "name": "exploratory-test-charter",
+   "desc": "Create session-based exploratory testing charters with missions, timeboxes, heuristics (SFDIPOT, CRUD) and note-taking templates."
+  },
+  {
+   "name": "test-report-summarizer",
+   "desc": "Summarize test run results into a short status report with pass/fail counts, top failures, trends and release readiness recommendation."
+  },
+  {
+   "name": "sql-query-helper",
+   "desc": "Write and explain SQL queries for verifying data, seeding databases and checking backend state during testing. Supports Postgres and MySQL."
+  },
+  {
+   "name": "mobile-web-testing",
+   "desc": "Plan responsive and mobile browser tests, emulate devices in Playwright and list common viewport and touch-related defects."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with headings, tables, comments and tracked changes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts and pivot-style summaries. Good for test matrices and tracking sheets."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and summarize content from PDF files, including specs and requirement documents."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Useful for comparing tools, frameworks and best practices."
+  },
+  {
+   "name": "commit-message-writer",
+   "desc": "Write concise conventional commit messages and PR descriptions from a diff or a list of changes."
+  },
+  {
+   "name": "security-test-checklist",
+   "desc": "Generate OWASP-based security test checklists for web apps, covering injection, authentication, session handling and access control cases."
+  }
+ ],
+ "cases": [
+  {
+   "q": "here's the spec for the new checkout flow (gcash + card). can you come up with test cases for it",
+   "want": [
+    "test-case-generator"
+   ]
+  },
+  {
+   "q": "write a playwright script for login with valid and invalid creds, use POM pls",
+   "want": [
+    "playwright-test-writer"
+   ]
+  },
+  {
+   "q": "this test passes locally but fails randomly in CI, like 1 in 5 runs. trace file attached. help",
+   "want": [
+    "playwright-debugger"
+   ]
+  },
+  {
+   "q": "found something weird: after applying a voucher and going back to cart, total becomes negative. can u write this up as a bug report",
+   "want": [
+    "bug-report-writer"
+   ]
+  },
+  {
+   "q": "dev just merged changes to the payment module and the address book. what should we retest before friday release",
+   "want": [
+    "qa:regression-planner"
+   ]
+  },
+  {
+   "q": "i need 50 fake users with PH mobile numbers and barangay addresses in csv",
+   "want": [
+    "test-data-factory"
+   ]
+  },
+  {
+   "q": "turn these test cases into feature files for cucumber",
+   "want": [
+    "gherkin-writer"
+   ]
+  },
+  {
+   "q": "make this into a jira ticket, priority high, component Payments: refund button does nothing on safari",
+   "want": [
+    "jira-ticket-formatter",
+    "bug-report-writer"
+   ]
+  },
+  {
+   "q": "how do i shard my playwright tests across 4 machines on github actions",
+   "want": [
+    "ci-pipeline-helper"
+   ]
+  },
+  {
+   "q": "can u check if our signup page is ok for screen reader users",
+   "want": [
+    "accessibility-auditor"
+   ]
+  },
+  {
+   "q": "the pixel diffs keep failing because of the timestamp banner and rotating promo images, what do i do",
+   "want": [
+    "visual-regression-setup"
+   ]
+  },
+  {
+   "q": "i have 90 mins tomorrow to poke around the new dashboard with no scripts, plan it for me",
+   "want": [
+    "exploratory-test-charter"
+   ]
+  },
+  {
+   "q": "summarize last night's nightly run for my manager, 412 passed 23 failed, mostly in the orders module",
+   "want": [
+    "test-report-summarizer"
+   ]
+  },
+  {
+   "q": "need to check if the order actually got saved in the db after the API returns 201. query for orders and order_items joined",
+   "want": [
+    "sql-query-helper"
+   ]
+  },
+  {
+   "q": "please test POST /v2/transfers with missing fields, bad tokens, and huge amounts. both playwright request and postman",
+   "want": [
+    "api-test-designer"
+   ]
+  },
+  {
+   "q": "put the test case list in a spreadsheet with columns for status, tester and date, and color the failed ones red",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "pull the requirements out of this BRD pdf and list them one by one",
+   "want": [
+    "pdf",
+    "test-case-generator"
+   ]
+  },
+  {
+   "q": "compare playwright vs cypress vs webdriverio for our team, with sources, i need to present to my lead",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "does the site look ok on iphone SE and an android tablet? what should i check",
+   "want": [
+    "mobile-web-testing"
+   ]
+  },
+  {
+   "q": "write the commit message for adding retry logic to the auth fixture",
+   "want": [
+    "commit-message-writer"
+   ]
+  },
+  {
+   "q": "anyone know what time the manila traffic is worst on fridays lol",
+   "want": []
+  },
+  {
+   "q": "whats the difference between a smoke test and a sanity test, quick answer",
+   "want": []
+  },
+  {
+   "q": "ugh my test case for the login page got rejected again, so tired today",
+   "want": []
+  },
+  {
+   "q": "is it ok to call it a bug report if the dev says it's by design",
+   "want": []
+  },
+  {
+   "q": "what's the capital of Bhutan",
+   "want": []
+  },
+  {
+   "q": "translate 'regression' to tagalog",
+   "want": []
+  },
+  {
+   "q": "i'm gonna go grab lunch, back in 30. don't touch the spreadsheet",
+   "want": []
+  },
+  {
+   "q": "the wifi in the office is so slow, the playwright download took forever",
+   "want": []
+  },
+  {
+   "q": "remind me what year typescript came out",
+   "want": []
+  },
+  {
+   "q": "my pdf reader keeps crashing on my laptop, any idea why that happens in general",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "anyone know what time the manila traffic is worst on fridays lol",
+  "whats the difference between a smoke test and a sanity test, quick answer",
+  "ugh my test case for the login page got rejected again, so tired today",
+  "is it ok to call it a bug report if the dev says it's by design",
+  "what's the capital of Bhutan",
+  "translate 'regression' to tagalog",
+  "i'm gonna go grab lunch, back in 30. don't touch the spreadsheet",
+  "the wifi in the office is so slow, the playwright download took forever",
+  "remind me what year typescript came out",
+  "my pdf reader keeps crashing on my laptop, any idea why that happens in general"
+ ]
+}

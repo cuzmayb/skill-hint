@@ -1,0 +1,285 @@
+{
+ "who": "작곡가 겸 프로듀서. 가사 초안, 곡 구성 아이디어, 저작권 계약 검토",
+ "skills": [
+  {
+   "name": "lyric-drafting",
+   "desc": "Draft song lyrics from a theme, mood or reference; generates verses, hooks and bridges with rhyme scheme and syllable count control. Supports Korean and English."
+  },
+  {
+   "name": "가사-퇴고",
+   "desc": "작성한 가사의 운율, 음절 수, 반복되는 표현, 어색한 조사를 점검하고 대안 구절을 제안합니다. 후렴(hook)의 임팩트를 높이는 수정안을 포함합니다."
+  },
+  {
+   "name": "song-structure",
+   "desc": "Plan song arrangement and form: intro, verse, pre-chorus, chorus, bridge, outro. Suggests section lengths, energy curves and transitions for a given genre and tempo."
+  },
+  {
+   "name": "chord-progression",
+   "desc": "Suggest chord progressions, key changes and reharmonization ideas for a given mood, genre or melody. Outputs Roman numeral analysis and voicing tips."
+  },
+  {
+   "name": "melody-topline",
+   "desc": "Generate topline melody ideas and motif variations in text or MIDI-like notation; helps develop hooks that fit the chord progression and vocal range."
+  },
+  {
+   "name": "music-copyright-review",
+   "desc": "Review music licensing and copyright contracts: publishing splits, master ownership, work-for-hire, sync licenses, and assignment clauses. Flags risky terms and missing protections."
+  },
+  {
+   "name": "저작권-계약서-검토",
+   "desc": "음악 저작권 양도 계약, 전속 계약, 공동 작곡 계약서를 조항별로 검토하고 불리한 조건, 기간, 정산 비율, 2차적 저작물 작성권 문제를 짚어줍니다."
+  },
+  {
+   "name": "royalty-split-calculator",
+   "desc": "Calculate royalty splits between songwriters, producers, performers and publishers across streaming, sync and performance income, and draft split sheets."
+  },
+  {
+   "name": "sample-clearance",
+   "desc": "Guide the process of clearing samples and interpolations: identifying master and publishing rights holders, drafting clearance request emails, and estimating fees."
+  },
+  {
+   "name": "reference-track-analysis",
+   "desc": "Analyze a reference track's tempo, key, structure, instrumentation and production traits to inform a new arrangement. Produces a breakdown table."
+  },
+  {
+   "name": "mix-feedback-notes",
+   "desc": "Turn listening notes into structured mix and mastering feedback for engineers: frequency balance, dynamics, stereo image, vocal level, and revision requests."
+  },
+  {
+   "name": "collab-session-planner",
+   "desc": "Plan co-writing and recording sessions: agenda, files to prepare, roles, schedule and follow-up checklist for writers, vocalists and engineers."
+  },
+  {
+   "name": "music-pitch-deck",
+   "desc": "Build a pitch package for songs or a catalog aimed at artists, labels and music supervisors: one-sheet, song descriptions, mood tags and links."
+  },
+  {
+   "name": "release-plan",
+   "desc": "Create a release schedule and rollout checklist for singles and albums: distribution deadlines, metadata, ISRC/UPC, pre-save, and promo timeline."
+  },
+  {
+   "name": "음원-메타데이터-정리",
+   "desc": "음원 발매에 필요한 곡 정보, 크레딧, 작사·작곡·편곡자 표기, ISRC, 장르 태그를 표로 정리하고 누락된 항목을 확인합니다."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with headings, tables, tracked changes and comments."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, fill forms, merge and split PDF files, and inspect their contents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes and images."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts and pivot-style summaries."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and produce a cited report with sources and a summary of findings."
+  },
+  {
+   "name": "korean-proofread",
+   "desc": "한국어 문서의 맞춤법, 띄어쓰기, 문체 통일, 어색한 표현을 교정하고 수정 이유를 함께 설명합니다."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails for business correspondence: negotiation, follow-ups, polite declines, and requests, in Korean or English with adjustable tone."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Summarize meeting or session recordings and notes into decisions, action items and owners."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Generate invoices and payment request documents for freelance work, with tax fields, bank details and itemized fees."
+  }
+ ],
+ "cases": [
+  {
+   "q": "사랑 끝나고 혼자 새벽에 걷는 느낌으로 발라드 가사 1절 써줘. 후렴은 짧게 임팩트 있게",
+   "want": [
+    "lyric-drafting"
+   ]
+  },
+  {
+   "q": "이 가사 2절에서 '그대'가 너무 자주 나오는데 다른 표현 좀 찾아줘. 음절 수는 비슷하게 맞춰서",
+   "want": [
+    "가사-퇴고",
+    "lyric-drafting"
+   ]
+  },
+  {
+   "q": "템포 92 정도 R&B인데 인트로 8마디 벌스 16마디 이후에 어떻게 전개하면 지루하지 않을까",
+   "want": [
+    "song-structure"
+   ]
+  },
+  {
+   "q": "브릿지에서 분위기 확 바꾸고 싶은데 키 어떻게 움직이는 게 자연스러워? 지금 곡은 A minor야",
+   "want": [
+    "chord-progression"
+   ]
+  },
+  {
+   "q": "레이블에서 전속계약서 보내왔는데 저작재산권 전부 양도하는 조항이 있어. 괜찮은 건지 봐줘",
+   "want": [
+    "저작권-계약서-검토",
+    "music-copyright-review"
+   ]
+  },
+  {
+   "q": "작곡 50 작사 30 편곡 20으로 나눴는데 스트리밍 수익이 한 달에 얼마씩 가는지 계산해줘",
+   "want": [
+    "royalty-split-calculator"
+   ]
+  },
+  {
+   "q": "90년대 곡에서 후크 두 마디 따서 쓰고 싶은데 허락받으려면 어디에 연락해야 돼?",
+   "want": [
+    "sample-clearance"
+   ]
+  },
+  {
+   "q": "이 레퍼런스 곡이랑 비슷한 느낌으로 만들고 싶은데 구성이랑 악기 편성 분석해줘",
+   "want": [
+    "reference-track-analysis"
+   ]
+  },
+  {
+   "q": "믹스 들어봤는데 보컬이 좀 묻히고 로우가 뭉쳐. 엔지니어님한테 보낼 수정 요청 정리해줘",
+   "want": [
+    "mix-feedback-notes"
+   ]
+  },
+  {
+   "q": "내일 작사가랑 보컬 녹음 세션 있는데 뭐 준비해가야 하는지 체크리스트 만들어줘",
+   "want": [
+    "collab-session-planner"
+   ]
+  },
+  {
+   "q": "기획사 A&R한테 보낼 곡 소개 자료 한 장짜리로 만들어야 해. 곡 분위기랑 레퍼런스 넣어서",
+   "want": [
+    "music-pitch-deck"
+   ]
+  },
+  {
+   "q": "다음 달 싱글 내려면 배급사에 언제까지 뭘 넘겨야 하는지 일정표 짜줘",
+   "want": [
+    "release-plan"
+   ]
+  },
+  {
+   "q": "발매할 곡 크레딧이랑 ISRC 정리해야 하는데 표로 만들어줘. 편곡자 빠진 거 없나도 확인해줘",
+   "want": [
+    "음원-메타데이터-정리"
+   ]
+  },
+  {
+   "q": "공동작곡 계약서 워드 파일인데 2조랑 5조에 코멘트 달아서 수정 제안 해줘",
+   "want": [
+    "docx",
+    "저작권-계약서-검토"
+   ]
+  },
+  {
+   "q": "이 PDF 계약서 7페이지에 있는 정산 조항만 텍스트로 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "월별 정산 내역 엑셀에 수식 넣어서 곡별 합계랑 퍼블리싱 몫 자동으로 나오게 해줘",
+   "want": [
+    "xlsx",
+    "royalty-split-calculator"
+   ]
+  },
+  {
+   "q": "한국 음악저작권협회 신탁 범위가 최근에 어떻게 바뀌었는지 자료 찾아서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "프로듀서 의뢰 건 작업비 청구서 만들어줘. 곡당 150만원이고 부가세 별도로",
+   "want": [
+    "invoice-generator"
+   ]
+  },
+  {
+   "q": "가수 쪽 담당자한테 수정 일정 늦어진다고 정중하게 메일 써줘",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "Cmaj7 다음에 뭐 오면 좀 몽환적일까? 팝 느낌으로 몇 개 추천해줘",
+   "want": [
+    "chord-progression"
+   ]
+  },
+  {
+   "q": "후렴 멜로디 모티프가 너무 단조로워. 같은 코드에서 변주 몇 가지만 뽑아줘",
+   "want": [
+    "melody-topline"
+   ]
+  },
+  {
+   "q": "오늘 하루종일 믹스만 들었더니 귀가 멍하네",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹을지 추천해줘",
+   "want": []
+  },
+  {
+   "q": "비틀즈 Let It Be가 몇 년도 앨범이었지?",
+   "want": []
+  },
+  {
+   "q": "어제 만든 곡 구성이 마음에 들어서 기분 좋다 ㅎㅎ",
+   "want": []
+  },
+  {
+   "q": "계약 끝나면 한동안 좀 쉬고 싶다",
+   "want": []
+  },
+  {
+   "q": "맥북 작업하다가 팬 소리 너무 시끄러운데 원래 이래?",
+   "want": []
+  },
+  {
+   "q": "내 가사 노트북 새로 샀는데 추천 모델 있어?",
+   "want": []
+  },
+  {
+   "q": "방금 세션 끝났어. 오늘 진짜 길었다",
+   "want": []
+  },
+  {
+   "q": "Logic Pro에서 오디오 파일 내보내는 단축키 뭐였지?",
+   "want": []
+  },
+  {
+   "q": "주말에 비 온대? 녹음실 가야 하는데",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 하루종일 믹스만 들었더니 귀가 멍하네",
+  "점심 뭐 먹을지 추천해줘",
+  "비틀즈 Let It Be가 몇 년도 앨범이었지?",
+  "어제 만든 곡 구성이 마음에 들어서 기분 좋다 ㅎㅎ",
+  "계약 끝나면 한동안 좀 쉬고 싶다",
+  "맥북 작업하다가 팬 소리 너무 시끄러운데 원래 이래?",
+  "내 가사 노트북 새로 샀는데 추천 모델 있어?",
+  "방금 세션 끝났어. 오늘 진짜 길었다",
+  "Logic Pro에서 오디오 파일 내보내는 단축키 뭐였지?",
+  "주말에 비 온대? 녹음실 가야 하는데"
+ ]
+}

@@ -1,0 +1,303 @@
+{
+ "who": "입시 수학 강사(대치동) 40대. 문제 풀이 검증과 커리큘럼 계획",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) with headings, tables, tracked changes, and comments. Use when producing handouts, reports, or letters as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and annotate PDF files. Use for working with scanned exams, textbooks, and printable worksheets."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and images. Use for lecture slides, parent briefing decks, and orientation materials."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, charts, and pivot tables. Use for score tracking, grade distributions, and attendance logs."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-source web research that produces a cited report. Use for investigating policy changes, trends, and background questions that need thorough sourcing."
+  },
+  {
+   "name": "math-problem-verifier",
+   "desc": "Independently solve a math problem step by step and check a given solution for logical gaps, calculation errors, and missing cases. Use to validate answer keys and worked solutions before distributing."
+  },
+  {
+   "name": "문제-풀이-검증",
+   "desc": "수학 문제의 풀이를 다른 방법으로 다시 풀어 정답과 풀이 과정의 오류, 누락된 경우의 수를 점검한다. 해설지 오류 확인에 사용."
+  },
+  {
+   "name": "latex-math-typesetting",
+   "desc": "Convert handwritten or plain-text math into clean LaTeX and compile problem sheets and answer keys to PDF. Supports equations, figures, and multi-column exam layouts."
+  },
+  {
+   "name": "hwp-converter",
+   "desc": "한글(HWP/HWPX) 문서를 읽고 텍스트와 수식을 추출하거나 docx, pdf로 변환한다. 학원 시험지와 교재 파일 처리에 사용."
+  },
+  {
+   "name": "curriculum-planner",
+   "desc": "Design multi-month course plans with weekly topic sequencing, prerequisite mapping, review cycles, and exam-date backtracking. Use for semester schedules and unit pacing."
+  },
+  {
+   "name": "수능-커리큘럼-설계",
+   "desc": "수능 수학 범위(수I, 수II, 미적분, 확률과 통계, 기하)에 맞춰 학기별 진도표와 복습 주기, 모의고사 일정을 짠다."
+  },
+  {
+   "name": "exam-item-generator",
+   "desc": "Generate original exam-style math problems with controlled difficulty, variations of a seed problem, and full solutions. Use for building practice sets and similar-problem drills."
+  },
+  {
+   "name": "killer-problem-analyzer",
+   "desc": "Classify hard problems by the concepts and tricks they require, estimate difficulty tiers, and tag them by unit. Use to organize a problem bank."
+  },
+  {
+   "name": "student-progress-tracker",
+   "desc": "Track per-student mistakes, weak units, and score trends from graded sheets. Produce individual feedback summaries and next-week assignment suggestions."
+  },
+  {
+   "name": "오답노트-정리",
+   "desc": "학생이 틀린 문제를 유형별로 분류하고 오답 원인(개념 부족, 계산 실수, 시간 부족)을 정리해 오답노트 형식으로 만든다."
+  },
+  {
+   "name": "parent-communication",
+   "desc": "Draft polite, clear messages to parents about progress reports, schedule changes, and consultation follow-ups. Adjust tone for KakaoTalk or email."
+  },
+  {
+   "name": "학부모-상담-자료",
+   "desc": "학부모 상담용 성적 추이 요약, 학습 방향 제안, 입시 일정 안내 자료를 정리한다."
+  },
+  {
+   "name": "admissions-data-lookup",
+   "desc": "Look up university admission statistics, cut-off scores, CSAT score conversion tables, and recent changes in admission policy. Use for advising on target schools."
+  },
+  {
+   "name": "graph-plotter",
+   "desc": "Plot function graphs, geometric figures, and statistical charts as clean images for use in problems and explanations. Supports parametric curves and 3D surfaces."
+  },
+  {
+   "name": "sympy-calculator",
+   "desc": "Run symbolic computation: solve equations, factor, differentiate, integrate, and verify limits or series. Use to double check algebra and calculus results."
+  },
+  {
+   "name": "lecture-script-writer",
+   "desc": "Write class lecture scripts and board-work outlines with intuition, key steps, and common student pitfalls for each concept."
+  },
+  {
+   "name": "video-lecture-notes",
+   "desc": "강의 영상 녹화본의 자막을 정리해 요약 노트와 챕터별 핵심 개념 목록을 만든다."
+  },
+  {
+   "name": "exam-analysis-report",
+   "desc": "Analyze a mock exam's item-level results: correct-answer rates, discrimination, distractor choices, and score distribution. Output a report with charts."
+  },
+  {
+   "name": "notion",
+   "desc": "Search, read, and write Notion pages and databases. Use for keeping lesson plans, student rosters, and meeting notes."
+  },
+  {
+   "name": "gmail",
+   "desc": "Search, read, and draft Gmail messages and threads. Use for handling email from parents and academy staff."
+  },
+  {
+   "name": "google-calendar",
+   "desc": "View and create Google Calendar events, find free slots. Use for scheduling classes, consultations, and exam dates."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 문제 해설지에 있는 풀이가 맞는지 다른 방법으로 한번 풀어서 확인해줘",
+   "want": [
+    "math-problem-verifier",
+    "문제-풀이-검증"
+   ]
+  },
+  {
+   "q": "수열의 극한 문제인데 답이 3/2로 나오는데 해설은 2라고 되어 있어. 누가 틀린 건지 봐줘",
+   "want": [
+    "math-problem-verifier",
+    "문제-풀이-검증",
+    "sympy-calculator"
+   ]
+  },
+  {
+   "q": "내년 3월부터 수능까지 고2 수학 진도표 짜야 되는데 수I 수II 미적분 순서로 어떻게 배치할까",
+   "want": [
+    "curriculum-planner",
+    "수능-커리큘럼-설계"
+   ]
+  },
+  {
+   "q": "6월 모의고사 전에 개념 한 바퀴 돌리고 싶은데 주 단위로 계획 좀 짜줘",
+   "want": [
+    "curriculum-planner",
+    "수능-커리큘럼-설계"
+   ]
+  },
+  {
+   "q": "이 시험지 한글 파일인데 수식까지 같이 워드로 바꿔줄 수 있어?",
+   "want": [
+    "hwp-converter",
+    "docx"
+   ]
+  },
+  {
+   "q": "방금 만든 문제 PDF로 깔끔하게 뽑아서 2단 편집으로 인쇄하고 싶어",
+   "want": [
+    "latex-math-typesetting",
+    "pdf"
+   ]
+  },
+  {
+   "q": "이 이차곡선 문제랑 비슷한 난이도로 변형 문제 5개만 만들어줘 풀이도 같이",
+   "want": [
+    "exam-item-generator"
+   ]
+  },
+  {
+   "q": "킬러 문항 모아놨는데 어떤 개념이랑 풀이 아이디어가 필요한지 단원별로 분류해줘",
+   "want": [
+    "killer-problem-analyzer"
+   ]
+  },
+  {
+   "q": "민준이가 이번 달 시험에서 계속 미적분 쪽에서 틀리는데 원인 정리하고 다음주 숙제 뭐 낼지 봐줘",
+   "want": [
+    "student-progress-tracker",
+    "오답노트-정리"
+   ]
+  },
+  {
+   "q": "지수가 틀린 문제들 계산 실수인지 개념 부족인지 나눠서 노트로 만들어줘",
+   "want": [
+    "오답노트-정리",
+    "student-progress-tracker"
+   ]
+  },
+  {
+   "q": "학부모님한테 이번 달 성적 떨어진 거 기분 안 상하게 카톡 보낼 문장 써줘",
+   "want": [
+    "parent-communication"
+   ]
+  },
+  {
+   "q": "상담 오기로 한 어머님께 보여드릴 성적 추이랑 앞으로 방향 정리 자료가 필요해",
+   "want": [
+    "학부모-상담-자료",
+    "parent-communication"
+   ]
+  },
+  {
+   "q": "올해 서울대 정시 수학 반영 비율이랑 작년 컷 어땠는지 알아봐줘",
+   "want": [
+    "admissions-data-lookup",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "2028 대입 개편안 바뀐 거 정리해서 출처 달아서 보고서로 만들어줘",
+   "want": [
+    "deep-research",
+    "admissions-data-lookup"
+   ]
+  },
+  {
+   "q": "삼각함수 그래프 y=sin2x 평행이동한 거 문제집에 넣을 그림 필요해",
+   "want": [
+    "graph-plotter"
+   ]
+  },
+  {
+   "q": "이 부정적분 답이 맞는지 계산기로 한번 확인 좀",
+   "want": [
+    "sympy-calculator",
+    "math-problem-verifier"
+   ]
+  },
+  {
+   "q": "내일 수업에서 쓸 로그함수 도입부 멘트랑 판서 순서 같이 정리해줘",
+   "want": [
+    "lecture-script-writer"
+   ]
+  },
+  {
+   "q": "어제 모의고사 문항별 정답률이랑 오답 선지 분포 뽑아서 보고서로 만들어줘",
+   "want": [
+    "exam-analysis-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "반 학생 점수 엑셀에 넣고 평균이랑 등급 분포 차트 만들어줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "다음주 목요일 저녁에 상담 두 건 잡아야 하는데 빈 시간 찾아줘",
+   "want": [
+    "google-calendar"
+   ]
+  },
+  {
+   "q": "학부모 설명회 때 쓸 PPT 첫 장부터 구성 좀 잡아줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "오늘 수업 너무 힘들었다 애들 집중을 못 하네",
+   "want": []
+  },
+  {
+   "q": "등비수열 합 공식 유도 한 줄로 알려줘",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹을까 대치동 근처에 괜찮은 데 있어?",
+   "want": []
+  },
+  {
+   "q": "이번 학기 진도 거의 다 나갔어 이제 마무리만 남았다",
+   "want": []
+  },
+  {
+   "q": "파이 값 소수점 몇 자리까지 외워야 하냐 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "어제 상담 길어져서 목이 쉬었어",
+   "want": []
+  },
+  {
+   "q": "한국 수학 교육과정이 몇 년마다 바뀌는지 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "엑셀 단축키 중에 제일 많이 쓰는 거 하나만 말해봐",
+   "want": []
+  },
+  {
+   "q": "그래프 모양이 예쁘게 나온 날은 기분이 좋더라",
+   "want": []
+  },
+  {
+   "q": "오답 많은 반이라 오늘 좀 지쳤어",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 수업 너무 힘들었다 애들 집중을 못 하네",
+  "등비수열 합 공식 유도 한 줄로 알려줘",
+  "점심 뭐 먹을까 대치동 근처에 괜찮은 데 있어?",
+  "이번 학기 진도 거의 다 나갔어 이제 마무리만 남았다",
+  "파이 값 소수점 몇 자리까지 외워야 하냐 ㅋㅋ",
+  "어제 상담 길어져서 목이 쉬었어",
+  "한국 수학 교육과정이 몇 년마다 바뀌는지 그냥 궁금해서",
+  "엑셀 단축키 중에 제일 많이 쓰는 거 하나만 말해봐",
+  "그래프 모양이 예쁘게 나온 날은 기분이 좋더라",
+  "오답 많은 반이라 오늘 좀 지쳤어"
+ ]
+}

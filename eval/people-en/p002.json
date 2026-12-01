@@ -1,0 +1,303 @@
+{
+ "who": "Freelance React/TypeScript front-end developer in Manchester, UK; uses Claude to scaffold components, debug CSS and write client estimates",
+ "skills": [
+  {
+   "name": "frontend-design",
+   "desc": "Create distinctive, production-grade front-end interfaces with high design quality. Use when building web components, pages or applications and you want polished layout, typography and styling."
+  },
+  {
+   "name": "react-component-scaffold",
+   "desc": "Scaffold React components in TypeScript with props types, default exports, a co-located test file and a Storybook story. Use when asked to create a new component or hook."
+  },
+  {
+   "name": "react-testing-library",
+   "desc": "Write and fix React Testing Library and Jest tests: queries by role, user-event interactions, async waits and mocking fetch. Use when a component test is flaky or missing."
+  },
+  {
+   "name": "playwright-e2e",
+   "desc": "Write end-to-end browser tests with Playwright, including fixtures, page objects, network mocking and trace debugging in CI."
+  },
+  {
+   "name": "css-debugger",
+   "desc": "Diagnose layout and styling bugs: flexbox and grid issues, z-index and stacking contexts, overflow, specificity clashes and browser-specific quirks. Use when something renders wrong."
+  },
+  {
+   "name": "tailwind-helper",
+   "desc": "Convert designs and plain CSS into Tailwind utility classes, set up tailwind.config theme tokens and tidy up long class lists."
+  },
+  {
+   "name": "typescript-types",
+   "desc": "Fix and design TypeScript types: generics, discriminated unions, utility types, narrowing and strict-mode compiler errors."
+  },
+  {
+   "name": "web-accessibility-audit",
+   "desc": "Audit pages and components against WCAG 2.2: semantic HTML, ARIA roles, focus order, keyboard navigation and colour contrast, with concrete fixes."
+  },
+  {
+   "name": "web-performance",
+   "desc": "Improve Core Web Vitals and Lighthouse scores: bundle size, code splitting, image optimisation, LCP, CLS and re-render profiling in React."
+  },
+  {
+   "name": "nextjs-helper",
+   "desc": "Build and debug Next.js apps: app router, server components, data fetching, route handlers, middleware and deployment on Vercel."
+  },
+  {
+   "name": "state-management",
+   "desc": "Choose and implement React state patterns: Context, Zustand, Redux Toolkit and TanStack Query, with guidance on server versus client state."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Help with git day to day: branching, rebasing, resolving merge conflicts, writing clear commit messages and cleaning up history before a PR."
+  },
+  {
+   "name": "pr-description",
+   "desc": "Write pull request titles and descriptions from a diff, including summary, testing notes and screenshots checklist for reviewers."
+  },
+  {
+   "name": "npm-dependency-check",
+   "desc": "Review package.json dependencies: outdated packages, breaking changes between major versions, peer dependency conflicts and npm audit findings."
+  },
+  {
+   "name": "project-estimate",
+   "desc": "Produce freelance project estimates and quotes: break scope into tasks, give hour ranges, add contingency and list assumptions and exclusions for the client."
+  },
+  {
+   "name": "client-email",
+   "desc": "Draft professional client emails: scope change replies, chasing late payments, status updates and polite pushback on unclear requirements."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Create clear invoices and payment reminders for UK freelancers, including VAT lines, day rates, payment terms and late-payment wording."
+  },
+  {
+   "name": "uk-freelance-tax",
+   "desc": "Answer general questions about UK sole trader and limited company admin: self assessment dates, allowable expenses, VAT registration threshold and IR35 basics. Not formal tax advice."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including headings, tables, tracked changes and templates. Use for proposals, contracts and reports."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text from, inspect, merge and fill PDF files. Use when a task involves reading or producing a PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with slide layouts, speaker notes and images. Use for client pitch decks and project walkthroughs."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, formatting and charts. Use for budgets, time tracking and cost breakdowns."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and return a sourced report with citations. Use for comparing libraries, tools or approaches in depth."
+  },
+  {
+   "name": "storybook-docs",
+   "desc": "Write Storybook stories and MDX docs for components, with controls, variants, accessibility checks and visual states."
+  },
+  {
+   "name": "design-to-code",
+   "desc": "Turn Figma designs, screenshots or design tokens into React components, matching spacing, colours and responsive breakpoints."
+  },
+  {
+   "name": "api-integration",
+   "desc": "Integrate REST and GraphQL APIs in front-end code: typed fetch clients, error handling, pagination, auth headers and OpenAPI type generation."
+  },
+  {
+   "name": "web-copywriting",
+   "desc": "Write and tighten website copy: headlines, calls to action, microcopy, error messages and meta descriptions."
+  },
+  {
+   "name": "seo-checklist",
+   "desc": "Review a site for technical SEO: meta tags, structured data, sitemap, canonical URLs, heading structure and rendering issues for crawlers."
+  },
+  {
+   "name": "portfolio-case-study",
+   "desc": "Turn a finished project into a portfolio case study with problem, approach, results and a short testimonial request."
+  }
+ ],
+ "cases": [
+  {
+   "q": "this card grid keeps overflowing on mobile, the last item pushes past the viewport and i can't see why",
+   "want": [
+    "css-debugger"
+   ]
+  },
+  {
+   "q": "can you scaffold a Modal component, ts, with a story and a basic test",
+   "want": [
+    "react-component-scaffold",
+    "storybook-docs"
+   ]
+  },
+  {
+   "q": "client wants a booking portal with login, dashboard and stripe. how many hours would you say, need to send a quote tomorrow",
+   "want": [
+    "project-estimate"
+   ]
+  },
+  {
+   "q": "getting 'Type string | undefined is not assignable to type string' all over my form handlers, strict mode just got turned on",
+   "want": [
+    "typescript-types"
+   ]
+  },
+  {
+   "q": "my lighthouse score on the homepage is 54 and LCP is 4.8s. where do i start",
+   "want": [
+    "web-performance"
+   ]
+  },
+  {
+   "q": "write me a polite email, client has asked for 3 extra pages but the original quote didn't include them",
+   "want": [
+    "client-email",
+    "project-estimate"
+   ]
+  },
+  {
+   "q": "invoice 3 is 21 days overdue, need a firm but friendly nudge",
+   "want": [
+    "client-email",
+    "invoice-generator"
+   ]
+  },
+  {
+   "q": "test passes locally but fails in CI with 'unable to find role button', might be a timing thing",
+   "want": [
+    "react-testing-library"
+   ]
+  },
+  {
+   "q": "turn this figma frame into a react component please, link: figma.com/design/abc123",
+   "want": [
+    "design-to-code",
+    "frontend-design"
+   ]
+  },
+  {
+   "q": "do i need to charge VAT if i earned about 82k this year",
+   "want": [
+    "uk-freelance-tax"
+   ]
+  },
+  {
+   "q": "tabbing through the nav menu skips the dropdown completely, screen reader users will be stuck",
+   "want": [
+    "web-accessibility-audit"
+   ]
+  },
+  {
+   "q": "I've got a 4 hour rebase gone wrong and a pile of conflicts in package-lock, help",
+   "want": [
+    "git-workflow",
+    "npm-dependency-check"
+   ]
+  },
+  {
+   "q": "compare zustand vs jotai vs redux toolkit for a mid sized dashboard, with sources",
+   "want": [
+    "deep-research",
+    "state-management"
+   ]
+  },
+  {
+   "q": "make a pitch deck for a new client, 8 slides, about my services and a couple of past projects",
+   "want": [
+    "pptx",
+    "portfolio-case-study"
+   ]
+  },
+  {
+   "q": "convert these inline styles into tailwind and clean up the class soup",
+   "want": [
+    "tailwind-helper"
+   ]
+  },
+  {
+   "q": "can you read this PDF brief the client sent and pull out the requirements list",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "upgrading from next 13 to 15, what's going to break with the pages router stuff",
+   "want": [
+    "nextjs-helper",
+    "npm-dependency-check"
+   ]
+  },
+  {
+   "q": "put together a spreadsheet of my hours per client for november with totals",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write the PR description for this branch, diff is below",
+   "want": [
+    "pr-description"
+   ]
+  },
+  {
+   "q": "need a landing page that doesn't look like every other template, bold and a bit editorial",
+   "want": [
+    "frontend-design"
+   ]
+  },
+  {
+   "q": "should I use a ref or state here",
+   "want": []
+  },
+  {
+   "q": "morning, back from a week off and my brain is mush",
+   "want": []
+  },
+  {
+   "q": "what's the difference between let and const again",
+   "want": []
+  },
+  {
+   "q": "just a heads up the client replied with a thumbs up so we're good",
+   "want": []
+  },
+  {
+   "q": "my invoice finally got paid, 14 days late but whatever",
+   "want": []
+  },
+  {
+   "q": "the performance of this laptop is awful lately, 16 tabs open and chrome is eating ram",
+   "want": []
+  },
+  {
+   "q": "is manchester united playing tonight or is that tomorrow",
+   "want": []
+  },
+  {
+   "q": "i keep forgetting to drink water when i'm deep in a project",
+   "want": []
+  },
+  {
+   "q": "that last component you wrote was great, thanks",
+   "want": []
+  },
+  {
+   "q": "what's the capital of australia, settling a bet with my brother",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "should I use a ref or state here",
+  "morning, back from a week off and my brain is mush",
+  "what's the difference between let and const again",
+  "just a heads up the client replied with a thumbs up so we're good",
+  "my invoice finally got paid, 14 days late but whatever",
+  "the performance of this laptop is awful lately, 16 tabs open and chrome is eating ram",
+  "is manchester united playing tonight or is that tomorrow",
+  "i keep forgetting to drink water when i'm deep in a project",
+  "that last component you wrote was great, thanks",
+  "what's the capital of australia, settling a bet with my brother"
+ ]
+}

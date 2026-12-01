@@ -1,0 +1,258 @@
+{
+ "who": "Brand manager at a packaged-goods company in Mumbai; uses Claude for market research summaries, campaign briefs and agency feedback",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, tracked changes and comments. Use when the user wants a Word file such as a brief, report or memo."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and fill PDF files. Use for any task where a PDF is the input or output."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes, charts and images. Use for decks and slide-based reports."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot-style summaries, formatting and charts. Use when the deliverable is a .xlsx or CSV analysis."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research across many sources and produce a cited report. Use for market scans, competitor investigations and open-ended questions that need sources."
+  },
+  {
+   "name": "market-research:consumer-insights",
+   "desc": "Turn survey data, focus-group transcripts and social listening into consumer insight summaries, personas and need-state maps. Highlights segments, motivations and unmet needs."
+  },
+  {
+   "name": "market-research:competitor-tracker",
+   "desc": "Track competitor brands across pricing, packaging, promotions, new launches and ad activity, and summarize changes in a comparison table."
+  },
+  {
+   "name": "market-research:category-sizing",
+   "desc": "Estimate category and segment size, share and growth using top-down and bottom-up methods. Builds TAM/SAM style models with stated assumptions."
+  },
+  {
+   "name": "retail-data:nielsen-analysis",
+   "desc": "Analyze retail audit and scan data (Nielsen, Kantar, IQVIA style) for value and volume share, distribution, rate of sale and price tier movements by channel and region."
+  },
+  {
+   "name": "retail-data:trade-promo-roi",
+   "desc": "Evaluate trade promotion and discount schemes: baseline vs. uplift, incremental volume, margin impact and payback by retailer or channel."
+  },
+  {
+   "name": "brand:campaign-brief",
+   "desc": "Write a structured creative or media campaign brief with objective, target audience, single-minded proposition, tone, mandatories, deliverables, timelines and budget."
+  },
+  {
+   "name": "brand:agency-feedback",
+   "desc": "Draft clear, constructive feedback to creative, media and PR agencies on concepts, scripts, storyboards and cut versions. Organizes comments into must-fix, suggested and praise."
+  },
+  {
+   "name": "brand:positioning-canvas",
+   "desc": "Develop brand positioning statements, reason-to-believe lists, brand pillars and messaging hierarchies using a standard canvas."
+  },
+  {
+   "name": "brand:brand-health-tracker",
+   "desc": "Summarize brand tracking waves: awareness, consideration, trial, NPS and funnel conversion, with commentary against previous waves and competitors."
+  },
+  {
+   "name": "brand:naming-and-claims",
+   "desc": "Brainstorm product names, taglines and pack claims, and check claims against substantiation notes and FSSAI-style labeling constraints."
+  },
+  {
+   "name": "media:media-plan-review",
+   "desc": "Review media plans for reach, frequency, GRPs, CPM and channel mix across TV, digital, OOH and in-store. Flags gaps and suggests rebalancing."
+  },
+  {
+   "name": "media:influencer-campaign",
+   "desc": "Plan influencer and creator campaigns: shortlist criteria, brief, deliverable tracker and post-campaign performance report with engagement and cost per view."
+  },
+  {
+   "name": "social-listening",
+   "desc": "Analyze social media mentions, hashtags and comments for sentiment, themes and emerging trends around a brand or category."
+  },
+  {
+   "name": "copywriting:ad-copy",
+   "desc": "Write and refine headlines, taglines, social captions, radio scripts and in-store copy in different tones, with multiple options per brief."
+  },
+  {
+   "name": "copywriting:translate-localize",
+   "desc": "Adapt marketing copy between English, Hindi, Marathi and other Indian languages, keeping tone and cultural nuance rather than literal translation."
+  },
+  {
+   "name": "consumer-survey-design",
+   "desc": "Design questionnaires, screeners, sample plans and discussion guides for quant and qual consumer research, and review them for bias and length."
+  },
+  {
+   "name": "data-viz:charts",
+   "desc": "Create clean charts and graphs from tabular data for decks and reports, with sensible chart type choices and labeled axes."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn call transcripts or rough notes into minutes with decisions, owners and next steps."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails, including replies to agencies, retailers and internal stakeholders, in a requested tone."
+  },
+  {
+   "name": "budget-tracker",
+   "desc": "Track marketing budgets, A&P spend against plan, agency fees and variance by quarter, and prepare reforecasts."
+  },
+  {
+   "name": "packaging-review",
+   "desc": "Assess pack design and artwork against brand guidelines, shelf standout, regulatory mandatories and variant differentiation."
+  },
+  {
+   "name": "web-search-summary",
+   "desc": "Quickly search the web for a single fact or news item and give a short sourced answer. Lighter than full deep research."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need a campaign brief for the new 200ml jar launch, target is young urban moms, diwali window, budget around 3cr. can you draft one",
+   "want": [
+    "brand:campaign-brief",
+    "docx"
+   ]
+  },
+  {
+   "q": "agency sent the first cut of the 30 sec tvc. the product is barely visible till second 20 and the vo feels rushed. help me write feedback to them without sounding harsh",
+   "want": [
+    "brand:agency-feedback",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "here's the nielsen export for last quarter, we lost 0.8 points in value share in gt but gained in mt. why might that be and what should i flag",
+   "want": [
+    "retail-data:nielsen-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "summarise the latest brand tracker wave for the leadership review, awareness is flat but trial dropped",
+   "want": [
+    "brand:brand-health-tracker",
+    "pptx"
+   ]
+  },
+  {
+   "q": "did the buy-2-get-1 scheme in modern trade actually pay off or did we just pull forward volume",
+   "want": [
+    "retail-data:trade-promo-roi",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "who are the new players in the herbal personal care space in india and what are they charging",
+   "want": [
+    "deep-research",
+    "market-research:competitor-tracker"
+   ]
+  },
+  {
+   "q": "turn this focus group transcript pdf into 5 key insights and a couple of consumer need states",
+   "want": [
+    "pdf",
+    "market-research:consumer-insights"
+   ]
+  },
+  {
+   "q": "our rival just dropped their price on the 500g pack and changed the pouch design. put together a quick comparison vs us",
+   "want": [
+    "market-research:competitor-tracker",
+    "packaging-review"
+   ]
+  },
+  {
+   "q": "how big is the ready to cook breakfast category in tier 1 cities and how fast is it growing",
+   "want": [
+    "market-research:category-sizing",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "can you check if ' 100% natural' is ok to put on the front of pack given we use a preservative in one variant",
+   "want": [
+    "brand:naming-and-claims"
+   ]
+  },
+  {
+   "q": "reviewing the media plan from the agency, grps look high for tv but digital cpm seems off. can you sanity check",
+   "want": [
+    "media:media-plan-review"
+   ]
+  },
+  {
+   "q": "need to write the positioning for our new millet cookies, premium but not elitist, reason to believe is stone-ground flour",
+   "want": [
+    "brand:positioning-canvas"
+   ]
+  },
+  {
+   "q": "translate this tagline into hindi and marathi so it doesn't sound like a literal translation",
+   "want": [
+    "copywriting:translate-localize"
+   ]
+  },
+  {
+   "q": "what are people saying on twitter and instagram about our recent price hike",
+   "want": [
+    "social-listening"
+   ]
+  },
+  {
+   "q": "i want to run a quick online survey with 500 respondents on pack preferences, can you draft the questionnaire",
+   "want": [
+    "consumer-survey-design"
+   ]
+  },
+  {
+   "q": "a&p spend is 12% over plan for q2, help me figure out where it went and prep a reforecast",
+   "want": [
+    "budget-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "shortlisting micro influencers for the summer drink launch, need criteria and a tracker",
+   "want": [
+    "media:influencer-campaign"
+   ]
+  },
+  {
+   "q": "here are the call notes from the agency meeting, clean them up with who owns what",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "make a bar chart of share by channel for the last 4 quarters, something presentable for the deck",
+   "want": [
+    "data-viz:charts",
+    "pptx"
+   ]
+  },
+  {
+   "q": "need 10 options for a radio spot line about monsoon and chai, funny but not cringe",
+   "want": [
+    "copywriting:ad-copy"
+   ]
+  }
+ ],
+ "nothing": [
+  "good morning, long day of review meetings ahead",
+  "what's the capital of maharashtra again, i keep confusing it with something",
+  "the agency keeps missing deadlines and honestly i'm tired of it",
+  "how do i say 'let's circle back next week' more politely",
+  "remind me what GRP stands for",
+  "ugh the brief for the pack redesign has been sitting with legal for two weeks",
+  "what time is it in london right now when it's 3pm in mumbai",
+  "my colleague said the competitor launch is next month, not sure if that's true",
+  "i'm presenting to the board tomorrow, feeling nervous",
+  "is diwali on a weekend this year"
+ ]
+}

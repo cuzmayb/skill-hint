@@ -1,0 +1,307 @@
+{
+ "who": "퍼포먼스 마케터 4년차, 광고 대행사. 광고 소재 문구 변형과 성과 리포트 해석",
+ "skills": [
+  {
+   "name": "ad-copy-variants",
+   "desc": "Generate multiple ad copy variations (headlines, descriptions, CTAs) from a single concept for A/B testing across Meta, Google, and Naver. Supports tone, length, and character-limit constraints."
+  },
+  {
+   "name": "meta-ads-creative",
+   "desc": "Write and review Meta (Facebook/Instagram) ad creatives: primary text, headline, hooks for the first 3 seconds, and format-specific best practices for Reels, Feed, and Stories."
+  },
+  {
+   "name": "google-ads-rsa",
+   "desc": "Build Google Responsive Search Ads: 15 headlines and 4 descriptions with pinning strategy, keyword insertion, and policy-safe wording."
+  },
+  {
+   "name": "naver-searchad-copy",
+   "desc": "네이버 검색광고 파워링크와 쇼핑검색 소재 문구를 작성합니다. 제목 15자, 설명 45자 등 글자수 제한과 심의 규정을 지켜 변형안을 만들어 줍니다."
+  },
+  {
+   "name": "kakao-moment-copy",
+   "desc": "카카오모먼트 비즈보드와 디스플레이 광고 문구, 랜딩 연결 카피를 작성합니다. 타겟 오디언스별 톤 변형 포함."
+  },
+  {
+   "name": "ab-test-analysis",
+   "desc": "Analyze A/B test results: sample size check, statistical significance, confidence intervals, and a plain-language winner recommendation with caveats."
+  },
+  {
+   "name": "campaign-performance-report",
+   "desc": "Interpret ad platform exports (CTR, CPC, CPA, ROAS, CVR) and write a performance summary highlighting anomalies, drivers, and next actions for the client."
+  },
+  {
+   "name": "roas-diagnosis",
+   "desc": "Diagnose why ROAS or CPA moved week over week by decomposing impressions, CTR, CVR, AOV, and spend changes by campaign, adset, and creative."
+  },
+  {
+   "name": "creative-fatigue-detector",
+   "desc": "Detect creative fatigue from frequency, CTR decay, and CPM trends, and suggest refresh timing and variation directions."
+  },
+  {
+   "name": "audience-segmentation",
+   "desc": "Build audience segments and lookalike/retargeting strategies from CRM and pixel data. Suggests exclusions and funnel-stage mapping."
+  },
+  {
+   "name": "ga4-analysis",
+   "desc": "Query and interpret GA4 data: attribution paths, funnel drop-offs, conversion events, and UTM hygiene checks."
+  },
+  {
+   "name": "ad-policy-check",
+   "desc": "광고 심의와 매체 정책 위반 가능성을 점검합니다. 과장·비교·효능 표현, 금지어, 개인정보 관련 문구를 찾아 수정안을 제시합니다."
+  },
+  {
+   "name": "landing-page-review",
+   "desc": "Review landing pages for message match with the ad, above-the-fold clarity, CTA placement, and conversion blockers."
+  },
+  {
+   "name": "keyword-research",
+   "desc": "Expand and cluster search keywords with intent labels, estimated volume tiers, negative keyword lists, and match type suggestions."
+  },
+  {
+   "name": "budget-pacing",
+   "desc": "Track monthly ad budget pacing, forecast end-of-month spend, and recommend reallocation between campaigns."
+  },
+  {
+   "name": "client-email-draft",
+   "desc": "클라이언트에게 보낼 성과 보고 메일, 이슈 공유, 일정 조율 이메일을 정중한 비즈니스 톤으로 작성합니다."
+  },
+  {
+   "name": "competitor-ad-research",
+   "desc": "Research competitor ads from Meta Ad Library and search results; summarize messaging angles, offers, and creative formats."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research with source gathering and a cited summary report on any topic."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read, and edit Excel spreadsheets: formulas, pivot-style summaries, formatting, charts, and CSV conversion."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations from outlines or data, with layouts, charts, and speaker notes."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables, tracked changes, and templates."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDFs, fill forms, merge or split files."
+  },
+  {
+   "name": "weekly-report-writer",
+   "desc": "주간·월간 업무 보고서를 작성합니다. 지난 성과, 이슈, 다음 주 계획을 간결한 항목으로 정리합니다."
+  },
+  {
+   "name": "translate-localize",
+   "desc": "Translate and localize marketing copy between Korean, English, and Japanese while preserving tone, idioms, and brand voice."
+  },
+  {
+   "name": "brand-voice-guide",
+   "desc": "Apply a brand's tone-of-voice guidelines to copy, rewrite off-brand text, and flag inconsistencies."
+  },
+  {
+   "name": "data-visualization",
+   "desc": "Turn tabular marketing data into clear charts and dashboards with recommended chart types and annotations."
+  },
+  {
+   "name": "hook-library",
+   "desc": "Generate and categorize scroll-stopping hooks (question, stat, pain point, social proof, curiosity gap) for short-form video and static ads."
+  },
+  {
+   "name": "utm-builder",
+   "desc": "Generate consistent UTM-tagged URLs from a naming convention and validate existing tracking links in bulk."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 소재 헤드라인 10개로 늘려줘. 지금은 '오늘만 20% 할인'인데 긴급성 말고 혜택 강조 버전도 섞어서",
+   "want": [
+    "ad-copy-variants",
+    "meta-ads-creative"
+   ]
+  },
+  {
+   "q": "파워링크 제목 15자 안에 맞춰서 '무료배송 겨울 패딩' 변형 좀",
+   "want": [
+    "naver-searchad-copy",
+    "ad-copy-variants"
+   ]
+  },
+  {
+   "q": "지난주보다 CPA가 갑자기 40% 올랐는데 어디서 터진 건지 캠페인별로 쪼개서 봐줘",
+   "want": [
+    "roas-diagnosis",
+    "campaign-performance-report"
+   ]
+  },
+  {
+   "q": "이 광고 3주째 돌리는데 CTR이 계속 떨어지고 빈도는 4 넘었어. 소재 바꿔야 하나?",
+   "want": [
+    "creative-fatigue-detector"
+   ]
+  },
+  {
+   "q": "A안 CVR 2.1%, B안 2.6%인데 클릭 각각 800정도야. 이거 B가 진짜 이긴 거 맞아?",
+   "want": [
+    "ab-test-analysis"
+   ]
+  },
+  {
+   "q": "메타 관리자에서 뽑은 CSV 올릴게요. 이번 달 성과 요약해서 클라이언트한테 줄 수 있게 정리해주세요",
+   "want": [
+    "campaign-performance-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "'국내 1위', '최고의 효과' 이런 문구 심의에서 걸리려나? 수정안도 같이",
+   "want": [
+    "ad-policy-check"
+   ]
+  },
+  {
+   "q": "광고주한테 이번 주 성과 보고 메일 써줘야 하는데 ROAS 떨어진 거 좀 부드럽게 전달하고 싶어",
+   "want": [
+    "client-email-draft",
+    "campaign-performance-report"
+   ]
+  },
+  {
+   "q": "경쟁사들 요즘 어떤 앵글로 광고 돌리는지 라이브러리에서 좀 훑어봐줘",
+   "want": [
+    "competitor-ad-research"
+   ]
+  },
+  {
+   "q": "릴스 첫 3초 후킹 멘트 아이디어 좀, 화장품이고 20대 타겟",
+   "want": [
+    "hook-library",
+    "meta-ads-creative"
+   ]
+  },
+  {
+   "q": "이번 달 예산 소진 속도가 좀 빠른 것 같은데 월말까지 얼마 쓸지 계산해줄래?",
+   "want": [
+    "budget-pacing"
+   ]
+  },
+  {
+   "q": "광고 눌러서 들어오면 이탈이 너무 심해. 랜딩이 문제인지 좀 봐줘",
+   "want": [
+    "landing-page-review",
+    "ga4-analysis"
+   ]
+  },
+  {
+   "q": "구글 RSA 헤드라인 15개 짜야 되는데 핀 고정 어떻게 할지도 알려줘",
+   "want": [
+    "google-ads-rsa"
+   ]
+  },
+  {
+   "q": "카카오 비즈보드 문구 30대 직장인 대상으로 두 가지 톤으로 써줘",
+   "want": [
+    "kakao-moment-copy",
+    "ad-copy-variants"
+   ]
+  },
+  {
+   "q": "이 보고서 ppt로 만들어줘. 고객사 임원 보고용이라 장표 5장 안으로",
+   "want": [
+    "pptx",
+    "campaign-performance-report"
+   ]
+  },
+  {
+   "q": "UTM 파라미터 규칙 맞춰서 링크 50개 한 번에 만들어야 해",
+   "want": [
+    "utm-builder"
+   ]
+  },
+  {
+   "q": "리타겟팅 오디언스를 장바구니 이탈자랑 구매자 제외해서 어떻게 나눠야 할지 설계해줘",
+   "want": [
+    "audience-segmentation"
+   ]
+  },
+  {
+   "q": "일본 고객사용으로 이 카피 일본어로 바꿔줘. 말투는 너무 딱딱하지 않게",
+   "want": [
+    "translate-localize"
+   ]
+  },
+  {
+   "q": "이 PDF 리포트에서 표만 뽑아서 엑셀로 옮겨줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "검색 키워드 300개 의도별로 묶고 제외 키워드도 뽑아줘",
+   "want": [
+    "keyword-research"
+   ]
+  },
+  {
+   "q": "금요일 주간보고 쓸 건데 이번 주 한 일 정리해줘. 이슈는 소재 반려 2건이랑 픽셀 오류",
+   "want": [
+    "weekly-report-writer"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까? 오늘 광고 소재 너무 많이 봐서 머리가 멍하다",
+   "want": []
+  },
+  {
+   "q": "ROAS가 정확히 뭐의 줄임말이었지? 신입한테 설명해야 해서",
+   "want": []
+  },
+  {
+   "q": "오늘 클라이언트 미팅 3시에서 4시로 밀렸어",
+   "want": []
+  },
+  {
+   "q": "메타 광고 계정 로그인이 계속 튕기는데 원래 이래?",
+   "want": []
+  },
+  {
+   "q": "신입이 보낸 카피가 좀 심심한데 어떻게 피드백 줘야 할까",
+   "want": []
+  },
+  {
+   "q": "주말에 보고서 쓰느라 하나도 못 쉬었다 ㅠ",
+   "want": []
+  },
+  {
+   "q": "CTR 평균이 보통 업종별로 어느 정도 나와? 그냥 감만 알려줘",
+   "want": []
+  },
+  {
+   "q": "내년 광고 플랫폼 트렌드 어떻게 될 것 같아? 네 생각이 궁금해",
+   "want": []
+  },
+  {
+   "q": "방금 광고 심의 통과됐다네. 휴 다행",
+   "want": []
+  },
+  {
+   "q": "예산 얘기 나오면 광고주가 맨날 줄이라고만 해서 지친다",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을까? 오늘 광고 소재 너무 많이 봐서 머리가 멍하다",
+  "ROAS가 정확히 뭐의 줄임말이었지? 신입한테 설명해야 해서",
+  "오늘 클라이언트 미팅 3시에서 4시로 밀렸어",
+  "메타 광고 계정 로그인이 계속 튕기는데 원래 이래?",
+  "신입이 보낸 카피가 좀 심심한데 어떻게 피드백 줘야 할까",
+  "주말에 보고서 쓰느라 하나도 못 쉬었다 ㅠ",
+  "CTR 평균이 보통 업종별로 어느 정도 나와? 그냥 감만 알려줘",
+  "내년 광고 플랫폼 트렌드 어떻게 될 것 같아? 네 생각이 궁금해",
+  "방금 광고 심의 통과됐다네. 휴 다행",
+  "예산 얘기 나오면 광고주가 맨날 줄이라고만 해서 지친다"
+ ]
+}

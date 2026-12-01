@@ -1,0 +1,256 @@
+{
+ "who": "브랜드 그래픽 디자이너 프리랜서, 40대. 클라이언트 제안서와 견적 메일 작성",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, tracked changes, and letterheads. Use when producing proposals, contracts, or reports as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, and generate PDF files; fill forms and add watermarks or page numbers. Use when a deliverable must be exported or handled as a PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and consistent theming. Use for pitch decks, client presentations, and slide templates."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts, and pivot tables. Use for budgets, cost sheets, and tabular data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited summary. Use for market, competitor, and trend investigations."
+  },
+  {
+   "name": "proposal-writer",
+   "desc": "Draft client proposals with project overview, scope, deliverables, timeline, and pricing sections. Tailors tone to the client's industry and size of engagement."
+  },
+  {
+   "name": "quote-calculator",
+   "desc": "견적서 작성 도우미. 작업 범위, 시간당 단가, 수정 횟수, 납기 가산을 기준으로 항목별 견적 금액을 계산하고 표로 정리합니다."
+  },
+  {
+   "name": "client-email-composer",
+   "desc": "Write polished business emails to clients: quotes, follow-ups, scope clarifications, payment reminders, and polite declines. Supports Korean honorific and English business tone."
+  },
+  {
+   "name": "brand-guidelines",
+   "desc": "Generate and review brand guideline documents covering logo usage, color palette, typography, clear space, and tone of voice."
+  },
+  {
+   "name": "brand-strategy",
+   "desc": "Develop brand positioning, personality, value proposition, and naming directions from a client brief and competitor audit."
+  },
+  {
+   "name": "logo-design-brief",
+   "desc": "로고 디자인 브리프 작성 및 컨셉 정리. 클라이언트 인터뷰 질문지, 레퍼런스 분석, 컨셉 방향 3안 제시를 지원합니다."
+  },
+  {
+   "name": "color-palette",
+   "desc": "Generate harmonious color palettes from a mood, image, or brand keyword, with HEX/RGB/CMYK values and contrast accessibility checks."
+  },
+  {
+   "name": "typography-pairing",
+   "desc": "Recommend font pairings for headings and body text, with licensing notes and Korean/Latin typeface compatibility."
+  },
+  {
+   "name": "mockup-presenter",
+   "desc": "Organize design deliverables into a presentation-ready flow with rationale text for each applied mockup (stationery, packaging, signage)."
+  },
+  {
+   "name": "design-critique",
+   "desc": "Give structured feedback on visual design: hierarchy, balance, contrast, consistency, and brand fit. Useful before sending work to clients."
+  },
+  {
+   "name": "contract-template",
+   "desc": "프리랜서 용역 계약서 초안 작성. 저작권 귀속, 대금 지급 조건, 수정 범위, 해지 조항을 포함합니다."
+  },
+  {
+   "name": "invoice-generator",
+   "desc": "Create invoices and tax invoice (세금계산서) memos with line items, VAT, payment terms, and due dates; export to PDF or Excel."
+  },
+  {
+   "name": "project-timeline",
+   "desc": "Plan project schedules with milestones, review rounds, and delivery dates. Outputs Gantt-style tables and client-facing schedule summaries."
+  },
+  {
+   "name": "portfolio-curator",
+   "desc": "Select and sequence portfolio pieces for a specific client or pitch, writing short case study captions covering problem, approach, and result."
+  },
+  {
+   "name": "case-study-writer",
+   "desc": "Turn finished design projects into case studies with background, process, visuals list, and measurable outcomes."
+  },
+  {
+   "name": "competitor-audit",
+   "desc": "Audit a client's competitors' visual identity and messaging, summarizing differences in a comparison table."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "회의록 정리. 클라이언트 미팅 내용을 요약하고 결정 사항, 수정 요청, 다음 일정으로 나눠 정리합니다."
+  },
+  {
+   "name": "feedback-triage",
+   "desc": "Parse messy client feedback into a prioritized revision list, flagging out-of-scope requests that affect the quote."
+  },
+  {
+   "name": "social-media-kit",
+   "desc": "Plan and write social media content for brand launches: post copy, hashtag sets, and a posting calendar."
+  },
+  {
+   "name": "print-spec-checker",
+   "desc": "Check print-ready file specs: bleed, CMYK conversion, resolution, paper stock, finishing options, and vendor quote comparison."
+  },
+  {
+   "name": "translation-ko-en",
+   "desc": "Translate between Korean and English while keeping business and design terminology consistent. Good for overseas client communication."
+  }
+ ],
+ "cases": [
+  {
+   "q": "신규 카페 브랜딩 건 제안서 초안 좀 짜줘. 로고랑 패키지, 간판까지 들어가고 한 달 반 정도 예상해",
+   "want": [
+    "proposal-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "로고 3종 + 명함 + 브랜드 가이드라인 하는데 수정 2회 포함하면 견적 얼마로 잡는 게 맞을까요? 시간당 7만원 기준으로요",
+   "want": [
+    "quote-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "지난주에 견적 보낸 대표님한테 아직 답이 없네. 부담 안 가게 한번 슬쩍 물어보는 메일 써줘",
+   "want": [
+    "client-email-composer"
+   ]
+  },
+  {
+   "q": "클라이언트가 이것도 좀 바꿔주세요 저것도 좀요 하고 카톡을 20개 보냈는데 정리 좀 해줘. 추가금 받아야 할 거 같은 건 따로 표시하고",
+   "want": [
+    "feedback-triage"
+   ]
+  },
+  {
+   "q": "이번 로고 시안 설명 자료 PPT로 만들려는데 목업 순서를 어떻게 구성하는 게 좋을까",
+   "want": [
+    "mockup-presenter",
+    "pptx"
+   ]
+  },
+  {
+   "q": "화장품 스타트업인데 톤은 미니멀하고 약간 따뜻한 느낌으로 가고 싶대. 컬러 어떻게 잡을까?",
+   "want": [
+    "color-palette"
+   ]
+  },
+  {
+   "q": "고딕 계열로 제목 폰트 추천해줘. 본문은 한글이랑 영문 같이 쓸 거라 궁합도 봐야 돼",
+   "want": [
+    "typography-pairing"
+   ]
+  },
+  {
+   "q": "첫 미팅 전에 물어볼 질문 리스트 필요해. 로고 의뢰 들어왔는데 업종이 수제 맥주 양조장이래",
+   "want": [
+    "logo-design-brief"
+   ]
+  },
+  {
+   "q": "어제 미팅 내용 메모해둔 거 붙여넣을게. 결정된 것 / 수정 요청 / 다음 일정으로 나눠줘",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "이번 달 입금 안 된 건 청구서 만들어야 되는데 부가세 포함해서 PDF로 뽑아줘",
+   "want": [
+    "invoice-generator",
+    "pdf"
+   ]
+  },
+  {
+   "q": "프리랜서 계약서 샘플 있어? 최종 파일 저작권은 잔금 받고 넘기는 걸로 하고 싶은데",
+   "want": [
+    "contract-template"
+   ]
+  },
+  {
+   "q": "경쟁사 브랜드 세 군데 비주얼 어떻게 다른지 표로 한번 비교해줘봐",
+   "want": [
+    "competitor-audit"
+   ]
+  },
+  {
+   "q": "일본 바이어한테 보낼 영문 제안서인데 한국어 초안을 자연스러운 영어로 바꿔줄 수 있어요?",
+   "want": [
+    "translation-ko-en"
+   ]
+  },
+  {
+   "q": "패키지 인쇄 넘기기 전에 체크할 거 있나? 재단선이랑 색상 모드 같은 거",
+   "want": [
+    "print-spec-checker"
+   ]
+  },
+  {
+   "q": "이 시안 보내기 전에 객관적으로 평가 한번 해줘. 위계나 균형 쪽에서 어색한 데 있으면 짚어주고",
+   "want": [
+    "design-critique"
+   ]
+  },
+  {
+   "q": "브랜드 포지셔닝을 어떻게 잡아야 할지 모르겠어. 반려동물 용품 쇼핑몰이고 경쟁이 심한 시장이야",
+   "want": [
+    "brand-strategy",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "작년에 한 와인바 프로젝트 포트폴리오에 올리게 케이스 스터디 형식으로 정리하고 싶어",
+   "want": [
+    "case-study-writer",
+    "portfolio-curator"
+   ]
+  },
+  {
+   "q": "6주 일정으로 중간 피드백 두 번 넣어서 스케줄표 짜줘. 클라이언트한테 그대로 보낼 거라 깔끔하게",
+   "want": [
+    "project-timeline"
+   ]
+  },
+  {
+   "q": "브랜드 런칭 첫 주에 인스타 뭐 올릴지 계획 좀 짜줘",
+   "want": [
+    "social-media-kit"
+   ]
+  },
+  {
+   "q": "이 PDF 견적서 파일에서 항목이랑 금액만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "브랜드 가이드북 만들어야 해요. 로고 최소 사이즈, 여백, 사용 금지 예시까지 들어가게",
+   "want": [
+    "brand-guidelines",
+    "docx"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 고민이다 ㅋㅋ",
+  "프리랜서 종합소득세 신고 기간이 언제였더라?",
+  "요즘 일이 좀 몰려서 정신이 없네. 그냥 푸념이야",
+  "맥북 화면 밝기 자동으로 바뀌는 거 어떻게 꺼?",
+  "어제 견적 보낸 건 아직 답이 없어서 기다리는 중이야",
+  "그 클라이언트 로고 작업은 이미 끝났고 오늘은 쉬는 날이야",
+  "컬러 모니터 캘리브레이션 장비 사는 게 나을까? 그냥 궁금해서",
+  "발표 끝나고 나니까 너무 피곤하다. 커피나 한잔 해야지",
+  "폰트 파일 확장자 otf랑 ttf 차이가 뭐였지?",
+  "내일 비 온대? 미팅 가는 길에 우산 챙겨야 하나"
+ ]
+}

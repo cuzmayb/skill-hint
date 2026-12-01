@@ -1,0 +1,282 @@
+{
+ "who": "15년차 백엔드 개발자(Java/Spring), 금융권 대규모 시스템. 코드 리뷰와 장애 원인 분석에 주로 씀",
+ "skills": [
+  {
+   "name": "java-code-review",
+   "desc": "Review Java and Spring code for correctness, concurrency bugs, transaction boundaries, N+1 queries, and API design problems. Produces prioritized findings with suggested fixes."
+  },
+  {
+   "name": "spring-boot-patterns",
+   "desc": "Best practices for Spring Boot services: layering, dependency injection, configuration, exception handling, validation, and testing with JUnit and Mockito."
+  },
+  {
+   "name": "jpa-hibernate-tuning",
+   "desc": "Diagnose and fix JPA/Hibernate performance issues: lazy loading, N+1, fetch joins, batch size, flush mode, and slow generated SQL."
+  },
+  {
+   "name": "incident-postmortem",
+   "desc": "Write blameless postmortems from incident timelines: impact, root cause, contributing factors, detection gaps, and action items with owners."
+  },
+  {
+   "name": "장애-원인분석",
+   "desc": "장애 발생 시 로그, 메트릭, 배포 이력을 바탕으로 원인 가설을 세우고 검증 순서를 정리한다. 타임라인과 5 Whys 형식으로 RCA 초안을 작성."
+  },
+  {
+   "name": "jvm-diagnostics",
+   "desc": "Analyze thread dumps, heap dumps, GC logs, and JFR recordings to find deadlocks, memory leaks, long GC pauses, and CPU hotspots in JVM applications."
+  },
+  {
+   "name": "gc-log-analyzer",
+   "desc": "Parse G1/ZGC/Parallel GC logs and summarize pause times, allocation rate, promotion failures, and tuning flag recommendations."
+  },
+  {
+   "name": "sql-optimizer",
+   "desc": "Read EXPLAIN plans for Oracle, PostgreSQL, and MySQL, spot full scans and bad join orders, and propose index or query rewrites."
+  },
+  {
+   "name": "db-migration-review",
+   "desc": "Review schema migrations (Flyway/Liquibase) for locking risk, backward compatibility, rollback safety, and zero-downtime deployment."
+  },
+  {
+   "name": "트랜잭션-정합성-점검",
+   "desc": "분산 환경과 금융 거래 코드에서 트랜잭션 전파, 격리 수준, 멱등성, 이중 처리, 락 경합 문제를 점검한다."
+  },
+  {
+   "name": "kafka-troubleshooting",
+   "desc": "Investigate Kafka consumer lag, rebalances, duplicate delivery, offset commit issues, and producer retry/idempotence settings."
+  },
+  {
+   "name": "distributed-tracing",
+   "desc": "Interpret Datadog/Zipkin/OpenTelemetry traces to find slow spans, retry storms, and cascading timeouts across microservices."
+  },
+  {
+   "name": "log-analysis",
+   "desc": "Search and summarize large application logs: group stack traces, find first-occurrence errors, correlate by trace ID and time window."
+  },
+  {
+   "name": "api-design-review",
+   "desc": "Review REST API contracts for naming, versioning, error formats, idempotency keys, pagination, and backward compatibility."
+  },
+  {
+   "name": "security-audit-financial",
+   "desc": "Check backend code against financial-sector security concerns: PII masking, encryption at rest, audit logging, injection, and access control."
+  },
+  {
+   "name": "load-test-planner",
+   "desc": "Design load and stress test scenarios with k6/JMeter/nGrinder, define target TPS and SLOs, and interpret bottleneck results."
+  },
+  {
+   "name": "refactor-legacy",
+   "desc": "Plan safe incremental refactoring of legacy monolith code: characterization tests, seam extraction, strangler pattern."
+  },
+  {
+   "name": "unit-test-writer",
+   "desc": "Generate JUnit 5 and Mockito tests including edge cases, parameterized tests, and failure paths for existing Java classes."
+  },
+  {
+   "name": "tech-doc-writer",
+   "desc": "기술 설계 문서, ADR, 운영 가이드를 팀 표준 템플릿에 맞춰 작성하고 다듬는다."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Create sequence, flow, and architecture diagrams in Mermaid from code or a prose description."
+  },
+  {
+   "name": "git-history-investigator",
+   "desc": "Use git blame, bisect, and log to find which commit introduced a regression, and summarize related changes."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents including formatting, tables, tracked changes, and comments."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, fill forms, merge and split documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations, layouts, speaker notes, and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, create, and edit Excel spreadsheets with formulas, formatting, pivot-style summaries, and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a technical topic and produce a cited report with comparison of options."
+  },
+  {
+   "name": "개발자-면접-준비",
+   "desc": "후배 개발자 채용 면접용 질문과 평가 기준표를 직무와 연차에 맞게 만들어 준다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 PR 좀 봐줘, @Transactional 걸린 메서드 안에서 외부 API 호출하는 게 있어서 불안함",
+   "want": [
+    "java-code-review",
+    "트랜잭션-정합성-점검"
+   ]
+  },
+  {
+   "q": "어제 새벽 결제 승인 지연 장애 로그랑 배포 이력 줬는데 원인 후보 좀 정리해줘",
+   "want": [
+    "장애-원인분석",
+    "log-analysis"
+   ]
+  },
+  {
+   "q": "장애 끝났으니까 postmortem 문서 초안 써야 하는데 타임라인 붙여넣을게",
+   "want": [
+    "incident-postmortem",
+    "장애-원인분석"
+   ]
+  },
+  {
+   "q": "운영 서버 CPU 400%까지 올라갔다가 내려왔어 thread dump 3개 있는데 같이 볼래?",
+   "want": [
+    "jvm-diagnostics"
+   ]
+  },
+  {
+   "q": "Full GC가 자꾸 2초씩 걸려. gc.log 첨부함",
+   "want": [
+    "gc-log-analyzer",
+    "jvm-diagnostics"
+   ]
+  },
+  {
+   "q": "주문 목록 조회 API가 갑자기 느려졌는데 쿼리가 100번씩 나가는 것 같아",
+   "want": [
+    "jpa-hibernate-tuning",
+    "sql-optimizer"
+   ]
+  },
+  {
+   "q": "이 쿼리 실행계획 좀 봐줘 인덱스를 안 타는 것 같은데",
+   "want": [
+    "sql-optimizer"
+   ]
+  },
+  {
+   "q": "컬럼 추가하는 alter 스크립트인데 테이블이 3억건이라 락 걸릴까봐 걱정",
+   "want": [
+    "db-migration-review"
+   ]
+  },
+  {
+   "q": "컨슈머 lag이 계속 쌓이고 리밸런싱이 반복돼서 메시지가 두 번씩 처리되는 거 같아",
+   "want": [
+    "kafka-troubleshooting",
+    "트랜잭션-정합성-점검"
+   ]
+  },
+  {
+   "q": "송금 요청이 네트워크 타임아웃으로 재시도되면 이중 출금될 수 있잖아 이 코드 괜찮은지 봐줘",
+   "want": [
+    "트랜잭션-정합성-점검",
+    "api-design-review",
+    "java-code-review"
+   ]
+  },
+  {
+   "q": "서비스 A에서 B, C 거쳐서 타임아웃 나는데 어디서 느린지 trace 보고 싶어",
+   "want": [
+    "distributed-tracing"
+   ]
+  },
+  {
+   "q": "신규 대출 조회 API 스펙 리뷰 부탁. 에러 응답 형식이 맘에 안 들어",
+   "want": [
+    "api-design-review"
+   ]
+  },
+  {
+   "q": "고객 주민번호가 로그에 그대로 찍히는지 코드 전체에서 확인해줘",
+   "want": [
+    "security-audit-financial",
+    "security-review"
+   ]
+  },
+  {
+   "q": "다음 달 이벤트 대비해서 초당 3000건 견디는지 부하 테스트 계획 세워줘",
+   "want": [
+    "load-test-planner"
+   ]
+  },
+  {
+   "q": "이 10년 된 서비스 클래스 2000줄짜리인데 테스트도 없어. 어떻게 쪼갤지 방향 잡아줘",
+   "want": [
+    "refactor-legacy",
+    "unit-test-writer"
+   ]
+  },
+  {
+   "q": "PaymentService에 대한 단위테스트 만들어줘 경계값 위주로",
+   "want": [
+    "unit-test-writer"
+   ]
+  },
+  {
+   "q": "이 버그 어느 커밋에서 생긴 건지 찾아야 돼. 릴리즈 두 개 사이야",
+   "want": [
+    "git-history-investigator"
+   ]
+  },
+  {
+   "q": "정산 배치 흐름을 시퀀스 다이어그램으로 그려줘",
+   "want": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "신입 백엔드 채용 면접 때 물어볼 질문이랑 평가표 만들어줘",
+   "want": [
+    "개발자-면접-준비"
+   ]
+  },
+  {
+   "q": "Spring Cloud Gateway랑 Kong 비교해서 우리 환경에 뭐가 나은지 근거 달아서 정리해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "아키텍처 설계서 ADR 형식으로 정리해야 하는데 내용은 내가 말해줄게",
+   "want": [
+    "tech-doc-writer"
+   ]
+  },
+  {
+   "q": "분기 장애 건수 엑셀 정리 파일 만들어서 월별 추이 보여줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "이 PDF 감사 지적사항 목록에서 표만 뽑아줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "임원 보고용으로 장애 요약 슬라이드 5장만 만들어줘",
+   "want": [
+    "pptx",
+    "incident-postmortem"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까",
+  "스프링 부트 3.x에서 Java 17 필수 맞지?",
+  "리뷰 하나 끝내니까 벌써 오후 4시네 피곤하다",
+  "git rebase랑 merge 차이 한 줄로 말해줘",
+  "어제 장애 대응하느라 잠을 못 잤어",
+  "HTTP 409랑 422 중에 뭐가 더 보편적인 거야?",
+  "요즘 로그 보는 눈이 침침해서 안경 바꿔야 할 듯",
+  "Kafka 처음 만든 회사가 어디였지",
+  "다이어그램 그리는 거 좋아하는 사람 진짜 신기해",
+  "주말에 면접 보러 간다는 후배한테 뭐라고 응원해주면 좋을까"
+ ]
+}

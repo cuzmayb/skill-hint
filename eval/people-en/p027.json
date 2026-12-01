@@ -1,0 +1,264 @@
+{
+ "who": "Sales development rep at a SaaS company in Denver, 24 years old; uses Claude to research accounts and personalise cold emails",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx), including formatting, tables, comments and tracked changes. Use when the user wants a Word file as input or output."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and summarise PDF files, including text, tables and forms. Use when the user uploads or references a PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks with layouts, speaker notes and charts. Use for slide presentations in .pptx format."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, clean and analyse Excel spreadsheets and CSVs, with formulas, pivots and charts. Use when the main input or output is a spreadsheet."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for open-ended questions that need many sources cross-checked."
+  },
+  {
+   "name": "account-research",
+   "desc": "Build a one-page brief on a target company: what they do, size, funding, recent news, tech stack and likely pain points. Use before outreach to a new account."
+  },
+  {
+   "name": "prospect-research",
+   "desc": "Research an individual lead: role, tenure, background, public posts and talking points. Use to find a personal hook before reaching out."
+  },
+  {
+   "name": "cold-email-writer",
+   "desc": "Draft short, personalised cold outbound emails with a clear hook, value line and low-friction ask. Use for first-touch emails to prospects."
+  },
+  {
+   "name": "email-sequence-builder",
+   "desc": "Plan multi-touch outbound cadences with email, LinkedIn and call steps, spacing and subject lines. Use when building or revising a sequence."
+  },
+  {
+   "name": "subject-line-tester",
+   "desc": "Generate and score subject line variants for open rate, length and spam-trigger words. Use to improve email subjects."
+  },
+  {
+   "name": "follow-up-writer",
+   "desc": "Write follow-up and bump emails for prospects who went quiet, plus replies to objections. Use for touches after the first email."
+  },
+  {
+   "name": "linkedin-outreach",
+   "desc": "Write connection requests, InMail and DMs that reference a prospect's profile and activity. Use for LinkedIn prospecting."
+  },
+  {
+   "name": "call-script-builder",
+   "desc": "Create cold call openers, discovery questions and voicemail scripts with objection handling. Use to prep phone outreach."
+  },
+  {
+   "name": "objection-handler",
+   "desc": "Draft responses to common sales objections like 'not now', 'we use a competitor' or 'no budget'. Use when a prospect pushes back."
+  },
+  {
+   "name": "icp-builder",
+   "desc": "Define an ideal customer profile and buyer personas from won deals and market data. Use to decide which accounts and titles to target."
+  },
+  {
+   "name": "lead-list-builder",
+   "desc": "Build and filter prospect lists by industry, headcount, title and location, and dedupe against existing contacts. Use for sourcing target accounts."
+  },
+  {
+   "name": "competitor-battlecard",
+   "desc": "Produce a battlecard comparing our product with a competitor: strengths, weaknesses, landmines and talk tracks. Use when a prospect mentions a rival."
+  },
+  {
+   "name": "discovery-call-notes",
+   "desc": "Turn call transcripts or rough notes into structured discovery summaries with pain, budget, authority, timeline and next steps. Use after a call."
+  },
+  {
+   "name": "crm-update-writer",
+   "desc": "Write clean CRM notes, activity logs and handoff summaries for Salesforce or HubSpot. Use to log calls, emails and opportunity details."
+  },
+  {
+   "name": "meeting-booker",
+   "desc": "Write meeting request messages with proposed times and handle scheduling replies. Use to get a demo or intro call on the calendar."
+  },
+  {
+   "name": "ae-handoff",
+   "desc": "Prepare a qualified-lead handoff document for an account executive with context, stakeholders and recommended next steps. Use when passing an opportunity."
+  },
+  {
+   "name": "pipeline-report",
+   "desc": "Summarise weekly activity metrics such as emails sent, replies, meetings booked and conversion rates against quota. Use for reporting to a sales manager."
+  },
+  {
+   "name": "news-trigger-finder",
+   "desc": "Find recent trigger events like funding, hires, launches and layoffs that give a reason to reach out. Use to time outreach."
+  },
+  {
+   "name": "sales-coach",
+   "desc": "Give feedback on a draft email, call recording summary or pitch, and suggest improvements. Use to practice and improve SDR skills."
+  },
+  {
+   "name": "copy-editor",
+   "desc": "Tighten and proofread written text for clarity, tone and grammar without changing meaning. Use to polish any draft."
+  },
+  {
+   "name": "sales-ops:data-cleaner",
+   "desc": "Clean contact and account exports: normalise titles, company names and phone formats, and flag duplicates. Use before importing leads to a CRM."
+  },
+  {
+   "name": "sales-ops:territory-planner",
+   "desc": "Split accounts across reps by region, segment and potential, and balance workload. Use when planning territories or account assignments."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a new account to hit, Brightwave Logistics. can you put together a quick brief on them before i email anyone",
+   "want": [
+    "account-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "write me a cold email to the VP of ops at a mid size freight company, they just opened a second warehouse in Dallas",
+   "want": [
+    "cold-email-writer",
+    "news-trigger-finder"
+   ]
+  },
+  {
+   "q": "my subject lines keep getting ignored, give me like 10 options for a email about cutting onboarding time",
+   "want": [
+    "subject-line-tester",
+    "cold-email-writer"
+   ]
+  },
+  {
+   "q": "he opened my email 6 times and never replied, what do i send now",
+   "want": [
+    "follow-up-writer",
+    "email-sequence-builder"
+   ]
+  },
+  {
+   "q": "prospect said 'we already use gong' lol. how do i answer that",
+   "want": [
+    "objection-handler",
+    "competitor-battlecard"
+   ]
+  },
+  {
+   "q": "need a 5 touch cadence for director level RevOps people, mix of email and linkedin over 3 weeks",
+   "want": [
+    "email-sequence-builder",
+    "linkedin-outreach"
+   ]
+  },
+  {
+   "q": "can you find which companies in Colorado with 50-200 employees recently raised a series A",
+   "want": [
+    "news-trigger-finder",
+    "lead-list-builder"
+   ]
+  },
+  {
+   "q": "just got off a 30 min call, here's my messy notes: they have 12 reps, using spreadsheets, budget unclear, CFO signs off. clean this up",
+   "want": [
+    "discovery-call-notes",
+    "crm-update-writer"
+   ]
+  },
+  {
+   "q": "my manager wants numbers for the week, i sent 240 emails, 31 replies, 6 meetings. make it look presentable vs the 8 meeting target",
+   "want": [
+    "pipeline-report",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "look up this guy Marcus Lee, head of sales at Tidal Health, anything i can use as an opener",
+   "want": [
+    "prospect-research",
+    "linkedin-outreach"
+   ]
+  },
+  {
+   "q": "AE is taking over the Corvex deal tomorrow, i need to give her everything we know",
+   "want": [
+    "ae-handoff",
+    "crm-update-writer"
+   ]
+  },
+  {
+   "q": "export from zoominfo is a mess, titles all over the place and half the phones have no formatting",
+   "want": [
+    "sales-ops:data-cleaner",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "who do we even sell to best? looking at our last 20 closed won deals, find the pattern",
+   "want": [
+    "icp-builder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "draft a linkedin connection request for a CFO who posted about hiring freezes",
+   "want": [
+    "linkedin-outreach",
+    "prospect-research"
+   ]
+  },
+  {
+   "q": "cold calling at 2pm and i freeze up on the opener. help me prep something for a voicemail too",
+   "want": [
+    "call-script-builder"
+   ]
+  },
+  {
+   "q": "proofread this email before i send, feels too wordy",
+   "want": [
+    "copy-editor",
+    "sales-coach"
+   ]
+  },
+  {
+   "q": "reply to a prospect who wants to meet but says next week is crazy, offer a couple of times in the week after",
+   "want": [
+    "meeting-booker"
+   ]
+  },
+  {
+   "q": "make a 5 slide deck on our ICP for the sales kickoff on friday",
+   "want": [
+    "pptx",
+    "icp-builder"
+   ]
+  },
+  {
+   "q": "two other reps and i keep chasing the same accounts, how should we split the east and west accounts fairly",
+   "want": [
+    "sales-ops:territory-planner"
+   ]
+  },
+  {
+   "q": "summarise this pdf of the competitor's pricing page i printed",
+   "want": [
+    "pdf",
+    "competitor-battlecard"
+   ]
+  }
+ ],
+ "nothing": [
+  "whats the best place for lunch near union station in denver",
+  "ugh my quota feels brutal this month",
+  "what time is it in new york right now",
+  "thanks, that worked",
+  "how many days until christmas",
+  "i need to get my email inbox under control, 400 unread",
+  "my lead on the broncos game tonight is that they'll win lol",
+  "does the capital of colorado have a nickname",
+  "random but whats a good gift for my mom, she likes gardening",
+  "i can never remember, is it 'affect' or 'effect' in a sentence like this: the weather didnt effect my mood"
+ ]
+}

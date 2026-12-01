@@ -1,0 +1,268 @@
+{
+ "who": "해외영업 담당(중소 제조업체) 9년차. 영어 바이어 메일 작성과 무역 서류 확인",
+ "skills": [
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional business emails in English for B2B correspondence: inquiries, quotations follow-up, complaint replies, and negotiation. Adjusts tone and formality to the recipient."
+  },
+  {
+   "name": "buyer-reply-polish",
+   "desc": "해외 바이어에게 보낼 영어 메일 초안을 다듬고 문법, 어조, 무례하게 들릴 수 있는 표현을 점검한다. 비원어민이 쓴 비즈니스 영어 교정에 적합."
+  },
+  {
+   "name": "trade-doc-checker",
+   "desc": "Cross-check export documents such as commercial invoice, packing list, and bill of lading for mismatched quantities, weights, consignee names, and HS codes before shipment."
+  },
+  {
+   "name": "lc-review",
+   "desc": "Review letter of credit (L/C) terms against the sales contract and flag discrepancies, risky clauses, and presentation deadlines. Supports UCP 600 references."
+  },
+  {
+   "name": "incoterms-guide",
+   "desc": "Explain Incoterms 2020 rules (EXW, FOB, CIF, DAP, DDP) and who bears cost, risk, and insurance at each stage. Helps choose a term for a given shipment."
+  },
+  {
+   "name": "hs-code-lookup",
+   "desc": "HS 코드 분류와 품목별 관세율 조회를 돕는다. 제조업 부품의 품목 분류 근거와 FTA 원산지 요건을 정리한다."
+  },
+  {
+   "name": "proforma-invoice",
+   "desc": "Generate proforma invoices, quotations, and price lists with unit price, MOQ, lead time, payment terms, and validity. Outputs ready-to-send documents."
+  },
+  {
+   "name": "quotation-calculator",
+   "desc": "Calculate export price quotes from ex-works cost, freight, insurance, margin, and exchange rate. Compare FOB and CIF pricing across currencies."
+  },
+  {
+   "name": "fx-rate-watch",
+   "desc": "환율 변동에 따른 수출 단가와 마진 영향을 계산한다. USD, EUR, JPY 기준 시나리오 비교표를 만든다."
+  },
+  {
+   "name": "freight-forwarder-compare",
+   "desc": "Compare freight forwarder quotes for sea and air shipments, including ocean freight, THC, local charges, transit time, and carrier schedules."
+  },
+  {
+   "name": "fta-origin-cert",
+   "desc": "Check FTA preferential origin eligibility and prepare certificate of origin data for Korea FTAs (KORUS, RCEP, KAFTA). Covers regional value content and tariff shift rules."
+  },
+  {
+   "name": "contract-review",
+   "desc": "Review sales and distributor agreements for risky clauses: payment terms, liability, governing law, termination, and IP. Summarize issues in plain language."
+  },
+  {
+   "name": "meeting-minutes",
+   "desc": "Turn call or meeting notes into structured minutes with decisions, action items, owners, and deadlines. Good for buyer calls and trade show follow-ups."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "한국어와 영어 간 비즈니스 번역. 기술 사양서, 카탈로그, 계약 문구를 용어 일관성을 유지하며 번역한다."
+  },
+  {
+   "name": "tradeshow-followup",
+   "desc": "Plan trade show follow-up: sort collected business cards by priority, draft personalized follow-up emails, and track sample requests."
+  },
+  {
+   "name": "market-research",
+   "desc": "Research overseas markets, competitors, import statistics, and distributor candidates for a manufacturing product. Produces sourced summaries."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Multi-step web research with cited sources. Use for in-depth investigation of a topic, regulation, or market question."
+  },
+  {
+   "name": "buyer-credit-check",
+   "desc": "Look up a prospective overseas buyer's company background, payment history signals, and red flags before extending credit or accepting open account terms."
+  },
+  {
+   "name": "shipment-tracker",
+   "desc": "Track container and air waybill status, summarize ETA changes and delays, and draft status update messages to buyers."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents: contracts, reports, letters with formatting, tables, headers, and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and fill PDF files. Handles scanned documents and forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations: company introductions, product decks, and buyer proposals with consistent layouts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, pivot-style summaries, charts, and cleanup of messy data."
+  },
+  {
+   "name": "product-spec-sheet",
+   "desc": "제품 사양서와 영문 카탈로그 시트를 만든다. 규격, 인증(CE, RoHS), 포장 단위, 납기 정보를 표로 정리한다."
+  },
+  {
+   "name": "customs-compliance",
+   "desc": "Check export control, sanctions screening, and import restrictions for destination countries, including required certificates and labeling rules."
+  },
+  {
+   "name": "sample-shipment",
+   "desc": "Prepare sample shipment paperwork: sample invoice, no-commercial-value declaration, courier selection, and cost-sharing wording for buyers."
+  },
+  {
+   "name": "payment-terms-advisor",
+   "desc": "Compare payment terms such as T/T advance, D/P, D/A, L/C, and open account with risk assessment and suggested deposit ratios."
+  },
+  {
+   "name": "claim-handling",
+   "desc": "바이어 클레임 대응을 돕는다. 불량·납기 지연 주장에 대한 사실 확인 체크리스트와 보상 협의 메일 초안을 만든다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "독일 바이어가 납기 늦어진다고 항의 메일 보냈는데 정중하게 답장 좀 써줘. 우리 쪽 사정은 원자재 입고가 2주 늦었다는 거야",
+   "want": [
+    "email-drafter",
+    "buyer-reply-polish",
+    "claim-handling"
+   ]
+  },
+  {
+   "q": "내가 쓴 영어 메일인데 좀 딱딱하고 무례하게 들리는지 봐줄래? 아래에 붙여놓을게",
+   "want": [
+    "buyer-reply-polish",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "인보이스랑 패킹리스트 수량이 맞는지 같이 봐줘. 선적 내일이라 급해",
+   "want": [
+    "trade-doc-checker"
+   ]
+  },
+  {
+   "q": "B/L 상 consignee 이름이 PO랑 다르게 찍혀 있는데 이거 문제 될까?",
+   "want": [
+    "trade-doc-checker"
+   ]
+  },
+  {
+   "q": "신용장 받았는데 계약서랑 다른 조항이 있는지 확인해줘. 선적기한이 너무 빡빡해 보여",
+   "want": [
+    "lc-review"
+   ]
+  },
+  {
+   "q": "FOB로 견적 줬는데 바이어가 CIF로 다시 달래. 보험료 포함해서 단가 다시 뽑아줘",
+   "want": [
+    "quotation-calculator",
+    "incoterms-guide"
+   ]
+  },
+  {
+   "q": "DAP랑 DDP 차이가 헷갈려서 그런데 관세는 누가 내는 거야",
+   "want": [
+    "incoterms-guide"
+   ]
+  },
+  {
+   "q": "이번에 새로 나온 볼트 부품 HS 코드 어디로 분류해야 하는지 근거까지 알려줘",
+   "want": [
+    "hs-code-lookup"
+   ]
+  },
+  {
+   "q": "환율이 1450까지 올랐는데 지금 단가 그대로 두면 마진 얼마나 깎이는지 표로 보여줘",
+   "want": [
+    "fx-rate-watch",
+    "quotation-calculator",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "베트남이랑 RCEP 적용하면 원산지증명 가능한지 확인하고 싶어. 부품은 일부 중국산이야",
+   "want": [
+    "fta-origin-cert"
+   ]
+  },
+  {
+   "q": "신규 바이어가 선금 없이 O/A 90일 달라는데 위험한가? 이 회사 어떤 곳인지도 좀 알아봐줘",
+   "want": [
+    "payment-terms-advisor",
+    "buyer-credit-check"
+   ]
+  },
+  {
+   "q": "어제 바이어랑 화상 통화한 내용인데 정리해서 액션아이템 뽑아줘. 메모는 대충 이래",
+   "want": [
+    "meeting-minutes"
+   ]
+  },
+  {
+   "q": "전시회에서 받은 명함 40장 있는데 우선순위 나눠서 팔로업 메일 보내고 싶어",
+   "want": [
+    "tradeshow-followup",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "컨테이너 어디쯤 왔는지 확인해서 바이어한테 지연 안내 메일 써야 해",
+   "want": [
+    "shipment-tracker",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "우리 회사 영문 소개서 PPT 10장 정도로 만들어줘. 바이어 미팅용이야",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 카탈로그 한글 사양서 영어로 바꿔줘. 용어는 기존 영문 자료랑 맞춰서",
+   "want": [
+    "translate-ko-en",
+    "product-spec-sheet"
+   ]
+  },
+  {
+   "q": "포워더 세 군데에서 견적 받았는데 THC랑 로컬 차지 포함해서 비교 좀 해줘",
+   "want": [
+    "freight-forwarder-compare"
+   ]
+  },
+  {
+   "q": "샘플 보내야 하는데 인보이스는 어떻게 쓰고 비용은 누가 내는 걸로 말해야 해?",
+   "want": [
+    "sample-shipment"
+   ]
+  },
+  {
+   "q": "총판 계약서 초안 왔는데 독소조항 있나 봐줘. 준거법이랑 해지 조항이 걱정돼",
+   "want": [
+    "contract-review"
+   ]
+  },
+  {
+   "q": "이란 인접국으로 수출하려는데 제재나 수출통제에 걸리는 품목인지 확인해줘",
+   "want": [
+    "customs-compliance"
+   ]
+  },
+  {
+   "q": "이 PDF 선적서류 스캔본에서 중량이랑 금액만 뽑아줘",
+   "want": [
+    "pdf",
+    "trade-doc-checker"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까 추천해줘",
+  "내일 인천 날씨 어때?",
+  "오전에 바이어한테 메일 하나 보내고 나니까 좀 후련하네",
+  "이번 달 CIF 말고 다른 얘기로, 우리 팀 회식 장소 좀 정해줘",
+  "요즘 환율 뉴스 보면 정신이 없다 ㅋㅋ",
+  "영어 공부를 다시 해볼까 하는데 어떤 앱이 좋아?",
+  "서울에서 부산까지 KTX 몇 시간 걸려?",
+  "오늘 계약 건 때문에 머리 아프다 퇴근하고 싶다",
+  "미국 대통령 임기가 몇 년이었지?",
+  "컨테이너가 한국어로 뭐였더라 갑자기 생각이 안 나네"
+ ]
+}

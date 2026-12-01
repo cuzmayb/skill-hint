@@ -1,0 +1,259 @@
+{
+ "who": "MBA student in Philadelphia; uses Claude for case prep, recruiting emails and summarising reading packs",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx), including memos, cover letters and case write-ups with headings, tables and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and annotate PDF files such as reading packs, case handouts and slide exports."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks with consistent layouts, charts and speaker notes for class presentations and recruiting events."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel workbooks with formulas, pivot tables, charts and formatted tabs for financial models and data analysis."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a company, industry or topic and return a cited briefing with key findings and open questions."
+  },
+  {
+   "name": "case-interview-coach",
+   "desc": "Run mock consulting case interviews: structure the problem, drive the framework, handle market sizing and profitability cases, and give feedback on structure and math."
+  },
+  {
+   "name": "case-framework-builder",
+   "desc": "Build issue trees and MECE frameworks for business cases, including profitability, market entry, M&A and pricing structures."
+  },
+  {
+   "name": "market-sizing",
+   "desc": "Walk through top-down and bottom-up market size estimates with explicit assumptions, sanity checks and rounding for quick mental math."
+  },
+  {
+   "name": "cold-email-writer",
+   "desc": "Draft concise outreach and networking emails to alumni, recruiters and hiring managers, with a clear ask and a short follow-up."
+  },
+  {
+   "name": "recruiting-tracker",
+   "desc": "Track applications, networking contacts, coffee chats and interview stages in a spreadsheet, with follow-up reminders and deadlines."
+  },
+  {
+   "name": "resume-bullet-polisher",
+   "desc": "Rewrite resume and CV bullets into action-verb, quantified, one-line achievements tailored to a target role such as consulting, banking or product management."
+  },
+  {
+   "name": "cover-letter-drafter",
+   "desc": "Write tailored one-page cover letters that connect past experience to a specific firm, role and culture."
+  },
+  {
+   "name": "behavioral-interview-prep",
+   "desc": "Build STAR stories from your experience for fit and behavioral interviews, and rehearse answers to why-this-firm and tell-me-about-yourself questions."
+  },
+  {
+   "name": "reading-pack-summarizer",
+   "desc": "Summarize long course readings, HBR cases and articles into one-page briefs with key arguments, frameworks and discussion questions."
+  },
+  {
+   "name": "case-prep-brief",
+   "desc": "Turn an HBS or Wharton teaching case into a prep sheet: situation, key decisions, numbers to check, recommendation options and cold-call talking points."
+  },
+  {
+   "name": "finance-valuation",
+   "desc": "Build DCF, comparable-company and precedent-transaction valuations, with WACC, terminal value and sensitivity tables."
+  },
+  {
+   "name": "financial-statement-analysis",
+   "desc": "Read income statements, balance sheets and cash flow statements, compute ratios and flag trends and red flags."
+  },
+  {
+   "name": "excel-model-checker",
+   "desc": "Audit spreadsheet models for broken links, hardcodes, circular references and inconsistent formulas before submission."
+  },
+  {
+   "name": "stats-regression-helper",
+   "desc": "Run and interpret regressions, t-tests and confidence intervals for data and decision analysis coursework, in Python or Excel."
+  },
+  {
+   "name": "group-project-coordinator",
+   "desc": "Split a team assignment into tasks, set a timeline, draft meeting agendas and recap action items for study group and project teams."
+  },
+  {
+   "name": "slide-storyline",
+   "desc": "Turn raw analysis into an executive-style deck storyline with action titles, a clear answer first and supporting slides."
+  },
+  {
+   "name": "negotiation-prep",
+   "desc": "Prepare for negotiation exercises and real offers: BATNA, reservation point, ZOPA, anchoring and talking points for comp discussions."
+  },
+  {
+   "name": "job-offer-comparison",
+   "desc": "Compare offers across base, bonus, signing, relocation, cost of living and long-term career path in a side-by-side table."
+  },
+  {
+   "name": "linkedin-profile-optimizer",
+   "desc": "Improve LinkedIn headline, about section and experience entries to attract recruiters in target industries."
+  },
+  {
+   "name": "meeting-notes-summarizer",
+   "desc": "Turn transcripts or rough notes from info sessions, coffee chats and team meetings into clean summaries with action items."
+  },
+  {
+   "name": "marketing-strategy-frameworks",
+   "desc": "Apply STP, 4Ps, positioning, pricing and go-to-market frameworks to marketing course cases and product launches."
+  },
+  {
+   "name": "consulting-math-drills",
+   "desc": "Generate timed quick-math drills: percentages, growth rates, break-even, margins and payback period under case-interview conditions."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references and footnotes in APA, Chicago or Bluebook style for papers and written assignments."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a mckinsey first round on thursday and i'm weak on structuring, can you run me through a profitability case",
+   "want": [
+    "case-interview-coach"
+   ]
+  },
+  {
+   "q": "need to cold-call prep for tomorrow's HBS case on Zara, i've only skimmed it. what are the decisions and numbers i should have ready",
+   "want": [
+    "case-prep-brief"
+   ]
+  },
+  {
+   "q": "can you email this alum at bain chicago, we went to the same undergrad and i want 15 min on the BCG vs bain culture thing. keep it short",
+   "want": [
+    "cold-email-writer"
+   ]
+  },
+  {
+   "q": "here's the 60 page reading pack for operations on friday, give me the one page version",
+   "want": [
+    "reading-pack-summarizer",
+    "pdf"
+   ]
+  },
+  {
+   "q": "how many coffee shops are there in philly? doing this out loud tomorrow",
+   "want": [
+    "market-sizing",
+    "case-interview-coach"
+   ]
+  },
+  {
+   "q": "i have 4 offers sort of in play and honestly can't tell which is better, one is in NYC with higher base but rent is brutal",
+   "want": [
+    "job-offer-comparison"
+   ]
+  },
+  {
+   "q": "make a DCF for this company, wacc around 9%, 5 yr projection, terminal growth 2.5%",
+   "want": [
+    "finance-valuation",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "my resume bullets all sound the same, can you make them punchier for a PM internship",
+   "want": [
+    "resume-bullet-polisher"
+   ]
+  },
+  {
+   "q": "our 5-person team has a marketing strat deck due in two weeks and nobody's doing anything, help me get everyone assigned",
+   "want": [
+    "group-project-coordinator"
+   ]
+  },
+  {
+   "q": "i have the analysis done but the deck is a mess, need it to read like an answer-first exec summary",
+   "want": [
+    "slide-storyline",
+    "pptx"
+   ]
+  },
+  {
+   "q": "they offered me 165 base and i want to push back, what's my leverage",
+   "want": [
+    "negotiation-prep",
+    "job-offer-comparison"
+   ]
+  },
+  {
+   "q": "tell me about yourself answer feels rambling, need it under 90 seconds",
+   "want": [
+    "behavioral-interview-prep"
+   ]
+  },
+  {
+   "q": "is 18% growth for 4 years about 2x? need to do these faster in my head",
+   "want": [
+    "consulting-math-drills"
+   ]
+  },
+  {
+   "q": "go through this 10-K and tell me if anything looks off with receivables and margins",
+   "want": [
+    "financial-statement-analysis"
+   ]
+  },
+  {
+   "q": "my model's balance sheet isn't balancing and i think there's a hardcode somewhere, can you look",
+   "want": [
+    "excel-model-checker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write up a quick memo on the findings from our survey data, the regression shows price coefficient is -0.4",
+   "want": [
+    "stats-regression-helper",
+    "docx"
+   ]
+  },
+  {
+   "q": "keep a list of everyone i've coffee chatted with and when i need to ping them again",
+   "want": [
+    "recruiting-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "what do we know about the european e-scooter industry, who are the big players and where is it headed",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "notes from the goldman info session last night are a mess, can you clean them up",
+   "want": [
+    "meeting-notes-summarizer"
+   ]
+  },
+  {
+   "q": "write my cover letter for the deloitte strategy role, i did 3 years at a logistics startup before this",
+   "want": [
+    "cover-letter-drafter"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that was helpful",
+  "what time does the wharton library close on sundays",
+  "ugh, so tired of recruiting season",
+  "what's the capital of australia, blanking",
+  "my case partner said the interview went fine lol",
+  "i might skip the networking event tonight, it's raining",
+  "how long is the flight from philly to chicago",
+  "just finished my last exam of the semester!",
+  "random but is it spelled 'definitely' or 'definately'",
+  "the reading for tomorrow's class was boring, anyway see you later"
+ ]
+}

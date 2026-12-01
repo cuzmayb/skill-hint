@@ -1,0 +1,295 @@
+{
+ "who": "기업 법무팀 사내변호사 4년차. 개인정보보호 규정 검토와 계약 리스크 체크",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and redline Word documents (.docx) with tracked changes, comments, headings, and tables. Use when drafting or revising contracts, memos, and opinion letters."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, merge or split pages, and fill forms. Use for reading and processing PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets with formulas, formatting, and pivot-style summaries. Use for trackers, registers, and data cleanup."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report with a summary of findings and open questions."
+  },
+  {
+   "name": "legal:contract-review",
+   "desc": "Review commercial contracts clause by clause against a playbook, flag deviations, and suggest fallback language ranked by risk level."
+  },
+  {
+   "name": "legal:nda-triage",
+   "desc": "Quickly screen incoming NDAs and classify them as standard approval, counsel review, or full legal review, with key issues highlighted."
+  },
+  {
+   "name": "legal:compliance-check",
+   "desc": "Check a proposed action, product feature, or business process against applicable laws and internal policies and list the compliance gaps."
+  },
+  {
+   "name": "legal:legal-risk-assessment",
+   "desc": "Assess and classify legal risks by severity and likelihood using a standard risk matrix, with recommended escalation paths."
+  },
+  {
+   "name": "legal:meeting-briefing",
+   "desc": "Prepare briefings for legal meetings, including background, open issues, stakeholder positions, and suggested talking points."
+  },
+  {
+   "name": "legal:canned-responses",
+   "desc": "Generate templated responses for routine legal inquiries such as data subject requests, subpoenas, and vendor questions, with escalation triggers."
+  },
+  {
+   "name": "legal:signature-request",
+   "desc": "Prepare a contract for e-signature: verify signatory details, check execution blocks, and assemble the signing packet."
+  },
+  {
+   "name": "privacy-dpia",
+   "desc": "Conduct a Data Protection Impact Assessment: describe processing, assess necessity and proportionality, identify risks to data subjects, and list mitigations."
+  },
+  {
+   "name": "gdpr-guide",
+   "desc": "Reference guide to GDPR obligations including lawful basis, data subject rights, cross-border transfers, breach notification, and processor agreements."
+  },
+  {
+   "name": "개인정보-처리방침-검토",
+   "desc": "개인정보 처리방침 초안을 개인정보 보호법 및 시행령 기준으로 점검하고, 필수 기재사항 누락과 수정 문구를 제안합니다."
+  },
+  {
+   "name": "개인정보-위탁-계약",
+   "desc": "개인정보 처리위탁 계약서와 수탁자 관리·감독 항목을 검토하고, 제3자 제공과 위탁의 구분 기준을 정리합니다."
+  },
+  {
+   "name": "data-processing-agreement",
+   "desc": "Review and draft data processing agreements (DPA), covering processor obligations, sub-processors, audit rights, SCCs, and deletion or return of data."
+  },
+  {
+   "name": "vendor-risk-assessment",
+   "desc": "Evaluate third-party vendors on security, privacy, and financial risk with a scored questionnaire and a summary for approval."
+  },
+  {
+   "name": "regulatory-tracker",
+   "desc": "Monitor and summarize new laws, enforcement decrees, and regulator guidance, and map their impact on the company's existing policies."
+  },
+  {
+   "name": "contract-clause-library",
+   "desc": "Maintain and search a library of approved clauses such as limitation of liability, indemnity, confidentiality, and governing law, with standard and fallback positions."
+  },
+  {
+   "name": "법률-리서치",
+   "desc": "국내 법령, 판례, 행정해석을 조사해 쟁점별로 정리하고 출처와 함께 요약합니다."
+  },
+  {
+   "name": "translate-legal",
+   "desc": "Translate legal documents between Korean and English while preserving defined terms, clause numbering, and formal register."
+  },
+  {
+   "name": "policy-drafting",
+   "desc": "Draft and revise internal policies, guidelines, and SOPs in a consistent structure with purpose, scope, responsibilities, and procedures."
+  },
+  {
+   "name": "incident-response-playbook",
+   "desc": "Guide handling of a personal data breach or security incident, including assessment, notification deadlines to regulators and data subjects, and a response log."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails and replies with a suitable tone, clear asks, and concise structure."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "회의 내용을 정리해 안건, 결정 사항, 담당자별 후속 조치(action items)로 구조화합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "A사랑 맺을 SaaS 계약서 초안 왔는데 책임제한이랑 손해배상 조항 우리 쪽에 불리한 거 있는지 봐줄래",
+   "want": [
+    "legal:contract-review",
+    "contract-clause-library"
+   ]
+  },
+  {
+   "q": "영업팀에서 NDA 또 올라왔어요. 이거 그냥 승인해도 되는 수준인지 빨리 분류 좀 부탁드립니다",
+   "want": [
+    "legal:nda-triage"
+   ]
+  },
+  {
+   "q": "이번에 신규 앱에 위치정보 수집 넣는다는데 사전에 위험도 평가 같은 거 문서로 만들어야 돼",
+   "want": [
+    "privacy-dpia",
+    "legal:compliance-check"
+   ]
+  },
+  {
+   "q": "우리 개인정보 처리방침 개정안인데 보유기간이랑 제3자 제공 부분 빠진 거 없나 확인해주세요",
+   "want": [
+    "개인정보-처리방침-검토"
+   ]
+  },
+  {
+   "q": "클라우드 업체랑 개인정보 위탁하는 계약인데 수탁자 감독 조항이 충분한지 모르겠네요",
+   "want": [
+    "개인정보-위탁-계약",
+    "data-processing-agreement"
+   ]
+  },
+  {
+   "q": "어제 고객사 DB가 외부로 유출된 것 같다는 보고가 들어왔어. 지금 뭐부터 해야 하지?",
+   "want": [
+    "incident-response-playbook"
+   ]
+  },
+  {
+   "q": "유럽 고객 데이터를 한국 본사 서버로 옮기려는데 어떤 요건 갖춰야 하는지 정리해줘",
+   "want": [
+    "gdpr-guide",
+    "legal:compliance-check"
+   ]
+  },
+  {
+   "q": "개인정보보호법 시행령 개정된 거 우리 내부 규정에 영향 가는 부분만 뽑아줘",
+   "want": [
+    "regulatory-tracker"
+   ]
+  },
+  {
+   "q": "신규 협력사 몇 군데 보안이랑 재무 상태 점검해서 승인 올릴 요약본 만들어야 해요",
+   "want": [
+    "vendor-risk-assessment"
+   ]
+  },
+  {
+   "q": "정보주체가 열람 요구했다는데 회신 문안 어떻게 쓰지? 기본 틀 있으면 좋겠다",
+   "want": [
+    "legal:canned-responses"
+   ]
+  },
+  {
+   "q": "이 계약 영문본 한글로 옮겨줘. 정의 조항 용어는 그대로 유지하고",
+   "want": [
+    "translate-legal"
+   ]
+  },
+  {
+   "q": "대법원 판례 중에 동의 없이 개인정보 제공한 경우 손해배상 인정 범위 어떻게 나왔는지 찾아줘",
+   "want": [
+    "법률-리서치",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "내일 대표님이랑 법무 이슈 보고 있는데 배경이랑 예상 질문 정리해둬야 돼",
+   "want": [
+    "legal:meeting-briefing"
+   ]
+  },
+  {
+   "q": "계약서 수정본에 변경 추적 켜서 내 코멘트 달아놓고 싶어",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "이 PDF 계약서 부록 표에 있는 금액만 엑셀로 뽑아줘",
+   "want": [
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "사내 CCTV 운영 지침 새로 쓰려는데 목차부터 잡아줘",
+   "want": [
+    "policy-drafting"
+   ]
+  },
+  {
+   "q": "법무팀 분기 업무 현황 발표자료 10장 정도로 만들어줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "방금 회의에서 나온 얘기들 담당자별로 할 일 정리해줘",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "체결 직전인데 서명자 정보랑 서명란 빠진 데 없는지 최종 점검 부탁해",
+   "want": [
+    "legal:signature-request"
+   ]
+  },
+  {
+   "q": "이 사안 소송 가면 질 확률이 얼마나 되고 누구한테까지 보고해야 할지 감 잡고 싶어",
+   "want": [
+    "legal:legal-risk-assessment"
+   ]
+  },
+  {
+   "q": "계약서 관리대장 만들어서 갱신일 임박한 건 눈에 띄게 해줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "오늘 점심 뭐 먹을까 추천 좀",
+   "want": []
+  },
+  {
+   "q": "변호사 4년차면 보통 연봉 얼마나 되나요",
+   "want": []
+  },
+  {
+   "q": "아 오늘 계약서 너무 많이 봐서 눈 빠질 것 같다",
+   "want": []
+  },
+  {
+   "q": "리스크라는 단어 영어로 risk 말고 다른 표현 뭐 있어?",
+   "want": []
+  },
+  {
+   "q": "내일 날씨 비 온대?",
+   "want": []
+  },
+  {
+   "q": "방금 보낸 이메일 오타 있는데 그냥 둬도 되겠지 ㅎㅎ",
+   "want": []
+  },
+  {
+   "q": "GDPR이 시행된 게 몇 년도였지",
+   "want": []
+  },
+  {
+   "q": "회의가 너무 길어져서 지쳤다. 커피나 한잔 해야겠어",
+   "want": []
+  },
+  {
+   "q": "정책이라는 말이랑 방침이라는 말 차이가 뭐야? 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "vendor 미팅 끝났다. 생각보다 일찍 끝나서 좋네",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까 추천 좀",
+  "변호사 4년차면 보통 연봉 얼마나 되나요",
+  "아 오늘 계약서 너무 많이 봐서 눈 빠질 것 같다",
+  "리스크라는 단어 영어로 risk 말고 다른 표현 뭐 있어?",
+  "내일 날씨 비 온대?",
+  "방금 보낸 이메일 오타 있는데 그냥 둬도 되겠지 ㅎㅎ",
+  "GDPR이 시행된 게 몇 년도였지",
+  "회의가 너무 길어져서 지쳤다. 커피나 한잔 해야겠어",
+  "정책이라는 말이랑 방침이라는 말 차이가 뭐야? 그냥 궁금해서",
+  "vendor 미팅 끝났다. 생각보다 일찍 끝나서 좋네"
+ ]
+}

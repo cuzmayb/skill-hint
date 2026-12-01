@@ -1,0 +1,286 @@
+{
+ "who": "Backend engineer at a US fintech, 8 years in Go and Postgres; uses Claude for code review, incident write-ups and migration planning",
+ "skills": [
+  {
+   "name": "go-code-review",
+   "desc": "Reviews Go code for idiomatic style, goroutine leaks, context propagation, error wrapping and race conditions. Produces comments grouped by severity."
+  },
+  {
+   "name": "postgres-migration-planner",
+   "desc": "Plans zero-downtime Postgres schema migrations: lock levels, concurrent index builds, backfills, expand/contract steps and rollback paths."
+  },
+  {
+   "name": "sql-query-optimizer",
+   "desc": "Analyzes slow SQL and EXPLAIN ANALYZE output, suggests indexes, rewrites queries and flags sequential scans and bad join orders."
+  },
+  {
+   "name": "incident-postmortem",
+   "desc": "Writes blameless incident reports from timelines, Slack logs and alerts: summary, impact, root cause, contributing factors and action items."
+  },
+  {
+   "name": "runbook-writer",
+   "desc": "Drafts operational runbooks with symptoms, diagnosis steps, mitigation commands and escalation paths for on-call engineers."
+  },
+  {
+   "name": "go-test-generator",
+   "desc": "Generates table-driven Go tests, mocks and fuzz tests for functions and packages, including testcontainers for Postgres."
+  },
+  {
+   "name": "pgx-sqlc-helper",
+   "desc": "Helps write sqlc queries and pgx code for Go: transactions, pooling, null handling and batch operations."
+  },
+  {
+   "name": "api-design-reviewer",
+   "desc": "Reviews REST and gRPC API designs for versioning, idempotency keys, pagination, error models and backward compatibility."
+  },
+  {
+   "name": "payments-ledger-patterns",
+   "desc": "Guidance on double-entry ledgers, idempotent payment flows, reconciliation, and settlement edge cases in fintech systems."
+  },
+  {
+   "name": "pci-compliance-checker",
+   "desc": "Checks code and architecture against PCI DSS and SOC 2 controls, flagging card data handling, logging of PII and key management issues."
+  },
+  {
+   "name": "k8s-manifest-helper",
+   "desc": "Writes and debugs Kubernetes manifests, Helm charts, probes, resource limits and rollout strategies."
+  },
+  {
+   "name": "observability-queries",
+   "desc": "Builds Datadog and Prometheus queries, SLO definitions, alert thresholds and dashboards from a description of the symptom."
+  },
+  {
+   "name": "kafka-debugger",
+   "desc": "Diagnoses Kafka consumer lag, rebalances, offset issues and exactly-once semantics problems."
+  },
+  {
+   "name": "adr-writer",
+   "desc": "Writes architecture decision records and design docs with context, options considered, tradeoffs and decision."
+  },
+  {
+   "name": "pr-description",
+   "desc": "Generates clear pull request descriptions and changelogs from a git diff or branch, with test plan and risk notes."
+  },
+  {
+   "name": "git-history-cleanup",
+   "desc": "Helps with rebases, squashing, bisecting, and recovering lost commits using git reflog."
+  },
+  {
+   "name": "load-test-planner",
+   "desc": "Designs load and capacity tests with k6 or vegeta, realistic traffic models, and interpretation of latency percentiles."
+  },
+  {
+   "name": "go-profiling",
+   "desc": "Interprets pprof CPU, heap and goroutine profiles and traces to find allocation hotspots and contention."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and returns a cited report with findings and open questions."
+  },
+  {
+   "name": "docx",
+   "desc": "Creates and edits Word documents with headings, tables, tracked changes and consistent formatting."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extracts text and tables from PDFs, fills forms, and merges or splits documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Builds PowerPoint decks from an outline, with layouts, speaker notes and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Creates and analyzes Excel spreadsheets with formulas, pivots and charts."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Produces Mermaid sequence, ER and flow diagrams from code or a description of a system."
+  },
+  {
+   "name": "tech-interview-prep",
+   "desc": "Generates system design and coding interview questions, rubrics and feedback templates for engineering hiring."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Drafts and polishes professional emails and Slack messages, adjusting tone for execs, peers or vendors."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you look over this PR, mostly worried about goroutine leaks in the worker pool",
+   "want": [
+    "go-code-review",
+    "code-review"
+   ]
+  },
+  {
+   "q": "need to add a NOT NULL column with a default to the transactions table, its like 400M rows. how do i do this without locking everything",
+   "want": [
+    "postgres-migration-planner"
+   ]
+  },
+  {
+   "q": "this query went from 20ms to 4s after the weekend, here's the explain analyze output",
+   "want": [
+    "sql-query-optimizer"
+   ]
+  },
+  {
+   "q": "write up yesterday's outage, i'll paste the slack thread and pagerduty timeline. needs to go to leadership by friday",
+   "want": [
+    "incident-postmortem",
+    "docx"
+   ]
+  },
+  {
+   "q": "write table driven tests for this refund handler, cover the duplicate request case",
+   "want": [
+    "go-test-generator"
+   ]
+  },
+  {
+   "q": "how should i model partial captures and refunds so the books always balance",
+   "want": [
+    "payments-ledger-patterns"
+   ]
+  },
+  {
+   "q": "consumers keep falling behind on the settlements topic and we see rebalances every few mins",
+   "want": [
+    "kafka-debugger"
+   ]
+  },
+  {
+   "q": "heap keeps growing on the ingest service, got a profile from prod. what's going on",
+   "want": [
+    "go-profiling"
+   ]
+  },
+  {
+   "q": "auditors are asking whether we log full card numbers anywhere, can you scan this service",
+   "want": [
+    "pci-compliance-checker",
+    "security-review"
+   ]
+  },
+  {
+   "q": "make me a sequence diagram of the webhook retry flow from this code",
+   "want": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "we're deciding between outbox pattern and CDC with debezium for publishing events. need a doc for the team",
+   "want": [
+    "adr-writer"
+   ]
+  },
+  {
+   "q": "pls write the pr description for this branch, its a big refactor of the ledger package",
+   "want": [
+    "pr-description"
+   ]
+  },
+  {
+   "q": "i rebased wrong and lost 3 commits, how do i get them back",
+   "want": [
+    "git-history-cleanup"
+   ]
+  },
+  {
+   "q": "on-call keeps getting paged for connection pool exhaustion and nobody knows what to do, need something they can follow at 3am",
+   "want": [
+    "runbook-writer"
+   ]
+  },
+  {
+   "q": "design a test to see if the payments api can handle 3x black friday traffic",
+   "want": [
+    "load-test-planner"
+   ]
+  },
+  {
+   "q": "what are the current best practices for pci dss 4.0 tokenization, compare vendors and give me sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "turn these quarterly reliability numbers into a 6 slide deck for the eng all hands",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "pull the fee tables out of this processor contract pdf",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "review the proto for the new transfers api, does anything break existing clients",
+   "want": [
+    "api-design-reviewer"
+   ]
+  },
+  {
+   "q": "clean this up, i think the function is doing too much",
+   "want": [
+    "simplify"
+   ]
+  },
+  {
+   "q": "whats the difference between serializable and repeatable read again",
+   "want": []
+  },
+  {
+   "q": "ugh mondays",
+   "want": []
+  },
+  {
+   "q": "what year did go add generics",
+   "want": []
+  },
+  {
+   "q": "the migration finished btw, no issues",
+   "want": []
+  },
+  {
+   "q": "my coworker keeps asking me to review his PRs at 5pm lol",
+   "want": []
+  },
+  {
+   "q": "thanks, that was helpful",
+   "want": []
+  },
+  {
+   "q": "is it ok to say 'per my last email' or is that passive aggressive",
+   "want": []
+  },
+  {
+   "q": "what's a good name for a service that holds idempotency keys",
+   "want": []
+  },
+  {
+   "q": "do you know if postgres 17 is out yet",
+   "want": []
+  },
+  {
+   "q": "tests are green again after lunch, weird",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the difference between serializable and repeatable read again",
+  "ugh mondays",
+  "what year did go add generics",
+  "the migration finished btw, no issues",
+  "my coworker keeps asking me to review his PRs at 5pm lol",
+  "thanks, that was helpful",
+  "is it ok to say 'per my last email' or is that passive aggressive",
+  "what's a good name for a service that holds idempotency keys",
+  "do you know if postgres 17 is out yet",
+  "tests are green again after lunch, weird"
+ ]
+}

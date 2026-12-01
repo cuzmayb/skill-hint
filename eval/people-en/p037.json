@@ -1,0 +1,245 @@
+{
+ "who": "Solicitor in Leeds doing residential conveyancing; uses Claude to draft client letters and summarise title documents",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and analyse Word documents (.docx) including tracked changes, comments, headers and footers, and styles. Use when drafting letters, contracts or any formatted document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use when working with PDF forms, scanned documents or multi-page PDFs."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts; read and clean tabular data. Use for any .xlsx or .csv work."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and images. Use for slide decks and training sessions."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic, cross-check sources and produce a cited report. Use for questions that need more than a single search."
+  },
+  {
+   "name": "legal-client-letter",
+   "desc": "Draft clear, plain-English client letters for legal matters, such as updates, advice summaries and next-step requests. Keeps tone professional but readable for non-lawyers."
+  },
+  {
+   "name": "legal-title-review",
+   "desc": "Review and summarise land registry title documents: proprietorship, property and charges registers, restrictive covenants, easements and rights of way. Flags entries that need a follow-up enquiry."
+  },
+  {
+   "name": "legal-enquiries-drafter",
+   "desc": "Draft pre-contract enquiries and replies to enquiries for residential property transactions. Works from the title, the seller's property information form and the contract pack."
+  },
+  {
+   "name": "legal-contract-review",
+   "desc": "Review contracts and sale agreements clause by clause, highlighting unusual terms, risks and missing provisions, with suggested amendments."
+  },
+  {
+   "name": "legal-lease-review",
+   "desc": "Analyse residential leases for term, ground rent, service charge, alienation, forfeiture and consent provisions. Summarises key terms and flags onerous or unusual clauses."
+  },
+  {
+   "name": "legal-searches-summary",
+   "desc": "Summarise local authority, drainage, water and environmental search results, and flag adverse entries such as planning issues, road schemes, flood risk and contaminated land."
+  },
+  {
+   "name": "legal-completion-statement",
+   "desc": "Prepare completion statements and financial reconciliations for conveyancing: purchase price, deposit, SDLT, Land Registry fees, mortgage advance, and balance due."
+  },
+  {
+   "name": "sdlt-calculator",
+   "desc": "Calculate Stamp Duty Land Tax for residential purchases in England, including first-time buyer relief, higher rates for additional dwellings and non-resident surcharge."
+  },
+  {
+   "name": "legal-aml-checklist",
+   "desc": "Build client due diligence and source of funds/source of wealth checklists for AML compliance in property transactions, and record the evidence obtained."
+  },
+  {
+   "name": "legal-mortgage-report",
+   "desc": "Prepare the report on title for a mortgage lender, checking the lender's handbook requirements against the title, searches and contract."
+  },
+  {
+   "name": "legal-file-note",
+   "desc": "Turn call notes, emails and rough jottings into clean, dated file notes and attendance notes for the matter file."
+  },
+  {
+   "name": "legal-timeline-tracker",
+   "desc": "Track key dates and milestones in a conveyancing chain: exchange, completion, enquiry deadlines, and searches expiry. Produces a chain status summary."
+  },
+  {
+   "name": "legal-research",
+   "desc": "Research English property law, statutes, case law and Law Society practice notes, with citations. Use for questions on conveyancing practice, e.g. Standard Conditions of Sale."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft, tidy and rephrase emails to clients, estate agents, other solicitors and lenders, matching a requested tone."
+  },
+  {
+   "name": "meeting-summary",
+   "desc": "Summarise meeting or call transcripts into decisions, action points and owners."
+  },
+  {
+   "name": "proofread",
+   "desc": "Proofread and tighten text for spelling, grammar, consistency and tone, with a list of changes made. Use before sending any important document."
+  },
+  {
+   "name": "document-comparison",
+   "desc": "Compare two versions of a document and report differences in wording, clauses and figures, as a redline summary."
+  },
+  {
+   "name": "ocr-scan-cleanup",
+   "desc": "Extract text from scanned or photographed documents and clean OCR errors, preserving layout and reference numbers."
+  },
+  {
+   "name": "plain-english-summary",
+   "desc": "Rewrite complex or technical text into plain language for lay readers, with short sentences and a glossary of jargon."
+  },
+  {
+   "name": "billing-time-recorder",
+   "desc": "Log time entries and draft bill narratives from a description of work done, in six-minute units, formatted for a practice management system."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you read through this official copy and tell me if theres anything dodgy in the charges register",
+   "want": [
+    "legal-title-review"
+   ]
+  },
+  {
+   "q": "client keeps ringing asking why its taking so long, need to write her a nice update that doesnt sound defensive. we're still waiting on the local search",
+   "want": [
+    "legal-client-letter",
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "how much SDLT on a 385k purchase, couple, one of them already owns a flat they're keeping",
+   "want": [
+    "sdlt-calculator"
+   ]
+  },
+  {
+   "q": "here's the seller's TA6 and TA10, draft me the additional enquiries for the contract pack",
+   "want": [
+    "legal-enquiries-drafter"
+   ]
+  },
+  {
+   "q": "the lease has 78 years left and ground rent doubles every 10 years, summarise the problem bits for the buyer",
+   "want": [
+    "legal-lease-review"
+   ]
+  },
+  {
+   "q": "pls summarise the attached title docs for the client in words a normal person would understand",
+   "want": [
+    "plain-english-summary",
+    "legal-title-review"
+   ]
+  },
+  {
+   "q": "do the completion statement for the Hargreaves sale, price 312500, redeeming 148k to Nationwide, agent fee 1.2% plus vat",
+   "want": [
+    "legal-completion-statement"
+   ]
+  },
+  {
+   "q": "buyer says the deposit is a gift from her parents, what do i need to see from them",
+   "want": [
+    "legal-aml-checklist"
+   ]
+  },
+  {
+   "q": "I've got the scan of the old conveyance from 1974, it's a mess, can you pull out the text",
+   "want": [
+    "ocr-scan-cleanup",
+    "pdf"
+   ]
+  },
+  {
+   "q": "lender is Halifax, need the report on title done, here's everything we have",
+   "want": [
+    "legal-mortgage-report"
+   ]
+  },
+  {
+   "q": "what's the difference between this draft contract and the one the other side sent back yesterday",
+   "want": [
+    "document-comparison",
+    "legal-contract-review"
+   ]
+  },
+  {
+   "q": "turn my notes from the call with the estate agent into something i can put on the file",
+   "want": [
+    "legal-file-note"
+   ]
+  },
+  {
+   "q": "environmental search came back, is there anything in it i should worry about",
+   "want": [
+    "legal-searches-summary"
+   ]
+  },
+  {
+   "q": "remind me where we are on the chain for 14 Oak Road, who is holding up exchange",
+   "want": [
+    "legal-timeline-tracker"
+   ]
+  },
+  {
+   "q": "I did 40 mins on the TR1 and 12 on a call to the buyer's solicitor, write up the bill narrative",
+   "want": [
+    "billing-time-recorder"
+   ]
+  },
+  {
+   "q": "is a seller allowed to remove fitted wardrobes after exchange if they weren't on the TA10? looking for case law or practice notes",
+   "want": [
+    "legal-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "put together a short training deck for the new trainees on how a purchase runs from instruction to completion",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "can you check my letter for typos before it goes out",
+   "want": [
+    "proofread",
+    "docx"
+   ]
+  },
+  {
+   "q": "make a spreadsheet to track all my live files with exchange and completion dates and a column that turns red when overdue",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "go through this sale contract and tell me if the special conditions are normal or if i should push back",
+   "want": [
+    "legal-contract-review"
+   ]
+  }
+ ],
+ "nothing": [
+  "morning, bit of a slow monday",
+  "whats the capital of australia again",
+  "thanks that's great, ill send it over after lunch",
+  "is it just me or is the land registry portal down again",
+  "my colleague is on holiday so i've got a pile of files on my desk, send help",
+  "what time does the 5:15 to Leeds leave from Manchester Victoria",
+  "i hate the word 'completion' in the context of my own to-do list lol, never done",
+  "just chatting, the new office coffee machine is a lot better than the old one",
+  "how do you spell 'conveyancer' with the double n or not",
+  "the client replied to my email already, quick one, no tracked changes this time. anyway what's 15% of 460"
+ ]
+}

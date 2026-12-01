@@ -1,0 +1,269 @@
+{
+ "who": "ICU nurse in Phoenix, 11 years of experience; uses Claude to simplify patient education leaflets and prepare for certification exams",
+ "skills": [
+  {
+   "name": "patient-education-writer",
+   "desc": "Drafts patient and family education materials such as discharge instructions, medication guides, and condition handouts. Structures content with clear headings, short sentences, and teach-back questions."
+  },
+  {
+   "name": "health-literacy-simplifier",
+   "desc": "Rewrites clinical or medical text to a 5th-6th grade reading level while keeping the facts accurate. Checks readability scores and flags jargon, long sentences, and passive voice."
+  },
+  {
+   "name": "plain-language-translator",
+   "desc": "Converts dense technical or clinical writing into plain language for lay readers. Replaces jargon with everyday words and adds short definitions where a term cannot be avoided."
+  },
+  {
+   "name": "leaflet-layout",
+   "desc": "Formats patient leaflets and handouts into printable one-page or tri-fold layouts with large fonts, icons, and white space. Exports to PDF or Word for printing on the unit."
+  },
+  {
+   "name": "spanish-patient-materials",
+   "desc": "Translates patient education handouts into Spanish at a low reading level, with culturally appropriate wording. Flags phrases that should be checked by a certified medical interpreter."
+  },
+  {
+   "name": "nclex-style-question-writer",
+   "desc": "Writes NCLEX-style multiple choice and select-all-that-apply questions with rationales and distractor explanations. Useful for building practice sets on specific topics."
+  },
+  {
+   "name": "ccrn-exam-prep",
+   "desc": "Study coach for the AACN CCRN adult critical care certification exam. Builds study plans around the exam blueprint, quizzes by category, and explains rationales for hemodynamics, cardiac, pulmonary, and multisystem topics."
+  },
+  {
+   "name": "flashcard-maker",
+   "desc": "Turns notes, textbook chapters, or lists of facts into spaced-repetition flashcards. Exports to Anki or Quizlet format as CSV."
+  },
+  {
+   "name": "study-schedule-planner",
+   "desc": "Builds a week-by-week study calendar working backward from an exam date. Balances topics, practice questions, and review days around the user's shift work."
+  },
+  {
+   "name": "icu-hemodynamics-reference",
+   "desc": "Quick reference for hemodynamic monitoring: arterial lines, CVP, PA catheters, cardiac output, SVR, and vasopressor titration concepts. Explains waveforms and how values change in shock states."
+  },
+  {
+   "name": "vent-management-guide",
+   "desc": "Explains mechanical ventilation modes, settings, ABG interpretation, and weaning criteria. Covers ARDS lung-protective strategies, alarms, and troubleshooting."
+  },
+  {
+   "name": "drug-reference-lookup",
+   "desc": "Looks up drug information such as class, mechanism, dosing ranges, interactions, and nursing considerations for common critical care medications. Always points to the source monograph to verify."
+  },
+  {
+   "name": "sepsis-bundle-checklist",
+   "desc": "Walks through Surviving Sepsis hour-1 bundle steps, SIRS and qSOFA criteria, lactate trends, and fluid and pressor decisions. Produces a simple checklist and teaching summary."
+  },
+  {
+   "name": "evidence-based-practice-review",
+   "desc": "Finds and summarizes nursing and clinical research articles, appraising study design, sample size, and applicability to bedside practice. Formats results as a short EBP summary with citations."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-step web research on a topic, cross-checks sources, and returns a cited report. Good for guidelines, clinical questions, and comparisons."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Searches PubMed and returns abstracts, authors, and links for a clinical question. Can build MeSH-based queries and filter by date, study type, and free full text."
+  },
+  {
+   "name": "apa-citation-formatter",
+   "desc": "Formats references and in-text citations in APA 7th edition from DOIs, URLs, or pasted details. Fixes inconsistent bibliography entries."
+  },
+  {
+   "name": "shift-handoff-sbar",
+   "desc": "Turns rough shift notes into a clean SBAR or I-PASS handoff report. Keeps it brief and ordered by system for ICU patients."
+  },
+  {
+   "name": "care-plan-builder",
+   "desc": "Drafts nursing care plans with nursing diagnoses, goals, interventions, and evaluation criteria. Useful for students, orientation, and clinical ladder portfolios."
+  },
+  {
+   "name": "clinical-ladder-portfolio",
+   "desc": "Helps write clinical ladder or advancement applications: practice narratives, committee work, precepting, and certification evidence. Organizes items against the unit's rubric."
+  },
+  {
+   "name": "inservice-presentation-builder",
+   "desc": "Plans unit in-services and journal club talks, producing a clear outline, learning objectives, speaker notes, and a short quiz."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx), including headings, tables, tracked changes, and comments. Use when the user mentions a Word doc or needs a formatted written document."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, annotate, and fill PDF files. Extracts text and tables from PDFs such as guidelines, handouts, and scanned forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, and images. Use for slide decks, in-service talks, and posters."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and charts. Use for tracking hours, scores, budgets, and simple data tables."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Drafts and polishes professional emails and messages for managers, educators, and colleagues. Adjusts tone from friendly to formal and keeps them concise."
+  },
+  {
+   "name": "resume-builder",
+   "desc": "Writes and updates resumes and CVs for nursing and healthcare roles. Highlights certifications, unit experience, and quantified achievements."
+  },
+  {
+   "name": "budget-tracker",
+   "desc": "Helps plan monthly budgets, track spending, and estimate costs such as exam fees, CE courses, and travel. Outputs a simple spreadsheet or summary."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you make this discharge teaching for heart failure way easier to read, my pts keep getting confused by it",
+   "want": [
+    "health-literacy-simplifier",
+    "patient-education-writer",
+    "plain-language-translator"
+   ]
+  },
+  {
+   "q": "need a handout on how to use an incentive spirometer, big font, fits on one page",
+   "want": [
+    "leaflet-layout",
+    "patient-education-writer"
+   ]
+  },
+  {
+   "q": "i have a pt family who only speaks spanish, can u translate this warfarin diet sheet",
+   "want": [
+    "spanish-patient-materials"
+   ]
+  },
+  {
+   "q": "ccrn exam is in 10 weeks and i work 3 12s a week. help me figure out what to study when",
+   "want": [
+    "study-schedule-planner",
+    "ccrn-exam-prep"
+   ]
+  },
+  {
+   "q": "quiz me on cardiac stuff, 10 questions, tell me why the wrong ones are wrong",
+   "want": [
+    "ccrn-exam-prep",
+    "nclex-style-question-writer"
+   ]
+  },
+  {
+   "q": "turn my notes on vasopressors into cards i can review on my phone",
+   "want": [
+    "flashcard-maker"
+   ]
+  },
+  {
+   "q": "why does SVR go up in cardiogenic shock but drop in septic. explain like i'm a new grad",
+   "want": [
+    "icu-hemodynamics-reference"
+   ]
+  },
+  {
+   "q": "pt on AC/VC 450 x 16, peep 10, abg shows pH 7.28 pco2 55. what would you change",
+   "want": [
+    "vent-management-guide"
+   ]
+  },
+  {
+   "q": "lactate was 4.2, pressure dropping, doc asked me to prep for fluids. what's in the hour 1 stuff again",
+   "want": [
+    "sepsis-bundle-checklist"
+   ]
+  },
+  {
+   "q": "is there any recent evidence on prone positioning outside of ARDS? need something for journal club",
+   "want": [
+    "pubmed-search",
+    "evidence-based-practice-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "here's the doi for the paper, give me the apa ref",
+   "want": [
+    "apa-citation-formatter"
+   ]
+  },
+  {
+   "q": "messy notes from tonight: bed 6 extubated at 0200, bed 9 on levo 0.12, daughter wants update. make it a handoff",
+   "want": [
+    "shift-handoff-sbar"
+   ]
+  },
+  {
+   "q": "my manager wants me to apply for clinical ladder level 3, i've precepted like 8 new grads and sit on the sepsis committee. where do i start",
+   "want": [
+    "clinical-ladder-portfolio"
+   ]
+  },
+  {
+   "q": "i got asked to do a 20 min inservice on CRRT for the unit, can you build the slides",
+   "want": [
+    "inservice-presentation-builder",
+    "pptx"
+   ]
+  },
+  {
+   "q": "write 8 select all that apply questions on DKA management with rationales",
+   "want": [
+    "nclex-style-question-writer",
+    "ccrn-exam-prep"
+   ]
+  },
+  {
+   "q": "summarize this pdf of the AACN practice alert on delirium",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "can u clean up my cv, ive got CCRN and 11 yrs icu and want to apply to a flight nurse job",
+   "want": [
+    "resume-builder"
+   ]
+  },
+  {
+   "q": "write a short email to my educator asking if the unit will cover the exam fee",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "make me a spreadsheet to track my practice question scores by category so i can see weak areas",
+   "want": [
+    "xlsx",
+    "study-schedule-planner"
+   ]
+  },
+  {
+   "q": "what's the max dose of amio in 24 hrs and does it interact with my pt's digoxin",
+   "want": [
+    "drug-reference-lookup"
+   ]
+  },
+  {
+   "q": "look into whether chlorhexidine bathing actually cuts CLABSI rates and give me a report with sources",
+   "want": [
+    "deep-research",
+    "evidence-based-practice-review",
+    "pubmed-search"
+   ]
+  }
+ ],
+ "nothing": [
+  "ugh just got off 3 nights in a row, brain is fried",
+  "what's the best time to visit the grand canyon in summer, i'm in phoenix and it's already 110",
+  "is it ok to eat a banana before a shift or does it make me crash",
+  "thanks that worked",
+  "how many ounces in 750 ml",
+  "my sister is a teacher and says she wants to simplify her life, any ideas for gifts for her",
+  "what's a good podcast for the drive to work, i read way too much about patient safety already",
+  "remind me what day thanksgiving falls on this year",
+  "i need to study less and sleep more lol, any thoughts",
+  "my neighbor asked me to look at her blood pressure cuff reading, is 150/95 high"
+ ]
+}

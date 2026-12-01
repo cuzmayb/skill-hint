@@ -1,0 +1,259 @@
+{
+ "who": "부트캠프 수료 6개월차 비전공 신입 개발자. 에러 메시지 해석과 개념 학습에 의존",
+ "skills": [
+  {
+   "name": "error-explainer",
+   "desc": "Explain error messages and stack traces in plain language, identify the likely root cause, and suggest step-by-step fixes. Works for JavaScript, Python, Java and build tool errors."
+  },
+  {
+   "name": "systematic-debugging",
+   "desc": "Use when encountering any bug, test failure, or unexpected behavior. Reproduce, isolate, form hypotheses, and verify before proposing fixes."
+  },
+  {
+   "name": "concept-tutor",
+   "desc": "프로그래밍 개념을 비전공자 눈높이에서 비유와 작은 예제로 설명합니다. 비동기, 클로저, 해시맵 같은 개념을 단계별로 가르쳐 줍니다."
+  },
+  {
+   "name": "react-patterns",
+   "desc": "Best practices for React components, hooks, state management and rendering performance. Covers useEffect pitfalls, custom hooks and component composition."
+  },
+  {
+   "name": "typescript-helper",
+   "desc": "Help with TypeScript types, generics, type errors and tsconfig settings. Explains why the compiler complains and how to fix it."
+  },
+  {
+   "name": "javascript-fundamentals",
+   "desc": "Review core JavaScript concepts such as scope, closures, promises, async/await, the event loop and prototypes with runnable examples."
+  },
+  {
+   "name": "node-express-api",
+   "desc": "Build and debug REST APIs with Node.js and Express: routing, middleware, validation, error handling and project structure."
+  },
+  {
+   "name": "sql-query-helper",
+   "desc": "Write, explain and optimize SQL queries for MySQL and PostgreSQL. Covers joins, group by, indexes and reading EXPLAIN output."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Guide through git branching, merge conflicts, rebase, reset and recovering lost commits. Explains what each command actually does."
+  },
+  {
+   "name": "pr-description",
+   "desc": "PR 제목과 설명을 변경 사항 기준으로 깔끔하게 작성합니다. 리뷰어가 보기 쉬운 템플릿을 사용합니다."
+  },
+  {
+   "name": "code-review-mentor",
+   "desc": "Review a junior developer's code with constructive feedback on readability, naming, structure and common bugs, with explanations of why."
+  },
+  {
+   "name": "unit-testing-jest",
+   "desc": "Write unit and component tests with Jest and React Testing Library. Mocking, test structure and debugging failing tests."
+  },
+  {
+   "name": "api-integration",
+   "desc": "Connect frontend to backend APIs: fetch/axios usage, CORS errors, auth headers, loading and error states."
+  },
+  {
+   "name": "css-layout-helper",
+   "desc": "Fix CSS layout problems with flexbox, grid, positioning and responsive design. Debug why an element is not where you expect."
+  },
+  {
+   "name": "npm-dependency-troubleshooter",
+   "desc": "Diagnose npm/yarn install failures, version conflicts, peer dependency warnings and node_modules problems."
+  },
+  {
+   "name": "deploy-helper",
+   "desc": "배포 도와주기: Vercel, Netlify, AWS EC2에 프로젝트를 올리고 환경변수와 빌드 오류를 해결합니다."
+  },
+  {
+   "name": "dev-notes",
+   "desc": "Turn what was learned today into structured study notes (TIL) with concept summary, code example and open questions. Saves to Notion or markdown."
+  },
+  {
+   "name": "portfolio-resume",
+   "desc": "Write and polish developer resumes, portfolio project descriptions and cover letters for junior job applications."
+  },
+  {
+   "name": "coding-interview-prep",
+   "desc": "Practice coding test and technical interview questions: algorithms, data structures and CS fundamentals, with hints before answers."
+  },
+  {
+   "name": "refactor-clean-code",
+   "desc": "Refactor messy code into clean readable code: extract functions, rename variables, remove duplication while keeping behavior."
+  },
+  {
+   "name": "python-basics",
+   "desc": "Python basics and scripting help: data types, list comprehension, file handling, virtualenv and common tracebacks."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Do multi-source web research on a topic and produce a cited report comparing options, tradeoffs and sources."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from and summarize PDF files, including lecture materials and documentation."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations from an outline, with slide layouts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create, read and edit Excel spreadsheets: formulas, tables, charts and data cleaning."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents with headings, tables and formatting for reports and documentation."
+  }
+ ],
+ "cases": [
+  {
+   "q": "TypeError: Cannot read properties of undefined (reading 'map') 이거 뜨는데 무슨 뜻이에요?",
+   "want": [
+    "error-explainer",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "클로저가 뭔지 아직도 감이 안 와요. 쉽게 설명해 주실 수 있나요",
+   "want": [
+    "concept-tutor",
+    "javascript-fundamentals"
+   ]
+  },
+  {
+   "q": "useEffect 안에서 setState 했더니 화면이 무한으로 다시 그려져요 ㅠㅠ",
+   "want": [
+    "react-patterns",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "Access to fetch at 'http://localhost:3000' from origin has been blocked 이 빨간 글씨 어떻게 해결해요?",
+   "want": [
+    "api-integration",
+    "error-explainer"
+   ]
+  },
+  {
+   "q": "git push 하려는데 rejected 뜨고 non-fast-forward라고 나오네요",
+   "want": [
+    "git-workflow",
+    "error-explainer"
+   ]
+  },
+  {
+   "q": "merge conflict 났는데 어떤 걸 남겨야 할지 모르겠어요",
+   "want": [
+    "git-workflow"
+   ]
+  },
+  {
+   "q": "오늘 배운 프로미스 체이닝이랑 async await 차이 정리해서 노션에 남겨줘",
+   "want": [
+    "dev-notes",
+    "javascript-fundamentals"
+   ]
+  },
+  {
+   "q": "npm install 하니까 ERESOLVE unable to resolve dependency tree 나요",
+   "want": [
+    "npm-dependency-troubleshooter",
+    "error-explainer"
+   ]
+  },
+  {
+   "q": "div 두 개를 가운데 정렬하고 싶은데 자꾸 한쪽으로 쏠려요",
+   "want": [
+    "css-layout-helper"
+   ]
+  },
+  {
+   "q": "이번 PR 올릴 건데 설명 어떻게 써야 할지 모르겠어. 변경한 거 보고 써줘",
+   "want": [
+    "pr-description"
+   ]
+  },
+  {
+   "q": "테스트 코드 처음 짜보는데 컴포넌트 렌더링 되는지 확인하려면 어떻게 시작해요?",
+   "want": [
+    "unit-testing-jest"
+   ]
+  },
+  {
+   "q": "Type 'string | undefined' is not assignable to type 'string' 에러 고치는 법 알려주세요",
+   "want": [
+    "typescript-helper",
+    "error-explainer"
+   ]
+  },
+  {
+   "q": "프로젝트 Vercel에 올렸는데 빌드 단계에서 계속 실패해요. 로컬에선 잘 되는데...",
+   "want": [
+    "deploy-helper",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "이력서에 쓸 프로젝트 설명 좀 다듬어 주세요. 비전공이라 어필할 게 부족해서요",
+   "want": [
+    "portfolio-resume"
+   ]
+  },
+  {
+   "q": "코테 문제 풀다가 막혔어요. 정답 말고 힌트만 주세요",
+   "want": [
+    "coding-interview-prep"
+   ]
+  },
+  {
+   "q": "내가 짠 함수가 너무 길고 지저분한데 읽기 좋게 바꿔줄래요?",
+   "want": [
+    "refactor-clean-code",
+    "code-review-mentor"
+   ]
+  },
+  {
+   "q": "LEFT JOIN 하면 왜 null이 나오는지 이해가 안 돼요",
+   "want": [
+    "sql-query-helper",
+    "concept-tutor"
+   ]
+  },
+  {
+   "q": "이 강의 자료 pdf 요약 좀 해줘",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "Express에서 POST 요청 body가 undefined로 들어와요",
+   "want": [
+    "node-express-api",
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "리액트랑 Next.js 중에 신입이 먼저 배우기 좋은 게 뭔지 근거 자료 찾아서 비교해줘",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "오늘 컨디션 별로라 공부가 안 되네요",
+   "nothing_placeholder": ""
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까요",
+  "부트캠프 동기들은 다들 취업했다는데 저만 늦는 것 같아요",
+  "javascript 올해 몇 번째 버전까지 나왔어요?",
+  "방금 알려주신 거 이해했어요 고마워요",
+  "엑셀 파일 정리하는 알바 구하는 사람 있대요 ㅋㅋ",
+  "git 처음 만든 사람이 누구예요?",
+  "배포 끝났다 드디어 ㅠㅠ 퇴근합니다",
+  "오늘 pdf 강의자료 너무 길어서 졸렸어요",
+  "테스트 기간이라 요즘 야근 많네요",
+  "리액트 로고 왜 저렇게 생겼어요?"
+ ]
+}

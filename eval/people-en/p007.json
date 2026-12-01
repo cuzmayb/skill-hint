@@ -1,0 +1,243 @@
+{
+ "who": "Site reliability engineer in Dublin managing Kubernetes clusters; uses Claude for Terraform reviews, runbooks and postmortems",
+ "skills": [
+  {
+   "name": "terraform-review",
+   "desc": "Review Terraform plans and modules for drift, risky changes, state hazards, and provider version issues. Flags destroy/recreate operations and missing lifecycle guards."
+  },
+  {
+   "name": "k8s-manifest-audit",
+   "desc": "Audit Kubernetes manifests and Helm charts for missing resource limits, probes, PodDisruptionBudgets, and insecure securityContext settings."
+  },
+  {
+   "name": "runbook-writer",
+   "desc": "Write clear on-call runbooks with symptoms, diagnosis steps, mitigation commands, escalation paths and rollback instructions."
+  },
+  {
+   "name": "postmortem-writer",
+   "desc": "Draft blameless incident postmortems from timelines and chat logs, including impact, root cause, contributing factors and action items."
+  },
+  {
+   "name": "incident-timeline",
+   "desc": "Build a chronological incident timeline from pasted Slack threads, alerts and kubectl output, with timestamps normalized to UTC."
+  },
+  {
+   "name": "slo-designer",
+   "desc": "Define SLIs, SLOs and error budgets for a service, and write burn-rate alert rules for multi-window alerting."
+  },
+  {
+   "name": "promql-helper",
+   "desc": "Write and debug PromQL queries, recording rules and Alertmanager routes. Explains why a query returns no data or too many series."
+  },
+  {
+   "name": "grafana-dashboard",
+   "desc": "Generate Grafana dashboard JSON for Kubernetes workloads, nodes and ingress, using RED and USE method panels."
+  },
+  {
+   "name": "helm-chart-builder",
+   "desc": "Scaffold and refactor Helm charts, values files and templates, with sensible defaults and schema validation."
+  },
+  {
+   "name": "kubectl-debug",
+   "desc": "Diagnose failing pods and nodes: CrashLoopBackOff, OOMKilled, ImagePullBackOff, pending scheduling and networking problems. Suggests kubectl commands to run."
+  },
+  {
+   "name": "k8s-upgrade-planner",
+   "desc": "Plan Kubernetes cluster version upgrades: deprecated API checks, add-on compatibility, node pool rollout order and rollback plan."
+  },
+  {
+   "name": "cost-optimizer",
+   "desc": "Find cloud spend waste in cluster workloads: overprovisioned requests, idle nodes, unattached volumes, and spot or savings plan opportunities."
+  },
+  {
+   "name": "change-request-writer",
+   "desc": "Draft change requests and CAB submissions with risk assessment, implementation steps, test plan and backout plan."
+  },
+  {
+   "name": "gitops-argocd",
+   "desc": "Troubleshoot and structure ArgoCD and Flux GitOps repos: app-of-apps, sync failures, drift, and progressive delivery."
+  },
+  {
+   "name": "iam-policy-review",
+   "desc": "Review AWS IAM policies, IRSA roles and RBAC bindings for least privilege and wildcard permissions."
+  },
+  {
+   "name": "network-policy-gen",
+   "desc": "Generate Kubernetes NetworkPolicies and Cilium policies from described traffic flows, default-deny first."
+  },
+  {
+   "name": "oncall-handoff",
+   "desc": "Summarize the on-call week into a handoff note: open incidents, noisy alerts, pending follow-ups and things to watch."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) with headings, tables, tracked changes and formatting."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract and generate PDF files, including text, tables and forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with layouts, speaker notes and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets (.xlsx) with formulas, pivots, charts and cleaning of CSV data."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a technical topic and produce a cited report with comparison of options."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Produce Mermaid diagrams for architecture, sequence flows and incident timelines from a text description."
+  },
+  {
+   "name": "log-analyzer",
+   "desc": "Parse and summarize large log files and JSON logs, cluster error patterns, and find the first occurrence of a failure."
+  },
+  {
+   "name": "shell-script-review",
+   "desc": "Review bash scripts for quoting bugs, unsafe rm, missing set -euo pipefail and portability issues."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you look over this terraform plan before i apply, it says 3 to destroy and i dont know why",
+   "want": [
+    "terraform-review"
+   ]
+  },
+  {
+   "q": "pod keeps restarting every few mins, last state OOMKilled, limit is 256Mi. what do i do",
+   "want": [
+    "kubectl-debug"
+   ]
+  },
+  {
+   "q": "write me a runbook for when the etcd leader flaps",
+   "want": [
+    "runbook-writer"
+   ]
+  },
+  {
+   "q": "need to write up yesterday's outage, i've got the slack thread pasted below. 40 min of 5xx on the api gateway",
+   "want": [
+    "postmortem-writer",
+    "incident-timeline"
+   ]
+  },
+  {
+   "q": "we want 99.9% on checkout latency, how many alerts and what burn rates should i set",
+   "want": [
+    "slo-designer",
+    "promql-helper"
+   ]
+  },
+  {
+   "q": "why does rate(http_requests_total[5m]) return nothing for this job",
+   "want": [
+    "promql-helper"
+   ]
+  },
+  {
+   "q": "going from 1.28 to 1.30 on eks next month, what should i check first",
+   "want": [
+    "k8s-upgrade-planner"
+   ]
+  },
+  {
+   "q": "our cluster bill went up 30% since october and nobody knows why",
+   "want": [
+    "cost-optimizer"
+   ]
+  },
+  {
+   "q": "argo app is stuck OutOfSync even tho git matches, annoying",
+   "want": [
+    "gitops-argocd"
+   ]
+  },
+  {
+   "q": "this role has Action: * on s3, is that ok for a service account",
+   "want": [
+    "iam-policy-review"
+   ]
+  },
+  {
+   "q": "make a diagram of how traffic gets from the ALB to the pods through istio",
+   "want": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "I need to submit a CR for the node pool rotation on thursday, cab wants rollback steps",
+   "want": [
+    "change-request-writer"
+   ]
+  },
+  {
+   "q": "write a handoff for whoever has the pager next week, it was a noisy one",
+   "want": [
+    "oncall-handoff"
+   ]
+  },
+  {
+   "q": "lock down the payments namespace so only the frontend can talk to it",
+   "want": [
+    "network-policy-gen"
+   ]
+  },
+  {
+   "q": "here are 200MB of ingress logs, find when the 502s started",
+   "want": [
+    "log-analyzer"
+   ]
+  },
+  {
+   "q": "review this deployment yaml pls, feels like something's missing",
+   "want": [
+    "k8s-manifest-audit"
+   ]
+  },
+  {
+   "q": "turn the incident review into a short deck for the eng all-hands",
+   "want": [
+    "pptx",
+    "postmortem-writer"
+   ]
+  },
+  {
+   "q": "compare linkerd vs istio ambient vs cilium mesh for our setup, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "can you check this backup script before i put it in cron",
+   "want": [
+    "shell-script-review"
+   ]
+  },
+  {
+   "q": "put the node cost numbers from this csv into a sheet with monthly totals per team",
+   "want": [
+    "xlsx",
+    "cost-optimizer"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that worked, going for lunch",
+  "whats the difference between a statefulset and a deployment, quick answer",
+  "ugh the dublin rain again, third day in a row",
+  "which day is the 3rd thursday of december",
+  "i wrote a runbook last week and nobody read it lol",
+  "our terraform repo is a mess but i'm not touching it today",
+  "is it normal for helm to feel this slow or is it just me",
+  "how do you pronounce kubernetes properly",
+  "just got paged and it was a false alarm, again",
+  "what does SIGTERM stand for"
+ ]
+}

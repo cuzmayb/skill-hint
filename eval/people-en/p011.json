@@ -1,0 +1,250 @@
+{
+ "who": "Bootcamp graduate in Lagos with a first full-stack job in Node and React; uses Claude as a patient tutor and for explaining error messages",
+ "skills": [
+  {
+   "name": "node-express-api",
+   "desc": "Scaffold and debug Express.js REST APIs in Node, including routing, middleware, validation and error handling. Use when building or fixing backend endpoints."
+  },
+  {
+   "name": "react-component-patterns",
+   "desc": "Guidance for writing React function components, hooks, props and state management. Covers common pitfalls like stale closures and unnecessary re-renders."
+  },
+  {
+   "name": "react-debugging",
+   "desc": "Diagnose React runtime errors, hydration warnings and hook rule violations from console output and component stack traces."
+  },
+  {
+   "name": "js-error-explainer",
+   "desc": "Explain JavaScript and Node error messages and stack traces in plain language, with the likely cause and a step-by-step fix."
+  },
+  {
+   "name": "mongodb-mongoose",
+   "desc": "Design MongoDB schemas and write Mongoose models, queries and aggregation pipelines. Helps with connection errors and validation issues."
+  },
+  {
+   "name": "postgres-prisma",
+   "desc": "Model relational data with Prisma and PostgreSQL, write migrations, and tune queries."
+  },
+  {
+   "name": "jwt-auth-flow",
+   "desc": "Implement login, signup, password hashing and JWT or session-based authentication in Node apps, with refresh tokens and protected routes."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Help with git branching, merge conflicts, rebasing, pull requests and writing clear commit messages."
+  },
+  {
+   "name": "jest-testing",
+   "desc": "Write unit and integration tests with Jest and React Testing Library, including mocks for fetch and database calls."
+  },
+  {
+   "name": "api-client-fetch",
+   "desc": "Call REST APIs from React using fetch or axios, handling loading states, errors, CORS and auth headers."
+  },
+  {
+   "name": "css-tailwind-layout",
+   "desc": "Build responsive layouts with Tailwind CSS, flexbox and grid. Fix alignment and mobile breakpoints."
+  },
+  {
+   "name": "deploy-node-app",
+   "desc": "Deploy Node and React apps to Render, Railway, Vercel or a VPS, with environment variables, build scripts and logs."
+  },
+  {
+   "name": "npm-dependency-fixer",
+   "desc": "Resolve npm install failures, peer dependency conflicts, version mismatches and lockfile problems."
+  },
+  {
+   "name": "code-explainer-tutor",
+   "desc": "Walk through unfamiliar code line by line as a patient tutor, using simple analogies and small examples. Suited to beginners."
+  },
+  {
+   "name": "typescript-basics",
+   "desc": "Add TypeScript types to JavaScript projects, explain type errors, and migrate files gradually."
+  },
+  {
+   "name": "env-config-secrets",
+   "desc": "Manage .env files, config and secrets safely across local, staging and production environments."
+  },
+  {
+   "name": "interview-prep",
+   "desc": "Practice technical interview questions on JavaScript, React, Node and data structures, with feedback on answers."
+  },
+  {
+   "name": "standup-notes",
+   "desc": "Turn rough bullet points into short daily standup updates and weekly progress summaries for a team."
+  },
+  {
+   "name": "docx",
+   "desc": "Create and edit Word documents (.docx), including reports, letters and formatted text."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from and fill PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with slides, layouts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets (.xlsx) with formulas, tables and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a topic and produce a cited report with comparisons and sources."
+  },
+  {
+   "name": "web-accessibility",
+   "desc": "Audit React pages for accessibility issues such as missing labels, contrast, keyboard navigation and ARIA roles."
+  },
+  {
+   "name": "docker-basics",
+   "desc": "Write Dockerfiles and docker-compose files for Node apps and databases, and debug container build or startup errors."
+  }
+ ],
+ "cases": [
+  {
+   "q": "getting 'TypeError: Cannot read properties of undefined (reading 'map')' in my react page, what does it even mean",
+   "want": [
+    "js-error-explainer",
+    "react-debugging"
+   ]
+  },
+  {
+   "q": "can you explain what this code is doing line by line? i dont get the reduce part",
+   "want": [
+    "code-explainer-tutor"
+   ]
+  },
+  {
+   "q": "my frontend calls the backend and the browser says blocked by CORS policy. backend is on port 5000",
+   "want": [
+    "api-client-fetch",
+    "node-express-api"
+   ]
+  },
+  {
+   "q": "npm ERR! ERESOLVE unable to resolve dependency tree",
+   "want": [
+    "npm-dependency-fixer"
+   ]
+  },
+  {
+   "q": "i pushed and now there are <<<<<<< HEAD things all over my file, how do i fix",
+   "want": [
+    "git-workflow"
+   ]
+  },
+  {
+   "q": "how do i make a user sign in and stay signed in after refresh",
+   "want": [
+    "jwt-auth-flow"
+   ]
+  },
+  {
+   "q": "my app works locally but after i put it online it crashes, logs say port already in use",
+   "want": [
+    "deploy-node-app"
+   ]
+  },
+  {
+   "q": "write a test for my signup route pls",
+   "want": [
+    "jest-testing"
+   ]
+  },
+  {
+   "q": "the cards stack on top of each other on phone, i want 3 in a row on desktop",
+   "want": [
+    "css-tailwind-layout"
+   ]
+  },
+  {
+   "q": "MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017",
+   "want": [
+    "mongodb-mongoose",
+    "js-error-explainer"
+   ]
+  },
+  {
+   "q": "my tech lead asked for a short update on what i did this week, i fixed the login bug and started the dashboard page",
+   "want": [
+    "standup-notes"
+   ]
+  },
+  {
+   "q": "i have an interview on friday for a junior react role, can you quiz me",
+   "want": [
+    "interview-prep"
+   ]
+  },
+  {
+   "q": "how do i keep my database password out of github",
+   "want": [
+    "env-config-secrets"
+   ]
+  },
+  {
+   "q": "useEffect keeps running in an infinite loop and my page freezes",
+   "want": [
+    "react-debugging",
+    "react-component-patterns"
+   ]
+  },
+  {
+   "q": "vscode is showing 'Property 'name' does not exist on type '{}'' what do i do",
+   "want": [
+    "typescript-basics",
+    "js-error-explainer"
+   ]
+  },
+  {
+   "q": "need to compare Render vs Railway vs Fly for hosting a small app, with pricing and sources",
+   "want": [
+    "deep-research",
+    "deploy-node-app"
+   ]
+  },
+  {
+   "q": "i want to check if my form works with a keyboard only and screen readers",
+   "want": [
+    "web-accessibility"
+   ]
+  },
+  {
+   "q": "container exits immediately after docker compose up, node can't find module",
+   "want": [
+    "docker-basics"
+   ]
+  },
+  {
+   "q": "can you review my pull request changes before i ask my senior to look",
+   "want": [
+    "code-review"
+   ]
+  },
+  {
+   "q": "the company sent me an offer letter pdf, can you pull out the salary and notice period",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "lol my code finally ran without errors today",
+   "nothing_placeholder": true,
+   "want": []
+  }
+ ],
+ "nothing": [
+  "lol my code finally ran without errors today",
+  "what's the difference between let and const, quick one",
+  "i'm so tired, the traffic in Lagos today was crazy",
+  "my teammate said he will review the react component tomorrow",
+  "is node.js written in c++?",
+  "thanks, that finally makes sense",
+  "the error message on my laptop screen is too small to read, i need a bigger monitor",
+  "what year was javascript created",
+  "i just got my first pdf invoice from the client, feeling like a real developer now",
+  "do you think i should learn go or stay with node for now"
+ ]
+}

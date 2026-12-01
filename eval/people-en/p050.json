@@ -1,0 +1,303 @@
+{
+ "who": "Medieval historian in Toronto; uses Claude to transcribe and translate Latin passages, organise archive notes and tighten article drafts",
+ "skills": [
+  {
+   "name": "latin-transcribe",
+   "desc": "Transcribe Latin text from manuscript images or scans, expanding standard scribal abbreviations and flagging uncertain readings. Outputs a diplomatic or normalised transcription as requested."
+  },
+  {
+   "name": "latin-translate",
+   "desc": "Translate medieval and classical Latin passages into modern English with a literal gloss and notes on grammar, vocabulary and ambiguous phrasing. Handles charters, chronicles and letters."
+  },
+  {
+   "name": "palaeography-helper",
+   "desc": "Assist with reading medieval hands (Caroline minuscule, Gothic textura, cursiva, chancery). Identifies likely script, dating clues and abbreviation conventions."
+  },
+  {
+   "name": "charter-diplomatics",
+   "desc": "Analyse medieval charters and documents by formula: protocol, text and eschatocol. Notes invocation, arenga, dating clause, witness list and authenticity concerns."
+  },
+  {
+   "name": "medieval-prosopography",
+   "desc": "Build and cross-reference person records from chronicles, charters and obituaries, tracking names, offices, kin and variant spellings across sources."
+  },
+  {
+   "name": "archive-notes-organiser",
+   "desc": "Turn messy archive visit notes into a structured catalogue with shelfmarks, folio references, dates, transcription status and follow-up tasks."
+  },
+  {
+   "name": "citation-manager",
+   "desc": "Format and check footnotes and bibliographies in Chicago, MLA or journal-specific styles. Handles manuscripts, archival collections, editions and series such as MGH and Rolls Series."
+  },
+  {
+   "name": "bibtex-zotero-sync",
+   "desc": "Clean, deduplicate and convert reference libraries between BibTeX, RIS and Zotero exports, fixing malformed entries and inconsistent author names."
+  },
+  {
+   "name": "article-editor",
+   "desc": "Tighten academic prose in journal article drafts: cut wordiness, fix argument flow, strengthen topic sentences and keep the author's voice. Suggests changes without rewriting wholesale."
+  },
+  {
+   "name": "peer-review-response",
+   "desc": "Draft point-by-point responses to reviewer reports and revision letters, mapping each comment to a change in the manuscript."
+  },
+  {
+   "name": "abstract-writer",
+   "desc": "Write and condense abstracts, keyword lists and conference proposals from a full draft or outline, within a stated word limit."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source research on a question and return a cited synthesis. Useful for literature surveys and background on unfamiliar topics."
+  },
+  {
+   "name": "historiography-review",
+   "desc": "Summarise scholarly debate on a topic, grouping works by school or argument and tracing how interpretations shifted over time."
+  },
+  {
+   "name": "timeline-builder",
+   "desc": "Build chronologies from sources, reconciling dating systems such as regnal years, indictions, saints' days and Anno Domini."
+  },
+  {
+   "name": "medieval-calendar-converter",
+   "desc": "Convert medieval dates (Kalends, Nones, Ides, feast days, regnal years, Easter-based dates) to modern calendar dates and back."
+  },
+  {
+   "name": "place-name-gazetteer",
+   "desc": "Identify and normalise medieval place names, matching Latin and vernacular forms to modern locations with coordinates."
+  },
+  {
+   "name": "translation-glossary",
+   "desc": "Maintain a project glossary of Latin terms with chosen English renderings, so translations stay consistent across a long text."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents with tracked changes, comments, footnotes, headings and styles."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and annotate PDF files, including scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint slide decks for talks and lectures, with images, speaker notes and consistent layout."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, tables, filters and charts."
+  },
+  {
+   "name": "conference-talk-prep",
+   "desc": "Turn an article or paper into a timed conference talk: script, slide outline and handout, with a rehearsal word count."
+  },
+  {
+   "name": "lecture-planner",
+   "desc": "Plan undergraduate lectures and seminars on medieval topics: learning goals, source readings, discussion questions and assessments."
+  },
+  {
+   "name": "grant-proposal-helper",
+   "desc": "Draft and refine research grant applications such as SSHRC, including project description, timeline, budget justification and knowledge mobilisation sections."
+  },
+  {
+   "name": "ocr-cleanup",
+   "desc": "Clean up OCR output from digitised books and manuscripts, fixing line breaks, hyphenation, long-s and ligature errors and common misreadings."
+  },
+  {
+   "name": "edition-collation",
+   "desc": "Compare multiple witnesses of a text and produce a collation with variant readings and apparatus criticus notes."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Write polite professional emails to archivists, editors, colleagues and students, matching tone and length to the occasion."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you transcribe this page of the cartulary, I've pasted the image. expand the abbreviations but flag anything you're not sure of",
+   "want": [
+    "latin-transcribe",
+    "palaeography-helper"
+   ]
+  },
+  {
+   "q": "translate this: 'Sciant presentes et futuri quod ego Willelmus de Brus dedi et concessi Deo et ecclesie sancte Marie...' literal is fine",
+   "want": [
+    "latin-translate",
+    "charter-diplomatics"
+   ]
+  },
+  {
+   "q": "I keep seeing 'pro' with a squiggle on the descender in this 13th c. hand, is that per or pro or prae",
+   "want": [
+    "palaeography-helper",
+    "latin-transcribe"
+   ]
+  },
+  {
+   "q": "my notes from three days at the Bodleian are a total mess, can you turn them into something I can actually search later",
+   "want": [
+    "archive-notes-organiser"
+   ]
+  },
+  {
+   "q": "here's my intro, it drags. tighten it without making it sound like someone else wrote it",
+   "want": [
+    "article-editor"
+   ]
+  },
+  {
+   "q": "what date is 'die Jovis proxima post festum sancti Michaelis anno regni regis Edwardi tertio'",
+   "want": [
+    "medieval-calendar-converter",
+    "timeline-builder"
+   ]
+  },
+  {
+   "q": "convert these footnotes to Chicago, the journal wants full archival citations first time round",
+   "want": [
+    "citation-manager"
+   ]
+  },
+  {
+   "q": "Reviewer 2 hates my chronology section. help me write the response letter",
+   "want": [
+    "peer-review-response",
+    "article-editor"
+   ]
+  },
+  {
+   "q": "there are four Rogers in this charter group and I think two are the same man. can you sort out who is who",
+   "want": [
+    "medieval-prosopography",
+    "charter-diplomatics"
+   ]
+  },
+  {
+   "q": "need a 150 word abstract and 5 keywords from the attached draft",
+   "want": [
+    "abstract-writer"
+   ]
+  },
+  {
+   "q": "which modern town is 'Eboracum' vs 'Eoforwic' vs 'Jorvik', and where is 'Thorneia' meant to be",
+   "want": [
+    "place-name-gazetteer"
+   ]
+  },
+  {
+   "q": "I have the same text in five manuscripts and need to show where they disagree",
+   "want": [
+    "edition-collation"
+   ]
+  },
+  {
+   "q": "can you make my SSHRC knowledge mobilisation paragraph sound less vague",
+   "want": [
+    "grant-proposal-helper"
+   ]
+  },
+  {
+   "q": "this scan of an old edition came out with ſ everywhere and broken hyphens, fix it",
+   "want": [
+    "ocr-cleanup",
+    "pdf"
+   ]
+  },
+  {
+   "q": "turn my article on Angevin forest law into a 20 minute talk for Kalamazoo",
+   "want": [
+    "conference-talk-prep",
+    "pptx"
+   ]
+  },
+  {
+   "q": "what has been argued about the 'feudal revolution' since Duby? i need a quick lay of the land",
+   "want": [
+    "historiography-review",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "for consistency, I want 'mansus' always rendered the same way across the whole translation, keep track of it",
+   "want": [
+    "translation-glossary"
+   ]
+  },
+  {
+   "q": "my zotero export has duplicates and half the authors are in 'Lastname, F.' and half in full. clean it up",
+   "want": [
+    "bibtex-zotero-sync"
+   ]
+  },
+  {
+   "q": "can you send a note to the archivist at Lambeth asking whether the Register is open to readers in March",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "make a spreadsheet of all the charters I've catalogued with date, donor, recipient and status, with a filter",
+   "want": [
+    "xlsx",
+    "archive-notes-organiser"
+   ]
+  },
+  {
+   "q": "the editor sent back the article as a docx with tracked changes. go through and accept the small ones, tell me about the rest",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "how do you say 'bishop' in Old English again",
+   "want": []
+  },
+  {
+   "q": "ugh, 4 hours of reading Domesday entries and my eyes are done",
+   "want": []
+  },
+  {
+   "q": "what's the weather doing in Toronto tomorrow",
+   "want": []
+  },
+  {
+   "q": "who was the pope when Magna Carta was sealed",
+   "want": []
+  },
+  {
+   "q": "I finally finished the second footnote section, only the conclusion left",
+   "want": []
+  },
+  {
+   "q": "is the Bodleian open on Saturdays?",
+   "want": []
+  },
+  {
+   "q": "my students keep asking if the Middle Ages were really 'dark', what's a short honest answer I can say in class",
+   "want": []
+  },
+  {
+   "q": "thanks, that last translation was great",
+   "want": []
+  },
+  {
+   "q": "what's the difference between a cartulary and a register, quick answer",
+   "want": []
+  },
+  {
+   "q": "just got back from the archive, the reading room was freezing and I forgot my gloves",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "how do you say 'bishop' in Old English again",
+  "ugh, 4 hours of reading Domesday entries and my eyes are done",
+  "what's the weather doing in Toronto tomorrow",
+  "who was the pope when Magna Carta was sealed",
+  "I finally finished the second footnote section, only the conclusion left",
+  "is the Bodleian open on Saturdays?",
+  "my students keep asking if the Middle Ages were really 'dark', what's a short honest answer I can say in class",
+  "thanks, that last translation was great",
+  "what's the difference between a cartulary and a register, quick answer",
+  "just got back from the archive, the reading room was freezing and I forgot my gloves"
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "who": "한의원 원장 50대. 환자 안내문, 블로그 글, 논문 초록 번역",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, headers/footers, and tracked changes. Use when the user wants a Word file or needs to modify an existing one."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split, and generate PDF files. Use for any task involving PDF content or producing a PDF deliverable."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with layouts, speaker notes, and images. Use when the user asks for slides or a deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and charts. Use for tabular data, calculations, and exporting to .xlsx or CSV."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research across many sources and produce a cited report. Use for questions that need synthesis of current information from several places."
+  },
+  {
+   "name": "academic-translator",
+   "desc": "Translate scientific and medical papers between Korean and English while preserving terminology, abbreviations, and academic register. Handles abstracts, titles, and keywords."
+  },
+  {
+   "name": "abstract-structurer",
+   "desc": "Restructure a manuscript abstract into Background, Methods, Results, and Conclusions under a given word limit. Checks consistency of numbers with the source text."
+  },
+  {
+   "name": "논문-초록-교정",
+   "desc": "영문 논문 초록의 문법, 시제, 학술적 문체를 교정하고 저널 투고 규정(단어 수, 구조)에 맞게 다듬어 줍니다."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Search PubMed and return structured results with PMIDs, authors, journals, and abstracts. Supports MeSH terms, date filters, and study-type filters such as RCT or systematic review."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references in Vancouver, APA, or journal-specific styles and verify them against DOI or PubMed records. Converts between citation styles in bulk."
+  },
+  {
+   "name": "evidence-summarizer",
+   "desc": "Summarize clinical studies and trials, extracting design, sample size, intervention, outcomes, and limitations into a concise evidence table."
+  },
+  {
+   "name": "patient-handout",
+   "desc": "Write clear patient education materials at a 6th-8th grade reading level with plain language, short sentences, and a warm tone. Covers conditions, treatments, self-care, and follow-up instructions."
+  },
+  {
+   "name": "환자-안내문-작성",
+   "desc": "한의원 환자를 위한 안내문을 쉬운 우리말로 작성합니다. 침, 뜸, 부항, 한약 복용법, 치료 후 주의사항, 생활 관리 안내에 사용하세요."
+  },
+  {
+   "name": "한약-복용-안내",
+   "desc": "한약 처방별 복용 시간, 보관법, 함께 피해야 할 음식, 부작용 발생 시 대처법을 정리한 환자용 안내 카드를 만듭니다."
+  },
+  {
+   "name": "blog-writer",
+   "desc": "Draft SEO-friendly blog posts with an engaging title, structured headings, meta description, and a natural conversational voice. Suitable for health and wellness topics."
+  },
+  {
+   "name": "seo-optimizer",
+   "desc": "Analyze and improve web content for search ranking: keyword placement, title tags, meta descriptions, heading hierarchy, and internal link suggestions."
+  },
+  {
+   "name": "naver-blog-post",
+   "desc": "네이버 블로그에 맞는 글을 작성합니다. 검색 노출용 제목, 소제목, 문단 길이, 해시태그, 도입부를 한국 독자 기준으로 구성합니다."
+  },
+  {
+   "name": "medical-ad-compliance",
+   "desc": "Review health and medical marketing copy for regulatory compliance: flags exaggerated claims, guaranteed-outcome wording, before/after testimonials, and unverified efficacy statements."
+  },
+  {
+   "name": "proofread-korean",
+   "desc": "Proofread Korean text for spelling, spacing (띄어쓰기), grammar, and awkward phrasing. Keeps the author's tone while fixing errors."
+  },
+  {
+   "name": "plain-language-rewriter",
+   "desc": "Rewrite complex or technical text into plain language for a general audience. Reduces jargon, shortens sentences, and explains terms inline."
+  },
+  {
+   "name": "clinic-sns-content",
+   "desc": "Plan and write social media posts for a small clinic: Instagram captions, carousel outlines, short video scripts, and monthly content calendars."
+  },
+  {
+   "name": "herbal-medicine-reference",
+   "desc": "Look up traditional herbal formulas and individual herbs: composition, indications, contraindications, and reported herb-drug interactions, with literature references."
+  },
+  {
+   "name": "clinical-case-writer",
+   "desc": "Turn clinic notes into a structured case report following CARE guidelines, with de-identified patient details, timeline, outcomes, and discussion."
+  },
+  {
+   "name": "consent-form-drafter",
+   "desc": "Draft informed consent forms and treatment explanation sheets for procedures such as acupuncture, cupping, and herbal prescriptions, including risks and patient rights."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "General-purpose Korean-English translation with natural phrasing. Handles emails, web pages, and short documents in either direction."
+  },
+  {
+   "name": "image-prompt-helper",
+   "desc": "Write prompts for image generation tools and suggest layouts for illustrations, such as acupuncture point diagrams or infographics for handouts."
+  },
+  {
+   "name": "tech-ko",
+   "desc": "Review and revise Korean technical and professional writing for consistent terminology, correct 한자어 usage, and clear structure."
+  }
+ ],
+ "cases": [
+  {
+   "q": "다음 주부터 부항 치료 받는 분들께 드릴 안내문 한 장 만들어줘. 치료 후에 샤워 언제 해도 되는지, 자국 얼마나 가는지 쉽게 써서.",
+   "want": [
+    "환자-안내문-작성",
+    "patient-handout"
+   ]
+  },
+  {
+   "q": "이 영어 초록 한국어로 번역해줘. 요통 환자 대상 침 치료 RCT인데 용어는 학술지 스타일로 부탁해",
+   "want": [
+    "academic-translator",
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "초록이 250단어 넘는다고 리젝 코멘트 받았어요. 200단어로 줄이면서 Methods랑 Results 구조 살려주세요",
+   "want": [
+    "abstract-structurer",
+    "논문-초록-교정"
+   ]
+  },
+  {
+   "q": "블로그에 올릴 글 써야 하는데 요즘 환절기에 비염 심한 분들 많아서 그 얘기로 하고 싶어. 네이버에서 잘 보이게",
+   "want": [
+    "naver-blog-post",
+    "blog-writer",
+    "seo-optimizer"
+   ]
+  },
+  {
+   "q": "방금 쓴 블로그 글인데 '완치 보장' 같은 표현 괜찮은지 봐줘. 의료광고 걸릴까봐 걱정이라",
+   "want": [
+    "medical-ad-compliance"
+   ]
+  },
+  {
+   "q": "한약 처음 드시는 환자분들이 자꾸 식후에 먹어야 하는지 물어보셔서 복용 카드로 만들어 놓으려고. 보관법이랑 피해야 할 음식도 같이",
+   "want": [
+    "한약-복용-안내",
+    "환자-안내문-작성"
+   ]
+  },
+  {
+   "q": "갈근탕이랑 같이 먹으면 안 되는 양약 있는지 자료 좀 찾아봐줘",
+   "want": [
+    "herbal-medicine-reference",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "최근 5년간 만성 요통 침 치료 체계적 문헌고찰 논문 몇 개만 뽑아줘. PMID도 같이",
+   "want": [
+    "pubmed-search"
+   ]
+  },
+  {
+   "q": "참고문헌 20개 정도 되는데 Vancouver 형식으로 통일해줘. DOI 맞는지도 확인해주고",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "이 논문 요약해서 대상자 수랑 결과, 한계점만 표로 정리해줄 수 있어?",
+   "want": [
+    "evidence-summarizer"
+   ]
+  },
+  {
+   "q": "뜸 시술 동의서 양식이 필요해요. 화상 위험 같은 것도 들어가게 해서 환자 서명받을 수 있게",
+   "want": [
+    "consent-form-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "안내문 초안 썼는데 너무 딱딱한 것 같아. 할머니들도 읽기 편하게 바꿔줘",
+   "want": [
+    "plain-language-rewriter",
+    "환자-안내문-작성",
+    "patient-handout"
+   ]
+  },
+  {
+   "q": "인스타에 올릴 한 달치 게시물 계획 짜줘. 겨울철 냉증이랑 수족냉증 위주로",
+   "want": [
+    "clinic-sns-content"
+   ]
+  },
+  {
+   "q": "치료 잘 된 환자 케이스를 학회에 발표하려는데 환자 정보는 빼고 경과를 정리해줘야 해",
+   "want": [
+    "clinical-case-writer"
+   ]
+  },
+  {
+   "q": "이 글 맞춤법이랑 띄어쓰기 한번 봐줘",
+   "want": [
+    "proofread-korean"
+   ]
+  },
+  {
+   "q": "학회 발표용 슬라이드 15장 정도로 만들어야 하는데, 내용은 지난번 쓴 논문 기준으로",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "이 PDF 논문에서 방법 부분만 뽑아서 한글로 옮겨주세요",
+   "want": [
+    "pdf",
+    "academic-translator"
+   ]
+  },
+  {
+   "q": "환자 내원 통계 엑셀로 월별 정리하고 그래프도 넣어줘",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "침 놓는 혈자리 그림이랑 같이 넣을 설명 이미지 만들고 싶은데 프롬프트 어떻게 쓰면 좋을까",
+   "want": [
+    "image-prompt-helper"
+   ]
+  },
+  {
+   "q": "영문 초록 시제가 섞여 있는 거 같은데 고쳐주세요. 저널 규정은 Background부터 Conclusion까지예요",
+   "want": [
+    "논문-초록-교정",
+    "abstract-structurer"
+   ]
+  },
+  {
+   "q": "한방 치료가 양방이랑 병행했을 때 효과가 어떤지 근거 모아서 보고서로 정리해줘",
+   "want": [
+    "deep-research",
+    "evidence-summarizer"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹을까? 진료 끝나고 가볍게 먹고 싶은데",
+  "소화 안 될 때 따뜻한 물 마시는 게 좋은지 원래 그런 거야?",
+  "입동이 지났는데 올해는 언제부터 본격적으로 추워진대?",
+  "방금 보낸 안내문 환자분이 잘 읽었다고 하셨어. 고마워",
+  "PubMed가 어느 나라에서 운영하는 사이트였죠?",
+  "요즘 블로그 하는 한의원들 진짜 많더라. 다들 부지런해",
+  "논문 초록 쓰는 게 왜 이렇게 힘든지 모르겠어 ㅎㅎ",
+  "참 수고했어. 오늘은 여기까지 하자",
+  "한약 달이는 기계 하나 새로 사려는데 요즘 가격대가 어떻게 돼?",
+  "PDF 파일 열면 자꾸 느려지는데 컴퓨터 탓인가?"
+ ]
+}

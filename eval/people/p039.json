@@ -1,0 +1,295 @@
+{
+ "who": "내과 전문의 개원의 40대. 진료 기록 요약과 환자 설명문 작성, 최신 가이드라인 확인",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and analyze Word documents (.docx) including tracked changes, comments, headers and formatting. Use when producing letters, reports, or templates as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and fill PDF files. Use for any task involving PDF documents such as forms, scanned reports, or papers."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and manipulate Excel spreadsheets with formulas, pivot tables, formatting and charts. Use for tabular data analysis and exports."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source, citation-backed research on a topic and produce a structured report with source verification."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Search PubMed/MEDLINE for biomedical literature using MeSH terms and filters, returning abstracts, PMIDs and publication metadata."
+  },
+  {
+   "name": "clinical-guideline-lookup",
+   "desc": "Find and summarize current clinical practice guidelines (e.g. ADA, KDIGO, ESC, ACC/AHA, 대한당뇨병학회) with recommendation class and evidence level."
+  },
+  {
+   "name": "soap-note-writer",
+   "desc": "Turn raw visit dictation or bullet notes into a structured SOAP progress note (Subjective, Objective, Assessment, Plan) for outpatient encounters."
+  },
+  {
+   "name": "patient-education-handout",
+   "desc": "Draft plain-language patient education materials at a 6th-8th grade reading level, covering diagnosis, medication, lifestyle, and warning signs."
+  },
+  {
+   "name": "환자-설명문-작성",
+   "desc": "진료 내용과 검사 결과를 환자가 이해하기 쉬운 한국어 설명문으로 바꿔 줍니다. 용어는 쉬운 말로 풀고 생활 수칙과 재방문 시점을 포함합니다."
+  },
+  {
+   "name": "chart-summarizer",
+   "desc": "Summarize longitudinal medical records into a concise timeline of problems, medications, labs, and key events for handoff or referral."
+  },
+  {
+   "name": "referral-letter",
+   "desc": "Write professional referral and consultation request letters (진료의뢰서) to specialists with relevant history and the clinical question."
+  },
+  {
+   "name": "lab-result-interpreter",
+   "desc": "Interpret lab panels (CBC, LFT, lipid, HbA1c, renal, thyroid) against reference ranges, flag abnormal trends, and suggest follow-up tests."
+  },
+  {
+   "name": "drug-interaction-check",
+   "desc": "Check drug-drug and drug-condition interactions, renal dose adjustments, and Beers criteria for polypharmacy patients."
+  },
+  {
+   "name": "icd-coding-helper",
+   "desc": "Suggest ICD-10 and KCD-8 diagnosis codes from clinical descriptions, with notes on specificity and common coding pitfalls."
+  },
+  {
+   "name": "건강보험-청구-점검",
+   "desc": "건강보험 심사평가원 청구 전 상병명, 처방, 급여 기준을 점검하고 삭감 위험이 있는 항목을 알려 줍니다."
+  },
+  {
+   "name": "medical-literature-appraisal",
+   "desc": "Critically appraise a clinical trial or meta-analysis: study design, bias, effect size, NNT, and applicability to practice."
+  },
+  {
+   "name": "clinic-ops-dashboard",
+   "desc": "Analyze clinic visit volume, revenue, no-show rate, and chronic-disease follow-up rates from exported data to find operational trends."
+  },
+  {
+   "name": "cme-lecture-slides",
+   "desc": "Prepare CME or in-clinic lecture slides on a medical topic with key points, evidence tables, and references."
+  },
+  {
+   "name": "translate-medical",
+   "desc": "Translate medical text between Korean and English preserving terminology, with a glossary of standard drug and disease names."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft concise professional emails and replies for colleagues, vendors, and institutions."
+  },
+  {
+   "name": "informed-consent-form",
+   "desc": "Generate procedure and treatment informed-consent documents (동의서) with risks, benefits, and alternatives explained clearly."
+  },
+  {
+   "name": "diabetes-hypertension-care-plan",
+   "desc": "Build chronic disease management plans for diabetes, hypertension and dyslipidemia, with target goals, monitoring schedule, and medication escalation steps."
+  },
+  {
+   "name": "vaccination-schedule",
+   "desc": "Provide adult vaccination recommendations (influenza, pneumococcal, zoster, Tdap, COVID-19) based on age and comorbidities, following KDCA guidance."
+  },
+  {
+   "name": "health-blog-writer",
+   "desc": "Write accurate, readable health columns and blog posts for a clinic website, with SEO headings and medical disclaimers."
+  },
+  {
+   "name": "web-fetch-summarize",
+   "desc": "Fetch a web page or article by URL and summarize the main points."
+  }
+ ],
+ "cases": [
+  {
+   "q": "오늘 본 당뇨 환자 메모 대충 적어놨는데 이거 차트용으로 정리 좀 해줘",
+   "want": [
+    "soap-note-writer"
+   ]
+  },
+  {
+   "q": "ADA 2026 스탠다드 케어 새로 나왔다던데 우리 외래에 바뀌는 거 있어?",
+   "want": [
+    "clinical-guideline-lookup",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "HbA1c 8.2에 eGFR 48인 65세 환자, 혈당약 뭘 더 얹을지 근거 있는 자료 찾아줘",
+   "want": [
+    "clinical-guideline-lookup",
+    "pubmed-search"
+   ]
+  },
+  {
+   "q": "이 환자분한테 약 바꾼 이유랑 조심할 점을 집에서 읽으실 수 있게 쉬운 말로 써주세요",
+   "want": [
+    "환자-설명문-작성",
+    "patient-education-handout"
+   ]
+  },
+  {
+   "q": "신경과 보내야 하는데 어지럼증 3개월 병력 넣어서 의뢰서 하나 만들어줘",
+   "want": [
+    "referral-letter"
+   ]
+  },
+  {
+   "q": "와파린 먹는 분인데 항생제 처방해도 되나? 상호작용 확인해줘",
+   "want": [
+    "drug-interaction-check"
+   ]
+  },
+  {
+   "q": "SGLT2 inhibitor 심부전 outcome 메타분석 나온 거 신뢰할 만한지 봐줘",
+   "want": [
+    "medical-literature-appraisal",
+    "pubmed-search"
+   ]
+  },
+  {
+   "q": "이 환자 지난 2년치 기록이 너무 길어서 상급병원 전원 때 한 장으로 요약하고 싶어",
+   "want": [
+    "chart-summarizer"
+   ]
+  },
+  {
+   "q": "갑상선 TSH 6.1, free T4 정상인데 이거 어떻게 해석하고 재검 언제 하는 게 맞아?",
+   "want": [
+    "lab-result-interpreter"
+   ]
+  },
+  {
+   "q": "다음 주 의사회 세미나에서 고혈압 새 가이드라인 20분 발표해야 해서 자료 만들어야 해",
+   "want": [
+    "cme-lecture-slides",
+    "pptx"
+   ]
+  },
+  {
+   "q": "지난달 삭감 맞은 청구건들 왜 그런지 점검해줘. 상병명이 안 맞는 것 같아",
+   "want": [
+    "건강보험-청구-점검",
+    "icd-coding-helper"
+   ]
+  },
+  {
+   "q": "만성 신장병 3기에 당뇨 동반 상병코드 뭐로 잡아야 돼?",
+   "want": [
+    "icd-coding-helper"
+   ]
+  },
+  {
+   "q": "내시경 동의서 양식 새로 만들어야 돼. 용종 절제 포함해서",
+   "want": [
+    "informed-consent-form",
+    "docx"
+   ]
+  },
+  {
+   "q": "독감이랑 폐렴구균 맞춰야 하는 65세 이상 환자 안내문에 넣을 접종 일정 정리해줘",
+   "want": [
+    "vaccination-schedule",
+    "patient-education-handout"
+   ]
+  },
+  {
+   "q": "엑셀로 뽑은 지난 6개월 환자 수 데이터인데 노쇼 늘었는지 한번 봐줘",
+   "want": [
+    "clinic-ops-dashboard",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "병원 홈페이지에 올릴 겨울철 혈압 관리 칼럼 하나 써줘, 너무 딱딱하지 않게",
+   "want": [
+    "health-blog-writer"
+   ]
+  },
+  {
+   "q": "이 PDF 논문 초록이랑 결론만 뽑아줘",
+   "want": [
+    "pdf",
+    "medical-literature-appraisal"
+   ]
+  },
+  {
+   "q": "고혈압 당뇨 같이 있는 55세 남자 혈압 목표랑 약 단계 올리는 순서 정리해줘",
+   "want": [
+    "diabetes-hypertension-care-plan",
+    "clinical-guideline-lookup"
+   ]
+  },
+  {
+   "q": "이 영문 case report 한국어로 옮겨줘. 약 이름은 국내 표기로",
+   "want": [
+    "translate-medical"
+   ]
+  },
+  {
+   "q": "스타틴 장기복용 시 당뇨 위험 증가에 대해 최근 5년 논문 찾아서 정리해줘",
+   "want": [
+    "pubmed-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹을까 ㅋㅋ 오늘 환자 많아서 정신이 없네",
+   "want": []
+  },
+  {
+   "q": "대한민국 의사 면허 갱신 주기가 따로 있었나?",
+   "want": []
+  },
+  {
+   "q": "오전에 차트 정리하다가 눈이 너무 아프다. 안약 추천 좀",
+   "want": []
+  },
+  {
+   "q": "아 오늘 진짜 피곤하다 주말에 뭐하지",
+   "want": []
+  },
+  {
+   "q": "PDF 파일이 자꾸 안 열리는데 컴퓨터가 고장난 건가?",
+   "want": []
+  },
+  {
+   "q": "엑셀 단축키 중에 셀 병합 뭐였지? 급하게 아내 가계부 도와주는 중",
+   "want": []
+  },
+  {
+   "q": "아들 학교 발표 슬라이드 폰트 어떤 게 예뻐 보여?",
+   "want": []
+  },
+  {
+   "q": "요즘 독감 유행이 예년보다 빠른 편이야?",
+   "want": []
+  },
+  {
+   "q": "이메일 비밀번호 까먹었는데 구글 계정 복구하는 방법 알려줘",
+   "want": []
+  },
+  {
+   "q": "에세이 쓰는 취미 있는데 제목 좀 지어줘, 주제는 개원 5년차 회고",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을까 ㅋㅋ 오늘 환자 많아서 정신이 없네",
+  "대한민국 의사 면허 갱신 주기가 따로 있었나?",
+  "오전에 차트 정리하다가 눈이 너무 아프다. 안약 추천 좀",
+  "아 오늘 진짜 피곤하다 주말에 뭐하지",
+  "PDF 파일이 자꾸 안 열리는데 컴퓨터가 고장난 건가?",
+  "엑셀 단축키 중에 셀 병합 뭐였지? 급하게 아내 가계부 도와주는 중",
+  "아들 학교 발표 슬라이드 폰트 어떤 게 예뻐 보여?",
+  "요즘 독감 유행이 예년보다 빠른 편이야?",
+  "이메일 비밀번호 까먹었는데 구글 계정 복구하는 방법 알려줘",
+  "에세이 쓰는 취미 있는데 제목 좀 지어줘, 주제는 개원 5년차 회고"
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "who": "Law student in Sydney; uses Claude to outline cases, quiz on contract law and critique moot arguments",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents with headings, tables, footnotes, tracked changes and comments. Use when drafting or revising .docx files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split and annotate PDF files. Use for any task involving PDF documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and consistent styling."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic, gather sources, cross-check claims and produce a cited report."
+  },
+  {
+   "name": "case-brief",
+   "desc": "Turn a judgment into a structured case brief: material facts, procedural history, issues, ratio decidendi, obiter dicta and orders."
+  },
+  {
+   "name": "case-digest-ratio",
+   "desc": "Extract the ratio and key reasoning from long judgments and summarise majority and minority opinions, including dissents in High Court decisions."
+  },
+  {
+   "name": "irac-analyzer",
+   "desc": "Break a fact scenario into Issue, Rule, Application and Conclusion. Checks each step for gaps and unsupported leaps."
+  },
+  {
+   "name": "problem-question-coach",
+   "desc": "Guide students through law problem questions with issue spotting, structure and marking-style feedback on answers."
+  },
+  {
+   "name": "contract-law-quiz",
+   "desc": "Quiz on contract law doctrines: formation, consideration, estoppel, terms, misrepresentation, unconscionability, discharge and remedies. Gives graded feedback and explanations."
+  },
+  {
+   "name": "flashcard-maker",
+   "desc": "Generate spaced-repetition flashcards from notes or readings and export them as Anki-compatible decks."
+  },
+  {
+   "name": "exam-prep-planner",
+   "desc": "Build a revision timetable working back from exam dates, with topic priorities, past paper practice and rest days."
+  },
+  {
+   "name": "moot-argument-critic",
+   "desc": "Critique oral submissions and written outlines for moots: structure, roadmap, handling of bench questions, rebuttal and use of authority."
+  },
+  {
+   "name": "moot-bench-simulator",
+   "desc": "Role-play a judge or bench panel and fire difficult questions at counsel while you practise your submissions."
+  },
+  {
+   "name": "legal-citation-aglc",
+   "desc": "Format and check citations to the Australian Guide to Legal Citation (AGLC4): cases, legislation, journal articles, books and pinpoint references."
+  },
+  {
+   "name": "austlii-research",
+   "desc": "Find Australian cases and legislation via AustLII and similar sources, and trace how a case has been considered and followed."
+  },
+  {
+   "name": "statute-interpreter",
+   "desc": "Work through statutory interpretation: text, context and purpose, Acts Interpretation Act provisions and extrinsic materials."
+  },
+  {
+   "name": "legal-essay-editor",
+   "desc": "Edit law essays and assignments for argument, clarity, word count and footnote consistency. Suggests structural changes."
+  },
+  {
+   "name": "legal-memo-writer",
+   "desc": "Draft legal memoranda and advice letters in a clear format: question presented, brief answer, analysis and recommendation."
+  },
+  {
+   "name": "constitutional-law-explainer",
+   "desc": "Explain Australian constitutional law topics such as s 51 powers, implied freedoms, separation of powers and Commonwealth-State relations."
+  },
+  {
+   "name": "torts-negligence-helper",
+   "desc": "Step through negligence: duty of care, breach, causation, remoteness, defences and the Civil Liability Act (NSW)."
+  },
+  {
+   "name": "lecture-note-summarizer",
+   "desc": "Condense lecture transcripts, slides and readings into organised study notes with headings and key terms."
+  },
+  {
+   "name": "clerkship-application-helper",
+   "desc": "Draft and polish cover letters, résumés and interview answers for clerkships and graduate law firm applications."
+  },
+  {
+   "name": "plain-english-rewriter",
+   "desc": "Rewrite dense legal or academic text in plain English while keeping meaning, and explain jargon."
+  },
+  {
+   "name": "citation-manager",
+   "desc": "Organise references, check bibliographies and deduplicate sources across documents."
+  },
+  {
+   "name": "calendar-scheduler",
+   "desc": "Plan study sessions and deadlines, add events and find free blocks in a weekly timetable."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you quiz me on consideration and promissory estoppel, i have a contracts exam on friday",
+   "want": [
+    "contract-law-quiz"
+   ]
+  },
+  {
+   "q": "i've pasted Mabo (No 2) below, need a brief w/ facts issues ratio and obiter",
+   "want": [
+    "case-brief",
+    "case-digest-ratio"
+   ]
+  },
+  {
+   "q": "ok here's my 10 min submission for the moot on appeal, tell me where it's weak and whether my roadmap makes sense",
+   "want": [
+    "moot-argument-critic"
+   ]
+  },
+  {
+   "q": "pretend ur the judge and keep interrupting me while i run through my argument on s 18 ACL",
+   "want": [
+    "moot-bench-simulator"
+   ]
+  },
+  {
+   "q": "fix my footnotes pls, think some are not in aglc format esp the cth legislation ones",
+   "want": [
+    "legal-citation-aglc"
+   ]
+  },
+  {
+   "q": "Alice sold her car to Bob after emailing him a price, Bob replied 'ok but can I pay in 2 weeks'. was there a contract? do irac",
+   "want": [
+    "irac-analyzer",
+    "problem-question-coach"
+   ]
+  },
+  {
+   "q": "I have 6 weeks until finals and 5 subjects, make me a study schedule that actually works",
+   "want": [
+    "exam-prep-planner",
+    "calendar-scheduler"
+   ]
+  },
+  {
+   "q": "turn my torts notes into anki cards",
+   "want": [
+    "flashcard-maker"
+   ]
+  },
+  {
+   "q": "found a case Carlill v Carbolic and want to know which later Australian cases have applied or distinguished it",
+   "want": [
+    "austlii-research"
+   ]
+  },
+  {
+   "q": "explain the Engineers case and why it matters for s 51, i keep getting lost in the reasoning",
+   "want": [
+    "constitutional-law-explainer"
+   ]
+  },
+  {
+   "q": "my 2500 word essay on unconscionable conduct is at 3100, where should i cut",
+   "want": [
+    "legal-essay-editor"
+   ]
+  },
+  {
+   "q": "how do i work out if the word 'vehicle' in this Act includes a bicycle",
+   "want": [
+    "statute-interpreter"
+   ]
+  },
+  {
+   "q": "summarise this week's 90 slide lecture on equity and trusts into something i can revise from",
+   "want": [
+    "lecture-note-summarizer",
+    "pptx"
+   ]
+  },
+  {
+   "q": "need a cover letter for the Allens vacation clerkship, applications close next week",
+   "want": [
+    "clerkship-application-helper",
+    "docx"
+   ]
+  },
+  {
+   "q": "pedestrian was hit by a cyclist on a shared path, walk me through whether there's a duty and breach under the CLA",
+   "want": [
+    "torts-negligence-helper",
+    "irac-analyzer"
+   ]
+  },
+  {
+   "q": "this paragraph from the judgment makes no sense to me, can you say it in normal words",
+   "want": [
+    "plain-english-rewriter"
+   ]
+  },
+  {
+   "q": "write up an advice memo for my clinic supervisor on whether our client can terminate for repudiation",
+   "want": [
+    "legal-memo-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "can you pull the text out of this 60 page PDF of the reading and give me the key bits",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "i want a deep dive on how courts in common law countries treat penalty clauses, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "put my study hours for each unit into a table and chart how many i did each week",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "no need to go deep, just check my reference list for dupes and missing authors",
+   "want": [
+    "citation-manager"
+   ]
+  }
+ ],
+ "nothing": [
+  "whats the capital of new south wales again, blanking",
+  "lol that tutorial was brutal, my brain is cooked",
+  "ok thanks that makes sense",
+  "what time does the law library at usyd close on sundays",
+  "I think my contract with my landlord is up in march, is that normal for a lease length in sydney?",
+  "can you recommend a good coffee place near Town Hall station",
+  "my flatmate keeps eating my food, how do i bring it up without being weird",
+  "just finished my case notes for the week, feeling pretty good about it",
+  "how do you spell 'ratio decidendi' lol i always get the second word wrong",
+  "is it worth taking a quiz night off to study or nah"
+ ]
+}

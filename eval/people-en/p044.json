@@ -1,0 +1,247 @@
+{
+ "who": "Internal medicine resident in Ottawa; uses Claude for differential diagnosis practice, journal club summaries and presentation outlines",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, tracked changes and comments. Use when the user wants a Word file as output."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split and annotate PDF files. Use when the user provides or wants a PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes, images and charts. Use when the user wants a .pptx deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot-style summaries and charts. Use for tabular data in .xlsx or .csv files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-step web research process across many sources and produce a cited report. Use for open-ended questions that need broad literature and source gathering."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Search PubMed and MEDLINE with MeSH terms and boolean filters, returning titles, abstracts, PMIDs and publication types. Use to find primary studies, reviews and guidelines on a clinical topic."
+  },
+  {
+   "name": "journal-club-summary",
+   "desc": "Turn a research article into a structured journal club summary covering the question, design, population, results, strengths, limitations and take-home points. Works from a PDF, DOI or pasted text."
+  },
+  {
+   "name": "critical-appraisal",
+   "desc": "Appraise a clinical study using CONSORT, STROBE, QUADAS-2 or Cochrane risk-of-bias frameworks. Flags bias, confounding, selection issues, and statistical problems such as underpowered trials or surrogate endpoints."
+  },
+  {
+   "name": "differential-diagnosis",
+   "desc": "Generate a ranked differential diagnosis from a clinical vignette using a systematic, problem-based approach. Lists must-not-miss diagnoses, supporting and opposing features, and next diagnostic steps."
+  },
+  {
+   "name": "case-presentation",
+   "desc": "Structure a clinical case into an oral presentation or write-up: HPI, PMH, exam, investigations, assessment and plan. Supports one-liner, SOAP and ward-round formats."
+  },
+  {
+   "name": "clinical-reasoning-coach",
+   "desc": "Quiz the user Socratically on a clinical case, probing illness scripts, pretest probability, cognitive biases and anchoring. Gives feedback on the reasoning process rather than just the answer."
+  },
+  {
+   "name": "usmle-style-questions",
+   "desc": "Write and grade board-style multiple-choice questions with vignettes, distractors and explanations. Suited to Royal College and MCCQE-style exam practice in internal medicine."
+  },
+  {
+   "name": "guideline-lookup",
+   "desc": "Find and summarise current clinical practice guidelines such as those from Canadian societies, ACC/AHA, KDIGO, GOLD, IDSA and ADA. Reports the recommendation, strength and evidence grade."
+  },
+  {
+   "name": "drug-interactions",
+   "desc": "Check drug-drug interactions, renal and hepatic dose adjustments, and common adverse effects for a medication list. Highlights QT prolongation, serotonin syndrome and anticoagulant interactions."
+  },
+  {
+   "name": "lab-interpretation",
+   "desc": "Interpret lab panels and results: ABGs, anion gap, electrolytes, LFT patterns, CBC, coagulation studies and troponin trends. Walks through the reasoning step by step."
+  },
+  {
+   "name": "ecg-interpreter",
+   "desc": "Walk through ECG interpretation systematically covering rate, rhythm, axis, intervals, ST changes and conduction blocks. Describes findings from a written description or image."
+  },
+  {
+   "name": "medical-calculators",
+   "desc": "Compute clinical scores and formulas: Wells, CURB-65, CHA2DS2-VASc, HAS-BLED, MELD-Na, eGFR, corrected calcium and sodium. Shows the inputs and the interpretation."
+  },
+  {
+   "name": "evidence-synthesis",
+   "desc": "Combine several studies into a short evidence summary with effect sizes, confidence intervals, NNT and an overall certainty rating. Useful for answering a focused clinical question."
+  },
+  {
+   "name": "biostats-helper",
+   "desc": "Explain and calculate sensitivity, specificity, likelihood ratios, hazard ratios, confidence intervals and p-values. Helps decide which statistical test fits a study design."
+  },
+  {
+   "name": "citation-formatter",
+   "desc": "Format references in Vancouver, AMA or APA style and convert between formats. Verifies DOIs and fills in missing fields."
+  },
+  {
+   "name": "slide-outline",
+   "desc": "Draft a talk outline for grand rounds, morning report or teaching sessions, with a slide-by-slide structure, learning objectives and timing. Produces outline text before any deck is built."
+  },
+  {
+   "name": "anki-cards",
+   "desc": "Turn notes, guidelines or articles into spaced-repetition flashcards, including cloze deletions, for Anki. Exports as CSV or a tab-separated text file."
+  },
+  {
+   "name": "med-ed:teaching-pearls",
+   "desc": "Distil a topic into concise clinical teaching pearls and mnemonics for juniors and students. Offers a one-page handout format."
+  },
+  {
+   "name": "discharge-summary",
+   "desc": "Draft a discharge summary or consult letter from admission notes, with hospital course, medication reconciliation and follow-up items. Written in plain clinical prose."
+  },
+  {
+   "name": "patient-education",
+   "desc": "Rewrite medical explanations in plain language at a grade 6-8 reading level for patients and families. Offers English and French versions."
+  },
+  {
+   "name": "research-writing",
+   "desc": "Help draft abstracts, case reports and quality improvement project write-ups for conferences and journals. Follows CARE and SQUIRE reporting guidance."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you do a journal club summary of this NEJM paper on SGLT2 in HFpEF? pdf attached",
+   "want": [
+    "journal-club-summary",
+    "pdf"
+   ]
+  },
+  {
+   "q": "55M with 2 days of pleuritic chest pain, mild SOB, recent long flight, trop neg. give me a differential and what you'd do next",
+   "want": [
+    "differential-diagnosis"
+   ]
+  },
+  {
+   "q": "i'm presenting at grand rounds on hyponatremia next thursday, need a 40 min structure with objectives",
+   "want": [
+    "slide-outline"
+   ]
+  },
+  {
+   "q": "pH 7.21, pCO2 28, HCO3 11, Na 138, Cl 100. whats going on",
+   "want": [
+    "lab-interpretation"
+   ]
+  },
+  {
+   "q": "quiz me on this case, dont tell me the diagnosis yet. 68F with fatigue, macrocytic anemia and neuropathy",
+   "want": [
+    "clinical-reasoning-coach"
+   ]
+  },
+  {
+   "q": "what does the 2023 ACC/AHA guideline say about anticoagulation in AF with CKD 4",
+   "want": [
+    "guideline-lookup"
+   ]
+  },
+  {
+   "q": "find me RCTs on colchicine after MI from the last 5 years",
+   "want": [
+    "pubmed-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "is this trial any good? they used a surrogate endpoint and lost like 20% to follow up",
+   "want": [
+    "critical-appraisal"
+   ]
+  },
+  {
+   "q": "make the flashcards from my notes on DKA management, cloze style",
+   "want": [
+    "anki-cards"
+   ]
+  },
+  {
+   "q": "patient is on warfarin, amiodarone and just got started on clarithromycin for CAP. should i worry",
+   "want": [
+    "drug-interactions"
+   ]
+  },
+  {
+   "q": "calc CHA2DS2-VASc: 74F, HTN, DM2, prior TIA",
+   "want": [
+    "medical-calculators"
+   ]
+  },
+  {
+   "q": "need to write up this weird case of hypercalcemia as a case report for the resident research day",
+   "want": [
+    "research-writing"
+   ]
+  },
+  {
+   "q": "turn these 6 references into vancouver style please",
+   "want": [
+    "citation-formatter"
+   ]
+  },
+  {
+   "q": "got a new admission at 3am, 82M, delirium, UTI on UA, hx dementia. help me structure my presentation for morning handover",
+   "want": [
+    "case-presentation"
+   ]
+  },
+  {
+   "q": "if sens is 90% and spec is 80% and prevalence 10%, whats the PPV",
+   "want": [
+    "biostats-helper"
+   ]
+  },
+  {
+   "q": "write me 10 board style questions on adrenal disorders with explanations",
+   "want": [
+    "usmle-style-questions"
+   ]
+  },
+  {
+   "q": "can you put the outline into an actual deck with speaker notes",
+   "want": [
+    "pptx",
+    "slide-outline"
+   ]
+  },
+  {
+   "q": "this pt with new LBBB and SOB, ecg description: sinus 95, PR 180, QRS 150, ST depression V1-V3, what am i missing",
+   "want": [
+    "ecg-interpreter"
+   ]
+  },
+  {
+   "q": "can you explain heart failure to a patient's daughter in simple terms, she is French speaking",
+   "want": [
+    "patient-education"
+   ]
+  },
+  {
+   "q": "compare the evidence for rate vs rhythm control in new AF and give me NNT if possible",
+   "want": [
+    "evidence-synthesis",
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "thanks that was helpful, im heading to call now",
+  "what time zone is Ottawa in again",
+  "ugh my pager went off 12 times this shift",
+  "what's a good lunch near the Civic campus that isn't the cafeteria",
+  "i need coffee, the differential for my energy level today is just caffeine deficiency",
+  "whats the difference between a bagel and a pita lol",
+  "remind me what year the Rideau Canal skateway opened",
+  "my journal club is tomorrow and i have not even slept, send help",
+  "how do you spell diarrhea in british english",
+  "can you recommend a good podcast for the commute, nothing medical"
+ ]
+}

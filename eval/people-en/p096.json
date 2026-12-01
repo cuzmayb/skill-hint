@@ -1,0 +1,289 @@
+{
+ "who": "Grant writer for an environmental nonprofit in Nairobi; uses Claude to adapt proposals to funder guidelines and build logframes",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including tracked changes, comments, tables, headers and footers. Use when a deliverable needs to be a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text and tables from, merge, split, and fill PDF files. Use when working with PDF documents such as funder guidelines or signed forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, and charts. Use for slide decks and pitch presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot tables, and charts. Use for budgets, trackers, and data analysis in .xlsx files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use for landscape scans, background reviews, and evidence gathering."
+  },
+  {
+   "name": "logframe-builder",
+   "desc": "Build logical frameworks (logframes) with goal, outcomes, outputs, activities, indicators, means of verification, and assumptions. Checks vertical and horizontal logic and flags weak indicators."
+  },
+  {
+   "name": "theory-of-change",
+   "desc": "Draft a theory of change with pathways, preconditions, assumptions, and a narrative and diagram. Helps connect project activities to long-term impact."
+  },
+  {
+   "name": "funder-guidelines-parser",
+   "desc": "Parse a funder's call for proposals or application guidelines into a checklist of requirements, eligibility rules, page and word limits, required annexes, and deadlines."
+  },
+  {
+   "name": "proposal-adapter",
+   "desc": "Adapt an existing grant proposal to a new funder's template, language, and priorities. Reorders sections, trims to word limits, and aligns terminology."
+  },
+  {
+   "name": "grant-budget-builder",
+   "desc": "Build donor-compliant grant budgets with cost categories, unit costs, indirect cost rates, currency conversion, and a budget narrative. Flags ineligible costs."
+  },
+  {
+   "name": "concept-note-writer",
+   "desc": "Write short concept notes (2-3 pages) for pre-proposal stages, covering problem, approach, results, partners, and indicative budget."
+  },
+  {
+   "name": "me-plan",
+   "desc": "Create monitoring, evaluation, and learning (MEL) plans with indicator reference sheets, data collection methods, baselines, targets, and reporting schedules."
+  },
+  {
+   "name": "indicator-bank",
+   "desc": "Suggest standard, SMART indicators for climate, conservation, livelihoods, and gender outcomes, with definitions, disaggregation, and data sources."
+  },
+  {
+   "name": "donor-report-writer",
+   "desc": "Draft narrative and financial progress reports for donors, pulling from indicator data and activity logs into the funder's reporting format."
+  },
+  {
+   "name": "funder-research",
+   "desc": "Research potential funders and foundations, their priorities, past grants, typical award sizes, and application windows. Produces a prospect list with fit notes."
+  },
+  {
+   "name": "climate-finance-guide",
+   "desc": "Explain climate finance mechanisms and funder requirements such as Green Climate Fund, Adaptation Fund, GEF, and bilateral donors, including accreditation, co-financing, and results frameworks."
+  },
+  {
+   "name": "gender-inclusion-check",
+   "desc": "Review a proposal or logframe for gender, youth, and disability inclusion (GESI), and suggest sex-disaggregated indicators and safeguards language."
+  },
+  {
+   "name": "safeguards-risk-register",
+   "desc": "Build a risk and safeguards register covering environmental and social risks, do-no-harm, mitigation measures, and owners, aligned to donor policies."
+  },
+  {
+   "name": "stakeholder-mapping",
+   "desc": "Map stakeholders by interest and influence, such as county governments, community conservancies, and local CBOs, and draft an engagement plan."
+  },
+  {
+   "name": "gis-map-brief",
+   "desc": "Plan and describe project area maps, land cover change, and spatial indicators from GIS or remote sensing data, and write captions for proposal figures."
+  },
+  {
+   "name": "swahili-translate",
+   "desc": "Translate and localise project documents between English and Swahili, keeping technical terms consistent for community-facing materials."
+  },
+  {
+   "name": "proofread-edit",
+   "desc": "Edit prose for clarity, concision, grammar, and plain English, and cut text to meet word limits while keeping meaning."
+  },
+  {
+   "name": "data-cleaning",
+   "desc": "Clean and reshape survey and monitoring data from CSV or Excel, handle duplicates and missing values, and compute summary statistics. Useful for KoBo and ODK exports."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn meeting transcripts or rough notes into minutes with decisions, action items, owners, and deadlines."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails to funders, partners, and government officials, including follow-ups, clarification requests, and thank-you notes."
+  },
+  {
+   "name": "impact-story-writer",
+   "desc": "Write beneficiary stories, case studies, and impact narratives for donors and newsletters from interview notes or field reports."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got the GCF call for funding proposals pdf, can you pull out all the eligibility stuff, page limits and annexes i need to submit",
+   "want": [
+    "funder-guidelines-parser",
+    "pdf"
+   ]
+  },
+  {
+   "q": "need a logframe for our mangrove restoration project in Kilifi, 3 outcomes, 5 outputs, indicators and MoV please",
+   "want": [
+    "logframe-builder"
+   ]
+  },
+  {
+   "q": "this proposal was written for the Darwin Initiative but now we're applying to a Swiss foundation. can you rework it for their format? max 12 pages",
+   "want": [
+    "proposal-adapter"
+   ]
+  },
+  {
+   "q": "my indicators keep getting flagged as not measurable by reviewers, can you look at the logframe and tell me whats wrong",
+   "want": [
+    "logframe-builder",
+    "indicator-bank"
+   ]
+  },
+  {
+   "q": "budget is in KES but the donor wants USD, indirect cap is 10%. help me set it up so it's all compliant",
+   "want": [
+    "grant-budget-builder",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "i have exported survey data from kobo with lots of duplicate household ids and blanks, can you tidy it before i calculate the baseline",
+   "want": [
+    "data-cleaning",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "who funds community forest conservation in East Africa? need like 10 foundations with typical grant sizes",
+   "want": [
+    "funder-research",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "program officer asked a few clarifying questions about our match funding, need a polite reply by tomorrow",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "can you write the cover letter and a 2 page pre-proposal for the Bezos Earth Fund thing? i'll send you the project details",
+   "want": [
+    "concept-note-writer"
+   ]
+  },
+  {
+   "q": "reviewer comments say we didnt show how activities lead to the impact. need to fix that section",
+   "want": [
+    "theory-of-change",
+    "logframe-builder"
+   ]
+  },
+  {
+   "q": "we have to make sure women and youth are properly included, can you check the draft against that",
+   "want": [
+    "gender-inclusion-check"
+   ]
+  },
+  {
+   "q": "summary of the call with the conservancy chairs, here's my notes: [pasted]. need actions list with who does what",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "cut this section from 1200 to 800 words without losing the main points",
+   "want": [
+    "proofread-edit"
+   ]
+  },
+  {
+   "q": "need to translate the community consultation flyer into swahili, its for pastoralists in Narok",
+   "want": [
+    "swahili-translate"
+   ]
+  },
+  {
+   "q": "donors want a risk table, what could go wrong with the project and what do we do about it, including any harm to communities",
+   "want": [
+    "safeguards-risk-register"
+   ]
+  },
+  {
+   "q": "turn the proposal into a slide deck for the board meeting on friday",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "who are all the groups we should be talking to in Laikipia before we start, county, ranchers, CBOs etc",
+   "want": [
+    "stakeholder-mapping"
+   ]
+  },
+  {
+   "q": "how do we get accredited for Adaptation Fund direct access, and what co-financing do they usually expect",
+   "want": [
+    "climate-finance-guide"
+   ]
+  },
+  {
+   "q": "here's the interview with Mama Wanjiru from the beekeeping group. make it a short story for the annual report",
+   "want": [
+    "impact-story-writer"
+   ]
+  },
+  {
+   "q": "need a map of the Mau forest project area showing forest cover loss over 2015-2023 with a caption for the proposal",
+   "want": [
+    "gis-map-brief"
+   ]
+  },
+  {
+   "q": "whats the time in Nairobi vs Geneva right now",
+   "want": []
+  },
+  {
+   "q": "ugh the funder portal keeps crashing, deadline is in 2 hours",
+   "want": []
+  },
+  {
+   "q": "what does REDD+ stand for again",
+   "want": []
+  },
+  {
+   "q": "thanks that was helpful, going for lunch",
+   "want": []
+  },
+  {
+   "q": "my colleague says the budget looks fine so im just waiting for the logframe workshop to start",
+   "want": []
+  },
+  {
+   "q": "is it ok to call a program officer by their first name",
+   "want": []
+  },
+  {
+   "q": "i forgot the password to the shared drive, who do i ask",
+   "want": []
+  },
+  {
+   "q": "just got back from the field, so tired. the roads in Samburu were terrible",
+   "want": []
+  },
+  {
+   "q": "what's the capital of Tanzania",
+   "want": []
+  },
+  {
+   "q": "the proposal deadline got moved to next week so i can relax a bit",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "whats the time in Nairobi vs Geneva right now",
+  "ugh the funder portal keeps crashing, deadline is in 2 hours",
+  "what does REDD+ stand for again",
+  "thanks that was helpful, going for lunch",
+  "my colleague says the budget looks fine so im just waiting for the logframe workshop to start",
+  "is it ok to call a program officer by their first name",
+  "i forgot the password to the shared drive, who do i ask",
+  "just got back from the field, so tired. the roads in Samburu were terrible",
+  "what's the capital of Tanzania",
+  "the proposal deadline got moved to next week so i can relax a bit"
+ ]
+}

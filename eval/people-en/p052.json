@@ -1,0 +1,268 @@
+{
+ "who": "Development economist in Delhi; uses Claude to write Stata and R code, check regression specs and summarise working papers",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents with tracked changes, comments, tables and headings. Use when the user wants a .docx report, memo or policy brief."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split and fill PDF files, and extract text and tables from them. Use for working papers, scanned reports and forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint decks with layouts, charts and speaker notes. Use for seminar talks, conference slides and donor presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables and charts. Use for data cleaning sheets, codebooks and budget tables."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and return a cited report. Use for literature scans, policy background and fact finding."
+  },
+  {
+   "name": "stata-code",
+   "desc": "Write, debug and speed up Stata do-files, including reghdfe, ivreg2, esttab, merge and reshape workflows. Use when the user needs .do code or help with Stata errors."
+  },
+  {
+   "name": "r-econometrics",
+   "desc": "Write R code for applied econometrics with fixest, plm, lfe, sandwich and modelsummary. Use for panel regressions, clustered SEs and tidyverse data wrangling."
+  },
+  {
+   "name": "regression-spec-check",
+   "desc": "Review a regression specification for omitted controls, bad fixed effects, wrong clustering level, bad controls and weak identification. Use before running or submitting an empirical analysis."
+  },
+  {
+   "name": "causal-inference",
+   "desc": "Design and diagnose causal strategies such as difference-in-differences, event studies, regression discontinuity, IV and synthetic control. Covers parallel trends tests and staggered adoption estimators."
+  },
+  {
+   "name": "rct-analysis",
+   "desc": "Plan and analyse randomized controlled trials: balance tables, attrition, randomization inference, power calculations and pre-analysis plans. Use for field experiment evaluation."
+  },
+  {
+   "name": "survey-data-cleaning",
+   "desc": "Clean household and firm survey microdata: weights, skip patterns, outliers, label harmonization and merging rounds. Works with NSS, NFHS, PLFS, DHS and LSMS style datasets."
+  },
+  {
+   "name": "paper-summarizer",
+   "desc": "Summarize academic papers and working papers into research question, data, identification strategy, main results and caveats. Use for quick reading of NBER, IZA and SSRN papers."
+  },
+  {
+   "name": "latex-tables",
+   "desc": "Turn regression output into publication-ready LaTeX tables and figures with booktabs formatting, notes and star conventions. Use for paper drafts and appendices."
+  },
+  {
+   "name": "bibtex-manager",
+   "desc": "Clean, deduplicate and verify BibTeX entries and fix citation keys. Use when preparing references for a journal submission."
+  },
+  {
+   "name": "referee-response",
+   "desc": "Draft point-by-point responses to referee reports and editor letters, tracking each comment against changes made in the paper. Use during revise and resubmit."
+  },
+  {
+   "name": "grant-proposal",
+   "desc": "Write and structure research grant proposals for funders like 3ie, J-PAL, IGC and the ICSSR, with budget justification and logframe. Use for concept notes and full applications."
+  },
+  {
+   "name": "policy-brief",
+   "desc": "Turn research findings into short policy briefs for ministries and development partners, with plain-language key messages and implications. Use for non-academic audiences."
+  },
+  {
+   "name": "data-visualization",
+   "desc": "Make clear charts for economics research, such as coefficient plots, event-study plots, binned scatters and maps, in ggplot2, matplotlib or Stata graph. Use for figures in papers and slides."
+  },
+  {
+   "name": "gis-mapping",
+   "desc": "Work with spatial data: district shapefiles, geocoding, merging satellite and rainfall data, and choropleth maps. Handles India district boundary changes across census years."
+  },
+  {
+   "name": "india-data-sources",
+   "desc": "Locate and describe Indian and global development datasets, including NSSO, PLFS, NFHS, ASER, IHDS, Census, RBI and World Bank WDI, with variable and access notes."
+  },
+  {
+   "name": "power-calculations",
+   "desc": "Compute sample size, minimum detectable effect and intra-cluster correlation for individual and clustered designs. Use when planning surveys and experiments."
+  },
+  {
+   "name": "stata-to-r",
+   "desc": "Translate Stata do-files into R and R scripts into Stata, matching estimators, standard errors and options. Use to check that replication code gives identical results."
+  },
+  {
+   "name": "replication-package",
+   "desc": "Organize a replication package with folder structure, master do-file or script, README, data availability statement and run-order checks. Use for journal data editor requirements."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn a rough transcript or notes from a team or fieldwork meeting into a clean summary with decisions and action items."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft and polish professional emails to co-authors, editors, government counterparts and survey firms, in a tone matched to the recipient."
+  },
+  {
+   "name": "econ-writing",
+   "desc": "Edit economics papers for clarity: abstract, introduction structure, contribution paragraph and results narration. Use for tightening drafts."
+  },
+  {
+   "name": "translation-hindi",
+   "desc": "Translate between English and Hindi for survey instruments, consent forms and field materials, keeping questionnaire meaning and skip logic intact."
+  }
+ ],
+ "cases": [
+  {
+   "q": "reghdfe is dropping a ton of singletons and my N goes from 48k to 31k, is that a code issue? paste of the do file below",
+   "want": [
+    "stata-code",
+    "regression-spec-check"
+   ]
+  },
+  {
+   "q": "can you write the same fixest regression in stata, i need to show a coauthor the coefficients match",
+   "want": [
+    "stata-to-r",
+    "stata-code",
+    "r-econometrics"
+   ]
+  },
+  {
+   "q": "i've got a village panel, treatment rolled out in different years across blocks. what estimator should i use, twfe is probably biased right",
+   "want": [
+    "causal-inference"
+   ]
+  },
+  {
+   "q": "read this nber paper and tell me what their identification is and whether i should worry about the exclusion restriction",
+   "want": [
+    "paper-summarizer",
+    "pdf",
+    "causal-inference"
+   ]
+  },
+  {
+   "q": "we randomised at the school level, 120 schools, 25 kids each, icc around 0.15. how many schools do i need for 0.2 sd mde",
+   "want": [
+    "power-calculations",
+    "rct-analysis"
+   ]
+  },
+  {
+   "q": "district codes in the 2001 and 2011 census dont line up because of all the new districts. how do i merge rainfall data to them",
+   "want": [
+    "gis-mapping",
+    "survey-data-cleaning"
+   ]
+  },
+  {
+   "q": "reviewer 2 says our clustering is wrong and wants us to show results are robust to wild bootstrap. write the response and tell me what to change in the paper",
+   "want": [
+    "referee-response",
+    "regression-spec-check"
+   ]
+  },
+  {
+   "q": "put these three models into a latex table with booktabs, stars at 1 5 10, and a note about clustering at the district level",
+   "want": [
+    "latex-tables"
+   ]
+  },
+  {
+   "q": "need to send the journal our replication files, what should the folder look like and what do i put in the readme",
+   "want": [
+    "replication-package"
+   ]
+  },
+  {
+   "q": "my bib file has like 90 entries, half are duplicates and some of the keys are inconsistent. also not sure all of them are real",
+   "want": [
+    "bibtex-manager"
+   ]
+  },
+  {
+   "q": "I need a 10 minute talk for the seminar on thursday, 8 slides, from the attached paper pdf",
+   "want": [
+    "pptx",
+    "paper-summarizer"
+   ]
+  },
+  {
+   "q": "can you draft a 2 page brief for the state rural development dept from our results on the mgnrega wage effects, no jargon",
+   "want": [
+    "policy-brief"
+   ]
+  },
+  {
+   "q": "which survey would have district level data on female labour force participation for the last 10 years in india",
+   "want": [
+    "india-data-sources"
+   ]
+  },
+  {
+   "q": "plot the event study coefficients with 95% CIs, pre-period in grey and post in blue, with a dashed line at -1",
+   "want": [
+    "data-visualization",
+    "causal-inference",
+    "dataviz"
+   ]
+  },
+  {
+   "q": "write a concept note for 3ie, 4 pages, on cash transfers and women's work in bihar, budget about 60k usd",
+   "want": [
+    "grant-proposal",
+    "docx"
+   ]
+  },
+  {
+   "q": "first round of the endline is in, 12% attrition and it looks higher in control. balance table and lee bounds?",
+   "want": [
+    "rct-analysis",
+    "causal-inference"
+   ]
+  },
+  {
+   "q": "translate the consent form and the household roster section to hindi, keep the skip patterns the same",
+   "want": [
+    "translation-hindi"
+   ]
+  },
+  {
+   "q": "the plfs rounds have different weight variables and the state codes changed. help me append 2018 to 2022 cleanly",
+   "want": [
+    "survey-data-cleaning",
+    "stata-code",
+    "india-data-sources"
+   ]
+  },
+  {
+   "q": "here's my spec: wage on training, controls include post-training hours worked and occupation. state and year FE. anything off?",
+   "want": [
+    "regression-spec-check"
+   ]
+  },
+  {
+   "q": "do a lit review on informal credit and agricultural productivity in south asia, last 10 years, with sources",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "my intro is flabby, the contribution paragraph comes on page 4. can you restructure it",
+   "want": [
+    "econ-writing"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the capital of kerala again, blanking",
+  "thanks, that worked",
+  "lol the air quality in delhi today is unreal, can't even see across the road",
+  "how do you say 'good morning' in tamil",
+  "remind me what year the gst was introduced",
+  "ok i'm going for chai, back in 20",
+  "is the stata 17 license the same as 18 or do i need to buy again, just curious what people usually do",
+  "my advisor wants the paper summary on her desk monday, i'm stressed about it but not asking you for anything yet",
+  "funny, the pdf of that survey report was 400 pages long, who reads that",
+  "what's a good name for my dog, he's a street dog we adopted, brown with white paws"
+ ]
+}

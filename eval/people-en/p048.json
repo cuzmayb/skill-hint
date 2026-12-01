@@ -1,0 +1,270 @@
+{
+ "who": "Biochemistry PhD student in Boston; uses Claude for protocol troubleshooting, literature summaries and thesis chapter edits",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) while preserving styles, tracked changes, comments and numbered headings. Use for thesis chapters, manuscripts, and reports."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, tables and figures from PDF files, merge or split pages, and fill forms. Use when a task involves reading or producing a PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and figures. Use for lab meeting, journal club and committee slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, clean and create Excel spreadsheets with formulas, charts and pivot tables. Use for plate reader data, standard curves and tabular results."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-step literature and web investigation across many sources and produce a cited report. Use for broad questions that need more than a quick search."
+  },
+  {
+   "name": "pubmed-search",
+   "desc": "Search PubMed and Europe PMC with MeSH terms and boolean queries, then return titles, abstracts, PMIDs and DOIs. Use to find primary papers and reviews on a topic."
+  },
+  {
+   "name": "paper-summary",
+   "desc": "Summarize a scientific paper into background, methods, key results, limitations and relevance. Works from a PDF, DOI or pasted text."
+  },
+  {
+   "name": "journal-club-prep",
+   "desc": "Prepare a critical walkthrough of a paper for journal club: main claims, figure-by-figure notes, weak controls, statistical concerns and discussion questions."
+  },
+  {
+   "name": "citation-manager",
+   "desc": "Format references and manage a BibTeX or Zotero library. Convert between citation styles (ACS, Nature, Cell, APA) and fix broken or duplicate entries."
+  },
+  {
+   "name": "reference-check",
+   "desc": "Verify that cited papers exist and that authors, year, journal and DOI are correct. Flags hallucinated or mismatched references in a bibliography."
+  },
+  {
+   "name": "protocol-troubleshooting",
+   "desc": "Diagnose failed or noisy bench experiments by walking through reagents, controls, timing and equipment. Covers Westerns, PCR, cloning, purifications and assays."
+  },
+  {
+   "name": "western-blot-helper",
+   "desc": "Troubleshoot SDS-PAGE and Western blots: transfer efficiency, antibody dilutions, blocking, high background, smeared or missing bands and loading controls."
+  },
+  {
+   "name": "pcr-cloning-design",
+   "desc": "Design primers, restriction digests, Gibson and Golden Gate assemblies, and site-directed mutagenesis. Checks Tm, overhangs and plasmid maps."
+  },
+  {
+   "name": "protein-purification",
+   "desc": "Plan and debug recombinant protein expression and purification: His-tag Ni-NTA, ion exchange, SEC, buffer choice, aggregation and yield problems."
+  },
+  {
+   "name": "enzyme-kinetics",
+   "desc": "Fit Michaelis-Menten, inhibition and cooperative models to rate data. Reports Km, Vmax, kcat, Ki with confidence intervals and suggests assay conditions."
+  },
+  {
+   "name": "buffer-calculator",
+   "desc": "Calculate molarity, dilutions, buffer recipes, pH adjustments and reagent masses. Converts between mg/mL, uM and mol for stock solutions."
+  },
+  {
+   "name": "stats-analysis",
+   "desc": "Choose and run statistical tests (t-test, ANOVA, nonparametric, regression), handle replicates and multiple comparisons, and report results with p-values and effect sizes."
+  },
+  {
+   "name": "graphpad-style-plots",
+   "desc": "Make publication-quality scientific plots in Python or R: bar and dot plots with error bars, dose-response curves, heat maps and multi-panel figures."
+  },
+  {
+   "name": "structure-analysis",
+   "desc": "Analyze protein structures from PDB or AlphaFold: active site residues, interfaces, B-factors, RMSD and PyMOL or ChimeraX scripts for figures."
+  },
+  {
+   "name": "sequence-analysis",
+   "desc": "Align and annotate protein and DNA sequences, find conserved residues, domains and motifs, and build quick phylogenies."
+  },
+  {
+   "name": "mass-spec-analysis",
+   "desc": "Process proteomics and metabolomics output from MaxQuant or Proteome Discoverer: filtering, normalization, volcano plots and GO or pathway enrichment."
+  },
+  {
+   "name": "thesis-editing",
+   "desc": "Edit long academic writing for clarity, flow and consistency. Tightens paragraphs, fixes passive voice, checks tense and keeps terminology uniform across chapters."
+  },
+  {
+   "name": "scientific-writing",
+   "desc": "Draft and revise methods, results and discussion sections, abstracts and figure legends in standard journal style. Helps with structure and concise phrasing."
+  },
+  {
+   "name": "grant-fellowship-writing",
+   "desc": "Write and refine fellowship applications such as NSF GRFP and NIH F31: specific aims, research statements and personal statements."
+  },
+  {
+   "name": "figure-legend-writer",
+   "desc": "Write clear figure legends and table captions from a description of the data, including n, error bars, statistical tests and scale bars."
+  },
+  {
+   "name": "lab-notebook",
+   "desc": "Turn rough notes and bullet points into structured electronic lab notebook entries with date, objective, materials, procedure, observations and next steps."
+  },
+  {
+   "name": "email-drafting",
+   "desc": "Draft concise, polite emails to advisors, committee members, collaborators and core facilities, including meeting requests and follow-ups."
+  },
+  {
+   "name": "latex-thesis",
+   "desc": "Set up and debug LaTeX thesis templates: chapters, bibliography with biblatex, figure placement, compile errors and university formatting requirements."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my westerns keep coming out with a huge smear below my target band, 15% gel, cell lysate, anyone know what to change",
+   "want": [
+    "western-blot-helper",
+    "protocol-troubleshooting"
+   ]
+  },
+  {
+   "q": "can you help me design primers to put my gene into pET28a with NdeI and XhoI, its 1.2 kb",
+   "want": [
+    "pcr-cloning-design"
+   ]
+  },
+  {
+   "q": "here's my raw rate data at 8 substrate concs in triplicate, need Km and kcat",
+   "want": [
+    "enzyme-kinetics",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need to make 500 mL of 50 mM Tris pH 7.5, 150 mM NaCl, 10% glycerol. how much of everything do i weigh out",
+   "want": [
+    "buffer-calculator"
+   ]
+  },
+  {
+   "q": "my protein is crashing out in the second step after elution from the nickel column and i lose like 80% of it",
+   "want": [
+    "protein-purification",
+    "protocol-troubleshooting"
+   ]
+  },
+  {
+   "q": "i have to present this nature paper at group meeting thursday, can you help me figure out what to say and where the holes are",
+   "want": [
+    "journal-club-prep",
+    "paper-summary"
+   ]
+  },
+  {
+   "q": "chapter 3 is way too long and reads like a list of experiments. can you tighten it up and make the tense consistent",
+   "want": [
+    "thesis-editing",
+    "docx"
+   ]
+  },
+  {
+   "q": "find me the recent papers on allosteric regulation of PFK in mammalian cells, last 5 years",
+   "want": [
+    "pubmed-search",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "just pasted my .bib file, half the entries look wrong or duplicated, pls clean it",
+   "want": [
+    "citation-manager",
+    "reference-check"
+   ]
+  },
+  {
+   "q": "i have 3 groups x 4 replicates, 3 timepoints. should i do anova or something else and how do i report it",
+   "want": [
+    "stats-analysis"
+   ]
+  },
+  {
+   "q": "can you write the figure legend for this panel: bar graph of luciferase activity, n=3 biological reps, two-way anova, scale bar 10 um in the micrographs",
+   "want": [
+    "figure-legend-writer",
+    "scientific-writing"
+   ]
+  },
+  {
+   "q": "got the maxquant proteinGroups.txt back from the core, want to see what's up or down between treated and control",
+   "want": [
+    "mass-spec-analysis",
+    "stats-analysis"
+   ]
+  },
+  {
+   "q": "need a pymol script that colors the interface residues between chain A and B and labels the catalytic triad",
+   "want": [
+    "structure-analysis"
+   ]
+  },
+  {
+   "q": "latex keeps throwing an undefined control sequence error in chapter 2 and my bibliography is empty",
+   "want": [
+    "latex-thesis"
+   ]
+  },
+  {
+   "q": "convert these scribbled notes from today into a notebook entry: ran gibson, 3 frags, 50C 1h, transformed dh5a, plated kan",
+   "want": [
+    "lab-notebook"
+   ]
+  },
+  {
+   "q": "write an email to my pi asking if we can move our meeting to friday, i have a committee thing",
+   "want": [
+    "email-drafting"
+   ]
+  },
+  {
+   "q": "i need a 12 slide deck for my committee meeting, aims 1 and 2 results and a timeline to defense",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "which of these 14 references actually exist? i think the AI made a couple up",
+   "want": [
+    "reference-check",
+    "citation-manager"
+   ]
+  },
+  {
+   "q": "aligned my kinase with 30 homologs, which residues look conserved around the ATP pocket",
+   "want": [
+    "sequence-analysis",
+    "structure-analysis"
+   ]
+  },
+  {
+   "q": "help me draft the research strategy for my F31, aim 2 is the weak one",
+   "want": [
+    "grant-fellowship-writing",
+    "scientific-writing"
+   ]
+  },
+  {
+   "q": "make me a dose response plot with IC50 curve fit, 4 compounds, error bars, something i can drop into the thesis",
+   "want": [
+    "graphpad-style-plots",
+    "stats-analysis"
+   ]
+  }
+ ],
+ "nothing": [
+  "whats the molecular weight of ATP",
+  "ugh my cells died over the weekend, incubator was off",
+  "do you know a good place for lunch near longwood that isnt a chain",
+  "how many base pairs is the human genome roughly",
+  "my advisor said the committee meeting went well so thats a relief",
+  "is it normal to feel burnt out in year 4",
+  "what does the acronym FPLC stand for again",
+  "just saying the western finally worked this time, thanks for the help earlier",
+  "is the red line or the green line quicker to get from kendall to the med area",
+  "what's the difference between a codon and an anticodon, blanking right now"
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "who": "채용 담당자 2년차. 이력서 스크리닝 기준 정리와 면접 질문 만들기",
+ "skills": [
+  {
+   "name": "resume-screening-rubric",
+   "desc": "Build a structured screening rubric from a job description: must-have vs nice-to-have criteria, weighted scoring, and red-flag checks. Produces a scoring sheet that keeps resume reviews consistent across reviewers."
+  },
+  {
+   "name": "jd-writer",
+   "desc": "직무기술서(JD) 작성 도우미. 담당 업무, 자격 요건, 우대 사항, 근무 조건을 정리해 채용공고 초안을 만들어 줍니다."
+  },
+  {
+   "name": "interview-question-generator",
+   "desc": "Generate behavioral and situational interview questions tailored to a role and competency list, with follow-up probes and what-good-looks-like notes for interviewers."
+  },
+  {
+   "name": "structured-interview-guide",
+   "desc": "Create a structured interview guide with fixed question order, scoring anchors (1-5), and a scorecard template to reduce interviewer bias and make hiring decisions comparable."
+  },
+  {
+   "name": "candidate-evaluation-report",
+   "desc": "면접 후 평가 의견을 종합해 지원자별 평가서를 작성합니다. 강점, 우려 사항, 최종 추천 의견을 일관된 형식으로 정리합니다."
+  },
+  {
+   "name": "reference-check-template",
+   "desc": "Draft reference check questionnaires and call scripts for former managers and colleagues, and summarize the responses into a short hiring-ready note."
+  },
+  {
+   "name": "offer-letter-drafter",
+   "desc": "Draft job offer letters and compensation summaries from role, level, salary band, and start date. Includes polite decline and negotiation reply templates."
+  },
+  {
+   "name": "recruiting-email-templates",
+   "desc": "채용 과정에서 쓰는 이메일 템플릿 모음. 서류 합격/불합격 안내, 면접 일정 조율, 처우 협의 메일을 정중한 톤으로 작성합니다."
+  },
+  {
+   "name": "sourcing-boolean-search",
+   "desc": "Build Boolean search strings and outreach messages for sourcing passive candidates on LinkedIn and similar platforms, given a role and target skills."
+  },
+  {
+   "name": "hiring-pipeline-tracker",
+   "desc": "Track candidates across hiring stages in a spreadsheet: source, stage, interview dates, owner, and next action. Generates funnel conversion and time-to-hire summaries."
+  },
+  {
+   "name": "interview-scheduling",
+   "desc": "Coordinate interview schedules across candidates and multiple interviewers, propose time slots, and draft confirmation messages with room and video-link details."
+  },
+  {
+   "name": "competency-framework",
+   "desc": "Define role competencies and proficiency levels (e.g. junior to lead), with behavioral indicators that can be reused in screening, interviews, and performance reviews."
+  },
+  {
+   "name": "onboarding-checklist",
+   "desc": "신규 입사자 온보딩 체크리스트와 첫 주/첫 달 일정표를 만듭니다. 계정 발급, 장비, 교육, 버디 배정 항목 포함."
+  },
+  {
+   "name": "hr-data-analysis",
+   "desc": "Analyze hiring metrics such as offer acceptance rate, source effectiveness, turnover, and cost-per-hire from exported ATS data; outputs summary tables and charts."
+  },
+  {
+   "name": "labor-law-kr",
+   "desc": "한국 근로기준법 기준으로 채용 관련 질문을 점검합니다. 수습 기간, 근로계약서 필수 항목, 채용 시 금지 질문(차별 소지)을 확인할 때 사용."
+  },
+  {
+   "name": "bias-check",
+   "desc": "Review job postings, screening criteria, and interview questions for biased or discriminatory language (age, gender, school, appearance) and suggest neutral rewrites."
+  },
+  {
+   "name": "recruiting-reporting",
+   "desc": "Write weekly and monthly recruiting status reports for hiring managers and leadership: open reqs, pipeline health, blockers, and next steps."
+  },
+  {
+   "name": "employer-branding-copy",
+   "desc": "채용 브랜딩용 카피 작성. 회사 소개 문구, 채용 페이지 문안, 링크드인/블로그 채용 포스트를 매력적으로 씁니다."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Useful for market comparisons, salary benchmarks, and industry practice surveys."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, tracked changes, and templates."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, and generate PDF files. Handles resumes, forms, and scanned documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, charts, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, charts, and conditional formatting."
+  },
+  {
+   "name": "salary-benchmark",
+   "desc": "Compare compensation bands for a job title, level, and location using public salary data; outputs a min/median/max range with sources and caveats."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "회의록 자동 정리. 녹취나 메모를 입력하면 안건, 결정 사항, 액션 아이템 순으로 요약합니다."
+  },
+  {
+   "name": "korean-business-writing",
+   "desc": "Polish Korean business writing: emails, internal notices, and reports. Fixes honorifics, tone, and awkward phrasing while keeping a professional register."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번에 백엔드 개발자 뽑는데 이력서 볼 때 뭘 기준으로 점수 매겨야 할지 정리 좀 해줘요",
+   "want": [
+    "resume-screening-rubric"
+   ]
+  },
+  {
+   "q": "지원자 30명 이력서 보는데 사람마다 보는 눈이 달라서 일관되게 걸러낼 기준표가 필요해요",
+   "want": [
+    "resume-screening-rubric",
+    "structured-interview-guide"
+   ]
+  },
+  {
+   "q": "신입 마케터 면접에서 갈등 상황 대처 능력 볼 수 있는 질문 10개만 뽑아줘",
+   "want": [
+    "interview-question-generator"
+   ]
+  },
+  {
+   "q": "면접관 3명이 같은 질문 순서로 보고 1~5점으로 채점할 수 있게 면접 가이드 만들어줘요",
+   "want": [
+    "structured-interview-guide"
+   ]
+  },
+  {
+   "q": "어제 본 최종 면접 후보 세 명 평가 의견 합쳐서 추천서 형태로 정리해줘",
+   "want": [
+    "candidate-evaluation-report"
+   ]
+  },
+  {
+   "q": "팀장님이 요청한 프로덕트 매니저 포지션 공고문 초안 써야 하는데 자격요건이랑 우대사항 같이 잡아줘",
+   "want": [
+    "jd-writer"
+   ]
+  },
+  {
+   "q": "이 이력서 PDF에서 경력 사항만 뽑아서 보고 싶어",
+   "want": [
+    "pdf"
+   ]
+  },
+  {
+   "q": "서류 불합격하신 분들께 보낼 정중한 안내 메일 문구 좀요",
+   "want": [
+    "recruiting-email-templates"
+   ]
+  },
+  {
+   "q": "합격자한테 연봉이랑 입사일 포함해서 오퍼 레터 쓰려고 하는데 틀 잡아줄래요",
+   "want": [
+    "offer-letter-drafter"
+   ]
+  },
+  {
+   "q": "링크드인에서 데이터 엔지니어 찾고 싶은데 검색어를 어떻게 넣어야 잘 나오려나",
+   "want": [
+    "sourcing-boolean-search"
+   ]
+  },
+  {
+   "q": "지금 진행 중인 채용 건들 단계별로 한눈에 볼 수 있는 표 만들어줘",
+   "want": [
+    "hiring-pipeline-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "면접 면접관 4명이랑 후보자 6명 시간 맞추는 게 너무 복잡해서 일정 짜는 거 도와줘",
+   "want": [
+    "interview-scheduling"
+   ]
+  },
+  {
+   "q": "공고에 '30대 초반 남성 우대' 비슷한 표현이 들어갔는지 한번 걸러줘요",
+   "want": [
+    "bias-check",
+    "labor-law-kr"
+   ]
+  },
+  {
+   "q": "수습 기간 3개월 동안 급여 90%만 줘도 되는 거예요? 근로계약서에 어떻게 써야 하는지도 궁금",
+   "want": [
+    "labor-law-kr"
+   ]
+  },
+  {
+   "q": "이번 달 채용 현황 경영진 보고용으로 열린 포지션이랑 병목 정리해서 써줘",
+   "want": [
+    "recruiting-reporting"
+   ]
+  },
+  {
+   "q": "작년 채용 데이터 엑셀로 있는데 채용 경로별 합격률이랑 입사까지 걸린 기간 분석해줘",
+   "want": [
+    "hr-data-analysis",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "서울 기준 3년차 데이터 분석가 연봉 시세가 어느 정도인지 근거 자료랑 같이 알려줘",
+   "want": [
+    "salary-benchmark",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "전 직장 상사한테 전화로 물어볼 질문 목록이랑 통화 후 요약 양식 만들어줘",
+   "want": [
+    "reference-check-template"
+   ]
+  },
+  {
+   "q": "다음 주 입사하는 신입 위해서 첫 주 일정표랑 준비물 체크할 목록 만들어줘요",
+   "want": [
+    "onboarding-checklist"
+   ]
+  },
+  {
+   "q": "우리 회사 채용 페이지에 넣을 회사 소개 문구랑 링크드인 포스트 써줘",
+   "want": [
+    "employer-branding-copy"
+   ]
+  },
+  {
+   "q": "주니어부터 리드까지 레벨별로 어떤 역량을 기대하는지 정리하고 싶어",
+   "want": [
+    "competency-framework"
+   ]
+  },
+  {
+   "nothing": true,
+   "q": "점심 뭐 먹지 추천 좀 해줘"
+  },
+  {
+   "nothing": true,
+   "q": "오늘 면접 세 건 있는데 하나 끝났다 ㅠㅠ 진짜 피곤하네"
+  },
+  {
+   "nothing": true,
+   "q": "근로기준법 제정된 게 몇 년도였지?"
+  },
+  {
+   "nothing": true,
+   "q": "요즘 이력서에 사진 붙이는 문화가 어디서 시작된 건지 궁금하네"
+  },
+  {
+   "nothing": true,
+   "q": "팀 회의가 길어져서 3시에 끝났어요"
+  },
+  {
+   "nothing": true,
+   "q": "엑셀이랑 파워포인트 중에 뭐가 더 어려워? 그냥 궁금해서"
+  },
+  {
+   "nothing": true,
+   "q": "인사팀 막내가 오늘 연차 썼대"
+  },
+  {
+   "nothing": true,
+   "q": "내일 비 온다던데 우산 챙겨야겠죠?"
+  },
+  {
+   "nothing": true,
+   "q": "HR 용어 중에 헤드헌팅이랑 서치펌 차이가 뭐였더라"
+  },
+  {
+   "nothing": true,
+   "q": "면접 보러 온 분이 커피를 쏟으셨는데 괜찮으셨는지 모르겠네"
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹지 추천 좀 해줘",
+  "오늘 면접 세 건 있는데 하나 끝났다 ㅠㅠ 진짜 피곤하네",
+  "근로기준법 제정된 게 몇 년도였지?",
+  "요즘 이력서에 사진 붙이는 문화가 어디서 시작된 건지 궁금하네",
+  "팀 회의가 길어져서 3시에 끝났어요",
+  "엑셀이랑 파워포인트 중에 뭐가 더 어려워? 그냥 궁금해서",
+  "인사팀 막내가 오늘 연차 썼대",
+  "내일 비 온다던데 우산 챙겨야겠죠?",
+  "HR 용어 중에 헤드헌팅이랑 서치펌 차이가 뭐였더라",
+  "면접 보러 온 분이 커피를 쏟으셨는데 괜찮으셨는지 모르겠네"
+ ]
+}

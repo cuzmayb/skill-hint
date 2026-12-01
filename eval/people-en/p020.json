@@ -1,0 +1,256 @@
+{
+ "who": "Industrial designer in Pune working on consumer appliances; uses Claude for material research, patent summaries and design rationale write-ups",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) with headings, tables, tracked changes and images. Use for reports, design briefs and write-ups that need to be shared as Word files."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text, tables and metadata from PDF files, fill forms, merge or split pages. Use when a task involves reading or producing PDFs such as datasheets and patent documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, charts and images. Use for design review decks and client presentations."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read, write and analyze Excel spreadsheets with formulas, pivot-style summaries and charts. Use for cost sheets, BOM tables and comparison matrices."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-step web research process that gathers sources, cross-checks claims and writes a cited report. Use for open-ended questions that need many sources."
+  },
+  {
+   "name": "patent-summarizer",
+   "desc": "Summarize patents and patent applications into plain language: independent claims, novelty, prior art cited, and legal status. Handles USPTO, EPO and Indian Patent Office formats."
+  },
+  {
+   "name": "prior-art-search",
+   "desc": "Search patent databases and the web for prior art related to a product concept or claim set. Produces a ranked list of relevant documents with the matching features highlighted."
+  },
+  {
+   "name": "freedom-to-operate",
+   "desc": "Draft a first-pass freedom-to-operate analysis by mapping product features against in-force patent claims in a target market. Flags claim elements that may need legal review."
+  },
+  {
+   "name": "material-selector",
+   "desc": "Compare engineering plastics, metals and composites for a part given load, temperature, cost and finish requirements. Returns a shortlist with trade-offs."
+  },
+  {
+   "name": "material-datasheet-reader",
+   "desc": "Pull key properties from supplier material datasheets (tensile strength, HDT, flammability rating, food-contact approvals) into a normalized table."
+  },
+  {
+   "name": "dfm-review",
+   "desc": "Review a part or assembly for design for manufacturing issues such as draft angles, wall thickness, undercuts, sink marks and tooling cost drivers in injection molding, die casting and sheet metal."
+  },
+  {
+   "name": "bom-costing",
+   "desc": "Build and sanity-check a bill of materials with estimated unit costs, tooling amortization and landed cost at different volumes."
+  },
+  {
+   "name": "design-rationale-writer",
+   "desc": "Turn sketches, notes and decisions into a structured design rationale document covering user needs, alternatives considered, and why the final direction was chosen."
+  },
+  {
+   "name": "design-brief-builder",
+   "desc": "Draft a product design brief from a rough idea: target user, use context, constraints, competitive set, success criteria."
+  },
+  {
+   "name": "user-research-synthesis",
+   "desc": "Cluster interview notes and survey responses into themes, pain points and opportunity areas with supporting quotes."
+  },
+  {
+   "name": "competitor-teardown",
+   "desc": "Compile a structured comparison of competing appliances from specs, reviews and teardown reports: features, materials, price, and noticeable design choices."
+  },
+  {
+   "name": "standards-compliance",
+   "desc": "Look up applicable safety and regulatory standards for a household appliance (BIS, IEC 60335, CE, RoHS, BEE star rating) and list what testing is typically required."
+  },
+  {
+   "name": "ergonomics-check",
+   "desc": "Evaluate grip, reach, button force and handle geometry against anthropometric data, including Indian population ranges, and suggest dimension ranges."
+  },
+  {
+   "name": "cmf-trends",
+   "desc": "Research color, material and finish trends for consumer products by region and season, with reference images and supplier suggestions."
+  },
+  {
+   "name": "sustainability-lca",
+   "desc": "Estimate environmental impact of material and process choices, recyclability, recycled content options and end-of-life notes for a product."
+  },
+  {
+   "name": "supplier-outreach",
+   "desc": "Draft RFQ and sample request emails to suppliers and molders, and keep a tracker of replies and quotes."
+  },
+  {
+   "name": "citation-checker",
+   "desc": "Verify that cited papers and standards exist and match the stated authors, year and title; flag broken or doubtful references."
+  },
+  {
+   "name": "image-prompt-helper",
+   "desc": "Write clear prompts for concept renders and mood boards of product designs, specifying form, material, lighting and camera angle."
+  },
+  {
+   "name": "translate-hindi-marathi",
+   "desc": "Translate product copy, user manual text and supplier messages between English, Hindi and Marathi, keeping technical terms consistent."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Turn a rough transcript or bullet dump of a design review or vendor call into clean minutes with decisions and action items."
+  },
+  {
+   "name": "gantt-planner",
+   "desc": "Build a project timeline from milestones such as concept freeze, tooling kickoff, T1 samples and EVT/DVT, and flag schedule risks."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you summarise this patent for me, US 11,234,567, mainly what the independent claims actually cover for a hand-held steamer",
+   "want": [
+    "patent-summarizer"
+   ]
+  },
+  {
+   "q": "we're thinking of a magnetic detachable water tank on our new kettle. has anyone already patented something like this?",
+   "want": [
+    "prior-art-search",
+    "freedom-to-operate"
+   ]
+  },
+  {
+   "q": "need a plastic for the housing of a mixer grinder base, gets warm near the motor, has to look glossy, cost matters. what are my options",
+   "want": [
+    "material-selector"
+   ]
+  },
+  {
+   "q": "here are 4 supplier datasheets for PC/ABS, pls put hdt, impact strength and UL94 rating in one table",
+   "want": [
+    "material-datasheet-reader",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "my moulder says the wall thickness on this air fryer basket lid is causing sink marks. what should i change",
+   "want": [
+    "dfm-review"
+   ]
+  },
+  {
+   "q": "write up why we went with the rounded-square knob instead of the dial with the ring, for the client file. i have my notes pasted below",
+   "want": [
+    "design-rationale-writer",
+    "docx"
+   ]
+  },
+  {
+   "q": "client wants a deck for tomorrow showing the 3 concept directions for the induction cooktop with pros and cons",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "what's the landed cost of this assembly if we do 5k vs 20k units, tooling is about 18 lakh",
+   "want": [
+    "bom-costing",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "do a proper deep dive on bio-based polymers for small appliance housings, what's actually commercially available in india",
+   "want": [
+    "deep-research",
+    "material-selector",
+    "sustainability-lca"
+   ]
+  },
+  {
+   "q": "which BIS and IEC tests does a rice cooker need before we can sell it",
+   "want": [
+    "standards-compliance"
+   ]
+  },
+  {
+   "q": "handle diameter for a hand blender, is 38mm ok for smaller hands? most users are women 25-50",
+   "want": [
+    "ergonomics-check"
+   ]
+  },
+  {
+   "q": "what colours and finishes are going to be big for kitchen stuff next year, matte earth tones or something else?",
+   "want": [
+    "cmf-trends"
+   ]
+  },
+  {
+   "q": "pasted 12 interview notes from home cooks in pune and nagpur, find the common frustrations",
+   "want": [
+    "user-research-synthesis"
+   ]
+  },
+  {
+   "q": "put together a comparison of the top 5 selling air purifiers on amazon.in, what they're made of, features, price",
+   "want": [
+    "competitor-teardown",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "write an email to the vendor in vasai asking for a quote on 2 cavity tool for this lid, 10k pcs/month",
+   "want": [
+    "supplier-outreach"
+   ]
+  },
+  {
+   "q": "can you check the references in my design report are real, a couple look off to me",
+   "want": [
+    "citation-checker"
+   ]
+  },
+  {
+   "q": "translate this user manual section on cleaning the filter into hindi and marathi",
+   "want": [
+    "translate-hindi-marathi"
+   ]
+  },
+  {
+   "q": "extract the table of material specs from this pdf datasheet",
+   "want": [
+    "pdf",
+    "material-datasheet-reader"
+   ]
+  },
+  {
+   "q": "here's the transcript from today's call with the tooling guys, make it into minutes with who does what by when",
+   "want": [
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "client dropped a one-line idea, 'a smart toaster for small families'. help me turn it into something i can start designing against",
+   "want": [
+    "design-brief-builder"
+   ]
+  },
+  {
+   "nothing": null,
+   "q": "",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "how many lakh is 1.8 million rupees roughly",
+  "ugh the client moved the review again, third time this week",
+  "whats the difference between ABS and ASS in the injection moulding context, i keep mixing up the acronyms",
+  "i made a spreadsheet of my freelance invoices but its fine, just wondering if GST is 18% on design services",
+  "thanks, that explanation of draft angle made sense",
+  "my pdf viewer keeps crashing on mac, any idea why",
+  "is pune weather going to be bad tomorrow, need to travel to the vendor",
+  "i should probably start learning blender, is it hard for a product designer",
+  "just got back from the plastics fair in mumbai, so many samples to sort through lol",
+  "what does DVT stand for again"
+ ]
+}

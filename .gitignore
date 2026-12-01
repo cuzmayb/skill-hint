@@ -1,0 +1,7 @@
+node_modules/
+bun.lock*
+.DS_Store
+graft/
+.serena/
+# my own catalog and cases
+eval/local/

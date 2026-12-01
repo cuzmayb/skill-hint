@@ -1,0 +1,265 @@
+{
+ "who": "2년차 프론트엔드 개발자(React/TypeScript), 스타트업. 컴포넌트 작성과 버그 수정 위주",
+ "skills": [
+  {
+   "name": "frontend-design",
+   "desc": "Create distinctive, production-grade frontend interfaces with high design quality. Use when building web components, pages, or applications and you want polished, non-generic styling."
+  },
+  {
+   "name": "react-best-practices",
+   "desc": "React and Next.js performance and composition guidelines. Use when writing, reviewing, or refactoring React components to avoid unnecessary re-renders, waterfalls, and bundle bloat."
+  },
+  {
+   "name": "typescript-review",
+   "desc": "Review TypeScript code for type safety issues: any leakage, unsound casts, missing narrowing, and overly loose generics. Suggests stricter types."
+  },
+  {
+   "name": "systematic-debugging",
+   "desc": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes. Reproduce, isolate, form hypotheses, then verify the root cause."
+  },
+  {
+   "name": "test-driven-development",
+   "desc": "Use when implementing any feature or bugfix, before writing implementation code. Write a failing test first, then make it pass."
+  },
+  {
+   "name": "webapp-testing",
+   "desc": "Test local web applications using Playwright. Verify frontend behavior, capture browser screenshots, and read console logs."
+  },
+  {
+   "name": "chrome-devtools:debug",
+   "desc": "Inspect a running page through Chrome DevTools: network requests, console errors, DOM snapshots, performance traces, and Lighthouse audits."
+  },
+  {
+   "name": "storybook-writer",
+   "desc": "Write Storybook stories (CSF3) for React components with args, controls, and interaction tests for each variant and state."
+  },
+  {
+   "name": "react-testing-library",
+   "desc": "React Testing Library and Jest/Vitest patterns: query by role, userEvent, async waits, mocking fetch with MSW."
+  },
+  {
+   "name": "tailwind-helper",
+   "desc": "Tailwind CSS utility class guidance, responsive breakpoints, dark mode, and converting plain CSS or styled-components to Tailwind."
+  },
+  {
+   "name": "a11y-audit",
+   "desc": "웹 접근성 점검. ARIA 속성, 키보드 포커스 이동, 색 대비, 스크린리더 라벨을 확인하고 WCAG 기준으로 고칠 점을 알려준다."
+  },
+  {
+   "name": "figma:implement-design",
+   "desc": "Translate a Figma design into production code using the Figma MCP. Reads frames, tokens, and spacing and produces matching React components."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Git branching, commit message conventions, rebase vs merge, resolving conflicts, and writing clear pull request descriptions."
+  },
+  {
+   "name": "pr-writer",
+   "desc": "PR 설명 작성 도우미. 변경 요약, 스크린샷 자리, 테스트 방법, 리뷰어가 볼 포인트를 정리해서 템플릿에 맞게 써준다."
+  },
+  {
+   "name": "commit-message",
+   "desc": "Generate conventional commit messages from the staged diff. Keeps the subject short and explains the why in the body."
+  },
+  {
+   "name": "bundle-analyzer",
+   "desc": "Analyze Vite/webpack bundle size, find large dependencies and duplicate packages, suggest code splitting and lazy loading."
+  },
+  {
+   "name": "react-query-patterns",
+   "desc": "TanStack Query patterns: query keys, cache invalidation, optimistic updates, pagination, and error/loading state handling."
+  },
+  {
+   "name": "zustand-state",
+   "desc": "Client state management with Zustand and Context: store slicing, selectors, persistence, and avoiding re-render storms."
+  },
+  {
+   "name": "eslint-fixer",
+   "desc": "ESLint와 Prettier 설정 및 린트 에러 해결. 규칙 충돌, react-hooks/exhaustive-deps 경고, import 정렬 문제를 고친다."
+  },
+  {
+   "name": "refactor-component",
+   "desc": "Refactor large React components: extract custom hooks, split into smaller components, remove prop drilling, simplify conditional rendering."
+  },
+  {
+   "name": "api-integration",
+   "desc": "Connect frontend to REST/GraphQL APIs: typed clients, zod response validation, error mapping, and mock handlers."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Conduct multi-source web research on a topic and produce a cited report. Use for comparing libraries, tools, or technologies in depth."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx) with headings, tables, and formatting."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text from, merge, split, and fill PDF files."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations (.pptx) with layouts, slides, and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Read and write Excel spreadsheets (.xlsx), build formulas, pivot-style summaries, and charts."
+  },
+  {
+   "name": "notion-docs",
+   "desc": "노션 페이지에 기술 문서, 회의록, 스프린트 회고를 정리하고 데이터베이스 항목을 만들어준다."
+  },
+  {
+   "name": "i18n-helper",
+   "desc": "Add internationalization to React apps with react-i18next: extract hardcoded strings, manage translation keys, handle plurals and date formats."
+  },
+  {
+   "name": "css-layout-debug",
+   "desc": "레이아웃이 깨질 때 flex, grid, position, overflow, z-index 문제를 진단하고 CSS를 고쳐준다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "로그인 버튼 누르면 가끔 두 번 요청 나가는데 왜 이런지 모르겠음. 원인 좀 같이 찾아줘",
+   "want": [
+    "systematic-debugging"
+   ]
+  },
+  {
+   "q": "피그마 링크 줄게. 이 카드 컴포넌트 그대로 만들어줘",
+   "want": [
+    "figma:implement-design"
+   ]
+  },
+  {
+   "q": "useEffect 의존성 배열 경고가 계속 떠서 린트가 안 끝나요",
+   "want": [
+    "eslint-fixer",
+    "react-best-practices"
+   ]
+  },
+  {
+   "q": "방금 만든 Modal 컴포넌트 스토리 만들어야 하는데 variant 별로 하나씩 부탁해",
+   "want": [
+    "storybook-writer"
+   ]
+  },
+  {
+   "q": "이 컴포넌트가 300줄이 넘어가는데 어떻게 쪼개는 게 좋을까요",
+   "want": [
+    "refactor-component"
+   ]
+  },
+  {
+   "q": "검색창에 타이핑할 때마다 리스트 전체가 리렌더돼서 버벅여요",
+   "want": [
+    "react-best-practices",
+    "zustand-state",
+    "chrome-devtools:debug"
+   ]
+  },
+  {
+   "q": "빌드 결과물 용량이 너무 커진 것 같은데 뭐가 제일 큰지 보고 싶어",
+   "want": [
+    "bundle-analyzer"
+   ]
+  },
+  {
+   "q": "탭 키로 모달 안에서만 포커스 돌게 하고 싶어. 스크린리더도 읽어야 하고",
+   "want": [
+    "a11y-audit"
+   ]
+  },
+  {
+   "q": "이 PR 설명 좀 써줘. 스크린샷 넣을 자리도 만들어서",
+   "want": [
+    "pr-writer",
+    "git-workflow"
+   ]
+  },
+  {
+   "q": "스테이징 변경분 보고 커밋 메시지 하나 뽑아줘",
+   "want": [
+    "commit-message",
+    "git-workflow"
+   ]
+  },
+  {
+   "q": "mutation 성공하면 목록 바로 갱신되게 하고 싶은데 캐시 어떻게 건드려야 돼?",
+   "want": [
+    "react-query-patterns"
+   ]
+  },
+  {
+   "q": "백엔드 응답이 가끔 null로 와서 터지는데 타입이랑 런타임 검증 같이 잡고 싶음",
+   "want": [
+    "api-integration",
+    "typescript-review"
+   ]
+  },
+  {
+   "q": "as any 너무 많이 써놨는데 제대로 타입 잡아주세요",
+   "want": [
+    "typescript-review"
+   ]
+  },
+  {
+   "q": "Safari에서만 sticky 헤더가 스크롤하면 사라져요 ㅠㅠ",
+   "want": [
+    "css-layout-debug"
+   ]
+  },
+  {
+   "q": "이 함수 고치기 전에 일단 실패하는 테스트부터 짜고 싶어요",
+   "want": [
+    "test-driven-development",
+    "react-testing-library"
+   ]
+  },
+  {
+   "q": "신규 가입 플로우 e2e로 한번 돌려보고 콘솔에 에러 없나 확인해줘",
+   "want": [
+    "webapp-testing",
+    "chrome-devtools:debug"
+   ]
+  },
+  {
+   "q": "영어 지원해야 해서 하드코딩된 문자열 다 뽑아야 하는데 어디서부터 해야 할까",
+   "want": [
+    "i18n-helper"
+   ]
+  },
+  {
+   "q": "Zustand랑 Context 중에 우리 규모에 뭐가 맞는지 다른 팀 사례까지 조사해줘",
+   "want": [
+    "deep-research",
+    "zustand-state"
+   ]
+  },
+  {
+   "q": "이번 스프린트 회고 내용 노션에 정리해줘",
+   "want": [
+    "notion-docs"
+   ]
+  },
+  {
+   "q": "방금 짠 코드 리뷰 한번 해줘",
+   "want": [
+    "code-review",
+    "simplify"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹을까 고민이네",
+  "오늘 배포 무사히 끝났다 ㅎㅎ",
+  "useState 처음 만든 사람이 누구야?",
+  "내일 오전 10시에 스탠드업이라는 거 알려줘서 고마워",
+  "TypeScript 5.0은 언제 나왔어?",
+  "아 오늘 진짜 코드 안 보이네 피곤하다",
+  "우리 팀 Figma 구독료가 월 얼마인지 아는 사람?",
+  "React Query 이름이 TanStack Query로 바뀐 이유가 뭐였지",
+  "주말에 PDF로 된 전자책 읽으려고 하는데 추천 도서 있어?",
+  "커밋 푸시했어, 이제 퇴근한다"
+ ]
+}

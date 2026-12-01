@@ -1,0 +1,296 @@
+{
+ "who": "고등학교 2학년. 수행평가 아이디어, 영어 에세이 첨삭, 코딩 입문",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including tracked changes, comments, headings, and tables. Use when the user needs a report or essay as a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, merge, split, and fill PDF files. Use for any task involving .pdf documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, and images. Use when building slide decks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, charts, and formatting. Use for data tables, grade trackers, and budgets in .xlsx files."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a topic and produce a cited report. Use when the user needs thorough background on an unfamiliar subject."
+  },
+  {
+   "name": "essay-feedback",
+   "desc": "Give structured feedback on English essays: thesis clarity, paragraph structure, transitions, evidence, and tone. Suggests revisions with explanations."
+  },
+  {
+   "name": "grammar-check",
+   "desc": "Proofread English text for grammar, spelling, punctuation, and word choice errors, and explain each correction so the learner understands the rule."
+  },
+  {
+   "name": "영어-에세이-첨삭",
+   "desc": "영어 에세이를 문단 구조, 논리 흐름, 어휘 수준 기준으로 첨삭하고 더 자연스러운 표현을 제안합니다. 대입·수행평가용 영작문에 적합합니다."
+  },
+  {
+   "name": "수행평가-아이디어",
+   "desc": "교과별 수행평가 주제를 브레인스토밍하고 탐구 계획, 보고서 구조, 발표 방식까지 짜 줍니다."
+  },
+  {
+   "name": "brainstorm-ideas",
+   "desc": "Generate and compare creative ideas for projects, assignments, and presentations. Helps narrow a list down to the best few with pros and cons."
+  },
+  {
+   "name": "report-outline",
+   "desc": "Build a structured outline for a research report or inquiry project: question, background, method, results, and conclusion."
+  },
+  {
+   "name": "citation-helper",
+   "desc": "Format citations and bibliographies in APA, MLA, and Chicago styles and check that sources are cited consistently."
+  },
+  {
+   "name": "python-tutor",
+   "desc": "Teach Python to beginners step by step with small exercises, explain error messages in plain language, and review practice code."
+  },
+  {
+   "name": "code-debugger",
+   "desc": "Find and fix bugs in short programs. Reads tracebacks, isolates the cause, and explains the fix."
+  },
+  {
+   "name": "scratch-to-python",
+   "desc": "스크래치나 블록 코딩에 익숙한 학생이 파이썬 텍스트 코딩으로 넘어갈 수 있게 개념을 대응시켜 설명하고 예제를 만들어 줍니다."
+  },
+  {
+   "name": "coding-project-ideas",
+   "desc": "Suggest beginner-friendly coding projects such as a quiz game, calculator, or to-do app, with a step-by-step build plan."
+  },
+  {
+   "name": "html-css-basics",
+   "desc": "Teach HTML and CSS fundamentals and build simple personal web pages, with live previews and explanations of each tag."
+  },
+  {
+   "name": "vocab-builder",
+   "desc": "Build English vocabulary lists from a text or topic, with example sentences, synonyms, and quiz questions for memorization."
+  },
+  {
+   "name": "study-planner",
+   "desc": "Create a weekly study schedule balancing exams, assignments, and rest. Adjusts the plan when deadlines change."
+  },
+  {
+   "name": "시험-공부-퀴즈",
+   "desc": "교과서나 노트 내용을 바탕으로 객관식·단답형 예상 문제를 만들고 오답 해설을 제공합니다."
+  },
+  {
+   "name": "presentation-coach",
+   "desc": "Rehearse and improve oral presentations: script flow, timing, opening hook, and likely Q&A from the audience."
+  },
+  {
+   "name": "summarize-article",
+   "desc": "Summarize long articles or reading passages into key points in plain language, in English or Korean."
+  },
+  {
+   "name": "data-chart",
+   "desc": "Turn survey results or measurements into clear charts and short written interpretations for a school report."
+  },
+  {
+   "name": "survey-design",
+   "desc": "Design questionnaires for school research projects: question wording, answer scales, sample size, and how to analyze the responses."
+  },
+  {
+   "name": "생기부-세특-도우미",
+   "desc": "학교생활기록부 세부능력 및 특기사항에 들어갈 활동 내용을 정리하고 탐구 활동 기록 문장을 다듬어 줍니다."
+  },
+  {
+   "name": "translate-ko-en",
+   "desc": "Translate between Korean and English while keeping tone and nuance, and point out natural alternatives for awkward phrasing."
+  }
+ ],
+ "cases": [
+  {
+   "q": "영어 수행평가로 에세이 써야 하는데 내가 쓴 거 한번 봐줄래? 논리가 좀 약한 것 같아서",
+   "want": [
+    "essay-feedback",
+    "영어-에세이-첨삭"
+   ]
+  },
+  {
+   "q": "아래 영작 문장들 grammar 틀린 거 있으면 고쳐주고 왜 틀렸는지도 알려줘",
+   "want": [
+    "grammar-check",
+    "영어-에세이-첨삭"
+   ]
+  },
+  {
+   "q": "화학 수행평가 주제 뭐 하면 좋을까요? 실험은 학교에서 할 수 있는 걸로요",
+   "want": [
+    "수행평가-아이디어",
+    "brainstorm-ideas"
+   ]
+  },
+  {
+   "q": "사회 수행평가 탐구보고서 목차 어떻게 짜야 해?",
+   "want": [
+    "report-outline",
+    "수행평가-아이디어"
+   ]
+  },
+  {
+   "q": "파이썬 처음 배우는데 for문이 뭔지 모르겠어요 쉽게 알려주세요",
+   "want": [
+    "python-tutor"
+   ]
+  },
+  {
+   "q": "이 코드 실행하면 IndexError: list index out of range 떠요 왜 이런가요",
+   "want": [
+    "code-debugger",
+    "python-tutor"
+   ]
+  },
+  {
+   "q": "스크래치만 해봤는데 변수랑 반복문이 파이썬에서는 어떻게 되는지 알려줘",
+   "want": [
+    "scratch-to-python",
+    "python-tutor"
+   ]
+  },
+  {
+   "q": "코딩 입문했는데 만들어볼 만한 간단한 프로그램 추천해줘",
+   "want": [
+    "coding-project-ideas"
+   ]
+  },
+  {
+   "q": "내 소개 사이트 하나 만들어보고 싶은데 어디서부터 해야 돼?",
+   "want": [
+    "html-css-basics"
+   ]
+  },
+  {
+   "q": "이 지문 영어단어 외울 거 뽑아서 예문이랑 테스트까지 만들어줘",
+   "want": [
+    "vocab-builder"
+   ]
+  },
+  {
+   "q": "다음 주에 중간고사인데 과목이 6개라 어떻게 공부해야 할지 모르겠어",
+   "want": [
+    "study-planner"
+   ]
+  },
+  {
+   "q": "내일 영어 발표인데 대본 읽어볼 테니까 시간 맞는지랑 이상한 부분 알려줘",
+   "want": [
+    "presentation-coach"
+   ]
+  },
+  {
+   "q": "설문 돌려서 결과 나왔는데 그래프로 어떻게 보여주면 좋을까",
+   "want": [
+    "data-chart",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "친구들한테 스마트폰 사용 시간 물어보는 설문지 만들어야 하는데 질문 어떻게 써?",
+   "want": [
+    "survey-design"
+   ]
+  },
+  {
+   "q": "동아리에서 한 탐구 활동 세특에 쓸 문장으로 정리해줘",
+   "want": [
+    "생기부-세특-도우미"
+   ]
+  },
+  {
+   "q": "참고문헌 APA로 정리해야 하는데 책이랑 웹사이트 섞여 있어",
+   "want": [
+    "citation-helper"
+   ]
+  },
+  {
+   "q": "이 영어 기사 너무 길어서 핵심만 요약해줘",
+   "want": [
+    "summarize-article"
+   ]
+  },
+  {
+   "q": "한국어로 쓴 이 문단을 영어로 자연스럽게 바꿔줘",
+   "want": [
+    "translate-ko-en"
+   ]
+  },
+  {
+   "q": "생물 단원 내용 붙여넣을게 예상문제 만들어줘",
+   "want": [
+    "시험-공부-퀴즈"
+   ]
+  },
+  {
+   "q": "기후변화가 청소년 정신건강에 미치는 영향 자료 좀 깊게 조사해줘 출처 포함해서",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "이 수행평가 보고서 워드 파일로 만들어서 표랑 제목 스타일 정리해줘",
+   "want": [
+    "docx"
+   ]
+  },
+  {
+   "q": "오늘 학교에서 영어 essay 돌려받았는데 점수 별로야 ㅠㅠ",
+   "want": []
+  },
+  {
+   "q": "수학 수행평가 내일까지 제출인데 벌써 새벽 두 시네",
+   "want": []
+  },
+  {
+   "q": "파이썬이라는 이름은 뱀에서 따온 거야?",
+   "want": []
+  },
+  {
+   "q": "급식 뭐 나왔는지 궁금하다 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "세종대왕이 한글 만든 게 몇 년도였지?",
+   "want": []
+  },
+  {
+   "q": "너 코드 짤 때 졸리지 않아? 그냥 궁금해서",
+   "want": []
+  },
+  {
+   "q": "다음 주 시험 끝나면 놀러 갈 건데 어디가 좋을까",
+   "want": []
+  },
+  {
+   "q": "PDF 파일 아이콘이 갑자기 이상하게 바뀌었는데 왜 그런 거야",
+   "want": []
+  },
+  {
+   "q": "발표 잘하는 사람들은 진짜 타고나는 건가 싶다",
+   "want": []
+  },
+  {
+   "q": "고2 수학 미적분 선택하면 대입에서 유리해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 학교에서 영어 essay 돌려받았는데 점수 별로야 ㅠㅠ",
+  "수학 수행평가 내일까지 제출인데 벌써 새벽 두 시네",
+  "파이썬이라는 이름은 뱀에서 따온 거야?",
+  "급식 뭐 나왔는지 궁금하다 ㅋㅋ",
+  "세종대왕이 한글 만든 게 몇 년도였지?",
+  "너 코드 짤 때 졸리지 않아? 그냥 궁금해서",
+  "다음 주 시험 끝나면 놀러 갈 건데 어디가 좋을까",
+  "PDF 파일 아이콘이 갑자기 이상하게 바뀌었는데 왜 그런 거야",
+  "발표 잘하는 사람들은 진짜 타고나는 건가 싶다",
+  "고2 수학 미적분 선택하면 대입에서 유리해?"
+ ]
+}

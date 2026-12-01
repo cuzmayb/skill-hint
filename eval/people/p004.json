@@ -1,0 +1,282 @@
+{
+ "who": "안드로이드 개발자(Kotlin) 4년차, 배달 앱 회사. 테스트 코드 작성과 크래시 로그 분석",
+ "skills": [
+  {
+   "name": "android-unit-testing",
+   "desc": "Write JUnit4/JUnit5 unit tests for Android and Kotlin code using MockK, Turbine and kotlinx-coroutines-test. Covers ViewModel, UseCase and Repository testing patterns."
+  },
+  {
+   "name": "compose-ui-testing",
+   "desc": "Create Jetpack Compose UI tests with createComposeRule, semantics matchers and screenshot tests. Helps stabilize flaky UI tests with idling resources and test tags."
+  },
+  {
+   "name": "espresso-test-writer",
+   "desc": "Generate Espresso and UI Automator tests for View-based Android screens, including RecyclerView actions and intent verification."
+  },
+  {
+   "name": "crashlytics-triage",
+   "desc": "Analyze Firebase Crashlytics reports and stack traces to group crashes by root cause, rank by affected users, and suggest a fix. Handles obfuscated traces with R8 mapping files."
+  },
+  {
+   "name": "stacktrace-analyzer",
+   "desc": "Read a raw Java/Kotlin stack trace or logcat dump and explain the failing frame, likely cause and where to look in the source. Works for ANR traces and native crashes too."
+  },
+  {
+   "name": "anr-investigator",
+   "desc": "Investigate Android ANR reports: parse thread dumps, find main-thread blocking, lock contention and slow binder calls, and propose fixes."
+  },
+  {
+   "name": "coroutine-debugging",
+   "desc": "Debug Kotlin coroutine and Flow issues such as leaked scopes, wrong dispatchers, swallowed cancellation and race conditions in StateFlow collectors."
+  },
+  {
+   "name": "kotlin-refactor",
+   "desc": "Refactor Kotlin code toward idiomatic style: scope functions, sealed classes, extension functions, null-safety and data class cleanup."
+  },
+  {
+   "name": "gradle-build-fixer",
+   "desc": "Diagnose Gradle and AGP build failures, dependency conflicts, version catalog problems and slow build times in Android multi-module projects."
+  },
+  {
+   "name": "android-code-review",
+   "desc": "Review Android pull requests for lifecycle leaks, threading mistakes, Compose recomposition issues, and missing test coverage."
+  },
+  {
+   "name": "test-coverage-report",
+   "desc": "Run JaCoCo and summarize coverage per module, listing untested branches and suggesting which tests to add first."
+  },
+  {
+   "name": "flaky-test-hunter",
+   "desc": "Find and fix flaky tests by rerunning, bisecting order dependence and spotting time, network or coroutine timing problems."
+  },
+  {
+   "name": "mock-server-api",
+   "desc": "Spin up MockWebServer or WireMock stubs from an OpenAPI spec or sample JSON so Retrofit clients can be tested without a backend."
+  },
+  {
+   "name": "firebase-perf-analysis",
+   "desc": "Review Firebase Performance and Android vitals data (startup time, slow frames, ANR rate) and point out the worst regressions."
+  },
+  {
+   "name": "리팩터링-도우미",
+   "desc": "코틀린 코드의 중복, 긴 함수, 거대한 클래스를 찾아 작은 단위로 나누는 리팩터링 계획과 변경안을 제시합니다."
+  },
+  {
+   "name": "크래시로그-분석",
+   "desc": "안드로이드 크래시 로그와 스택트레이스를 읽고 원인 후보와 재현 방법, 수정 방향을 정리합니다."
+  },
+  {
+   "name": "pr-description",
+   "desc": "Write clear pull request titles and descriptions from a git diff, including summary, test plan and risk notes."
+  },
+  {
+   "name": "git-commit-helper",
+   "desc": "Create conventional commit messages from staged changes and split large diffs into logical commits."
+  },
+  {
+   "name": "release-notes",
+   "desc": "Generate Play Store release notes and internal changelogs from merged PRs and Jira tickets, in Korean or English."
+  },
+  {
+   "name": "jira-ticket-writer",
+   "desc": "Draft Jira bug reports and stories with reproduction steps, expected result, environment and crash log links."
+  },
+  {
+   "name": "테스트-케이스-설계",
+   "desc": "기능 명세를 보고 정상, 경계값, 예외 케이스를 표로 정리해서 QA용 테스트 시나리오와 단위 테스트 목록을 만듭니다."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-source web research on a technical topic and produce a cited summary with comparisons and recommendations."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read and edit Word documents (.docx) including headings, tables and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Extract text and tables from PDF files, fill forms, and merge or split documents."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations (.pptx) with layouts, speaker notes and charts."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and analyze Excel spreadsheets (.xlsx) with formulas, pivot-style summaries and charts."
+  },
+  {
+   "name": "sql-query-helper",
+   "desc": "Write and optimize SQL queries for analytics on order, delivery and crash event tables, and explain query plans."
+  },
+  {
+   "name": "mermaid-diagrams",
+   "desc": "Draw architecture, sequence and state diagrams with Mermaid from a code description, for design docs and PRs."
+  },
+  {
+   "name": "room-migration-guide",
+   "desc": "Plan Android Room database schema migrations, write Migration classes and test them with MigrationTestHelper."
+  },
+  {
+   "name": "hilt-di-helper",
+   "desc": "Set up and debug Hilt/Dagger dependency injection, including test modules that replace bindings in instrumented tests."
+  }
+ ],
+ "cases": [
+  {
+   "q": "ViewModel 테스트 짜는데 StateFlow 값이 계속 초기값만 나와요. 어떻게 검증해야 하죠?",
+   "want": [
+    "android-unit-testing",
+    "coroutine-debugging"
+   ]
+  },
+  {
+   "q": "이 스택트레이스 좀 봐줘. NullPointerException이 OrderRepository 쪽에서 터지는데 왜 그런지 모르겠다",
+   "want": [
+    "stacktrace-analyzer",
+    "크래시로그-분석",
+    "crashlytics-triage"
+   ]
+  },
+  {
+   "q": "어제 릴리즈하고 나서 앱 죽는 사용자가 갑자기 늘었어. 어떤 크래시가 제일 영향 큰지 정리해줄래?",
+   "want": [
+    "crashlytics-triage",
+    "크래시로그-분석"
+   ]
+  },
+  {
+   "q": "CI에서만 가끔 실패하는 테스트가 있는데 로컬에선 통과해. 원인 좀 찾아줘",
+   "want": [
+    "flaky-test-hunter",
+    "android-unit-testing"
+   ]
+  },
+  {
+   "q": "결제 화면 Compose 테스트에서 버튼 클릭이 안 먹히고 가끔 타임아웃 나요",
+   "want": [
+    "compose-ui-testing",
+    "flaky-test-hunter"
+   ]
+  },
+  {
+   "q": "메인 스레드가 막혀서 사용자 화면이 멈춘다는 리포트가 들어왔어. 스레드 덤프 첨부할게",
+   "want": [
+    "anr-investigator"
+   ]
+  },
+  {
+   "q": "Retrofit 호출하는 Repository 테스트하고 싶은데 서버 없이 응답을 흉내내려면 어떻게 해?",
+   "want": [
+    "mock-server-api",
+    "android-unit-testing"
+   ]
+  },
+  {
+   "q": "이번 스프린트에서 커버리지가 어느 모듈이 제일 낮은지 보고 싶음",
+   "want": [
+    "test-coverage-report"
+   ]
+  },
+  {
+   "q": "launch 안에서 예외 던졌는데 앱이 그냥 죽어버려. scope 구조 한번 봐줄 수 있어?",
+   "want": [
+    "coroutine-debugging"
+   ]
+  },
+  {
+   "q": "이 PR 올리기 전에 한번 훑어봐줘. 라이프사이클 문제 있을지 걱정됨",
+   "want": [
+    "android-code-review",
+    "code-review"
+   ]
+  },
+  {
+   "q": "스테이징 빌드가 갑자기 Duplicate class 에러로 깨져요 ㅠㅠ",
+   "want": [
+    "gradle-build-fixer"
+   ]
+  },
+  {
+   "q": "주문 상태 처리하는 when문이 너무 길어졌는데 sealed class로 바꾸는 게 나을까요? 코드 보여드릴게요",
+   "want": [
+    "kotlin-refactor",
+    "리팩터링-도우미"
+   ]
+  },
+  {
+   "q": "변경한 거 커밋 메시지 정리해서 PR 설명까지 써줘",
+   "want": [
+    "git-commit-helper",
+    "pr-description"
+   ]
+  },
+  {
+   "q": "이번 버전 플레이스토어에 올릴 업데이트 내용 한국어로 써야 해",
+   "want": [
+    "release-notes"
+   ]
+  },
+  {
+   "q": "로그인 화면에서 특정 기기만 크래시 나는 거 지라 티켓으로 남겨야 하는데 양식 잡아줘",
+   "want": [
+    "jira-ticket-writer"
+   ]
+  },
+  {
+   "q": "쿠폰 적용 기능 명세 읽고 어떤 케이스를 테스트해야 할지 목록 뽑아줘",
+   "want": [
+    "테스트-케이스-설계",
+    "android-unit-testing"
+   ]
+  },
+  {
+   "q": "Room 스키마에 컬럼 하나 추가했는데 기존 유저 데이터 날아가지 않게 하려면?",
+   "want": [
+    "room-migration-guide"
+   ]
+  },
+  {
+   "q": "Hilt로 주입한 걸 instrumented 테스트에서 가짜로 바꾸고 싶어",
+   "want": [
+    "hilt-di-helper",
+    "espresso-test-writer"
+   ]
+  },
+  {
+   "q": "크래시율이랑 콜드스타트 시간 지난주 대비 어떻게 변했는지 살펴봐줘",
+   "want": [
+    "firebase-perf-analysis",
+    "crashlytics-triage"
+   ]
+  },
+  {
+   "q": "Android 테스트 자동화 도구 Maestro랑 Espresso 비교해서 정리해줘. 출처도 붙여서",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "배달 완료까지 상태 흐름을 다이어그램으로 그려서 설계 문서에 넣고 싶어",
+   "want": [
+    "mermaid-diagrams"
+   ]
+  },
+  {
+   "q": "오늘 점심 뭐 먹지? 배달 앱 쓰면서도 고르기 힘드네",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지? 배달 앱 쓰면서도 고르기 힘드네",
+  "Kotlin에서 lateinit이랑 lazy 차이가 뭐였더라",
+  "오늘 크래시 하나도 안 났다 ㅋㅋ 평화로운 하루네",
+  "내일 회의 몇 시였는지 기억나?",
+  "coroutine 공부 오래 했더니 머리 아프다",
+  "테스트 돌리는 동안 커피 한잔 하고 올게요",
+  "Android 15 정식 배포가 언제였지?",
+  "Gradle이라는 단어 보기도 싫다 진짜",
+  "JUnit5 이름 누가 지었는지 궁금하네",
+  "PR 리뷰 기다리는 중인데 시간 참 안 간다"
+ ]
+}

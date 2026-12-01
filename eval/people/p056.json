@@ -1,0 +1,272 @@
+{
+ "who": "언어학 석사과정. 코퍼스 분석 스크립트와 이론 개념 비교",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit, and format Word documents (.docx) including headings, tables, footnotes, tracked changes, and comments. Use when drafting a thesis chapter or reviewing a manuscript in Word."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, split, and annotate PDF files. Use when the user needs text, tables, or metadata from a PDF paper or form."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with slide layouts, speaker notes, and figures. Use for conference talks and seminar slides."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, charts, and cleaning of tabular data. Use for frequency tables and annotation sheets."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web and literature research on a topic and produce a cited report. Use for broad questions needing many sources."
+  },
+  {
+   "name": "corpus-linguistics",
+   "desc": "Guidance for corpus analysis workflows: concordance, collocation, keyness, frequency normalization, dispersion, and choice of association measures (MI, log-likelihood, logDice)."
+  },
+  {
+   "name": "quanteda-workflow",
+   "desc": "R quanteda recipes for building corpora, tokenizing, dfm construction, kwic, textstat_collocations and textstat_keyness. Use when writing or debugging R text-analysis scripts."
+  },
+  {
+   "name": "spacy-nlp-pipeline",
+   "desc": "Python spaCy pipelines for tokenization, POS tagging, dependency parsing, NER, and custom components. Use for annotating raw text and extracting syntactic features."
+  },
+  {
+   "name": "konlpy-korean-nlp",
+   "desc": "한국어 형태소 분석(Mecab, Komoran, Okt, Kiwi) 스크립트 작성과 비교를 돕는다. 코퍼스 전처리, 불용어 처리, 품사 태깅 오류 점검에 사용."
+  },
+  {
+   "name": "nltk-toolkit",
+   "desc": "Python NLTK helpers for tokenizing, concordance, frequency distributions, n-grams, and working with built-in corpora like Brown and WordNet."
+  },
+  {
+   "name": "regex-helper",
+   "desc": "Write, explain, and test regular expressions for searching corpora, cleaning transcripts, and extracting patterns. Supports PCRE, Python re, and CQP syntax."
+  },
+  {
+   "name": "statistics-for-linguistics",
+   "desc": "Mixed-effects models (lme4), logistic regression, chi-square, effect sizes, and multiple comparison correction applied to linguistic data. Helps interpret model output and write up results."
+  },
+  {
+   "name": "ggplot-figures",
+   "desc": "Make publication-ready plots in R ggplot2 or Python matplotlib/seaborn: bar charts of frequencies, dispersion plots, heatmaps, and consistent themes with captions."
+  },
+  {
+   "name": "syntax-theory-notes",
+   "desc": "Compare syntactic frameworks (generative/minimalist, HPSG, LFG, construction grammar, dependency grammar) and explain core concepts such as Merge, argument structure, and constructions."
+  },
+  {
+   "name": "semantics-pragmatics-concepts",
+   "desc": "Explain and contrast semantic and pragmatic theories: truth-conditional semantics, frame semantics, relevance theory, Gricean implicature, presupposition, and speech act theory."
+  },
+  {
+   "name": "usage-based-theory",
+   "desc": "이론 개념 비교 도우미: 구문문법, 인지문법, 사용기반 이론, 빈도 효과, 응집(entrenchment) 등의 개념 정의와 학자별 차이를 정리한다."
+  },
+  {
+   "name": "citation-manager",
+   "desc": "Format references in APA 7, Chicago, or LSA style, convert between BibTeX and plain text, and build annotated bibliographies from a list of papers."
+  },
+  {
+   "name": "literature-review",
+   "desc": "논문 문헌 검토 보조. 주제별로 선행연구를 묶고 연구 공백을 찾아 서론과 이론적 배경 초안을 구성한다."
+  },
+  {
+   "name": "paper-summarizer",
+   "desc": "Summarize academic papers into research question, data, method, findings, and limitations. Good for quickly triaging a reading list."
+  },
+  {
+   "name": "academic-writing-polish",
+   "desc": "Improve clarity, concision, and tone of academic English prose in abstracts, introductions, and discussion sections. Flags hedging, nominalization, and unclear reference."
+  },
+  {
+   "name": "korean-thesis-editor",
+   "desc": "한국어 학위논문 문장 교정과 형식 점검. 학술 문체, 맞춤법, 인용 표기, 목차와 각주 일관성을 확인한다."
+  },
+  {
+   "name": "python-debugger",
+   "desc": "Diagnose Python tracebacks, encoding errors (UTF-8, CP949), pandas dtype problems, and slow loops. Suggests minimal fixes and tests."
+  },
+  {
+   "name": "git-workflow",
+   "desc": "Commit, branch, and manage a research code repository; write clear commit messages and recover from mistakes. Use for versioning analysis scripts."
+  },
+  {
+   "name": "jupyter-notebook",
+   "desc": "Create and clean Jupyter notebooks for reproducible analysis: structure cells, add markdown explanations, and export to HTML or PDF."
+  },
+  {
+   "name": "ipa-phonology-helper",
+   "desc": "Transcribe in IPA, check phonological rules, minimal pairs, and syllable structure; handle Korean phonology like tensification and nasal assimilation."
+  },
+  {
+   "name": "annotation-guidelines",
+   "desc": "Design annotation schemes and guidelines for linguistic corpora, compute inter-annotator agreement (Cohen's kappa, Krippendorff's alpha), and document adjudication."
+  },
+  {
+   "name": "experiment-design-psycholinguistics",
+   "desc": "Plan reading-time, acceptability judgment, and priming experiments: item construction, Latin square counterbalancing, fillers, and power analysis."
+  },
+  {
+   "name": "conference-abstract",
+   "desc": "학회 초록과 발표 제안서 작성. 글자수 제한에 맞춰 연구 질문, 자료, 방법, 결과를 압축해 정리한다."
+  },
+  {
+   "name": "data-cleaning",
+   "desc": "Clean messy text and tabular data: deduplicate, normalize Unicode, fix encodings, handle missing values, and validate columns before analysis."
+  }
+ ],
+ "cases": [
+  {
+   "q": "R에서 quanteda로 코퍼스 만들어서 'by means of' 같은 표현 kwic 뽑는 스크립트 짜줘",
+   "want": [
+    "quanteda-workflow"
+   ]
+  },
+  {
+   "q": "두 코퍼스 사이에서 어떤 단어가 상대적으로 많이 나오는지 보고 싶은데 어떤 통계량 쓰는 게 맞을까요",
+   "want": [
+    "corpus-linguistics",
+    "quanteda-workflow"
+   ]
+  },
+  {
+   "q": "mecab이랑 kiwi 결과가 달라서 어느 쪽이 맞는지 비교해야 해요. 뭐부터 하면 될까",
+   "want": [
+    "konlpy-korean-nlp"
+   ]
+  },
+  {
+   "q": "구문문법에서 construction이랑 생성문법의 lexical item이 뭐가 다른지 정리해줘",
+   "want": [
+    "syntax-theory-notes",
+    "usage-based-theory"
+   ]
+  },
+  {
+   "q": "entrenchment가 빈도랑 어떻게 연결되는지 학자마다 설명이 달라서 헷갈려",
+   "want": [
+    "usage-based-theory"
+   ]
+  },
+  {
+   "q": "Grice 함축이랑 relevance theory의 explicature 차이 표로 비교해줘",
+   "want": [
+    "semantics-pragmatics-concepts"
+   ]
+  },
+  {
+   "q": "이 pdf 논문에서 방법론 부분만 뽑아서 요약해줄래",
+   "want": [
+    "pdf",
+    "paper-summarizer"
+   ]
+  },
+  {
+   "q": "주석자 두 명이 태깅한 파일 있는데 일치도 어떻게 계산하지",
+   "want": [
+    "annotation-guidelines"
+   ]
+  },
+  {
+   "q": "결과 보니까 random intercept 넣었더니 수렴이 안 돼. 모델 어떻게 줄여야 해?",
+   "want": [
+    "statistics-for-linguistics"
+   ]
+  },
+  {
+   "q": "빈도표 막대그래프 논문에 넣을 건데 색 좀 깔끔하게 정리해줘",
+   "want": [
+    "ggplot-figures",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "UnicodeDecodeError 뜨는데 cp949 파일 읽다가 그런 것 같아",
+   "want": [
+    "python-debugger",
+    "data-cleaning"
+   ]
+  },
+  {
+   "q": "참고문헌 bib 파일을 APA로 바꿔서 목록 만들어줘",
+   "want": [
+    "citation-manager"
+   ]
+  },
+  {
+   "q": "다음주 학회 발표 슬라이드 15장 정도로 만들어야 하는데 구조부터 잡아줘",
+   "want": [
+    "pptx"
+   ]
+  },
+  {
+   "q": "초록 250단어 넘는데 줄이면서 연구질문이 살아있게 다듬어줘",
+   "want": [
+    "conference-abstract",
+    "academic-writing-polish"
+   ]
+  },
+  {
+   "q": "서론 이론적 배경 쓰는 중인데 선행연구들이 흩어져 있어서 어떻게 묶을지 모르겠어",
+   "want": [
+    "literature-review"
+   ]
+  },
+  {
+   "q": "논문 3장 문장이 너무 번역투 같다고 지도교수님이 그러셨어. 고쳐줘",
+   "want": [
+    "korean-thesis-editor"
+   ]
+  },
+  {
+   "q": "분석 스크립트 수정할 때마다 파일명 v2_final 이러고 있는데 정리하고 싶어요",
+   "want": [
+    "git-workflow"
+   ]
+  },
+  {
+   "q": "자연스러움 판단 실험 문항 만들고 latin square로 나눠야 하는데 도와줘",
+   "want": [
+    "experiment-design-psycholinguistics"
+   ]
+  },
+  {
+   "q": "한국어 경음화랑 비음동화 적용되는 예시 단어 transcription 해줘",
+   "want": [
+    "ipa-phonology-helper"
+   ]
+  },
+  {
+   "q": "위에 노트북 지저분한데 설명 셀 넣고 깔끔하게 정리해서 html로 내보내줘",
+   "want": [
+    "jupyter-notebook"
+   ]
+  },
+  {
+   "q": "최근 5년 동안 구문문법 기반 코퍼스 연구 동향 넓게 조사해서 보고서로 줘",
+   "want": [
+    "deep-research",
+    "literature-review"
+   ]
+  },
+  {
+   "q": "오늘 학교 식당 뭐 나와?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "코퍼스 데이터 다 돌렸더니 노트북 팬 소리 장난 아니네 ㅋㅋ",
+  "이론 수업 끝나고 너무 피곤하다",
+  "spaCy 처음 만든 사람이 누구야?",
+  "내일 지도교수님 면담 몇 시였더라, 기억이 안 나",
+  "annotation 하다가 눈 빠지는 줄 알았어 오늘은 그만할래",
+  "Chomsky가 몇 년생이야?",
+  "석사 졸업하면 박사 가는 게 나을까 취직하는 게 나을까 고민이야",
+  "오늘 날씨 어때? 우산 챙겨야 하나",
+  "점심 뭐 먹지 추천 좀",
+  "논문 쓰다가 막혀서 기분이 안 좋아 그냥 위로해줘"
+ ]
+}

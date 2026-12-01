@@ -1,0 +1,257 @@
+{
+ "who": "iOS 앱 개발자(Swift) 6년차, 핀테크. 리팩터링과 앱스토어 심사 대응에 활용",
+ "skills": [
+  {
+   "name": "swiftui-refactor",
+   "desc": "Guides migration of UIKit view controllers to SwiftUI with incremental adoption via UIHostingController. Covers state ownership, @Observable, and navigation stack rewrites."
+  },
+  {
+   "name": "swift-concurrency-migrate",
+   "desc": "Converts completion-handler and Combine code to async/await and actors. Flags Sendable violations and data races under strict concurrency checking."
+  },
+  {
+   "name": "app-store-review-guidelines",
+   "desc": "Checks an iOS app against the current App Store Review Guidelines, with extra attention to financial apps (3.1, 5.1, 5.2). Produces a pre-submission checklist and risk list."
+  },
+  {
+   "name": "app-store-rejection-responder",
+   "desc": "Drafts replies to App Store Connect rejection messages and Resolution Center threads. Cites the guideline number, explains what changed, and keeps the tone factual."
+  },
+  {
+   "name": "앱스토어-메타데이터",
+   "desc": "앱스토어 설명문, 키워드, 스크린샷 문구, 심사용 노트(Review Notes)를 한국어와 영어로 작성합니다. 금융 앱 심사에 필요한 데모 계정 안내문도 포함합니다."
+  },
+  {
+   "name": "privacy-manifest-audit",
+   "desc": "Audits PrivacyInfo.xcprivacy and required-reason API usage across the app and third-party SDKs. Reports missing declarations before App Store submission."
+  },
+  {
+   "name": "xcode-build-doctor",
+   "desc": "Diagnoses slow or failing Xcode builds, SPM resolution errors, and signing/provisioning problems. Reads xcodebuild logs and suggests fixes."
+  },
+  {
+   "name": "swift-unit-test-writer",
+   "desc": "Writes XCTest and Swift Testing cases for existing code, including mocks for protocols, async tests, and snapshot tests. Targets legacy code with no tests."
+  },
+  {
+   "name": "legacy-code-characterization",
+   "desc": "Adds characterization tests around untested Swift/Objective-C code before refactoring, so behavior stays locked while structure changes."
+  },
+  {
+   "name": "레거시-리팩터링-플래너",
+   "desc": "거대한 ViewController, 싱글톤, 강한 결합이 있는 코드를 단계별로 쪼개는 리팩터링 계획을 세웁니다. 각 단계마다 되돌릴 수 있는 PR 단위로 나눕니다."
+  },
+  {
+   "name": "architecture-review",
+   "desc": "Reviews iOS app architecture (MVVM, TCA, Clean Architecture) for dependency direction, module boundaries, and testability. Suggests SPM module splits."
+  },
+  {
+   "name": "instruments-perf-analyzer",
+   "desc": "Interprets Instruments traces (Time Profiler, Allocations, Leaks, Hangs) and MetricKit reports. Points to hot paths and retain cycles."
+  },
+  {
+   "name": "fintech-security-checklist",
+   "desc": "Reviews mobile fintech code for Keychain usage, certificate pinning, jailbreak detection, biometric auth, and secure storage of tokens and card data. Maps findings to OWASP MASVS."
+  },
+  {
+   "name": "crash-log-symbolicate",
+   "desc": "Symbolicates and triages iOS crash logs from Crashlytics, TestFlight, and Xcode Organizer. Groups by root cause and proposes a fix."
+  },
+  {
+   "name": "swift-package-manager-helper",
+   "desc": "Sets up, splits, and debugs SPM packages and binary targets, including migration from CocoaPods and Carthage."
+  },
+  {
+   "name": "accessibility-audit-ios",
+   "desc": "Audits VoiceOver labels, Dynamic Type, contrast, and hit targets in SwiftUI and UIKit screens. Outputs fixes by severity."
+  },
+  {
+   "name": "localization-ko-en",
+   "desc": "Manages String Catalogs and Localizable.strings for Korean and English. Detects missing keys, plural rules, and awkward translations."
+  },
+  {
+   "name": "git-commit-message",
+   "desc": "커밋 메시지와 PR 설명을 변경 내용에서 자동으로 작성합니다. 리팩터링 PR은 변경 이유와 영향 범위를 따로 정리합니다."
+  },
+  {
+   "name": "release-notes-writer",
+   "desc": "Turns merged PRs and Jira tickets into release notes and App Store 'What's New' text, in Korean and English."
+  },
+  {
+   "name": "api-contract-review",
+   "desc": "Compares backend OpenAPI specs with Swift Codable models and flags mismatches, optionals, and breaking changes."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and writes a cited report. Good for comparing regulations, SDKs, and technical approaches."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, read, and edit Word documents (.docx), including tables, headings, and tracked changes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge, and fill PDF files. Use for any task involving PDF content."
+  },
+  {
+   "name": "pptx",
+   "desc": "Create and edit PowerPoint presentations with layouts, speaker notes, and images."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, and charts."
+  },
+  {
+   "name": "금융감독-규정-정리",
+   "desc": "전자금융감독규정, 전자금융거래법, 망분리 관련 조항을 개발자 관점의 체크리스트로 정리합니다. 앱 기능 변경 시 영향받는 조항을 찾아줍니다."
+  },
+  {
+   "name": "sdk-dependency-audit",
+   "desc": "Reviews third-party iOS SDKs for version drift, deprecated APIs, license issues, and privacy impact. Suggests upgrade order."
+  }
+ ],
+ "cases": [
+  {
+   "q": "심사 거절 메일 왔는데 5.1.1 위반이래. 뭐라고 답장해야 할지 같이 보자",
+   "want": [
+    "app-store-rejection-responder",
+    "app-store-review-guidelines"
+   ]
+  },
+  {
+   "q": "Resolution Center에 리뷰어가 로그인 못 하겠다고 하는데 데모 계정 설명 좀 써줘",
+   "want": [
+    "app-store-rejection-responder",
+    "앱스토어-메타데이터"
+   ]
+  },
+  {
+   "q": "다음 주 제출인데 빠뜨린 거 없는지 한번 훑어줘. 금융 앱이라 걱정됨",
+   "want": [
+    "app-store-review-guidelines",
+    "privacy-manifest-audit"
+   ]
+  },
+  {
+   "q": "서드파티 SDK 중에 요즘 애플이 요구하는 선언 안 한 게 있을까?",
+   "want": [
+    "privacy-manifest-audit",
+    "sdk-dependency-audit"
+   ]
+  },
+  {
+   "q": "MainViewController가 4천 줄이라 손을 못 대겠어요. 어디서부터 쪼개야 하죠?",
+   "want": [
+    "레거시-리팩터링-플래너",
+    "architecture-review"
+   ]
+  },
+  {
+   "q": "테스트가 하나도 없는 결제 모듈인데 건드리기 전에 안전망부터 깔고 싶음",
+   "want": [
+    "legacy-code-characterization",
+    "swift-unit-test-writer"
+   ]
+  },
+  {
+   "q": "completion handler 지옥인 네트워크 레이어를 async/await로 바꿔야 함",
+   "want": [
+    "swift-concurrency-migrate"
+   ]
+  },
+  {
+   "q": "Swift 6 켰더니 Sendable 경고가 수백 개 뜨는데 우선순위 어떻게 잡지",
+   "want": [
+    "swift-concurrency-migrate"
+   ]
+  },
+  {
+   "q": "UIKit로 짠 설정 화면 SwiftUI로 조금씩 옮기고 싶은데 방법 있나요",
+   "want": [
+    "swiftui-refactor"
+   ]
+  },
+  {
+   "q": "빌드가 갑자기 12분 걸려. 원인 좀 찾아줘",
+   "want": [
+    "xcode-build-doctor"
+   ]
+  },
+  {
+   "q": "TestFlight에서 크래시 로그 받았는데 심볼이 안 풀려 있어",
+   "want": [
+    "crash-log-symbolicate"
+   ]
+  },
+  {
+   "q": "홈 화면 스크롤할 때 버벅이는데 프로파일링 결과 같이 해석해줄래?",
+   "want": [
+    "instruments-perf-analyzer"
+   ]
+  },
+  {
+   "q": "토큰 저장 방식이 안전한지, 탈옥 기기에서 어떻게 되는지 점검 부탁드립니다",
+   "want": [
+    "fintech-security-checklist",
+    "security-review"
+   ]
+  },
+  {
+   "q": "이번 스프린트 머지된 PR들로 릴리즈 노트 뽑아줘. 앱스토어용 한글 영문 둘 다",
+   "want": [
+    "release-notes-writer",
+    "앱스토어-메타데이터"
+   ]
+  },
+  {
+   "q": "백엔드에서 API 필드 바꿨다는데 우리 Codable 모델이랑 안 맞는 거 있나 봐줘",
+   "want": [
+    "api-contract-review"
+   ]
+  },
+  {
+   "q": "전자금융감독규정에서 앱 로그 저장 관련 조항이 뭐였지? 정리해서 팀에 공유할 거야",
+   "want": [
+    "금융감독-규정-정리",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "Cocoapods에서 SPM으로 갈아타려는데 순서를 어떻게 잡을까",
+   "want": [
+    "swift-package-manager-helper",
+    "sdk-dependency-audit"
+   ]
+  },
+  {
+   "q": "VoiceOver로 송금 화면 읽으면 이상한 데가 있다는 민원이 들어왔어",
+   "want": [
+    "accessibility-audit-ios"
+   ]
+  },
+  {
+   "q": "방금 바꾼 코드 중복 없는지, 더 단순하게 줄일 수 있는지 봐줘",
+   "want": [
+    "simplify"
+   ]
+  },
+  {
+   "q": "이 PDF로 온 심사 가이드 번역본 내용 요약해줘",
+   "want": [
+    "pdf"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지",
+  "Xcode 17 정식 출시일이 언제였더라",
+  "아 방금 머지했다. 이제 퇴근한다",
+  "리팩터링 끝나니까 속이 다 시원하네 ㅋㅋ",
+  "어제 심사 통과했어! 한숨 돌렸다",
+  "맥북 배터리 사이클이 몇 번이면 교체해야 해?",
+  "Swift랑 Kotlin 중에 요즘 뭐가 더 인기야?",
+  "우리 팀 회의 보고서 쓰다가 지쳤어. 커피나 마셔야겠다",
+  "1시간 30분 뒤에 회의인데 지금 몇 시지",
+  "핀테크 시장 요즘 분위기 어때? 그냥 궁금해서"
+ ]
+}

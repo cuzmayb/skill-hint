@@ -1,0 +1,299 @@
+{
+ "who": "Special education teacher in Winnipeg; uses Claude to adapt materials, draft IEP goals and write communication with parents",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) with headings, tables, headers/footers and tracked changes. Use when a task involves producing or modifying a Word file."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract text from, fill out, merge and split PDF files. Use for any task where the input or output is a PDF."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes and images. Use when the user wants slides or a deck."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, charts and pivot-style summaries. Use when data needs to live in a .xlsx or .csv file."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run a multi-source research pass on a topic and return a cited report. Use for questions that need reading many sources and comparing findings."
+  },
+  {
+   "name": "iep-goal-writer",
+   "desc": "Draft measurable SMART IEP goals and short-term objectives from a student's present levels of performance. Includes baseline, condition, criterion, timeline and progress-monitoring method."
+  },
+  {
+   "name": "present-levels-writer",
+   "desc": "Write present levels of academic achievement and functional performance (PLAAFP) statements from assessment data, teacher observations and work samples."
+  },
+  {
+   "name": "iep-meeting-prep",
+   "desc": "Prepare agendas, talking points and summaries for IEP and student support team meetings. Helps organize data, strengths, concerns and proposed supports before the meeting."
+  },
+  {
+   "name": "parent-communication",
+   "desc": "Draft clear, warm and professional emails, notes and letters to parents and guardians about progress, concerns, meetings and behaviour. Adjusts tone and reading level."
+  },
+  {
+   "name": "plain-language-rewriter",
+   "desc": "Rewrite complex text at a chosen reading level using short sentences and common words. Useful for notices, reports and instructions that must be easy to understand."
+  },
+  {
+   "name": "differentiated-materials",
+   "desc": "Adapt classroom texts, worksheets and assignments for different learner needs: simplified language, chunked tasks, sentence starters, word banks and reduced item counts."
+  },
+  {
+   "name": "visual-supports",
+   "desc": "Create visual schedules, first-then boards, social stories, choice boards and picture-supported instructions for students who benefit from visual structure."
+  },
+  {
+   "name": "udl-lesson-planner",
+   "desc": "Design lesson plans using Universal Design for Learning principles with multiple means of engagement, representation and action and expression."
+  },
+  {
+   "name": "manitoba-curriculum-aligner",
+   "desc": "Map lessons, goals and activities to Manitoba curriculum outcomes and Grade 1-12 learning expectations. Suggests outcome codes and cross-curricular links."
+  },
+  {
+   "name": "appropriate-educational-programming",
+   "desc": "Draft Manitoba Appropriate Educational Programming (AEP) documents, student-specific plans and support summaries, including inclusion planning language and accommodations vs modifications."
+  },
+  {
+   "name": "behaviour-support-plan",
+   "desc": "Build positive behaviour support plans and ABC data summaries, including function hypotheses, replacement behaviours, antecedent strategies and response plans."
+  },
+  {
+   "name": "accommodations-bank",
+   "desc": "Suggest and word classroom accommodations and modifications by need area (reading, writing, attention, executive function, anxiety), with examples ready for plans and report cards."
+  },
+  {
+   "name": "progress-monitoring-tracker",
+   "desc": "Set up data collection sheets and graphs for IEP goal progress: trial tallies, percent correct, rubric levels and trend lines with aim lines."
+  },
+  {
+   "name": "report-card-comments",
+   "desc": "Write individualized report card and progress report comments that are specific, strengths-based and consistent with a student's plan."
+  },
+  {
+   "name": "reading-intervention-planner",
+   "desc": "Plan structured literacy interventions covering phonemic awareness, decoding, fluency and comprehension. Builds short sessions and decodable practice lists."
+  },
+  {
+   "name": "math-intervention-planner",
+   "desc": "Plan numeracy interventions using concrete-representational-abstract sequences, number sense routines and scaffolded problem solving."
+  },
+  {
+   "name": "social-emotional-lessons",
+   "desc": "Create social-emotional learning activities on self-regulation, emotion identification, friendship skills and calming strategies, with scripts and practice scenarios."
+  },
+  {
+   "name": "sub-plans",
+   "desc": "Write clear substitute teacher plans for a resource room or classroom, including student needs summaries, routines, EA schedules and emergency procedures."
+  },
+  {
+   "name": "ea-coordination",
+   "desc": "Create schedules, task lists and communication notes for educational assistants supporting students, with data collection prompts and strategy reminders."
+  },
+  {
+   "name": "transition-planning",
+   "desc": "Draft transition plans for students moving between grades, schools or into post-secondary life, covering goals, supports, community connections and skills checklists."
+  },
+  {
+   "name": "assessment-summary",
+   "desc": "Summarize psychoeducational, speech-language and OT reports into plain-language strengths and needs with implications for classroom programming."
+  },
+  {
+   "name": "teacher-email-triage",
+   "desc": "Sort and draft replies to a busy teacher's inbox: parent messages, admin requests and team follow-ups, flagged by urgency."
+  },
+  {
+   "name": "csv-cleaner",
+   "desc": "Clean and reshape messy CSV and spreadsheet data: fix headers, dedupe rows, standardize dates and split columns."
+  }
+ ],
+ "cases": [
+  {
+   "q": "can you write 3 smart goals for a grade 4 kid reading at about a grade 2 level, decoding multisyllabic words is the main gap",
+   "want": [
+    "iep-goal-writer"
+   ]
+  },
+  {
+   "q": "i have his dibels scores, a few work samples and my notes from observing him. need the plaafp section for his IEP",
+   "want": [
+    "present-levels-writer"
+   ]
+  },
+  {
+   "q": "meeting with mom and the resource teacher thursday about her son's plan, help me figure out what to say and what to bring",
+   "want": [
+    "iep-meeting-prep"
+   ]
+  },
+  {
+   "q": "write an email to a parent letting her know her daughter had a rough week with transitions but also some good wins. keep it gentle",
+   "want": [
+    "parent-communication"
+   ]
+  },
+  {
+   "q": "this grade 7 science chapter is way too hard for my student, can you make it easier to read and break it into smaller pieces with a word bank",
+   "want": [
+    "differentiated-materials",
+    "plain-language-rewriter"
+   ]
+  },
+  {
+   "q": "i need a first-then board and a picture schedule for a student who melts down when the morning routine changes",
+   "want": [
+    "visual-supports"
+   ]
+  },
+  {
+   "q": "he keeps bolting out of the room right after math starts. i've got 2 weeks of notes on what happens before and after, what do we do",
+   "want": [
+    "behaviour-support-plan"
+   ]
+  },
+  {
+   "q": "turn this psych ed report into something i can explain to the parents without the jargon",
+   "want": [
+    "assessment-summary",
+    "plain-language-rewriter"
+   ]
+  },
+  {
+   "q": "set up a sheet where i can track her percent correct on the sight word goal each week and graph it",
+   "want": [
+    "progress-monitoring-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "report cards are due friday and i have 14 kids to write comments for. here are my notes for the first three",
+   "want": [
+    "report-card-comments"
+   ]
+  },
+  {
+   "q": "make a 10 minute daily plan for a grade 3 student who cant blend sounds yet",
+   "want": [
+    "reading-intervention-planner"
+   ]
+  },
+  {
+   "q": "going to be away monday and tuesday, need the sub to know who needs what and when the EAs are in",
+   "want": [
+    "sub-plans",
+    "ea-coordination"
+   ]
+  },
+  {
+   "q": "which manitoba grade 5 ELA outcomes does this reading goal connect to?",
+   "want": [
+    "manitoba-curriculum-aligner"
+   ]
+  },
+  {
+   "q": "write up the AEP for a grade 9 student with autism, mostly inclusion with some pull out",
+   "want": [
+    "appropriate-educational-programming"
+   ]
+  },
+  {
+   "q": "i need a social story about waiting in line at recess for a grade 1 student",
+   "want": [
+    "visual-supports",
+    "social-emotional-lessons"
+   ]
+  },
+  {
+   "q": "can you put this goals bank into a word doc with a table, columns for goal, baseline and review date",
+   "want": [
+    "docx",
+    "iep-goal-writer"
+   ]
+  },
+  {
+   "q": "summarize what the research says about irlen lenses and dyslexia, with sources please",
+   "want": [
+    "deep-research"
+   ]
+  },
+  {
+   "q": "make me a short slide deck for the staff meeting on how we use first-then supports",
+   "want": [
+    "pptx",
+    "visual-supports"
+   ]
+  },
+  {
+   "q": "fill out this pdf transition form for a student heading to high school next year, i'll paste the fields",
+   "want": [
+    "pdf",
+    "transition-planning"
+   ]
+  },
+  {
+   "q": "inbox is a disaster, three parents, the principal and the SLP all want something from me today. help me sort it",
+   "want": [
+    "teacher-email-triage"
+   ]
+  },
+  {
+   "q": "what's the best way to cook perogies so they get crispy",
+   "want": []
+  },
+  {
+   "q": "ugh its minus 30 again and the bus was late, one of those days",
+   "want": []
+  },
+  {
+   "q": "how many days until winter break in manitoba schools",
+   "want": []
+  },
+  {
+   "q": "thanks that worked great",
+   "want": []
+  },
+  {
+   "q": "is it ok if i just use a plain language voice with my sister when explaining my job to her lol",
+   "want": []
+  },
+  {
+   "q": "my goals for 2027 are mostly to sleep more and read more novels",
+   "want": []
+  },
+  {
+   "q": "the parent council is selling cookie dough for the fundraiser, who do i make the cheque out to, no idea",
+   "want": []
+  },
+  {
+   "q": "whats a good name for a class hamster",
+   "want": []
+  },
+  {
+   "q": "my student's data folder got soaked in my bag, anyway, what's the capital of saskatchewan",
+   "want": []
+  },
+  {
+   "q": "I'm so tired of meetings. every meeting this week has been about the schedule",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the best way to cook perogies so they get crispy",
+  "ugh its minus 30 again and the bus was late, one of those days",
+  "how many days until winter break in manitoba schools",
+  "thanks that worked great",
+  "is it ok if i just use a plain language voice with my sister when explaining my job to her lol",
+  "my goals for 2027 are mostly to sleep more and read more novels",
+  "the parent council is selling cookie dough for the fundraiser, who do i make the cheque out to, no idea",
+  "whats a good name for a class hamster",
+  "my student's data folder got soaked in my bag, anyway, what's the capital of saskatchewan",
+  "I'm so tired of meetings. every meeting this week has been about the schedule"
+ ]
+}

@@ -1,0 +1,262 @@
+{
+ "who": "Technical recruiter in Gurugram; uses Claude to write job descriptions, screen resumes against criteria and craft outreach messages",
+ "skills": [
+  {
+   "name": "jd-writer",
+   "desc": "Drafts structured job descriptions from a hiring manager's brief: role summary, responsibilities, must-have and nice-to-have skills, and benefits. Adapts tone for engineering, product and data roles."
+  },
+  {
+   "name": "jd-inclusive-check",
+   "desc": "Reviews a job description for biased or exclusionary wording, inflated requirements and vague phrasing, and suggests neutral replacements."
+  },
+  {
+   "name": "resume-screener",
+   "desc": "Scores resumes against a role's criteria and returns a shortlist with matched skills, gaps and a fit rating. Works on single files or a batch."
+  },
+  {
+   "name": "resume-parser",
+   "desc": "Extracts structured fields from resumes such as name, contact, employers, tenure, skills and education into a table or JSON."
+  },
+  {
+   "name": "candidate-comparison",
+   "desc": "Builds a side-by-side comparison of shortlisted candidates across skills, experience, notice period and salary expectations."
+  },
+  {
+   "name": "outreach-writer",
+   "desc": "Writes personalized cold outreach messages for passive candidates on LinkedIn or email, with short hooks and clear asks. Supports multiple follow-up variants."
+  },
+  {
+   "name": "followup-sequence",
+   "desc": "Creates a multi-touch follow-up cadence for candidates who have not replied, with timing and message variants for each step."
+  },
+  {
+   "name": "boolean-search-builder",
+   "desc": "Turns a job requirement into Boolean search strings for LinkedIn Recruiter, Naukri and Google X-ray sourcing."
+  },
+  {
+   "name": "tech-stack-translator",
+   "desc": "Explains technical terms, frameworks and tools in plain language so recruiters can understand what a role really needs and how skills relate, such as Kafka vs RabbitMQ or React vs Angular."
+  },
+  {
+   "name": "interview-question-bank",
+   "desc": "Generates structured screening and technical interview questions with scoring rubrics for a given role and seniority."
+  },
+  {
+   "name": "interview-scorecard",
+   "desc": "Creates interview feedback scorecards and consolidates interviewer notes into a hire/no-hire summary."
+  },
+  {
+   "name": "offer-letter-drafter",
+   "desc": "Drafts offer letters and compensation breakdowns including CTC components, joining bonus and notice period buyout clauses."
+  },
+  {
+   "name": "salary-benchmark",
+   "desc": "Researches market compensation ranges for tech roles by city, experience and company type, citing sources."
+  },
+  {
+   "name": "hiring-pipeline-report",
+   "desc": "Summarizes recruitment funnel metrics such as sourced, screened, interviewed, offered and joined, with time-to-fill and drop-off analysis."
+  },
+  {
+   "name": "candidate-tracker",
+   "desc": "Maintains an applicant tracking spreadsheet with stages, owners, next actions and follow-up dates."
+  },
+  {
+   "name": "hm-intake-notes",
+   "desc": "Turns a hiring manager intake call into a role brief with must-haves, deal breakers, team context and interview plan."
+  },
+  {
+   "name": "linkedin-profile-writer",
+   "desc": "Writes and improves LinkedIn headlines, about sections and recruiter posts for employer branding."
+  },
+  {
+   "name": "reference-check-template",
+   "desc": "Prepares reference check questionnaires and summarizes responses into a verification report."
+  },
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents including letters, reports and templates with tracked changes and styles."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, extract, merge and fill PDF files, including scanned resumes and forms."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, charts and speaker notes."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, pivot tables, formatting and charts."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Runs multi-source web research on a topic and produces a cited report with findings and open questions."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Drafts and polishes professional emails, replies and status updates with the right tone."
+  },
+  {
+   "name": "meeting-notes",
+   "desc": "Converts raw meeting transcripts or rough notes into summaries with decisions and action items."
+  },
+  {
+   "name": "hindi-english-translator",
+   "desc": "Translates and localizes messages between Hindi, Hinglish and English while keeping a natural, professional tone."
+  }
+ ],
+ "cases": [
+  {
+   "q": "hm sent me a 2 line brief for a senior backend engineer, java + spring boot, need a proper jd by evening",
+   "want": [
+    "jd-writer",
+    "hm-intake-notes"
+   ]
+  },
+  {
+   "q": "can u check if this jd sounds too masculine or has any unrealistic must haves, like 8 yrs in a 4 yr old tech",
+   "want": [
+    "jd-inclusive-check"
+   ]
+  },
+  {
+   "q": "i have 60 resumes in a folder for the data engineer opening, need top 10 against these criteria: spark, airflow, 4-7 yrs, notice under 60 days",
+   "want": [
+    "resume-screener"
+   ]
+  },
+  {
+   "q": "pull name, current company, total exp and notice period from these pdfs into a sheet",
+   "want": [
+    "resume-parser",
+    "pdf",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "need to write to a guy at razorpay who is a staff engineer, hasnt been active on linkedin. something short that doesnt sound like every other recruiter msg",
+   "want": [
+    "outreach-writer"
+   ]
+  },
+  {
+   "q": "3 candidates replied nothing since last week, what should i send and when",
+   "want": [
+    "followup-sequence",
+    "outreach-writer"
+   ]
+  },
+  {
+   "q": "give me a naukri and linkedin search string for devops people with terraform and eks, bangalore or gurgaon, exclude consultants",
+   "want": [
+    "boolean-search-builder"
+   ]
+  },
+  {
+   "q": "whats the difference between kafka and rabbitmq, hm says candidate must know kafka and i dont get why",
+   "want": [
+    "tech-stack-translator"
+   ]
+  },
+  {
+   "q": "make me 10 screening qs for a react dev, 3 yrs exp, with what a good answer looks like",
+   "want": [
+    "interview-question-bank"
+   ]
+  },
+  {
+   "q": "consolidate feedback from the 3 interviewers for rohit into a hire or no hire summary",
+   "want": [
+    "interview-scorecard",
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "candidate wants 32 lpa fixed, current is 24, what is the market for a sde-2 in ncr right now",
+   "want": [
+    "salary-benchmark",
+    "deep-research"
+   ]
+  },
+  {
+   "q": "write the offer letter for priya, ctc 28L, 2L joining bonus, 90 day notice and we are buying out 60",
+   "want": [
+    "offer-letter-drafter",
+    "docx"
+   ]
+  },
+  {
+   "q": "how many did we source vs screen vs interview vs offer this month, and where are we losing people",
+   "want": [
+    "hiring-pipeline-report",
+    "candidate-tracker"
+   ]
+  },
+  {
+   "q": "update my tracker, moved amit to l2 and neha rejected, next follow up for both on friday",
+   "want": [
+    "candidate-tracker",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "just got off a call with the engineering head, notes are messy. turn them into a clean role brief",
+   "want": [
+    "hm-intake-notes",
+    "meeting-notes"
+   ]
+  },
+  {
+   "q": "compare these 4 shortlisted guys for the manager, notice, ctc ask, skills, all in one view",
+   "want": [
+    "candidate-comparison",
+    "xlsx"
+   ]
+  },
+  {
+   "q": "rewrite my linkedin about section, i want more tech founders to reach out to me for hiring mandates",
+   "want": [
+    "linkedin-profile-writer"
+   ]
+  },
+  {
+   "q": "need a list of questions to ask the previous manager of this candidate",
+   "want": [
+    "reference-check-template"
+   ]
+  },
+  {
+   "q": "candidate is more comfortable in hindi, send her a polite follow up in hinglish about the interview slot",
+   "want": [
+    "hindi-english-translator",
+    "followup-sequence"
+   ]
+  },
+  {
+   "q": "put together a short deck for the leadership on why our time to fill is 52 days and what to fix",
+   "want": [
+    "pptx",
+    "hiring-pipeline-report"
+   ]
+  },
+  {
+   "q": "can you research which funded startups in gurugram are hiring ml engineers in the last 3 months",
+   "want": [
+    "deep-research"
+   ]
+  }
+ ],
+ "nothing": [
+  "good morning, what should i have for lunch near cyber hub",
+  "how many days are there between 1 dec and 15 jan",
+  "my screening call got cancelled again lol",
+  "is it ok to say thanks and regards or is that too formal",
+  "i think the new resume i got looks quite good, just chatting",
+  "what is the full form of ctc",
+  "hm is traveling this week so interviews are delayed, just letting u know",
+  "whats the capital of australia",
+  "the candidate said her email is in the meeting notes but i cant find it, can u just remind me what time zone ist is",
+  "i hate monday mornings, sourcing is so boring today"
+ ]
+}

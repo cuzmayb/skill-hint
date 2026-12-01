@@ -1,0 +1,292 @@
+{
+ "who": "University lecturer in Nairobi teaching statistics; uses Claude to create problem sets, explain concepts and mark sample answers",
+ "skills": [
+  {
+   "name": "docx",
+   "desc": "Create, edit and format Word documents (.docx) including headings, tables, equations, headers and footers. Use for exam papers, handouts, course outlines and marking schemes."
+  },
+  {
+   "name": "pdf",
+   "desc": "Read, merge, split, fill and generate PDF files. Use when you need to work with scanned or digital PDF documents such as past papers and journal articles."
+  },
+  {
+   "name": "pptx",
+   "desc": "Build and edit PowerPoint presentations with layouts, speaker notes, images and charts. Use for lecture slides and conference talks."
+  },
+  {
+   "name": "xlsx",
+   "desc": "Create and edit Excel spreadsheets with formulas, formatting, pivot tables and charts. Use for gradebooks, data tables and quick calculations."
+  },
+  {
+   "name": "deep-research",
+   "desc": "Run multi-step web research on a topic and return a cited report. Use for literature reviews, background reading and comparing sources."
+  },
+  {
+   "name": "problem-set-generator",
+   "desc": "Generate statistics problem sets with varied difficulty, randomized numbers and fully worked solutions. Covers probability, estimation, hypothesis testing and regression."
+  },
+  {
+   "name": "exam-builder",
+   "desc": "Assemble a balanced exam or quiz from a topic list with mark allocation, time estimate and a marking scheme. Supports multiple versions to reduce copying."
+  },
+  {
+   "name": "answer-marker",
+   "desc": "Mark student answers against a rubric or model solution, give partial credit for method, and write short feedback comments per question."
+  },
+  {
+   "name": "rubric-designer",
+   "desc": "Design analytic and holistic rubrics for assignments, projects and written reports, with clear performance levels and mark weights."
+  },
+  {
+   "name": "concept-explainer",
+   "desc": "Explain statistical concepts step by step at a chosen level, with intuitive analogies, worked numerical examples and common misconceptions."
+  },
+  {
+   "name": "stats-tutor",
+   "desc": "Socratic tutoring for statistics students. Walks through a problem with hints instead of giving the answer straight away."
+  },
+  {
+   "name": "r-stats",
+   "desc": "Write and debug R code for statistical analysis: lm, glm, t.test, ANOVA, tidyverse data wrangling and ggplot2 graphics."
+  },
+  {
+   "name": "python-stats",
+   "desc": "Statistical analysis in Python with pandas, scipy, statsmodels and matplotlib. Use for simulations, tests, regression and plotting."
+  },
+  {
+   "name": "latex-math",
+   "desc": "Typeset mathematics in LaTeX, including equations, tables and beamer slides. Convert handwritten or plain-text formulas to clean LaTeX."
+  },
+  {
+   "name": "distribution-visualizer",
+   "desc": "Plot probability distributions, sampling distributions, confidence intervals and central limit theorem demos for teaching."
+  },
+  {
+   "name": "hypothesis-test-selector",
+   "desc": "Choose the right statistical test given data type, sample size, pairing and assumptions, and explain why."
+  },
+  {
+   "name": "regression-diagnostics",
+   "desc": "Check regression assumptions: residual plots, normality, heteroscedasticity, multicollinearity (VIF), leverage and influential points."
+  },
+  {
+   "name": "data-simulation",
+   "desc": "Simulate datasets from specified distributions or models for classroom exercises, bootstrap demonstrations and power analysis."
+  },
+  {
+   "name": "survey-analysis",
+   "desc": "Clean and analyse survey data: Likert scales, cross-tabs, weighting, missing values and reliability (Cronbach alpha)."
+  },
+  {
+   "name": "dataset-finder",
+   "desc": "Find open datasets relevant to East Africa and Kenya, such as health, agriculture, census and economic data, with licence and format notes."
+  },
+  {
+   "name": "lecture-planner",
+   "desc": "Plan a semester or single lecture with learning outcomes, timing, activities and assessment alignment for undergraduate courses."
+  },
+  {
+   "name": "quiz-to-csv",
+   "desc": "Export questions and answers to CSV or LMS import formats such as Moodle XML and GIFT for online quizzes."
+  },
+  {
+   "name": "citation-helper",
+   "desc": "Format references in APA, Harvard and other styles, and check citations in papers and theses."
+  },
+  {
+   "name": "thesis-feedback",
+   "desc": "Review student dissertations and project reports for statistical methods, clarity of results and structure, with constructive comments."
+  },
+  {
+   "name": "academic-writing",
+   "desc": "Draft and polish academic text, abstracts and research proposals, with attention to tone and clarity."
+  },
+  {
+   "name": "email-drafter",
+   "desc": "Draft professional emails to students, colleagues and the department, including replies about grades, extensions and appointments."
+  },
+  {
+   "name": "plagiarism-checker",
+   "desc": "Compare student submissions for similarity and flag suspicious overlap in written work or code."
+  }
+ ],
+ "cases": [
+  {
+   "q": "need 15 questions on hypothesis testing for my year 2 class, some easy some hard, with solutions",
+   "want": [
+    "problem-set-generator"
+   ]
+  },
+  {
+   "q": "can you mark these 5 student answers on confidence intervals? model answer is below. give partial marks for the method even if the arithmetic is wrong",
+   "want": [
+    "answer-marker"
+   ]
+  },
+  {
+   "q": "explain p-value to me like im a first year who has never done stats. my students keep confusing it with the probability h0 is true",
+   "want": [
+    "concept-explainer"
+   ]
+  },
+  {
+   "q": "which test should i use, i have two groups of 12 plants each, heights, not sure its normal",
+   "want": [
+    "hypothesis-test-selector"
+   ]
+  },
+  {
+   "q": "my residuals fan out when i plot against fitted values, what does that mean and what do i do",
+   "want": [
+    "regression-diagnostics",
+    "r-stats"
+   ]
+  },
+  {
+   "q": "make me a 2 hour end of semester exam for STA 201 with marking scheme, 100 marks, two versions A and B",
+   "want": [
+    "exam-builder",
+    "docx"
+   ]
+  },
+  {
+   "q": "i want to show students how sample means become normal as n grows, something visual",
+   "want": [
+    "distribution-visualizer",
+    "data-simulation"
+   ]
+  },
+  {
+   "q": "put these questions into a format i can upload to moodle",
+   "want": [
+    "quiz-to-csv"
+   ]
+  },
+  {
+   "q": "write r code to run a one way anova on the attached maize yield data and show tukey results",
+   "want": [
+    "r-stats"
+   ]
+  },
+  {
+   "q": "I need a rubric for the group project where students analyse a real dataset and write a report",
+   "want": [
+    "rubric-designer"
+   ]
+  },
+  {
+   "q": "are there any open data on child nutrition or maize prices in kenya i can give students to practise with",
+   "want": [
+    "dataset-finder"
+   ]
+  },
+  {
+   "q": "turn this chapter on probability into slides for tomorrow's 8am lecture",
+   "want": [
+    "pptx",
+    "lecture-planner"
+   ]
+  },
+  {
+   "q": "student emailed asking for extension because of a family emergency, help me reply politely but firmly",
+   "want": [
+    "email-drafter"
+   ]
+  },
+  {
+   "q": "here is a dissertation chapter from my msc student, tell me whether the methods and interpretation of results are sound",
+   "want": [
+    "thesis-feedback"
+   ]
+  },
+  {
+   "q": "convert this to latex: sum from i=1 to n of (x_i - xbar)^2 over n-1",
+   "want": [
+    "latex-math"
+   ]
+  },
+  {
+   "q": "i want students to work through this bayes question themselves, dont just give the answer, give hints",
+   "want": [
+    "stats-tutor"
+   ]
+  },
+  {
+   "q": "build a gradebook sheet that calculates the weighted total of cat 1, cat 2 and final and flags anyone below 40",
+   "want": [
+    "xlsx"
+   ]
+  },
+  {
+   "q": "plan my 13 week course on regression for third years, with outcomes and assessments",
+   "want": [
+    "lecture-planner"
+   ]
+  },
+  {
+   "q": "two of my students handed in almost identical project reports, can you compare them",
+   "want": [
+    "plagiarism-checker"
+   ]
+  },
+  {
+   "q": "run a bootstrap of the median in python on these 30 values and plot the distribution",
+   "want": [
+    "python-stats",
+    "data-simulation"
+   ]
+  },
+  {
+   "q": "what's the capital of Rwanda again",
+   "want": []
+  },
+  {
+   "q": "ugh marking took all weekend, i'm exhausted",
+   "want": []
+  },
+  {
+   "q": "how do you say good morning in swahili",
+   "want": []
+  },
+  {
+   "q": "thanks that helped, the class went well today",
+   "want": []
+  },
+  {
+   "q": "whats the difference between a mean and an average, someone asked me at the matatu stage lol",
+   "want": []
+  },
+  {
+   "q": "my laptop battery dies in 2 hours, any tips",
+   "want": []
+  },
+  {
+   "q": "is it ok to take a break from marking now or should i finish the pile",
+   "want": []
+  },
+  {
+   "q": "remind me who developed the t distribution",
+   "want": []
+  },
+  {
+   "q": "i have a faculty meeting at 2pm about the new exam policy, what should i wear",
+   "want": []
+  },
+  {
+   "q": "which is better for the commute, uber or a boda",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the capital of Rwanda again",
+  "ugh marking took all weekend, i'm exhausted",
+  "how do you say good morning in swahili",
+  "thanks that helped, the class went well today",
+  "whats the difference between a mean and an average, someone asked me at the matatu stage lol",
+  "my laptop battery dies in 2 hours, any tips",
+  "is it ok to take a break from marking now or should i finish the pile",
+  "remind me who developed the t distribution",
+  "i have a faculty meeting at 2pm about the new exam policy, what should i wear",
+  "which is better for the commute, uber or a boda"
+ ]
+}

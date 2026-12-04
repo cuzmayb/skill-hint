@@ -1,6 +1,6 @@
 {
  "name": "skill-hint",
- "version": "0.1.0",
+ "version": "0.2.0",
  "description": "Suggests the installed skill that fits what you are typing, with the reason, above the prompt and in a pane",
  "types": "./types/index.d.ts",
  "author": {

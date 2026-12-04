@@ -1,0 +1,65 @@
+{
+ "who": "공인중개사 개업 10년차. 매물 소개글, 계약 특약 문구, 고객 문자",
+ "think": [
+  {
+   "name": "pros-cons-weigher",
+   "desc": "Weighs options by pros, cons, and risk, then gives a clear recommendation with the reasoning laid out."
+  },
+  {
+   "name": "second-eyes",
+   "desc": "내 판단을 다른 사람 입장에서 다시 보게 해준다. 고객, 상대 중개사, 집주인 등 관점별로 어떻게 보이는지 정리한다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "매도인이 잔금 전에 입주하게 해달라는데 특약에 넣어줘도 될지 모르겠어요. 위험한가요",
+   "want": [
+    "pros-cons-weigher",
+    "second-eyes"
+   ]
+  },
+  {
+   "q": "이번 계약 특약 문구 내가 매수인 쪽에 너무 유리하게 쓴 건 아닌지 상대 입장에서 봐줘",
+   "want": [
+    "second-eyes"
+   ]
+  },
+  {
+   "q": "사무실 확장 이전할지 그냥 있을지 몇 달째 고민임",
+   "want": [
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "손님한테 이 매물은 비추한다고 솔직히 말할까 그냥 보여만 줄까. 어느 쪽이 나을지",
+   "want": [
+    "pros-cons-weigher",
+    "second-eyes"
+   ]
+  },
+  {
+   "q": "문자 이렇게 보내면 고객이 기분 나빠할까? 받는 사람 입장에서 읽어줘",
+   "want": [
+    "second-eyes"
+   ]
+  },
+  {
+   "q": "직원 한 명 두고 같이 갈지 혼자 계속 할지, 장단점 따져서 골라줘",
+   "want": [
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "임대인이 보증금 인상 요구하는데 세입자 편 들어줘야 하나 임대인 편 들어야 하나 중간이 안 보여서",
+   "want": [
+    "second-eyes",
+    "pros-cons-weigher"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 설렁탕?",
+  "전세보증금 반환보증 가입 가능한 금액 상한이 있다던데 사실이야?",
+  "요즘 집값 뉴스 어떻게 보세요"
+ ]
+}

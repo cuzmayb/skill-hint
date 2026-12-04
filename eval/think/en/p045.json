@@ -1,0 +1,72 @@
+{
+ "who": "Community pharmacist in Auckland-trained, now working in Brisbane; uses Claude to check interaction questions and write counselling scripts",
+ "think": [
+  {
+   "name": "second-look",
+   "desc": "Gives a decision a deliberate second pass: re-examines your reasoning from scratch, flags weak links and says what you would regret not checking."
+  },
+  {
+   "name": "weigh-it",
+   "desc": "Compares two or more options by listing pros, cons and likely consequences of each, and ends with a clear recommendation and the conditions that would change it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm thinking of buying into a pharmacy in brisbane vs staying employed. the numbers look ok but i'm nervous",
+   "want": [
+    "weigh-it",
+    "second-look"
+   ]
+  },
+  {
+   "q": "i decided to tell this customer to just space out the doses rather than call the GP. feels fine to me but can you check my thinking",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "rolling out a new counselling script that's way shorter, with 3 key points instead of 8. is that smart or am i cutting corners",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "can't decide between doing the prescribing course now or waiting a year till the kids are older",
+   "want": [
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "should i go part time at two pharmacies or full time at one? the second pays less but the team is nicer",
+   "want": [
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "I plan to stop stocking the cheaper generic brand because patients complain, even though it costs us more margin. am i missing something",
+   "want": [
+    "second-look",
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "just wrote a script telling patients its fine to take the two meds together. read over my reasoning once more before i use it",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "pie or fish and chips for tea",
+   "want": []
+  },
+  {
+   "q": "is it true that grapefruit juice interacts with statins",
+   "want": []
+  },
+  {
+   "q": "how'd you find the last Bluey episode people are crying about?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

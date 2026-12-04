@@ -1,0 +1,63 @@
+{
+ "who": "건축사 소규모 설계사무소 대표. 건축법규 검토와 설계 설명서 작성",
+ "think": [
+  {
+   "name": "multi-lens",
+   "desc": "Looks at a question through several independent professional viewpoints (client, regulator, builder, neighbor) and reports each one separately."
+  },
+  {
+   "name": "opposing-counsel",
+   "desc": "Argues the other side of your position as strongly as it can be argued, so you hear the best case against yourself."
+  }
+ ],
+ "cases": [
+  {
+   "q": "건축주가 3층 증축을 원하는데 법규상 가능하다고 설명하려 해요. 근데 내가 틀렸으면 큰일이라 반대로 따져봐줘",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "이 설계안을 건축주, 시공사, 인허가 담당 공무원이 각각 어떻게 볼지 궁금해",
+   "want": [
+    "multi-lens"
+   ]
+  },
+  {
+   "q": "일조권 사선제한 해석을 이렇게 했는데 인접 대지 쪽에서 민원 넣으면 어떻게 될까",
+   "want": [
+    "opposing-counsel",
+    "multi-lens"
+   ]
+  },
+  {
+   "q": "사무소 직원 한 명 더 뽑을지 말지 석 달째 고민 중. 보는 시각이 다 다를 것 같은데",
+   "want": [
+    "multi-lens"
+   ]
+  },
+  {
+   "q": "설계 설명서에 이 대안을 추천하는 걸로 쓰려는데 내가 편향된 건 아닌지",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "주차대수 완화 받는 방향으로 갈지 정석대로 갈지, 입장별로 정리해줘",
+   "want": [
+    "multi-lens"
+   ]
+  },
+  {
+   "q": "내 해석이 유일하게 맞다고 생각하진 않는데 누가 반박하면 막힐 것 같아서요",
+   "want": [
+    "opposing-counsel"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 칼국수 어때",
+  "건폐율이랑 용적률 계산할 때 지하층은 용적률에서 빠지는 거 맞아?",
+  "새로 나온 건축 다큐 봤는데 넌 어떻게 느꼈어?"
+ ]
+}

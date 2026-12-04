@@ -1,0 +1,76 @@
+{
+ "who": "Sociology professor in Ohio, 58, not very technical; uses Claude to draft syllabi, summarise readings and write recommendation letters",
+ "think": [
+  {
+   "name": "second-opinions",
+   "desc": "Gathers several different perspectives on a plan or decision and shows you where they agree and disagree. Good when you want more than one point of view."
+  },
+  {
+   "name": "devils-advocate",
+   "desc": "Argues the other side of whatever you propose, so you can see the strongest objections before you act."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I'm thinking of getting rid of the final exam in my intro course and replacing it with a portfolio. Is that a bad idea? I'd like to hear the downsides",
+   "want": [
+    "devils-advocate",
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "Our department chair wants me to chair the curriculum committee. I'm honestly not sure if I should say yes, I'm up for a sabbatical in two years. What would other people in my position think?",
+   "want": [
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "i want to tell my grad student her thesis chapter needs a total rewrite. am i being too harsh or is it fair",
+   "want": [
+    "devils-advocate",
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "I have decided to assign a 400 page book in week 2. My colleague says it's too much. Argue with me.",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "Should I retire at 62 or keep going until 65? I keep going back and forth and my husband has a different view than I do.",
+   "want": [
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "Im planning to make attendance 20% of the grade. I think it's fine but I'd like someone to push back before the syllabus goes out",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "What are the different ways people might see my plan to move the seminar online next fall?",
+   "want": [
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "Can you write a two sentence bio for my faculty page?",
+   "want": []
+  },
+  {
+   "q": "Is it true that Durkheim wrote Suicide in 1897?",
+   "want": []
+  },
+  {
+   "q": "what should I wear to the department party tonight",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "Can you write a two sentence bio for my faculty page?",
+  "Is it true that Durkheim wrote Suicide in 1897?",
+  "what should I wear to the department party tonight"
+ ]
+}

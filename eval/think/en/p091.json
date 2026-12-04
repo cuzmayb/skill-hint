@@ -1,0 +1,71 @@
+{
+ "who": "Tech YouTuber in Chennai with 80k subscribers; uses Claude for video scripts, title tests and comment replies",
+ "think": [
+  {
+   "name": "plan-breaker",
+   "desc": "Stress-tests a plan by hunting for weak assumptions, failure points and things you haven't considered. Use it before committing to a strategy, launch or big change."
+  },
+  {
+   "name": "many-minds",
+   "desc": "Answers a question from several independent expert viewpoints, then lays out where they agree and disagree. Useful when you want more than one angle before deciding."
+  }
+ ],
+ "cases": [
+  {
+   "q": "im thinking of quitting my weekly review videos and going all in on 20 min deep dive documentaries. sounds smart to me but tell me where im wrong",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "my 80k subs mostly came from budget phone reviews. should i pivot to laptops and ai tools or is that suicide for the channel",
+   "want": [
+    "plan-breaker",
+    "many-minds"
+   ]
+  },
+  {
+   "q": "got a sponsor offer for 3 lakh from a vpn brand i've never used. part of me says take it, part says my audience will hate me. how would different people see this",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "planning to move to a daily shorts schedule and stop long videos for 3 months to grow faster. what could go badly",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "my editor wants a bigger cut, my wife says hire a second editor, my friend says do it myself. i dont know whose advice to follow, how would you look at it from each side",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "i want to put all my 2025 savings into a new camera and lighting setup because better quality will fix everything. poke holes in this",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "should i go english only or keep the tamil videos too? what would a growth person, a fan and a business advisor each say",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "which title is better, 'I tried the cheapest 5G phone' or 'This 12k phone shocked me'",
+   "want": []
+  },
+  {
+   "q": "is it true that youtube pays less for shorts than long videos",
+   "want": []
+  },
+  {
+   "q": "what should i have for dinner, biryani or dosa",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

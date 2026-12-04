@@ -1,0 +1,62 @@
+{
+ "who": "Investigative journalist at a regional UK paper; uses Claude to sift document dumps, build timelines and check draft wording for legal risk",
+ "think": [
+  {
+   "name": "adversarial-editor",
+   "desc": "Acts as a hostile reader and opposing party to find holes, unsupported claims and weak sourcing in a story or plan."
+  },
+  {
+   "name": "lenses",
+   "desc": "Looks at one problem through several independent professional viewpoints in parallel, then compares what each concluded."
+  }
+ ],
+ "cases": [
+  {
+   "q": "Got a source saying the council leader signed off the contract. one source, documents are ambiguous. I'm 80% sure we can run it. talk me out of it",
+   "want": [
+    "adversarial-editor"
+   ]
+  },
+  {
+   "q": "do I go with the story now or wait three weeks for the FOI response? editor wants it out, i want it bulletproof",
+   "want": [
+    "lenses"
+   ]
+  },
+  {
+   "q": "How would the lawyer, the news editor and the subject's PR team each look at this draft intro?",
+   "want": [
+    "lenses"
+   ]
+  },
+  {
+   "q": "my timeline of the planning approvals looks airtight to me. find where it's weak",
+   "want": [
+    "adversarial-editor"
+   ]
+  },
+  {
+   "q": "Should I approach the company for comment before or after I speak to the whistleblower again? I can see it both ways",
+   "want": [
+    "lenses"
+   ]
+  },
+  {
+   "q": "I'm planning to name the director in the headline. what would the other side say",
+   "want": [
+    "adversarial-editor"
+   ]
+  },
+  {
+   "q": "think I've nailed the angle that the trust covered up the data. but i've been alone with it for weeks and need someone to attack it",
+   "want": [
+    "adversarial-editor"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's a decent pub lunch in Leeds",
+  "is it true that the Official Secrets Act covers journalists?",
+  "what did you make of the latest Slow Horses series"
+ ]
+}

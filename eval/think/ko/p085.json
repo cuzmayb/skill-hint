@@ -1,0 +1,64 @@
+{
+ "who": "구조기술사 25년차. 구조계산서 검토와 기준 개정 내용 정리",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "Lists every hidden assumption behind a calculation or conclusion and rates how risky each one is if it turns out wrong."
+  },
+  {
+   "name": "stress-test:break-it",
+   "desc": "결론이 틀렸다고 먼저 가정하고, 어디서 무너질 수 있는지 하나씩 찾아서 알려준다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 구조계산서 후배가 작성한 건데 겉보기엔 문제없어 보여. 근데 뭘 가정하고 돌렸는지 한번 뽑아봐줘",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "기준 개정으로 하중조합이 바뀌었는데 기존 설계 그대로 두는 게 안전하다고 판단했어요. 이거 틀렸다고 치고 반박해봐",
+   "want": [
+    "stress-test:break-it"
+   ]
+  },
+  {
+   "q": "지반조건을 인근 보링 자료로 갈음했는데 마음에 걸림",
+   "want": [
+    "assumption-audit",
+    "stress-test:break-it"
+   ]
+  },
+  {
+   "q": "25년 하다 보니 감으로 OK 하는 게 늘었음. 내 감이 어디서 틀릴 수 있을지 점검하고 싶다",
+   "want": [
+    "assumption-audit",
+    "stress-test:break-it"
+   ]
+  },
+  {
+   "q": "철골 접합부 상세를 이렇게 확정해도 되나 싶어서 약한 고리를 찾고 싶어요",
+   "want": [
+    "stress-test:break-it"
+   ]
+  },
+  {
+   "q": "내진보강안 A와 B 중에 공사비는 A가 낮은데 시공 리스크가 걸려서 결정을 못 하겠다",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "검토의견서에 적합으로 쓰려는데 마지막으로 내가 믿고 있는 전제들이 뭔지 정리해줘",
+   "want": [
+    "assumption-audit"
+   ]
+  }
+ ],
+ "nothing": [
+  "저녁에 막걸리 한잔 할까 소주 할까",
+  "콘크리트 설계기준강도 24MPa가 일반적인 거 맞지?",
+  "지난주 지진 뉴스 보셨어요? 어떻게 생각하세요"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "who": "변리사 10년차. 특허 명세서 청구항 작성과 선행기술 비교",
+ "think": [
+  {
+   "name": "claim-attack",
+   "desc": "Attacks a draft patent claim set the way an examiner or infringer would, looking for broadness gaps, ambiguity, and design-around routes."
+  },
+  {
+   "name": "multi-persona-review",
+   "desc": "Gathers independent critiques from several personas such as examiner, competitor, and inventor, then lays out their disagreements side by side."
+  },
+  {
+   "name": "결정-비교표",
+   "desc": "선택지가 여러 개일 때 기준별로 점수를 매기고 비교해서 어느 쪽이 나은지 정리해 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "청구항 1을 이렇게 넓게 썼는데 심사관이 선행기술 들이대면 어디서 먼저 무너질지 감이 안 와서 한번 공격해봐줘",
+   "want": [
+    "claim-attack"
+   ]
+  },
+  {
+   "q": "경쟁사가 이 청구항 피해서 설계변경하려면 어떤 방법이 있을지 궁금함. 내가 놓친 우회로가 있을까",
+   "want": [
+    "claim-attack",
+    "multi-persona-review"
+   ]
+  },
+  {
+   "q": "독립항을 하나로 가져갈지 두 개로 나눠서 갈지 정해야 되는데 출원비용도 있고 권리범위도 있고... 결정을 못 하겠다",
+   "want": [
+    "결정-비교표"
+   ]
+  },
+  {
+   "q": "발명자는 최대한 넓게 쓰라고 하고 심사관은 좁게 보려 할 텐데, 각자 입장에서 이 명세서를 어떻게 볼지 따로 들어보고 싶어요",
+   "want": [
+    "multi-persona-review",
+    "claim-attack"
+   ]
+  },
+  {
+   "q": "이 구성요소 '약'이라는 표현 쓰면 불명확하다고 거절될까 봐 걱정인데 내 판단이 맞는지 모르겠음",
+   "want": [
+    "claim-attack"
+   ]
+  },
+  {
+   "q": "국내 먼저 출원하고 PCT 갈지 처음부터 미국 직접 출원할지 의뢰인 상황 보면 둘 다 일리가 있어서 고민",
+   "want": [
+    "결정-비교표",
+    "multi-persona-review"
+   ]
+  },
+  {
+   "q": "개업해서 독립할지 지금 사무소에 파트너로 남을지 10년차 되니 진짜 고민된다",
+   "want": [
+    "결정-비교표"
+   ]
+  },
+  {
+   "q": "특허법상 신규성 상실 예외 기간이 12개월 맞죠?",
+   "want": []
+  },
+  {
+   "q": "주말에 영화 뭐 볼까 인터스텔라 다시 볼까 새 거 볼까",
+   "want": []
+  },
+  {
+   "q": "요즘 AI가 발명자가 될 수 있냐는 논란 있던데 너는 어떻게 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "특허법상 신규성 상실 예외 기간이 12개월 맞죠?",
+  "주말에 영화 뭐 볼까 인터스텔라 다시 볼까 새 거 볼까",
+  "요즘 AI가 발명자가 될 수 있냐는 논란 있던데 너는 어떻게 생각해?"
+ ]
+}

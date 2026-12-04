@@ -1,0 +1,64 @@
+{
+ "who": "In-house counsel at a Canadian mining company; uses Claude to review contracts against a playbook and summarise regulatory changes",
+ "think": [
+  {
+   "name": "counterargument-engine",
+   "desc": "Generates the strongest objections to a position or recommendation and responds to each, so you know how it will stand up under challenge."
+  },
+  {
+   "name": "option-ranker",
+   "desc": "Scores and ranks several alternatives against criteria you define, then explains the ranking and what would change it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we are about to accept the counterparty's indemnity cap at 1x fees. my gut says fine but the GM is going to ask me why",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "three ways to handle the new indigenous consultation requirement: hire external advisors, build a team, or retrain existing staff. help me compare",
+   "want": [
+    "option-ranker"
+   ]
+  },
+  {
+   "q": "i plan to recommend we walk away from the royalty deal. the business team will hate that. am i being too cautious",
+   "want": [
+    "counterargument-engine",
+    "option-ranker"
+   ]
+  },
+  {
+   "q": "does it make sense to deviate from the playbook on limitation of liability for a supplier we really need?",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "there are four law firms pitching for panel counsel. how do i narrow them down without it turning into a popularity contest",
+   "want": [
+    "option-ranker"
+   ]
+  },
+  {
+   "q": "thinking of telling the board we should settle the environmental claim. what's the best case against that",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "move to a CLM tool, outsource contract review to ALSPs, or keep using a spreadsheet and the playbook? need to decide by end of quarter",
+   "want": [
+    "option-ranker",
+    "counterargument-engine"
+   ]
+  }
+ ],
+ "nothing": [
+  "should i bring a sandwich or get the cafeteria lunch",
+  "is it true BC changed its mineral tenure rules recently?",
+  "what do you think of the new Netflix show everyone is talking about"
+ ]
+}

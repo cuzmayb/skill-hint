@@ -1,0 +1,65 @@
+{
+ "who": "동네 카페 사장 30대. 메뉴 설명, 인스타 게시글, 원가 계산",
+ "think": [
+  {
+   "name": "should-i-or-not",
+   "desc": "For when you are stuck between doing something or not. Lays out the regret you would feel in each direction and what would have to be true for each choice."
+  },
+  {
+   "name": "outside-views",
+   "desc": "사장님 혼자 보면 놓치기 쉬운 부분을 손님, 직원, 경쟁 카페 같은 다른 시점에서 짚어주는 스킬."
+  }
+ ],
+ "cases": [
+  {
+   "q": "옆 건물에 프랜차이즈 카페 들어온대요. 가격 내릴지 그대로 갈지 감이 안 와요",
+   "want": [
+    "should-i-or-not",
+    "outside-views"
+   ]
+  },
+  {
+   "q": "시그니처 음료 가격을 6500원으로 올리려는데 손님들이 어떻게 볼까",
+   "want": [
+    "outside-views"
+   ]
+  },
+  {
+   "q": "직원 한 명 더 쓸까 내가 더 뛸까. 둘 다 맘에 안 들고 결정 못 하겠음",
+   "want": [
+    "should-i-or-not"
+   ]
+  },
+  {
+   "q": "디저트 직접 만들지 납품받을지, 원가는 납품이 낫긴 한데 정체성이 걸려",
+   "want": [
+    "should-i-or-not",
+    "outside-views"
+   ]
+  },
+  {
+   "q": "인스타 광고 돈 써볼까 말까 한 달째 고민이다",
+   "want": [
+    "should-i-or-not"
+   ]
+  },
+  {
+   "q": "일요일 휴무 하자는 아르바이트생 말이 맞을지 모르겠어요. 매출은 떨어질 텐데",
+   "want": [
+    "outside-views",
+    "should-i-or-not"
+   ]
+  },
+  {
+   "q": "메뉴를 줄이는 게 맞는 거 같긴 한데 단골들이 싫어할 것 같음. 내가 겁내는 건지",
+   "want": [
+    "outside-views"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 입을 옷 청바지 말고 슬랙스 입을까",
+  "원두 로스팅 후 숙성 일주일 해야 맛있다는 거 진짜야?",
+  "요즘 카페 폐업 늘었다는 뉴스 어떻게 생각해"
+ ]
+}

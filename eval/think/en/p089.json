@@ -1,0 +1,64 @@
+{
+ "who": "Plumbing business owner in Leeds with four vans; uses Claude to write quotes, answer reviews and understand regulations",
+ "think": [
+  {
+   "name": "thinking-hats",
+   "desc": "Looks at a decision through different modes in turn: facts, gut feeling, risks, benefits, fresh ideas and next steps. Stops you getting stuck in just one way of seeing it."
+  },
+  {
+   "name": "risk-radar",
+   "desc": "Spots what could go wrong with a business decision and rates each risk by likelihood and impact. Suggests cheap ways to cover the big ones."
+  }
+ ],
+ "cases": [
+  {
+   "q": "thinking of buying a fifth van on finance. order book's full till march but it might dry up. what do you reckon",
+   "want": [
+    "risk-radar",
+    "thinking-hats"
+   ]
+  },
+  {
+   "q": "bloke wants a fixed price for a full bathroom refit on a house i haven't even seen. should i do it",
+   "want": [
+    "risk-radar"
+   ]
+  },
+  {
+   "q": "do i take on an apprentice or just get another qualified lad in. wife says apprentice, my brother says no chance",
+   "want": [
+    "thinking-hats"
+   ]
+  },
+  {
+   "q": "gonna switch from day rates to fixed quotes for everything",
+   "want": [
+    "risk-radar"
+   ]
+  },
+  {
+   "q": "should i go for the commercial gas work or stick with domestic. can't make my mind up",
+   "want": [
+    "thinking-hats"
+   ]
+  },
+  {
+   "q": "think im going to stop doing out of hours callouts. am i mad?",
+   "want": [
+    "thinking-hats",
+    "risk-radar"
+   ]
+  },
+  {
+   "q": "a landlord firm offered me a big contract but they pay on 60 days. looks good on paper but something's nagging me",
+   "want": [
+    "risk-radar"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true you need a G3 to fit unvented cylinders?",
+  "chippy or curry tonight",
+  "what's your take on the leeds game, was that a penalty"
+ ]
+}

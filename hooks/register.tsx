@@ -2,7 +2,7 @@ import { atom, read, update } from 'claude-code'
 import type { EngineInterface as Engine, Register } from 'claude-code'
 
 import type { Draft, Focus, Rec } from '../types'
-import { after, asks, candidates, frontmatter, recall, suggest, tokens, words } from './match'
+import { after, asks, candidates, frontmatter, recall, suggest, thinks, tokens, words } from './match'
 import type { Hit, Learned, Skill } from './match'
 import { KW_MAX_TOKENS, KW_PROMPT, parseKw, withKw, type Kw, type Lang } from './kw'
 import { PICK_PROMPT, parsePick } from './pick'
@@ -251,12 +251,14 @@ async function setDraft($: Engine, text: string): Promise<void> {
   latestText = text
   // The same words can be a request or a remark (PDF 두 개 / why are pdfs so big?).
   const found = [...tokens(text).keys()].join(' ')
-  const key = `${found}|${asks(text)}`
+  // A doubt or a choice can carry no search word at all (thoughts?), and still asks for a thinking skill.
+  const think = thinks(text.toLowerCase()).join(' ')
+  const key = `${found}|${asks(text)}|${think}`
   if (key === draftKey) return
   draftKey = key
   const seq = ++draftSeq
   // A box that starts with a slash command has its skill already.
-  const recs = found === '' || text.trimStart().startsWith('/') ? [] : suggest(await loadCatalog($), text, recall(await loadLearned($), text))
+  const recs = (found === '' && think === '') || text.trimStart().startsWith('/') ? [] : suggest(await loadCatalog($), text, recall(await loadLearned($), text))
   void noticeKo($, text).catch(() => {})
   if (seq !== draftSeq) return
   await update($, draft, () => ({ text, recs }))

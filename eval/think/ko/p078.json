@@ -1,0 +1,78 @@
+{
+ "who": "물류센터 운영 관리자 12년차. 인력 배치표와 재고 불일치 원인 분석",
+ "think": [
+  {
+   "name": "ops:pre-mortem",
+   "desc": "Assume the plan has already failed and work backwards to find the likeliest causes, ranked by severity. Built for operations and logistics changes."
+  },
+  {
+   "name": "roundtable",
+   "desc": "여러 역할(현장, 관리, 고객 등)이 같은 안건을 각자 입장에서 평가하게 한 뒤 쟁점을 모아 보여주는 스킬."
+  }
+ ],
+ "cases": [
+  {
+   "q": "성수기 앞두고 야간조를 한 개 더 늘릴지 기존 인력 초과근무로 버틸지 고민이에요",
+   "want": [
+    "roundtable",
+    "ops:pre-mortem"
+   ]
+  },
+  {
+   "q": "새 피킹 동선으로 바꾸려는데 시행하고 나서 무너질 지점이 어디일지 미리 알고 싶어",
+   "want": [
+    "ops:pre-mortem"
+   ]
+  },
+  {
+   "q": "재고 불일치를 바코드 오류 탓으로 결론 냈는데 내가 너무 빨리 결론 낸 건 아닌지 모르겠다",
+   "want": [
+    "ops:pre-mortem",
+    "roundtable"
+   ]
+  },
+  {
+   "q": "배치표를 반장들한테 맡기자는 안이 있는데 현장 반장, 본사, 알바생은 각각 어떻게 볼까요",
+   "want": [
+    "roundtable"
+   ]
+  },
+  {
+   "q": "입고 검수를 전수에서 샘플링으로 바꾸는 계획, 사고 나면 어디서 터질지 같이 짚어줘",
+   "want": [
+    "ops:pre-mortem"
+   ]
+  },
+  {
+   "q": "WMS 업체를 바꿀지 그대로 쓸지 이사님은 바꾸자고 하는데 저는 반대예요. 제 생각이 편향된 건지도 모르겠고",
+   "want": [
+    "roundtable",
+    "ops:pre-mortem"
+   ]
+  },
+  {
+   "q": "하루 한 번 하던 재고 실사를 주 2회로 줄이려고 해. 내가 뭘 놓치고 있을까",
+   "want": [
+    "ops:pre-mortem",
+    "roundtable"
+   ]
+  },
+  {
+   "q": "오늘 퇴근하고 치킨 시킬까 족발 시킬까",
+   "want": []
+  },
+  {
+   "q": "쿠팡 새벽배송 규제 얘기 나오던데 너는 이거 어떻게 봐?",
+   "want": []
+  },
+  {
+   "q": "지게차 자격증 갱신 주기가 3년 맞나요?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 퇴근하고 치킨 시킬까 족발 시킬까",
+  "쿠팡 새벽배송 규제 얘기 나오던데 너는 이거 어떻게 봐?",
+  "지게차 자격증 갱신 주기가 3년 맞나요?"
+ ]
+}

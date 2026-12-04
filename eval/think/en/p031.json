@@ -1,0 +1,64 @@
+{
+ "who": "CPA running a small tax practice in Ohio; uses Claude to explain IRS rules to clients, draft engagement letters and check spreadsheet formulas",
+ "think": [
+  {
+   "name": "red-team-plan",
+   "desc": "Stress-tests a plan by hunting for the ways it could fail. Lists hidden assumptions, worst-case scenarios and the weakest link before you commit."
+  },
+  {
+   "name": "other-chairs",
+   "desc": "Answers a question from several independent viewpoints, each argued separately, then compares where they disagree. Useful before a decision with real stakes."
+  }
+ ],
+ "cases": [
+  {
+   "q": "thinking of dropping my 3 smallest clients and raising fees 20% across the board next season. am i about to shoot myself in the foot?",
+   "want": [
+    "red-team-plan"
+   ]
+  },
+  {
+   "q": "torn between hiring a part time seasonal preparer or just buying better software and working weekends. what would you do",
+   "want": [
+    "other-chairs"
+   ]
+  },
+  {
+   "q": "i'm going to tell a client their S corp election was a mistake even though i signed off on it. feels right but i keep going back and forth",
+   "want": [
+    "red-team-plan",
+    "other-chairs"
+   ]
+  },
+  {
+   "q": "i plan to move my whole practice to flat-fee pricing starting january. find the holes",
+   "want": [
+    "red-team-plan"
+   ]
+  },
+  {
+   "q": "how would a skeptical partner at a big firm, a nervous client and my own accountant each see me buying out the retiring guy down the street?",
+   "want": [
+    "other-chairs"
+   ]
+  },
+  {
+   "q": "everyone says go paperless only but my older clients hate it. am i just being stubborn?",
+   "want": [
+    "other-chairs",
+    "red-team-plan"
+   ]
+  },
+  {
+   "q": "my idea is to file extensions for every client this year to smooth out the workload. tell me why this is dumb",
+   "want": [
+    "red-team-plan"
+   ]
+  }
+ ],
+ "nothing": [
+  "deli sandwich or leftover chili for lunch, just pick one",
+  "is it true the standard deduction went up again for 2026?",
+  "did you think the last season of Severance stuck the landing?"
+ ]
+}

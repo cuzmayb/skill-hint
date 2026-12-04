@@ -1,0 +1,77 @@
+{
+ "who": "High school English teacher in Atlanta; uses Claude to make lesson plans, rubrics and differentiated reading questions",
+ "think": [
+  {
+   "name": "two-sides",
+   "desc": "Gives you the case for and the case against an idea, so you can see both clearly before choosing."
+  },
+  {
+   "name": "gut-check",
+   "desc": "A friendly sanity check on a decision or plan. Asks the awkward questions you may have skipped and flags what could go wrong."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I want to switch my juniors from the whole class novel to student choice reading circles. Admin might not like it. Is this smart?",
+   "want": [
+    "two-sides",
+    "gut-check"
+   ]
+  },
+  {
+   "q": "i'm thinking about giving zero credit for late essays no exceptions. feels right but idk",
+   "want": [
+    "gut-check",
+    "two-sides"
+   ]
+  },
+  {
+   "q": "My principal is asking me to take on yearbook club and I already coach debate. Part of me wants to say yes. Part of me is exhausted.",
+   "want": [
+    "two-sides"
+   ]
+  },
+  {
+   "q": "can you check my plan for teaching Beloved to 11th graders in a district where parents have been challenging books",
+   "want": [
+    "gut-check"
+   ]
+  },
+  {
+   "q": "Do I do the research paper first semester or second? Both seem to have things going for them",
+   "want": [
+    "two-sides"
+   ]
+  },
+  {
+   "q": "is it a mistake to let kids use AI for brainstorming but not drafting? I'm about to put this in my syllabus",
+   "want": [
+    "gut-check",
+    "two-sides"
+   ]
+  },
+  {
+   "q": "should I apply for the instructional coach role or stay in the classroom, need to think about it honestly",
+   "want": [
+    "two-sides"
+   ]
+  },
+  {
+   "q": "give me a rubric for a 5 paragraph argumentative essay",
+   "want": []
+  },
+  {
+   "q": "is it true that Shakespeare invented over 1700 words",
+   "want": []
+  },
+  {
+   "q": "what should I watch tonight, i've finished everything on my list",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "give me a rubric for a 5 paragraph argumentative essay",
+  "is it true that Shakespeare invented over 1700 words",
+  "what should I watch tonight, i've finished everything on my list"
+ ]
+}

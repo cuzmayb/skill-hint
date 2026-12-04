@@ -1,0 +1,80 @@
+{
+ "who": "로스쿨 2학년. 판례 정리와 변호사시험 대비 사례 문제 풀이",
+ "think": [
+  {
+   "name": "devils-advocate",
+   "desc": "Takes the opposite side of whatever conclusion you reached and argues it, so you can see if your reasoning holds up."
+  },
+  {
+   "name": "공부-전략-비교",
+   "desc": "여러 학습 방법이나 계획 중에 뭐가 내 상황에 맞는지 기준을 세워서 비교하고 추천해 줍니다."
+  },
+  {
+   "name": "mock-panel",
+   "desc": "Simulates several different reviewers (professor, grader, classmate) reading your answer independently and reports their separate reactions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "사례 문제에서 이 사안은 정당방위 성립 안 한다고 결론 냈는데 내가 맞게 푼 건지 모르겠어. 반대로 주장하면 어떻게 돼?",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "변시 준비를 판례 위주로 갈지 기본서 회독 더 할지 계속 왔다갔다해요. 시험까지 1년 반 남았는데",
+   "want": [
+    "공부-전략-비교"
+   ]
+  },
+  {
+   "q": "내가 쓴 답안을 채점자랑 교수님이랑 스터디원이 각각 보면 어떻게 평가할지 궁금하다",
+   "want": [
+    "mock-panel"
+   ]
+  },
+  {
+   "q": "이번 학기 로클럽 들어갈지 그냥 혼자 공부할지 고민이네요. 시간이 부족해서",
+   "want": [
+    "공부-전략-비교"
+   ]
+  },
+  {
+   "q": "이 판례 결론이 타당한지 내 생각은 타당하다 쪽인데 반대 논리가 약해 보여서 불안해",
+   "want": [
+    "devils-advocate",
+    "mock-panel"
+   ]
+  },
+  {
+   "q": "리걸클리닉이랑 로저널 중에 하나만 해야 하는데 뭐가 나한테 도움될지 모르겠음",
+   "want": [
+    "공부-전략-비교"
+   ]
+  },
+  {
+   "q": "형법 총론 답안 구조를 이렇게 잡았는데 허점 있을까요? 점수 깎일 부분이 있을 것 같아서",
+   "want": [
+    "mock-panel",
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "대법원 2018다 판결 결론이 뭐였더라",
+   "want": []
+  },
+  {
+   "q": "점심에 학식 먹을까 편의점 갈까",
+   "want": []
+  },
+  {
+   "q": "요즘 로스쿨 변시 합격률 떨어졌다는 거 진짜야?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "대법원 2018다 판결 결론이 뭐였더라",
+  "점심에 학식 먹을까 편의점 갈까",
+  "요즘 로스쿨 변시 합격률 떨어졌다는 거 진짜야?"
+ ]
+}

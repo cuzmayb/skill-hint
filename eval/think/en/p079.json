@@ -1,0 +1,63 @@
+{
+ "who": "Mechanical engineer at an Australian mining equipment maker; uses Claude for tolerance stack-ups, FMEA drafts and failure analysis reports",
+ "think": [
+  {
+   "name": "failure-first",
+   "desc": "Starts by assuming the design or decision fails, then works backward to the most probable causes, ranked by likelihood and impact."
+  },
+  {
+   "name": "peer-review-board",
+   "desc": "Spins up several independent reviewer personas to critique a proposal separately, then merges their findings and notes disagreements."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we plan to cut wall thickness on the bucket liner from 12 to 10mm to save weight. FEA says fine. do you buy it",
+   "want": [
+    "failure-first"
+   ]
+  },
+  {
+   "q": "choosing between a welded and a cast bracket for the new boom. both seem ok to me. want a few angles on it",
+   "want": [
+    "peer-review-board"
+   ]
+  },
+  {
+   "q": "reviewing my own FMEA before i send to the team, what have i probably overlooked",
+   "want": [
+    "failure-first",
+    "peer-review-board"
+   ]
+  },
+  {
+   "q": "im going to recommend we skip the second prototype round to hit the customer deadline. challenge this",
+   "want": [
+    "failure-first"
+   ]
+  },
+  {
+   "q": "i want a stress engineer, a manufacturing guy and a service tech to each look at my redesign of the hydraulic manifold",
+   "want": [
+    "peer-review-board"
+   ]
+  },
+  {
+   "q": "thinking about leaving mining equipment for aerospace in Melbourne. would love several perspectives",
+   "want": [
+    "peer-review-board"
+   ]
+  },
+  {
+   "q": "my supplier says a looser tolerance on the shaft journal is fine and im inclined to accept it. am i walking into trouble?",
+   "want": [
+    "failure-first"
+   ]
+  }
+ ],
+ "nothing": [
+  "what pie should i grab at the servo",
+  "is it true that 316 stainless is non magnetic",
+  "what did you make of the cricket result last night"
+ ]
+}

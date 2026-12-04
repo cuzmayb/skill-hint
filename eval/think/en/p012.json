@@ -1,0 +1,68 @@
+{
+ "who": "Staff engineer in Vancouver writing Rust systems code; uses Claude for design critiques, unsafe-code audits and RFC drafts",
+ "think": [
+  {
+   "name": "red-team-review",
+   "desc": "Attacks a design or piece of code as a hostile reviewer would. Hunts for the weakest assumptions, failure modes and unsound corners, and reports the ones most likely to hurt."
+  },
+  {
+   "name": "tradeoff-matrix",
+   "desc": "Builds a side-by-side comparison of candidate approaches across the dimensions you care about. Makes the costs of each choice explicit and recommends one."
+  },
+  {
+   "name": "panel-of-peers",
+   "desc": "Simulates several independent experts with different priorities reading the same proposal. Collects their separate opinions, then shows where they agree and disagree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I've drafted an RFC to replace our Arc<Mutex<>> cache with a sharded lock-free map. I'm fairly convinced it's right, which is exactly why I want someone to try to knock it down before I circulate it.",
+   "want": [
+    "red-team-review",
+    "panel-of-peers"
+   ]
+  },
+  {
+   "q": "tokio vs async-std vs a hand-rolled epoll loop for the new ingest daemon. latency matters but so does the team being able to maintain it. help me pick.",
+   "want": [
+    "tradeoff-matrix"
+   ]
+  },
+  {
+   "q": "We're about to ship a wrapper around raw FFI pointers and I keep feeling like I've missed some invariant. What would a skeptical reviewer say?",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "How would a kernel person, a security person and a product-minded EM each react to us dropping the compatibility shim? I suspect they'd want different things.",
+   "want": [
+    "panel-of-peers"
+   ]
+  },
+  {
+   "q": "Two designs for the plugin ABI: stable C ABI with versioned structs, or a wasm component boundary. I can argue both sides. Walk me through what each one costs us in two years.",
+   "want": [
+    "tradeoff-matrix",
+    "panel-of-peers"
+   ]
+  },
+  {
+   "q": "My manager wants me to rewrite the scheduler in a single quarter. I think that timeline is fantasy but I'd like it stress-tested before I say so in the planning meeting.",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "Should we vendor the crypto crate or keep depending on upstream? Supply chain worries on one side, patch burden on the other, and I can't tell which is worse.",
+   "want": [
+    "tradeoff-matrix"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the difference between Box<dyn Trait> and impl Trait in return position",
+  "Is it true that Rust's borrow checker was inspired by Cyclone?",
+  "Thoughts on the new season of Slow Horses? Just curious what you make of it."
+ ]
+}

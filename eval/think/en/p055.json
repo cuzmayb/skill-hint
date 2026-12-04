@@ -1,0 +1,81 @@
+{
+ "who": "Climate scientist in Melbourne; uses Claude to wrangle NetCDF data in Python, draft methods sections and explain findings to journalists",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagines your project has already failed and works backwards to find why. Surfaces risks and weak links in a plan before you invest in it."
+  },
+  {
+   "name": "panel-of-experts",
+   "desc": "Convenes several simulated specialists with different backgrounds to weigh in independently on your question, then summarises the consensus and the disagreements."
+  },
+  {
+   "name": "trade-off-table",
+   "desc": "Compares candidate options across your own criteria and shows which wins under which priorities."
+  }
+ ],
+ "cases": [
+  {
+   "q": "going to submit the paper with only 5 CMIP6 models because the others are a pain to regrid. reviewers are going to hate that aren't they",
+   "want": [
+    "pre-mortem",
+    "panel-of-experts"
+   ]
+  },
+  {
+   "q": "Journalist wants me to say this heatwave was 'caused by climate change'. I'm inclined to say it made it 3x more likely instead. How would different audiences read each wording?",
+   "want": [
+    "panel-of-experts"
+   ]
+  },
+  {
+   "q": "I need to pick between bias-correcting the model output first or working with raw anomalies. Each has pros and cons and my supervisor and postdoc disagree.",
+   "want": [
+    "trade-off-table",
+    "panel-of-experts"
+   ]
+  },
+  {
+   "q": "my plan for the grant is a 3 year downscaling project over the Murray-Darling. where could this go wrong",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "should i run the analysis on the cluster at NCI or just buy a beefy workstation. cost, speed, and hassle all matter",
+   "want": [
+    "trade-off-table"
+   ]
+  },
+  {
+   "q": "I'm about to tell the department we should drop the old station record because of the homogenisation issues. Would other climate scientists agree? Let me hear different views.",
+   "want": [
+    "panel-of-experts",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "Imagine this reanalysis product turns out to be wrong. why might that be?",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "how do I open a NetCDF file with xarray and only load one variable",
+   "want": []
+  },
+  {
+   "q": "is it true that 2023 was the hottest year on record",
+   "want": []
+  },
+  {
+   "q": "what did you think of the new attenborough series",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "how do I open a NetCDF file with xarray and only load one variable",
+  "is it true that 2023 was the hottest year on record",
+  "what did you think of the new attenborough series"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "who": "Physiotherapist in Kochi; uses Claude to create home exercise plans and patient handouts",
+ "think": [
+  {
+   "name": "cross-examine",
+   "desc": "Questions your plan like a sharp interviewer, asking one pointed question at a time until the shaky assumptions show themselves."
+  },
+  {
+   "name": "many-hats",
+   "desc": "Looks at a problem through several roles at once, such as the client, a rival, a regulator and a friend, and reports what each would advise."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to open my own clinic in kochi next year instead of working at the hospital. ive saved some money. is this crazy?",
+   "want": [
+    "cross-examine",
+    "many-hats"
+   ]
+  },
+  {
+   "q": "i gave this lady with frozen shoulder a 6 week plan with only 3 exercises. i think less is better but not sure",
+   "want": [
+    "cross-examine"
+   ]
+  },
+  {
+   "q": "patients keep not doing their home exercises, i'm thinking of charging a small fee for missed follow ups. how would patients and my boss see that",
+   "want": [
+    "many-hats"
+   ]
+  },
+  {
+   "q": "should i do the manual therapy course in bangalore or the sports rehab one online? cant afford both",
+   "want": [
+    "many-hats"
+   ]
+  },
+  {
+   "q": "decided to stop taking walk-in patients. does that make sense for my business",
+   "want": [
+    "cross-examine"
+   ]
+  },
+  {
+   "q": "my plan is to make the handouts in malayalam only because most of my patients speak it. tell me what i'm not thinking of",
+   "want": [
+    "cross-examine",
+    "many-hats"
+   ]
+  },
+  {
+   "q": "i'm going to tell a patient with back pain to rest for two weeks. i feel good about it, poke at it",
+   "want": [
+    "cross-examine"
+   ]
+  },
+  {
+   "q": "should i wear the blue shirt or the white one to work",
+   "want": []
+  },
+  {
+   "q": "is it true that ice is no longer recommended for acute sprains",
+   "want": []
+  },
+  {
+   "q": "did you like the new Manjummel Boys style films coming out of kerala? what's your take",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

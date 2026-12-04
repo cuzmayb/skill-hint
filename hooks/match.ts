@@ -124,6 +124,7 @@ const PHRASES: [RegExp, string][] = [
   [/스킬\s?(있|찾|뭐)/, 'find discover'],
 ]
 
+
 // Each search word with the prompt's own word that produced it, shown as the reason.
 export function tokens(text: string): Map<string, string> {
   const lower = text.toLowerCase()
@@ -255,23 +256,124 @@ const ASKS_EN = /\b(can|could|would|will) (you|u)\b|\bplease\b|\bpls\b|\bhelp\b|
 const REMARK_EN = /^(why|i|i'm|im|i've|ive|i was|my|we|we're|our|it|it's|its|this|that|that's|the|so|just|thinking|should i|what's a good|whats a good|is the|are the|was|were|lol|lmao|haha|ugh|wow|oh|man|thanks|thank|thx|ok thanks|good morning|morning|happy|finally|honestly|anyone|fun fact|random|who|when|where|how come|how many|how much|how long|how do you (say|spell|pronounce)|what('?s| is| was| does| do) (the|a|an) (difference|meaning|name|time|weather|date|word|capital)|what does|what year|what day|whats the difference|is it (normal|true|ok|okay|weird)|did you know|do you (know|think|remember))\b/
 // Casual English rarely ends a sentence with a mark, so the opening word decides.
 const asksEn = (t: string) => ASKS_EN.test(t) || !REMARK_EN.test(t)
-export const asks = (t: string) => (/[가-힣]/.test(t) ? ASKS.test(t) || !DONE.test(t.trim()) : asksEn(t.trim().toLowerCase()))
+export const asks = (t: string) =>
+  (/[가-힣]/.test(t) ? ASKS.test(t) || !DONE.test(t.trim()) : asksEn(t.trim().toLowerCase()))
+
+// Thinking skills (question a plan, weigh options, gather views) are asked for by the
+// shape of a message, not its topic, and every author names them differently
+// (devils-advocate, second-look, 고민정리). So both sides are read by kind: a skill's
+// name and description say whether it is one, a message's shape says one is wanted.
+// Each kind lists Korean and English side by side so both languages reach the same skills.
+// ponytail: fixed phrase lists tuned on eval/think (even ids); add a phrasing to both languages.
+
+// A syllable ending in ㄹ before 지/까: 할지, 옮길지, 갈아탈까 (a choice being weighed).
+const L = Array.from({ length: 19 * 21 }, (_, i) => String.fromCharCode(0xac00 + i * 28 + 8)).join('')
+const CHOOSE_KO = new RegExp(`[${L}]지\\s?(말지|고민|모르|애매|결정|헷갈|판단|망설|정해|선택)|[${L}]까\\s?(말까|고민|하는데|싶|생각중|생각\\s?중)|[${L}](지|까)[^?.!]{0,40}[${L}](지|까)|[${L}]지\\s?(\\.{2,}|…)`)
+
+export type ThinkKind = 'check' | 'weigh'
+// A skill is a thinking skill by one strong phrase, or by a weak one (assumptions,
+// trade-offs, 비교) aimed at the person's own judgment (TARGET): "regression assumptions"
+// or "tradeoffs and decision" in an ADR writer are not.
+const TARGET = /\b(you|your)\b|\b(a|the) (plan|decision|proposal|claim|argument|conclusion|choice|idea|position|strategy|policy)|내\s|나의|당신|결정하기|결정을|판단을|고민|대안|다른\s?길/
+export const THINK: { kind: ThinkKind; skill: RegExp; weak: RegExp; ko: RegExp; en: RegExp }[] = [
+  {
+    // Check my own plan or judgment: am I wrong, what did I miss, push back.
+    kind: 'check',
+    skill: /grill|devil'?s|poke[- ]?holes?|stress[- ]?test (your|a|the|my|ideas?|plans?|decisions?|thinking)|pressure[- ]?test|red[- ]?team|steel[- ]?man|contrarian|counter[- ]?arguments?|opposite (side|view|position)|other side|argues? (back|against|the other|the opposite)|blind[- ]?spots?|pre-?mortem|(break|demolish|attack|kill|question) (your|my) |what could go wrong|harshest|plays? (the )?(vendor|opponent|skeptic|critic|reviewer)|반론|반박|허점|맹점|악마의|반대\s?(입장|편)|반대편|놓치기\s?쉬운|생각의\s?구멍/,
+    weak: /assumptions?|objections?|critique|critical|challenge|skeptic|adversar|scrutin|interrogates? (a|the|your)|flaws?|edge cases|counterexamples?|weak(ness|est| spots?| points?)|could fail|fail in practice|break|wrong|realistic|holds? up|survives?|sanity|double-check|cognitive|alternative explanations|disprove|따져|비판|약점|전제|모순|검증|실패하면|걱정되는/,
+    ko: /맞을까|맞는\s?(걸까|건가|건지|거겠)|맞는지\s?(모르|확신|봐|확인받)|확신이\s?(안|없)|판단이\s?(안|잘\s?안)|감이\s?안\s?(와|오|잡)|건\s?아닌지|건\s?아닐까|(괜히|혹시)[^?.!]{0,30}(건가|걸까|나\s?싶)|놓친\s?(거|게|부분|건)|위험한\s?(부분|거|건)|틀렸으면|틀린\s?(거|데|부분)|(문제|무리)\s?(없을까|있을까|일까|인가|없겠)|괜찮을지|괜찮을까|이대로\s?(가|해|진행|밀|두)|반박|태클|허점|빈틈|냉정하게|날카롭게|어디서\s?(틀|잘못|구멍)|잘못될|한쪽으로만|확인받고|무리수|오판|자신이\s?없|놓치(고|는|지)|뭘\s?놓|걱정(이에요|이야|돼|됨|되|입니다|이네|스러)|불안(해|하|합|함)|무서(워|운|움)|찜찜|반신반의|겁내|흔들|문제\s?(될|생길|되)|(어디|뭘|뭐)를?\s?(찌를|지적|짚)|찔러|깔아뭉|비판할|욕먹을|욕할|반대할\s?이유|반대\s?(논리|입장|쪽)|반대로\s?주장|(맞|괜찮|합리적|타당|현실성\s?있|옳|되)[은는]지\s?(잘\s?)?(모르|확신)|맞게\s?(푼|한|했)|틀린\s?건가|약한지|가정이\s?뭐|어떻게\s?망|망했다고|무너질|실패하면|잘못한\s?(것|거)|성급한|낙관적|이기적인|욕심인지|쉽게\s?믿|(아닌가|건가)\s?싶|단정하기|판단하기\s?(무섭|어렵|힘들)|(장점|단점)인지|아닌\s?것\s?같기도|말려\s?(줘|주)|반대로\s?설득|(어디가|뭐가)\s?(제일|가장)\s?약|정당한지|방어\s?(가능|될까|되나)|착각인가|착각일까|속고\s?있|편향|쎄하|싸하|싸해|느낌이\s?(안\s?좋|쎄|싸)|촉이\s?안\s?좋|불길|밀어붙여도|매몰\s?비용|따져\s?(봐|줘|주)|누가\s?맞|누구\s?말이\s?맞|솔직하게\s?(말|봐|평가)|밖에서\s?보면|오버하는\s?건가|과한가|과한\s?(건가|거\s?같)|너무\s?(성급|무모|욕심|낙관|대담)|내가\s?(틀린|잘못|놓친|모르는)|망할까|망하면|어떻게\s?될까\s?걱정|가도\s?(될까|되나|되는지)|해도\s?(될까|되나|되는지)|구멍이?\s?(있|없)|의심스러|잘하고\s?있는\s?건지|어떻게\s?될까|반례|찝찝|반대편|맞나\s?(싶|아니면)|고집(부리|인가)|믿어도\s?(되|돼)|깨질지|보수적인|위험하지\s?않|틀렸을\s?(가능성|수도)|앞서가는|비판받을|위험한지|파고들|어쩌나|다른\s?(원인|설명|해석)|가정이\s?뭔|버틸\s?수|두\s?개\s?되는|반대\s?(좀|해)|까칠하게|괜찮은\s?(선택|판단|건지)|어디서\s?터질|해줘야\s?하나|어쩌죠|망하는\s?시나리오|(떠났|망했|실패했)다고\s?치면|따져\s?물|무너지는지|맞을\s?수도|할\s?말이\s?없|떨어뜨릴|허술|틀릴\s?수|증명해\s?봐|틀렸다고\s?(말|증명)|속이는\s?건|자기\s?합리화|게으른\s?건가|후회할|어떻게\s?보일지|설득해\s?봐/,
+    en: /how (could|might|would) (i|we) be wrong|would (that|this|it) (hold up|work|fly|backfire)|(is|does|will) (this|that|it|my \w+|the \w+) (sound|hold up|make sense|work)\b|where (this|it|i|we) (will|would|might|could) go wrong|what could go wrong|challenge (me|my|this|it)|push back|poke holes|am i (missing|wrong|overthinking|crazy|being)|what am i missing|i think it('?ll| will) be fine|sanity[- ]check|blind ?spots?|devil'?s advocate|survive|talk me out|tear (it|this) apart|be brutal|thoughts\?|good idea\??|right call|bad idea|am i right|is this (smart|wise|dumb|reasonable|realistic)|reality check|gut check|holes in|flaws? in|weak spots?|bulletproof|case against|what am i not (seeing|thinking)|not seeing|ways (this|it) could|fall apart|convince me|break (this|it|my)|dismantle|is (this|it) crazy|is it fine|feels right but|i('m| am) (pretty |about |like )?(convinced|sure|\d+% sure)|i think it'?s fine|lowkey think|bad plan|actually supported|should i trust|only seeing what|confirmation bias|tell me what i'?m (missing|not)|talk me (out|down)|am i (being )?(naive|stupid|reckless|too)|argue me out|anything wrong with|^thoughts\b|\bthoughts\??$|imagine how (it|this) (blows up|fails|goes wrong)|blows? up|where (is it|it'?s|is this) weakest|maybe i'?m not|i'?m (fairly |really |quite |pretty )?attached|go after (me|it|this)|overreach|poke at|where it breaks|what breaks|being unfair|missing context|feels off|help me think|think (it|this) through|thought it through|talked myself into|sunk cost|should i (just )?trust|kidding (myself|ourselves)|push ahead|my gut (says|is|tells)|test that|uneasy|no one has pushed back|bad feeling|nervous feeling|am i (just )?biased|defensible|pick at|what'?s the risk|do i risk|question the decisions|take for granted|could we (both )?be wrong|how bad is my|what else is shaky|too bold|how to argue|strongest objections|this is fine,? right|likely to go wrong|be honest|from (the )?outside|not sold|can'?t articulate|tear into|everyone says|is that (too|wise|reasonable|fair|realistic)|is (that|this|it) wise|the counter-?argument|how (might|could|would) (this|it) (flop|fail|backfire)|is that the story|i don'?t (fully )?agree|who is right|use that against|not sure (if|whether) (it'?s|this is|i should)|worth the (risk|disruption|cost)|is it worth it|am i overthinking|second-?guess|\bnot sure\.?$|sound ok|anything (i'?ve|i have|i) missed|risky but|seems fine|should i\??$|i think i'?m right|who knows|what do you (think|reckon)\??$|do you reckon|how worried|backfire|better case|falls? apart|i'?m sure it will|argue against|is it really|fooling myself|being (lazy|harsh|unfair|stubborn)|argue the other|wise or|reason against|knock it down|stress-?tested|best case for|been wrong before|wary|prove me wrong|lazy of me|will (my|the|our) \w+ buy it|fine,? right|will i lose|might regret|goes wrong|best response|might a \w+ disagree|is it a mistake|competing views|tear (that|it) apart|how'?s it going to look|look from (his|her|their)|i feel it'?s (ok|fine)|don'?t want to just|am i fooling|worried i'?ll/,
+  },
+  {
+    // Weigh options or gather other views before deciding.
+    kind: 'weigh',
+    skill: /council of|convene|round[- ]?table|jury of|panel of|thinking hats|(several|multiple|different|distinct|differing|independent|many|handful of|various)[\w ,()-]{0,30}(personas|voices|minds|stakeholders|experts|reviewers|reasoners|agents|advisors|perspectives|viewpoints|roles|parties)|independent(ly)? (agents|experts|reviewers|reasoners|opinions|voices|takes|views)|second (opinion|pair of eyes)|eyes of each|weigh (up )?(your |the )?(options|choices)|dilemma|stuck between|choices? between|choose between|competing options|(hard|tough|big|difficult|significant) (decisions?|choices?|calls?)|regret|다른\s?(시점|시각|관점|입장|사람)|다각도|여러\s?(관점|시각|시점|입장|분야|선택)|선택지|갈팡질팡|고민|결정을\s?도와/,
+    weak: /viewpoints?|perspectives?|trade-?offs?|\bpros\b|options|either\/or|weighs?|decid|decision|compare|side by side|\brank(s|ed)?\b|criteria|장단점|비교|기준|관점|의견|입장/,
+    ko: CHOOSE_KO,
+    en: /deciding between|decide between|choose between|torn\b|can'?t decide|need to (pick|choose|decide)|should (i|we)\b[^?.!]*\bor\b|which (one|option|should|would|is better)|\bvs\.?\b|versus|pros and cons|trade-?offs?|on the fence|weighing|whether (to|i should|we should)|(independent|different|other|outside|fresh|few|several|multiple) (takes?|opinions?|views?|perspectives?|eyes|angles)|second opinion|how would [^?.!]{1,60} (see|view|react|feel)|from (the|a|an|my|our) [\w ]{1,20}('s)? (perspective|point of view|side)|what would [^?.!]{1,40} say|what (to|should i) do\b|people disagree|each (read|see|view|react|take)|worse off|which is (smarter|wiser|better|safer)|can'?t tell which|\bor\b[^.!?]{0,80}\?|worth it or|\bor (no|not)\b|\bor keep\b|argue it out|each (judge|think|say|love|see|react|read)|what (would|do) (a|an|the|my|people|each)\b[^?.!]{0,60}(say|think)|how do i (choose|pick|weigh|decide|think about)|help me (pick|decide|think|choose)|which (to|way|do i|would you)\b|keep (flipping|going back)|back and forth|make up my mind|(two|three|2|3) (job )?(offers|ways|options|ideas|papers|grant|program|paths|choices)|weigh (it|this) up|only (have )?time (to|for) (write |finish |do )?one|covers one|both sides|see it differently|more opinions|choosing between|pick between|stuck between|better bet|which of (our|my|the) (two|three)|\bor (wait|stay|hold|keep|just)\b|stay put|^(do|should|shall|can|would) (i|we)\b[^.]{0,100}\bor\b|\bi can\b[^.]{0,60}\bor\b|\bwhich\??$|is split|people are split|\bsplit on\b|each side|for each side/,
+  },
+]
+// Seeking other views (다른 사람들은, ~ 입장에서) is weighing too, in Korean phrasing.
+// 줄까봐, 될까봐: worrying how a plan lands.
+const WORRY_KO = new RegExp(`[${L}]까\\s?봐`)
+const VIEWS_KO = /입장에서|다른\s?사람들은|남들은|(여러|다른)\s?(관점|시각|의견|사람)|의견\s?(을\s?)?(듣|들어|구|좀|여러)|객관적으로|제\s?3자|어떻게\s?(볼지|볼까|보일지|생각할지)|왔다\s?갔다|갈팡질팡|고민(이|돼|되|중|하고|인데|됨|이야|이에요|입니다|스러)|장단점|결정을?\s?(못|하기\s?어)|정하기\s?어|각각|입장(에서|도|을)|(쪽|편)\s?(을\s?)?들어|찬반|여러\s?시선|다양한\s?반응|뭐라(고)?\s?할(지|까)|어떻게\s?(받아들일|읽을|볼)|어떨지|[이]?냐\s[^?]{0,30}[이]?냐|중에\s?하나|하나만\s?해야|결정\s?도와|순위를?\s?못|기준이\s?애매|(두|세)\s?(개|가지)\s?중|[A-Za-z]\s?[A-Za-z]\s?([A-Za-z]\s?)?중에|둘\s?중|셋\s?중|할\s?만한\s?가치|(오락가락|왔다갔다|갈팡질팡)|마음을\s?못\s?정|저울질|어디로\s?가야|어디\s?가야|어느\s?쪽|뭐가\s?(더\s?)?(나을|낫|나아)|(이|가)\s?각각|(이|가)\s?보면\s?뭐라|양쪽\s?(다|입장|얘기)|의견\s?(이\s?)?갈려|한\s?명만\s?뽑|하나만\s?(골라|고르|할\s?수)|(하나|어디|뭘)에?\s?걸어야|고르기\s?(어렵|힘들)|하나\s?골라|골라\s?(줘|주)|비교가\s?안|(낫나|나을까|낫지|낫겠)|아니면[^.?!]{0,40}(낫|나을|좋을|맞)|상충|따로따로|각자\s?(입장|반응)|반응을?\s?(시뮬|예상)|(팀|의견)이?\s?갈려|누구\s?(편|말)/
+// Food, clothes, shows and the news are choices or opinions, not a plan to think through.
+// ponytail: a short list of everyday words; grow it from eval/think look-alike misses.
+const EVERYDAY = {
+  ko: /먹을|먹지|먹고\s?싶|시킬|배달|치킨|피자|라떼|이모지|점심|저녁|아침|야식|학식|간식|커피|선물|입을|옷|드라마|영화|넷플|예능|뉴스|경기|레시피|맛집/,
+  en: /\b(eat|eating|lunch|dinner|breakfast|tonight|this morning|snack|sandwich|pizza|rice|latte|flat white|tea|emoji|recipe|coffee|gift|present|wear|outfit|movie|film|show|episode|netflix|news|match)\b/,
+  // A fact to confirm or a plain personal choice, at any length.
+  fact: /\bis it true\b|\bdid you (enjoy|watch|see)\b|사실이야|사실인가|사실이에요|진짜야\?|what should i (have|wear|order|eat|cook|watch|drink)\b|(thoughts on|what do you (reckon|think) (about|of)) (the|that) (new |latest )?[\w' ]{0,20}(season|show|series|movie|film|episode|book|album|game|match|trailer|phone|update|test|final|election)|^what'?s the (usual|standard|correct|right|difference)\b|(뭐|뭘)\s?(먹|입|마시|시킬)|마실까|헬스\s?갈까|회식|반찬|도시락|라면|맥주|(술|커피)\s?한\s?잔|\d+\s?(도|년|일|w|v|%|원)[^가-힣]{0,3}맞(나|아|죠)/,
+}
+// The kinds a message asks for, the one matched last first: the ask usually closes
+// the message (이 둘 중에 고민인데 … 비교해서 정리해줘).
+export const thinks = (lower: string): ThinkKind[] => {
+  // A choice about food or a show is everyday unless the message runs long, as a business decision does (레시피 영상 릴스로만 갈까).
+  if (EVERYDAY.fact.test(lower) || (lower.length < 80 && (EVERYDAY.ko.test(lower) || EVERYDAY.en.test(lower)))) return []
+  const last = (re: RegExp) => {
+    let at = -1
+    for (const m of lower.matchAll(new RegExp(re.source, 'g'))) at = m.index!
+    return at
+  }
+  const check = Math.max(last(THINK[0]!.ko), last(THINK[0]!.en), last(WORRY_KO))
+  const weigh = Math.max(last(THINK[1]!.ko), last(THINK[1]!.en), last(VIEWS_KO))
+  const out: [ThinkKind, number][] = ([['check', check], ['weigh', weigh]] as [ThinkKind, number][]).filter(([, at]) => at >= 0)
+  return out.sort((a, b) => b[1] - a[1]).map(([k]) => k)
+}
+
+// Thinking skills the message's shape asks for, scored like a sure word match when the
+// kind fits and like a dim one when the skill is of the other kind.
+// ponytail: fixed weights relative to the gate; retune with bun eval/think/score.ts.
+// Which kinds of thinking skill a skill is, from its name and description.
+export const kindsOf = (s: Skill): ThinkKind[] => {
+  const hay = `${s.name} ${s.desc}`.toLowerCase()
+  return THINK.filter(k => k.skill.test(hay) || (k.weak.test(hay) && TARGET.test(hay))).map(k => k.kind)
+}
+
+export function thinkHits(skills: Skill[], text: string): Map<string, Hit> {
+  const kinds = thinks(text.toLowerCase())
+  const hits = new Map<string, Hit>()
+  if (!kinds.length) return hits
+  const log = Math.log(skills.length || 1)
+  for (const s of skills) {
+    const of = kindsOf(s)
+    if (!of.length) continue
+    // The kind asked last fits best, the other kind asked fits too, a thinking skill of a kind not asked trails.
+    const w = of.includes(kinds[0]!) ? 1.2 : of.some(k => kinds.includes(k)) ? 1.1 : 0
+    hits.set(s.name, { score: (w ? GATE.MIN * w : GATE.DIM * 1.5) * log, why: [kinds[0] === 'check' ? 'doubt' : 'choice'] })
+  }
+  return hits
+}
 
 // The word match's first few, for the small model to choose from after a send (pick.ts).
-export const candidates = (skills: Skill[], text: string, n = 8): Skill[] =>
-  [...score(skills, text)].sort((a, b) => b[1].score - a[1].score).slice(0, n).map(([name]) => skills.find(s => s.name === name)!)
+// The person's thinking skills ride along whenever there are candidates at all: doubt
+// and choices are said in more ways than THINK lists, and the small model reads them by
+// meaning. No candidates still means no call.
+export const candidates = (skills: Skill[], text: string, n = 8): Skill[] => {
+  const top = [...both(score(skills, text), thinkHits(skills, text))].sort((a, b) => b[1].score - a[1].score).slice(0, n).map(([name]) => skills.find(s => s.name === name)!)
+  if (!top.length) return top
+  return [...top, ...skills.filter(s => !top.includes(s) && kindsOf(s).length).slice(0, 3)]
+}
 
 export function suggest(skills: Skill[], text: string, extra: Map<string, Hit> = new Map()): Rec[] {
-  const ranked = [...both(score(skills, text), extra)].sort((a, b) => b[1].score - a[1].score)
+  const think = thinkHits(skills, text)
+  const ranked = [...both(both(score(skills, text), think), extra)].sort((a, b) => b[1].score - a[1].score)
   const top = ranked[0]?.[1].score ?? 0
   const second = ranked[1]?.[1].score ?? 0
   const log = Math.log(skills.length || 1)
-  const ask = asks(text)
+  // Doubt or a choice is a request when the person has a thinking skill for it (이대로 가도 될까 ends like a remark).
+  const ask = asks(text) || think.size > 0
   if (top < (ask ? GATE.DIM : GATE.MIN_REMARK) * log) return []
   const sure = top >= (ask ? GATE.MIN : GATE.MIN_REMARK) * log && top >= second * (1 + GATE.MARGIN)
   // Kept short: the sure one and two dim guesses at most, or two dim guesses alone.
-  return ranked
-    .filter(([, h]) => h.score >= top * GATE.NEAR)
-    .slice(0, sure ? 3 : 2)
-    .map(([name, h], i) => ({ name, desc: skills.find(k => k.name === name)?.desc ?? '', score: h.score, used: false, why: h.why, sure: sure && i === 0 }))
+  const max = sure ? 3 : 2
+  const kept = ranked.filter(([, h]) => h.score >= top * GATE.NEAR).slice(0, max)
+  // A message shaped like doubt or a choice keeps one place for a thinking skill, though
+  // its topic words (협찬, 논문) fill the rest with the skills for that topic.
+  // Two that fit equally (a devil's advocate and a panel, for 이게 맞나 다들 어떻게 볼까) both show, three places at most.
+  const fits = [...think].sort((a, b) => b[1].score - a[1].score)
+  const tied = fits.filter(([, h]) => h.score === fits[0]?.[1].score).slice(0, 2)
+  for (const t of tied) if (!kept.some(([n]) => n === t[0])) kept.push(t)
+  while (kept.length > 3) kept.splice(kept.findLastIndex(([n]) => !think.has(n)), 1)
+  return kept.map(([name, h], i) => ({ name, desc: skills.find(k => k.name === name)?.desc ?? '', score: h.score, used: false, why: h.why, sure: sure && i === 0 }))
 }

@@ -1,0 +1,65 @@
+{
+ "who": "심리학 연구원. 설문 설계, 통계 분석 방법 상담, 연구윤리 서류 작성",
+ "think": [
+  {
+   "name": "reviewer-two",
+   "desc": "Plays the skeptical second reviewer. Reads your design or draft and writes the harshest fair objections before the real review does."
+  },
+  {
+   "name": "viewpoint-spread",
+   "desc": "Collects several independent perspectives on a question, kept separate until the end, then summarizes consensus and open conflicts."
+  }
+ ],
+ "cases": [
+  {
+   "q": "설문 문항 20개 짰는데 유도 질문이나 이중 질문 같은 거 있는지 까칠하게 봐주세요",
+   "want": [
+    "reviewer-two"
+   ]
+  },
+  {
+   "q": "표본 크기를 G*Power로 120 나왔는데 현실적으로 모집이 힘들어서 80으로 줄이고 싶음. 이거 괜찮은 선택일까",
+   "want": [
+    "reviewer-two",
+    "viewpoint-spread"
+   ]
+  },
+  {
+   "q": "IRB 심의서에 연구 위험을 '최소'라고 썼는데 위원이 안 믿을 것 같아서 걱정입니다",
+   "want": [
+    "reviewer-two"
+   ]
+  },
+  {
+   "q": "척도를 5점으로 할지 7점으로 할지 선배들마다 말이 달라요. 여러 의견을 들어보고 정리하고 싶어요",
+   "want": [
+    "viewpoint-spread"
+   ]
+  },
+  {
+   "q": "분석을 ANOVA로 할지 혼합모형으로 할지 팀원 둘이 다르게 말해서 난감. 각 입장 대변해서 얘기해줘",
+   "want": [
+    "viewpoint-spread"
+   ]
+  },
+  {
+   "q": "내 가설이 너무 뻔한 것 같기도 하고 결과가 안 나오면 어쩌나 싶기도 한데, 이 연구 해도 될까요",
+   "want": [
+    "reviewer-two",
+    "viewpoint-spread"
+   ]
+  },
+  {
+   "q": "사전등록을 할지 말지 고민 중. 한다고 하면 뭐가 문제될지, 안 하면 뭐가 문제될지 다 듣고 싶음",
+   "want": [
+    "viewpoint-spread",
+    "reviewer-two"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 야식 라면이랑 떡볶이 중에 뭐가 낫냐",
+  "크론바흐 알파 0.7 이상이어야 한다는 거 맞아요?",
+  "요즘 심리학 예능 보는데 출연자들 반응 어떻게 생각하세요"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "who": "Enterprise account executive in New York selling cybersecurity software; uses Claude for call prep, mutual action plans and RFP answers",
+ "think": [
+  {
+   "name": "steelman-both-sides",
+   "desc": "Presents the strongest version of each side of a disagreement, then helps you judge them fairly. Useful when you are attached to one answer."
+  },
+  {
+   "name": "risk-stress-test",
+   "desc": "Puts a plan under pressure by asking what breaks if key assumptions fail. Ranks the failure points by likelihood and damage and suggests safeguards."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my champion at a big bank says legal will sign by quarter end. i've built the forecast around it. how worried should i be",
+   "want": [
+    "risk-stress-test"
+   ]
+  },
+  {
+   "q": "we can discount 20% to close this quarter or hold price and risk slipping into next. my vp says discount, i say hold. fair look at both?",
+   "want": [
+    "steelman-both-sides"
+   ]
+  },
+  {
+   "q": "about to go multi-thread into the CISO and skip my day to day contact who got us here. could that backfire",
+   "want": [
+    "risk-stress-test"
+   ]
+  },
+  {
+   "q": "our SE wants to do a 6 week poc, i want a 2 week one. we keep arguing. who has the better case",
+   "want": [
+    "steelman-both-sides"
+   ]
+  },
+  {
+   "q": "I've got a mutual action plan with 14 steps for a $900k deal. Can you look for where it falls apart?",
+   "want": [
+    "risk-stress-test"
+   ]
+  },
+  {
+   "q": "considering leaving for a startup selling to the same buyers. equity vs the base and comp i have now. torn",
+   "want": [
+    "steelman-both-sides"
+   ]
+  },
+  {
+   "q": "the prospect wants to run an rfp even though i think we're the incumbent favourite. do we respond or walk? need someone to challenge my gut",
+   "want": [
+    "steelman-both-sides",
+    "risk-stress-test"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that soc 2 type 2 takes at least 6 months",
+  "what should i wear to the offsite, blazer or no blazer",
+  "how about those Knicks, are they any good this year"
+ ]
+}

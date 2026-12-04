@@ -1,0 +1,75 @@
+{
+ "who": "English teacher at a language school in Hanoi; uses Claude to write graded reading passages and conversation exercises",
+ "think": [
+  {
+   "name": "decision-coach",
+   "desc": "Walks you through a hard choice step by step: clarifies what you want, compares the options and helps you settle on one you can stand behind."
+  },
+  {
+   "name": "challenge-my-idea",
+   "desc": "Pressure-tests an idea or plan by raising objections, counterexamples and risks, then suggests how to strengthen it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to change my beginner class to only english speaking, no vietnamese at all. do you think students will be ok? i'm worried but i like the idea",
+   "want": [
+    "challenge-my-idea"
+   ]
+  },
+  {
+   "q": "I got offers from two schools. One pays more but has big classes, the other pays less but is closer to home and has a nicer boss. Please help me choose.",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "my plan is to teach all the phrasal verbs in one month with flashcards. what could go wrong?",
+   "want": [
+    "challenge-my-idea"
+   ]
+  },
+  {
+   "q": "should i go back to the UK/Australia for CELTA or Delta, or keep saving money? i dont know what i want",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "I'm planning to give a speaking test every week. My manager says it's too much. Am I wrong?",
+   "want": [
+    "challenge-my-idea"
+   ]
+  },
+  {
+   "q": "thinking about leaving the school to freelance with private students. its scary. how do i decide",
+   "want": [
+    "decision-coach",
+    "challenge-my-idea"
+   ]
+  },
+  {
+   "q": "I plan to graded readers with no pictures to push the kids to focus on text. good idea?",
+   "want": [
+    "challenge-my-idea"
+   ]
+  },
+  {
+   "q": "what's a simple word for 'reluctant' for A2 students",
+   "want": []
+  },
+  {
+   "q": "is it true that Vietnamese has 6 tones",
+   "want": []
+  },
+  {
+   "q": "pho or bun cha for lunch today",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's a simple word for 'reluctant' for A2 students",
+  "is it true that Vietnamese has 6 tones",
+  "pho or bun cha for lunch today"
+ ]
+}

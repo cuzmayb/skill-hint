@@ -1,0 +1,75 @@
+{
+ "who": "스타트업 공동창업자 겸 풀스택 개발자, 30대. 혼자 MVP를 만들며 거의 모든 일을 맡김",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagine the project already failed and work backwards to find out why. Use before committing to a launch, a rewrite or a big bet."
+  },
+  {
+   "name": "decision-matrix",
+   "desc": "여러 선택지를 기준별로 점수화해서 나란히 비교해 줍니다. 가중치를 같이 정하면서 어떤 안이 나은지 정리할 때 씁니다."
+  },
+  {
+   "name": "cofounder-pushback",
+   "desc": "Plays a skeptical cofounder who challenges your assumptions, asks uncomfortable questions and refuses to just agree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "다음 달에 MVP 공개하려는데 솔직히 망하는 시나리오가 뭘지 같이 상상해보고 싶어",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "백엔드를 Supabase로 갈지 직접 Node로 짤지 3일째 고민만 하는 중. 기준을 세워서 비교해줘",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "나 지금 결제 붙이기 전에 유저 100명부터 모으는 게 맞다고 생각하거든. 근데 이거 내 착각일 수도 있잖아. 반박해봐",
+   "want": [
+    "cofounder-pushback"
+   ]
+  },
+  {
+   "q": "기능 하나 더 넣고 출시할까 그냥 낼까. 매번 이래서 6개월 걸림ㅋㅋ",
+   "want": [
+    "decision-matrix",
+    "cofounder-pushback"
+   ]
+  },
+  {
+   "q": "공동창업자랑 지분 6:4로 나누자고 했는데 이게 합리적인지 모르겠어요. 제 주장에 약점이 있으면 알려주세요",
+   "want": [
+    "cofounder-pushback"
+   ]
+  },
+  {
+   "q": "런칭 후 한 달 뒤에 서버 터지고 유저 다 떠났다고 치면 원인이 뭘까?",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "월 구독 9900원 vs 연간 결제 할인 vs 일회성 결제, 뭐가 우리한테 맞을지 정리 좀",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "오늘 저녁 치킨 시킬까 피자 시킬까",
+   "want": []
+  },
+  {
+   "q": "넥스트js 15 이후에 app router 캐시 기본값 바뀐 거 맞아?",
+   "want": []
+  },
+  {
+   "q": "어제 본 스타트업 다큐 어땠어? 너는 어떻게 봤어",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

@@ -1,0 +1,64 @@
+{
+ "who": "대학 교양 강사. 강의안, 퀴즈 문항, 과제 피드백 초안",
+ "think": [
+  {
+   "name": "peer-panel",
+   "desc": "Simulates a small panel of peers with different backgrounds who each respond to your idea, then summarizes where they diverge."
+  },
+  {
+   "name": "failure-forecast",
+   "desc": "Imagines how your plan could fail in practice and ranks the risks by likelihood and cost, with ways to reduce them."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 학기 교양 과제를 팀프로젝트로 낼지 개인 에세이로 낼지 고민이에요. 학생들 입장도 궁금하고",
+   "want": [
+    "peer-panel"
+   ]
+  },
+  {
+   "q": "퀴즈를 매주 보게 하려는데 막상 하면 어떻게 망할지 미리 알고 싶어",
+   "want": [
+    "failure-forecast"
+   ]
+  },
+  {
+   "q": "AI 쓴 과제를 허용할지 금지할지 정해야 해요. 다른 교수나 학생은 어떻게 볼까요",
+   "want": [
+    "peer-panel"
+   ]
+  },
+  {
+   "q": "출석 점수를 없애고 퀴즈로만 평가하는 방식으로 바꾸려는데 이거 위험하지 않나",
+   "want": [
+    "failure-forecast",
+    "peer-panel"
+   ]
+  },
+  {
+   "q": "이 과제 피드백을 엄하게 쓸지 부드럽게 쓸지 모르겠어. 받는 학생마다 다르게 느낄 것 같은데",
+   "want": [
+    "peer-panel"
+   ]
+  },
+  {
+   "q": "강의 첫 시간에 이 파격적인 오리엔테이션을 하려는데 분위기 싸해질까 걱정",
+   "want": [
+    "failure-forecast"
+   ]
+  },
+  {
+   "q": "다음 학기에 강의 하나 더 맡을까 말까. 돈은 필요한데 연구 시간이 줄어서",
+   "want": [
+    "failure-forecast",
+    "peer-panel"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 학식 먹을까 밖에서 먹을까",
+  "시험 중에 소리 내서 읽는 게 집중에 도움된다는 거 사실이야?",
+  "요즘 대학 등록금 동결 뉴스 어떻게 보니"
+ ]
+}

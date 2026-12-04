@@ -1,0 +1,62 @@
+{
+ "who": "Lifecycle email marketer in Brisbane; uses Claude to draft sequences, subject line tests and segmentation logic",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Assumes your plan has failed a year from now and asks you to explain why. Surfaces risks early so you can fix them before launch."
+  },
+  {
+   "name": "tradeoff-scorecard",
+   "desc": "Turns a tough choice into a weighted comparison. You supply the options and what matters, and it scores each one and shows where the winner is fragile."
+  }
+ ],
+ "cases": [
+  {
+   "q": "about to roll out a 7 email welcome flow to the whole list instead of testing on 10% first. what could go wrong",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "we can either switch from klaviyo to braze or stay and bolt on more segments. the team's split. help me think it through",
+   "want": [
+    "tradeoff-scorecard"
+   ]
+  },
+  {
+   "q": "i want to start sending daily emails during the christmas sale. feel like it's fine but my gut is a bit nervous",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "ok so option a is a big discount code, option b is free shipping, option c is a gift with purchase. which one to run for black friday follow up",
+   "want": [
+    "tradeoff-scorecard"
+   ]
+  },
+  {
+   "q": "Planning to sunset all subscribers who haven't opened in 90 days to protect deliverability. Before I do it, poke at the plan please",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "do i go for the senior lifecycle job at a startup or stay put with the nice salary and decent hours",
+   "want": [
+    "tradeoff-scorecard"
+   ]
+  },
+  {
+   "q": "my manager wants ai generated subject lines on everything from now on. i think it's risky but cant explain why",
+   "want": [
+    "pre-mortem"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that emojis in subject lines hurt open rates?",
+  "what should i cook tonight, i have eggs and rice",
+  "did you watch the Ashes, do you reckon england have a chance"
+ ]
+}

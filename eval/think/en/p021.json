@@ -1,0 +1,63 @@
+{
+ "who": "SEO specialist at a UK ecommerce agency; uses Claude for keyword clustering, meta descriptions and content audits",
+ "think": [
+  {
+   "name": "plan-autopsy",
+   "desc": "Imagines your plan has already failed and works backwards to find the most likely causes. Lists the weak spots and what to do about each before you commit."
+  },
+  {
+   "name": "fork-in-the-road",
+   "desc": "Helps you choose between two or more options. Sets out criteria, scores each option honestly and says which one holds up best and why."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm about to tell a client we should merge 40 thin category pages into 8 big ones. pretty sure its right but what if it tanks their rankings",
+   "want": [
+    "plan-autopsy"
+   ]
+  },
+  {
+   "q": "been going back and forth on whether to move our agency off screaming frog and onto sitebulb for audits. cost vs features vs the team having to relearn stuff. help me decide",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "my boss wants me to pitch a topical authority strategy instead of chasing high volume keywords. i think it's the right call but i can't see what i'm missing",
+   "want": [
+    "plan-autopsy"
+   ]
+  },
+  {
+   "q": "two candidates for the junior seo role. one has great technical knowledge but is quiet, the other is keen and sparky but knows less. i keep flip flopping",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "I've drafted a migration plan for a retailer moving from Magento to Shopify, redirects for about 12k urls. Could you pick it apart before I send it to the client?",
+   "want": [
+    "plan-autopsy"
+   ]
+  },
+  {
+   "q": "should i go freelance next year or stay at the agency? the pay would probably be better but i like not worrying about invoices",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "everyone on the team says we should drop our blog and focus on product pages. it feels too easy. tell me why this could be wrong",
+   "want": [
+    "plan-autopsy",
+    "fork-in-the-road"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that google ignores the meta keywords tag?",
+  "can you suggest a cheap lunch near King's Cross",
+  "did you see the new Great British Bake Off finalists, who do you think wins"
+ ]
+}

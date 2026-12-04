@@ -1,0 +1,64 @@
+{
+ "who": "Crime novelist in Vermont, 61; uses Claude for plot continuity checks, character sheets and line edits, never for drafting prose",
+ "think": [
+  {
+   "name": "contrarian",
+   "desc": "Takes the opposite side of any idea you propose and argues it hard, so you can see whether your choice survives."
+  },
+  {
+   "name": "round-table",
+   "desc": "Gathers several distinct personas to weigh in independently on a decision, then lays out where they converge and where they split."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I'm considering killing off my detective's partner in chapter 20 rather than chapter 30. my gut says earlier but I'm second-guessing",
+   "want": [
+    "round-table",
+    "contrarian"
+   ]
+  },
+  {
+   "q": "My reveal that the sister did it feels earned to me. Is there any reason a reader would find it cheap?",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "should the book be in first person or close third? I've gone back and forth for weeks",
+   "want": [
+    "round-table"
+   ]
+  },
+  {
+   "q": "I'm about to cut the whole subplot with the sheriff's wife. my editor would probably cheer. but I'm not sure",
+   "want": [
+    "round-table",
+    "contrarian"
+   ]
+  },
+  {
+   "q": "Plan is to send the manuscript to agents now, before the final polish. Friends say go. I'm wary.",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "What would a reader, a retired cop and an editor each say about a murder weapon that was left in plain sight?",
+   "want": [
+    "round-table"
+   ]
+  },
+  {
+   "q": "I think the ending is perfect and I'm not changing it. Prove me wrong.",
+   "want": [
+    "contrarian"
+   ]
+  }
+ ],
+ "nothing": [
+  "what should I plant in the garden this fall",
+  "Is it true that Agatha Christie disappeared for eleven days?",
+  "Did you think the last season of Broadchurch held up?"
+ ]
+}

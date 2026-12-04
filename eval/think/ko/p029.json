@@ -1,0 +1,69 @@
+{
+ "who": "공인회계사 감사 법인 8년차. 감사조서 검토와 회계기준 해석 질문",
+ "think": [
+  {
+   "name": "skeptic-review",
+   "desc": "Take a conclusion or judgment and attack it: where is the evidence thin, what alternative explanations exist, what would a reviewer challenge."
+  },
+  {
+   "name": "다각검토",
+   "desc": "하나의 쟁점을 여러 전문가 관점(감사인, 경영진, 규제기관 등)에서 각각 검토해 의견 차이를 비교해줍니다."
+  },
+  {
+   "name": "choice-compare",
+   "desc": "Weighs competing options or interpretations against clear criteria and recommends one with trade-offs."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 건 수익인식 시점을 인도기준으로 판단했는데 내가 너무 쉽게 결론낸 건 아닌지 걱정돼",
+   "want": [
+    "skeptic-review"
+   ]
+  },
+  {
+   "q": "재고 평가충당금을 이 정도로 보는 게 적정한지, 경영진이랑 규제당국이랑 감사인 입장에서 각각 어떨지",
+   "want": [
+    "다각검토"
+   ]
+  },
+  {
+   "q": "리스 분류를 운용으로 볼지 금융으로 볼지 해석이 갈려서 정리가 안 돼요",
+   "want": [
+    "choice-compare",
+    "다각검토"
+   ]
+  },
+  {
+   "q": "파트너한테 이 조서 결론 올리기 전에 반박당할 부분 미리 좀 찾아줘",
+   "want": [
+    "skeptic-review"
+   ]
+  },
+  {
+   "q": "표본 크기 줄여서 감사 시간 아끼자는 제안, 내 판단이 괜찮은 건지 모르겠다",
+   "want": [
+    "skeptic-review",
+    "다각검토"
+   ]
+  },
+  {
+   "q": "비경상 손실로 분류할지 영업비용에 넣을지 둘 다 근거가 있어서 고민이에요",
+   "want": [
+    "choice-compare"
+   ]
+  },
+  {
+   "q": "고객사가 우발부채 주석공시 안 해도 된다는데 그 말 믿어도 되는 건가 싶어",
+   "want": [
+    "skeptic-review",
+    "다각검토"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 회사 앞 중식 vs 한식",
+  "K-IFRS 1115호가 2018년부터 적용된 거 맞나요?",
+  "최근 회계법인 징계 뉴스 어떻게 보세요?"
+ ]
+}

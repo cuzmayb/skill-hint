@@ -1,0 +1,72 @@
+{
+ "who": "블록체인 스마트컨트랙트 개발자(Solidity) 3년차. 컨트랙트 감사 체크와 테스트 작성",
+ "think": [
+  {
+   "name": "redteam-my-plan",
+   "desc": "Attack your own design or plan like an adversary. Surfaces failure modes, hidden assumptions and worst-case scenarios before you commit."
+  },
+  {
+   "name": "voices:panel",
+   "desc": "여러 관점의 전문가 패널을 독립적으로 돌려서 같은 안건에 대한 서로 다른 의견을 모아 보여줍니다. 결정 전에 반대 의견까지 확인하고 싶을 때 씁니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 vault 컨트랙트에서 업그레이드는 UUPS로 가려고 하는데 내가 뭘 놓치고 있는지 모르겠어. 구멍 좀 찾아줘",
+   "want": [
+    "redteam-my-plan"
+   ]
+  },
+  {
+   "q": "출금 로직을 pull 방식으로 바꾸기로 했는데 이게 진짜 맞는 선택인지 자꾸 의심돼요. 공격자 입장에서 한번 뜯어봐 주세요",
+   "want": [
+    "redteam-my-plan"
+   ]
+  },
+  {
+   "q": "감사 들어가기 전에 우리 팀 셀프체크만으로 충분하다고 생각하는데, 너무 낙관적인가",
+   "want": [
+    "redteam-my-plan",
+    "voices:panel"
+   ]
+  },
+  {
+   "q": "오라클을 체인링크로 쓸지 TWAP 직접 만들지 고민 중. 보안 담당, 가스 최적화 담당, PM 입장에서 각각 뭐라고 할지 듣고 싶어요",
+   "want": [
+    "voices:panel"
+   ]
+  },
+  {
+   "q": "테스트를 fuzz 위주로 짤지 invariant 위주로 짤지 둘 다 일리가 있어서 못 정하겠다",
+   "want": [
+    "voices:panel"
+   ]
+  },
+  {
+   "q": "리엔트런시 가드 전부 빼고 CEI 패턴만 지키는 걸로 가도 될까? 선배들은 어떻게 볼지 궁금",
+   "want": [
+    "voices:panel",
+    "redteam-my-plan"
+   ]
+  },
+  {
+   "q": "내가 짠 스테이킹 보상 계산식, 혼자 봐서는 괜찮은데 불안하다. 일부러 깨 보는 쪽으로 검토해줘",
+   "want": [
+    "redteam-my-plan"
+   ]
+  },
+  {
+   "q": "msg.sender랑 tx.origin 차이가 뭐였지",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹지 제육 vs 돈까스",
+   "want": []
+  },
+  {
+   "q": "이더리움 머지 이후에 발행량 줄었다는 게 사실이야?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

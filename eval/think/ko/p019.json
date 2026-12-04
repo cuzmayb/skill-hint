@@ -1,0 +1,71 @@
+{
+ "who": "인테리어 디자이너, 소규모 스튜디오 운영. 고객 상담 정리와 자재 비교표 작성",
+ "think": [
+  {
+   "name": "choose-wisely",
+   "desc": "Guides you through a hard choice step by step: clarify goals, list options, weigh trade-offs, and name what you would regret."
+  },
+  {
+   "name": "second-pair-of-eyes",
+   "desc": "Reviews a plan or proposal as a skeptical outsider and points out what could go wrong or be missing."
+  }
+ ],
+ "cases": [
+  {
+   "q": "고객이 바닥재를 원목 마루로 하고 싶다는데 아이 둘에 강아지까지 있거든요. 제가 말릴지 그냥 해드릴지 고민이에요",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "이번 견적서 구성 보내기 전에 객관적으로 한번 봐줘. 내가 놓친 항목이 있을 것 같아",
+   "want": [
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "타일 A는 예쁘고 비싸고 B는 무난하고 납기 빠름. 고객 예산이랑 일정 때문에 결정이 안 돼",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "스튜디오 직원을 한 명 더 뽑을지 외주로 돌릴지 한 달째 결론을 못 내고 있어요",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "고객한테 제안할 평면 변경안이 제 눈엔 완벽해 보이는데 그게 오히려 불안해요. 약점 좀 찾아주세요",
+   "want": [
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "철거 먼저 하고 자재 주문할지, 자재 확정하고 철거할지 순서 때문에 머리 아픔. 나중에 후회 안 할 쪽이 뭘까",
+   "want": [
+    "choose-wisely",
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "고객 상담 후에 시공 일정 짠 거, 현실적으로 무리가 없는지 삐딱하게 봐줘",
+   "want": [
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "LED 3000K랑 4000K 색온도 차이가 뭐예요",
+   "want": []
+  },
+  {
+   "q": "오늘 퇴근길에 장 볼까 그냥 배달시킬까",
+   "want": []
+  },
+  {
+   "q": "요즘 오늘의집 인테리어 트렌드가 베이지톤이라는 게 사실인가요?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

@@ -1,0 +1,62 @@
+{
+ "who": "공무원 시험 수험생 30대. 행정법 개념 질문과 오답 정리",
+ "think": [
+  {
+   "name": "study-plan-critic",
+   "desc": "공부 계획이나 수험 전략의 허점을 찾아서 반박해 주는 스킬입니다. 계획을 확정하기 전에 현실성을 따져 볼 때 쓰세요."
+  },
+  {
+   "name": "fork-in-road",
+   "desc": "Compares two or three paths side by side, with what each one costs and what it closes off. Meant for big life or career forks."
+  }
+ ],
+ "cases": [
+  {
+   "q": "9급 시험 8개월 남았는데 인강만 돌릴지 스터디 들어갈지 못 정하겠어요",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "내 회독 계획이 현실적인지 모르겠음. 허점 있으면 말해줘",
+   "want": [
+    "study-plan-critic"
+   ]
+  },
+  {
+   "q": "올해 안 되면 그만두려는데 이게 맞는 생각인지.. 그만두는 쪽이랑 계속하는 쪽 비교해줘",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "행정법 하루 3시간씩 4회독 계획인데 이대로 가면 망할 것 같아? 솔직히 말해줘",
+   "want": [
+    "study-plan-critic"
+   ]
+  },
+  {
+   "q": "직장 다니면서 병행할지 퇴사하고 올인할지 진짜 고민이에요",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "오답노트 방식 바꿨는데 이게 효율적인지 의심됨. 반박 좀",
+   "want": [
+    "study-plan-critic"
+   ]
+  },
+  {
+   "q": "직렬을 일반행정으로 갈지 세무로 갈지, 둘 다 장단이 있어서 머리 아파요",
+   "want": [
+    "fork-in-road"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심에 편의점 도시락 먹을까 김밥 먹을까",
+  "요새 공무원 인기 떨어졌다는 기사 봤는데 어떻게 생각해?",
+  "행정심판 청구기간이 처분 있음을 안 날부터 90일 맞나요?"
+ ]
+}

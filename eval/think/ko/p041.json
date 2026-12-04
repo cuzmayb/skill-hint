@@ -1,0 +1,76 @@
+{
+ "who": "약국 약사 15년차. 복약 지도 문구와 약물 상호작용 확인",
+ "think": [
+  {
+   "name": "red-team-me",
+   "desc": "Stress-tests a plan or decision by attacking its weakest assumptions. Use before committing to anything you can't easily undo."
+  },
+  {
+   "name": "second-opinions",
+   "desc": "Spawns several independent personas to review the same question in isolation, then compares where they agree and disagree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "환자한테 이 복약지도 문구 그대로 나가도 되나 계속 찜찜한데, 내가 뭘 놓치고 있는지 좀 짚어줘",
+   "want": [
+    "red-team-me"
+   ]
+  },
+  {
+   "q": "약국 앞 건물에 새 약국 들어온대. 문전약국 접고 인근 병원 옆으로 옮길지 지금 자리 지킬지 모르겠다",
+   "want": [
+    "second-opinions",
+    "red-team-me"
+   ]
+  },
+  {
+   "q": "직원 한 명 정규직 전환할지 계속 파트로 둘지 고민 중임. 다른 시각에서 보면 어떨까",
+   "want": [
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "재고 자동발주 시스템 도입하려는데 내가 너무 낙관적인 거 같아서 반박 좀 해봐요",
+   "want": [
+    "red-team-me"
+   ]
+  },
+  {
+   "q": "내가 어르신들께 설명하는 방식이 과연 최선일까? 약사 선배, 환자, 보호자 입장에서 각각 어떻게 볼지 궁금",
+   "want": [
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "비대면 조제 쪽으로 사업 넓힐까 말까 하는데 내 계획에 구멍 있는지 같이 파보자",
+   "want": [
+    "red-team-me"
+   ]
+  },
+  {
+   "q": "체인 약국 월급약사 제안 받았어. 내 약국 계속 하는 거랑 비교해서 어느 쪽이 나을지 판단이 안 서",
+   "want": [
+    "second-opinions",
+    "red-team-me"
+   ]
+  },
+  {
+   "q": "와파린이랑 비타민K 같이 먹으면 INR 떨어지는 거 맞죠?",
+   "want": []
+  },
+  {
+   "q": "점심 뭐 먹지 김밥 vs 국밥",
+   "want": []
+  },
+  {
+   "q": "오늘 뉴스에 나온 약값 인하 정책 어떻게 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "와파린이랑 비타민K 같이 먹으면 INR 떨어지는 거 맞죠?",
+  "점심 뭐 먹지 김밥 vs 국밥",
+  "오늘 뉴스에 나온 약값 인하 정책 어떻게 생각해?"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "who": "고등학교 수학 교사 8년차. 문제 변형 출제와 풀이 해설지 제작",
+ "think": [
+  {
+   "name": "plan-breaker",
+   "desc": "Tries to break your plan by hunting for edge cases, loopholes, and failure modes before you ship it."
+  },
+  {
+   "name": "tradeoff-table",
+   "desc": "Compares options on the criteria you care about in a simple table and points out which tradeoffs matter most."
+  }
+ ],
+ "cases": [
+  {
+   "q": "중간고사 서술형 한 문제를 이렇게 냈는데 학생이 엉뚱하게 풀어서 정답이 두 개 되는 경우 없나 봐줘",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "수행평가를 프로젝트형으로 바꿀지 지필 비중 그대로 갈지 정해야 해요. 장단점 정리 부탁",
+   "want": [
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "이 문제 변형했는데 풀이가 안 깨지는지 허점 좀 찾아주세요",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "해설지를 상세하게 쓸지 핵심만 쓸지 애매해. 시간은 한정돼 있고",
+   "want": [
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "내년에 학년 부장 맡으라는 얘기가 나왔는데 받을지 거절할지 모르겠음",
+   "want": [
+    "tradeoff-table",
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "이번 시험을 난이도 올려서 변별력 키우려는데 항의 들어올 일 없을지 걱정돼요",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "대학원 진학해서 수학교육 공부할지 그냥 현장에 있을지 고민이에요",
+   "want": [
+    "tradeoff-table"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹지 제육 vs 돈까스",
+  "수열 점화식에서 특성방정식 쓰는 거 맞아?",
+  "요즘 수능 킬러문항 뉴스 어떻게 보세요"
+ ]
+}

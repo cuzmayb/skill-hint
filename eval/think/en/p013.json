@@ -1,0 +1,63 @@
+{
+ "who": "QA automation engineer in Manila using Playwright; uses Claude to generate test cases from specs and to write bug reports",
+ "think": [
+  {
+   "name": "poke-holes",
+   "desc": "Questions a plan or strategy by finding gaps, hidden assumptions and weak spots. Returns a ranked list of what is most likely to go wrong."
+  },
+  {
+   "name": "pros-cons-weigher",
+   "desc": "Takes a decision with two or more paths and weighs the upsides and downsides of each. Ends with a clear recommendation and the main thing that could change it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we're thinking of moving all our e2e tests from selenium to playwright over 2 sprints. im the one pushing for it and honestly im worried i'm being naive",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "do i keep page objects or switch to just fixtures and helper functions? half the team likes one half likes the other",
+   "want": [
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "my test plan covers login, checkout and profile. is there anything i'm probably missing that will bite us after release? be harsh",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "got two job offers, one is manual+automation hybrid at a bigger bank and other is pure sdet at a startup. which one is better for my career",
+   "want": [
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "i want to run the whole regression suite on every pr instead of nightly. boss thinks its overkill. am i wrong",
+   "want": [
+    "poke-holes",
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "parallel runs on 8 workers or keep it serial and stable? flaky tests are killing me but ci time is long too",
+   "want": [
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "i told my team lead we can automate 90% of the test cases by end of quarter. now im having second thoughts. can you shoot that down so i know how to walk it back",
+   "want": [
+    "poke-holes"
+   ]
+  }
+ ],
+ "nothing": [
+  "how do i get the text of a locator in playwright",
+  "pizza or adobo for lunch, i cant decide and dont care lol",
+  "is it true that cypress doesnt support multiple tabs?"
+ ]
+}

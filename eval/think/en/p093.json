@@ -1,0 +1,73 @@
+{
+ "who": "Film composer in London; uses Claude for cue sheets, licensing questions and drafting emails to directors",
+ "think": [
+  {
+   "name": "challenge-me",
+   "desc": "Takes the opposing side of whatever you propose and argues it as hard as it can, so you hear the strongest objections. Not a yes-man."
+  },
+  {
+   "name": "pros-cons-weigher",
+   "desc": "Lays out the benefits, costs and risks of each option and helps you weigh them to reach a decision."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm planning to turn down a big studio gig because they want a full buyout of my rights. i feel righteous about it but is it actually sensible",
+   "want": [
+    "challenge-me",
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "my director wants 40 minutes of music in 3 weeks. i'm going to say yes and just work nights. be honest, am i being daft",
+   "want": [
+    "challenge-me"
+   ]
+  },
+  {
+   "q": "should i keep renting a studio in camden or build a proper room at home? need to weigh it up properly",
+   "want": [
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "i reckon live orchestra is always better than a high end sample library for this indie film. argue against me",
+   "want": [
+    "challenge-me"
+   ]
+  },
+  {
+   "q": "agent offered to rep me for 20% but she's mostly tv. worth it or not? i can't tell",
+   "want": [
+    "pros-cons-weigher",
+    "challenge-me"
+   ]
+  },
+  {
+   "q": "thinking of putting out my own album of film themes instead of chasing more commissions. what are the downsides i'm ignoring",
+   "want": [
+    "challenge-me",
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "two offers on the table, one pays more, the other is a film i actually love. how do i choose",
+   "want": [
+    "pros-cons-weigher"
+   ]
+  },
+  {
+   "q": "is it true that a cue sheet has to list the publisher's share",
+   "want": []
+  },
+  {
+   "q": "what tea should i make, i've got earl grey and rooibos",
+   "want": []
+  },
+  {
+   "q": "what did you make of the new dune score, overrated?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

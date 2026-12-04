@@ -1,0 +1,65 @@
+{
+ "who": "Immigration lawyer in Sydney; uses Claude to organise client evidence, draft submissions and explain visa pathways in plain language",
+ "think": [
+  {
+   "name": "plan-breaker",
+   "desc": "Tries to break your plan before reality does. Probes for risks, gaps and failure points and suggests how to harden it."
+  },
+  {
+   "name": "viewpoint-roundtable",
+   "desc": "Runs a virtual roundtable of independent voices with different priorities, then summarises the disagreement and a suggested direction."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm planning to lodge the 482 application with the client's older employment evidence only. do i risk a refusal because of that",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "my client wants to go for a partner visa on a de facto basis with only 8 months together. should i tell her to wait or go ahead",
+   "want": [
+    "plan-breaker",
+    "viewpoint-roundtable"
+   ]
+  },
+  {
+   "q": "how would the case officer, my client and a migration agent colleague each see my submission arguing for ministerial intervention",
+   "want": [
+    "viewpoint-roundtable",
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "thinking of specialising only in skilled visas and dropping family work. what do people in my position usually think",
+   "want": [
+    "viewpoint-roundtable"
+   ]
+  },
+  {
+   "q": "strategy is to argue the genuine student point hard and keep the financial evidence light. what's the risk",
+   "want": [
+    "plan-breaker"
+   ]
+  },
+  {
+   "q": "whether to go solo or join a bigger practice, i can't make up my mind",
+   "want": [
+    "viewpoint-roundtable"
+   ]
+  },
+  {
+   "q": "client keeps changing instructions on which pathway to take. i'm about to lay out the three options in a letter, but not sure which to recommend. how do i think about it",
+   "want": [
+    "viewpoint-roundtable",
+    "plan-breaker"
+   ]
+  }
+ ],
+ "nothing": [
+  "flat white or long black this arvo",
+  "is it true the working holiday visa age limit went up?",
+  "what did you think of the last episode of MasterChef"
+ ]
+}

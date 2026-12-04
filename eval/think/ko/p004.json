@@ -1,0 +1,84 @@
+{
+ "who": "안드로이드 개발자(Kotlin) 4년차, 배달 앱 회사. 테스트 코드 작성과 크래시 로그 분석",
+ "think": [
+  {
+   "name": "skeptic-panel",
+   "desc": "Convenes a panel of distinct skeptical personas (QA, performance, product) to challenge your idea and report their independent verdicts."
+  },
+  {
+   "name": "choose-wisely",
+   "desc": "Guides you through a hard choice by clarifying goals, listing options, and weighing consequences."
+  },
+  {
+   "name": "반대의견",
+   "desc": "내가 세운 계획에 일부러 반대 입장에서 허점을 짚어줍니다. 확증편향을 줄이고 싶을 때 사용하세요."
+  }
+ ],
+ "cases": [
+  {
+   "q": "크래시 원인을 Null 처리 누락으로 보고 있는데 다른 가능성은 없는지 여러 관점에서 봐줘",
+   "want": [
+    "skeptic-panel",
+    "반대의견"
+   ]
+  },
+  {
+   "q": "테스트 코드를 유닛 위주로 짤지 UI 테스트를 늘릴지 정해야 돼요",
+   "want": [
+    "choose-wisely",
+    "skeptic-panel"
+   ]
+  },
+  {
+   "q": "Coroutine으로 전부 바꾸자고 제안하려는데 팀원들이 싫어할 것 같아요. 반박이 뭐가 나올지 미리 알고 싶어요",
+   "want": [
+    "반대의견",
+    "skeptic-panel"
+   ]
+  },
+  {
+   "q": "배달 앱 주문 화면 Compose로 새로 짜는 게 맞는지 확신이 안 서요",
+   "want": [
+    "choose-wisely",
+    "반대의견"
+   ]
+  },
+  {
+   "q": "리뷰에서 지적받은 부분이 내가 보기엔 과한 것 같은데 내가 고집부리는 건가 싶네",
+   "want": [
+    "반대의견",
+    "skeptic-panel"
+   ]
+  },
+  {
+   "q": "회사에서 시니어로 승진 노리는 게 나을지 아니면 다른 회사 가서 연봉 올리는 게 나을지 모르겠다",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "이번 릴리즈에 앱 시작 속도 개선이랑 크래시 수정 중에 뭘 우선할지 판단이 안 서요",
+   "want": [
+    "choose-wisely",
+    "skeptic-panel"
+   ]
+  },
+  {
+   "q": "안드로이드 14에서 포그라운드 서비스 타입 필수로 바뀐 거 사실이야?",
+   "want": []
+  },
+  {
+   "q": "점심에 김밥 먹을까 샌드위치 먹을까",
+   "want": []
+  },
+  {
+   "q": "요즘 나오는 AI 코딩툴 뉴스 보면 어떤 생각 들어?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "안드로이드 14에서 포그라운드 서비스 타입 필수로 바뀐 거 사실이야?",
+  "점심에 김밥 먹을까 샌드위치 먹을까",
+  "요즘 나오는 AI 코딩툴 뉴스 보면 어떤 생각 들어?"
+ ]
+}

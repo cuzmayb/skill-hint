@@ -1,0 +1,80 @@
+{
+ "who": "국문학 박사과정. 고전 텍스트 해석 토론, 학술지 투고 문장 교정",
+ "think": [
+  {
+   "name": "counterargument-engine",
+   "desc": "Generates the strongest rival interpretations and objections to your thesis so you can test it before submission."
+  },
+  {
+   "name": "many-voices",
+   "desc": "Consults several independent reader personas on one question and reports what each noticed and where they clash."
+  },
+  {
+   "name": "갈림길-저울질",
+   "desc": "두 가지 이상의 길 사이에서 고민할 때 각 선택의 득실을 정리하고 판단 기준을 함께 세워 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 시조 구절을 은유로 읽는 게 맞다고 확신하는데, 다르게 읽을 여지가 있는지 반박해줘",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "학술지 투고 논지가 약하다는 말을 들을까 걱정돼요. 심사자가 어디를 찌를까요",
+   "want": [
+    "counterargument-engine",
+    "many-voices"
+   ]
+  },
+  {
+   "q": "박사논문 주제를 고전소설로 할지 한문학 쪽 넓게 갈지 아직 못 정했음",
+   "want": [
+    "갈림길-저울질"
+   ]
+  },
+  {
+   "q": "이 텍스트 해석을 선배 연구자, 학부생, 외국인 독자가 각각 어떻게 받아들일지 알고 싶다",
+   "want": [
+    "many-voices"
+   ]
+  },
+  {
+   "q": "학회 발표를 이번 학기에 할지 다음 학기로 미룰지 모르겠다",
+   "want": [
+    "갈림길-저울질"
+   ]
+  },
+  {
+   "q": "내가 세운 작품 연대 추정이 순환논리 아닌가 싶어서 불안한데 짚어줄 수 있어?",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "등재지에 낼지 해외 저널에 낼지 갈팡질팡, 각각 유불리 좀",
+   "want": [
+    "갈림길-저울질",
+    "many-voices"
+   ]
+  },
+  {
+   "q": "『구운몽』 작가가 김만중 맞지?",
+   "want": []
+  },
+  {
+   "q": "오늘 카페에서 아메리카노 마실까 라떼 마실까",
+   "want": []
+  },
+  {
+   "q": "요즘 한강 작가 이후 문학 열풍에 대해 어떻게 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "『구운몽』 작가가 김만중 맞지?",
+  "오늘 카페에서 아메리카노 마실까 라떼 마실까",
+  "요즘 한강 작가 이후 문학 열풍에 대해 어떻게 생각해?"
+ ]
+}

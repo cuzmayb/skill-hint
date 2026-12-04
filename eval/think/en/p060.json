@@ -1,0 +1,83 @@
+{
+ "who": "University lecturer in Nairobi teaching statistics; uses Claude to create problem sets, explain concepts and mark sample answers",
+ "think": [
+  {
+   "name": "stress-test",
+   "desc": "Subjects a plan, design or argument to a rigorous stress test: looks for flaws, edge cases and unrealistic assumptions, and reports what breaks."
+  },
+  {
+   "name": "choose-wisely",
+   "desc": "Helps with choices between competing options by listing the criteria, scoring each option and highlighting the deciding factor."
+  },
+  {
+   "name": "round-table",
+   "desc": "Simulates a discussion among several differing viewpoints on your problem and summarises where they converge and clash."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to replace my end of semester exam with take-home projects for 300 students. will that work? i am not sure about cheating and marking load",
+   "want": [
+    "stress-test",
+    "round-table"
+   ]
+  },
+  {
+   "q": "Two textbook choices for next year: one is cheap but old, the other modern but students can't afford it. Which should I adopt?",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "my plan is to teach hypothesis testing before probability so students see the point first. my colleague thinks that's backwards. who is right?",
+   "want": [
+    "round-table",
+    "stress-test"
+   ]
+  },
+  {
+   "q": "I'm considering moving to R from SPSS for the whole course. The students have weak computers and bad internet. Think it through with me?",
+   "want": [
+    "stress-test",
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "i got a chance to do my PhD in South Africa or the UK. money, supervisor, family, all matter. help me decide",
+   "want": [
+    "choose-wisely",
+    "round-table"
+   ]
+  },
+  {
+   "q": "Before I send out this problem set, what would a sceptical student say about question 4? I think the wording is fine.",
+   "want": [
+    "stress-test",
+    "round-table"
+   ]
+  },
+  {
+   "q": "should I use group projects or individual assignments? I'd like to hear how a student, the dean and a tutor would each see it",
+   "want": [
+    "round-table"
+   ]
+  },
+  {
+   "q": "explain the difference between standard deviation and standard error simply",
+   "want": []
+  },
+  {
+   "q": "is it true that Kenya has more than 40 ethnic groups",
+   "want": []
+  },
+  {
+   "q": "ugali or rice for dinner tonight",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "explain the difference between standard deviation and standard error simply",
+  "is it true that Kenya has more than 40 ethnic groups",
+  "ugali or rice for dinner tonight"
+ ]
+}

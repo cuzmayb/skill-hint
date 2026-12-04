@@ -1,0 +1,70 @@
+{
+ "who": "Internal medicine resident in Ottawa; uses Claude for differential diagnosis practice, journal club summaries and presentation outlines",
+ "think": [
+  {
+   "name": "steelman-both-sides",
+   "desc": "Builds the strongest honest version of each side of a dilemma before you pick one, so you decide against the best opposing case rather than a weak one."
+  },
+  {
+   "name": "blind-spot-check",
+   "desc": "Reviews your reasoning for anchoring, premature closure and other cognitive traps, then names the information you have not yet looked for."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got a 70yo with SOB and a bit of leg swelling, i'm 90% sure it's HF exacerbation and plan to just diurese. what could i be anchoring on",
+   "want": [
+    "blind-spot-check"
+   ]
+  },
+  {
+   "q": "fellowship in cardiology vs staying general IM and doing hospitalist work. everyone gives me a different answer and I'm lost",
+   "want": [
+    "steelman-both-sides"
+   ]
+  },
+  {
+   "q": "for journal club i want to argue the trial's conclusions are overstated but my co-resident thinks they're fine. need the best case for each side",
+   "want": [
+    "steelman-both-sides"
+   ]
+  },
+  {
+   "q": "my attending said my plan for this patient was fine but something feels off and i can't say what",
+   "want": [
+    "blind-spot-check"
+   ]
+  },
+  {
+   "q": "should I rank Ottawa first or take a shot at moving to Vancouver for the match? partner has a job here",
+   "want": [
+    "steelman-both-sides"
+   ]
+  },
+  {
+   "q": "I've labelled this guy as anxiety for the chest tightness after reading two lines of his chart. been wrong before like this",
+   "want": [
+    "blind-spot-check"
+   ]
+  },
+  {
+   "q": "choosing between a QI project on discharge summaries and a small case series for my research requirement. which one actually serves me better",
+   "want": [
+    "steelman-both-sides"
+   ]
+  },
+  {
+   "q": "what's a good snack for a 24 hour call",
+   "want": []
+  },
+  {
+   "q": "is it true that troponin can be elevated in pulmonary embolism",
+   "want": []
+  },
+  {
+   "q": "what did you think of the ending of Severance, was it satisfying?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

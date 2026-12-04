@@ -1,0 +1,74 @@
+{
+ "who": "Backend engineer at a US fintech, 8 years in Go and Postgres; uses Claude for code review, incident write-ups and migration planning",
+ "think": [
+  {
+   "name": "premortem",
+   "desc": "Assumes your plan has already failed and works backward to explain why. Surfaces hidden risks and shaky assumptions before you commit."
+  },
+  {
+   "name": "tradeoff-scales",
+   "desc": "Lays options side by side, scores them against the criteria you care about, and shows what you give up with each choice."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we're cutting the payments ledger over to the new postgres cluster on friday. i keep feeling like i'm missing something but can't name it",
+   "want": [
+    "premortem"
+   ]
+  },
+  {
+   "q": "should i split billing out of the monolith into its own service, or leave it and just clean up the module boundaries? both seem fine honestly",
+   "want": [
+    "tradeoff-scales"
+   ]
+  },
+  {
+   "q": "my tech lead loves my plan to rewrite the reconciliation job in Rust. tell me why it's a bad idea",
+   "want": [
+    "premortem"
+   ]
+  },
+  {
+   "q": "offer from a series B crypto company, 30% more money but way riskier, vs staying at my fintech where i like the team. help me think it through",
+   "want": [
+    "tradeoff-scales"
+   ]
+  },
+  {
+   "q": "I wrote a zero-downtime plan for adding a NOT NULL column to a 400M row table. poke holes in it before I send it to the team",
+   "want": [
+    "premortem"
+   ]
+  },
+  {
+   "q": "pgbouncer in transaction mode, app-side pooling, or RDS proxy? I can't decide and the meeting is tomorrow",
+   "want": [
+    "tradeoff-scales"
+   ]
+  },
+  {
+   "q": "pretend it's six months from now and our new idempotency key design caused a double charge. what happened?",
+   "want": [
+    "premortem"
+   ]
+  },
+  {
+   "q": "thai or burritos for lunch today",
+   "want": []
+  },
+  {
+   "q": "is it true that VACUUM FULL takes an exclusive lock on the table?",
+   "want": []
+  },
+  {
+   "q": "did you see the fed rate decision? curious what you make of it",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "thai or burritos for lunch today",
+  "is it true that VACUUM FULL takes an exclusive lock on the table?",
+  "did you see the fed rate decision? curious what you make of it"
+ ]
+}

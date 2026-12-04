@@ -1,0 +1,63 @@
+{
+ "who": "Etsy seller of handmade candles in Oregon; uses Claude for product descriptions, tags and customer service replies",
+ "think": [
+  {
+   "name": "reality-check",
+   "desc": "Challenges optimistic assumptions about a plan with blunt questions and numbers. Tells you what looks solid and what looks shaky."
+  },
+  {
+   "name": "fork-in-the-road",
+   "desc": "Helps you choose between two or more options by laying out what each gains and costs. Points to the better one for your situation."
+  }
+ ],
+ "cases": [
+  {
+   "q": "gonna quit my part time job to do candles full time, i make about 900 a month on etsy. thoughts",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "should i do the craft fair in portland (350 for the booth) or put that money into ads",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "i've decided to add a soy wax line and lowkey think it'll double my sales",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "shopify store vs staying on etsy only. the fees are killing me but im scared to leave",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "a boutique wants wholesale at 50% off retail, worth it or no",
+   "want": [
+    "reality-check",
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "my friend says my prices are too low and i should go high end but i feel like that's a bad plan",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "buy a bigger melter for 600 or keep making small batches",
+   "want": [
+    "fork-in-the-road"
+   ]
+  }
+ ],
+ "nothing": [
+  "what scent should i make for winter",
+  "is it true soy candles burn cleaner than paraffin?",
+  "what should i watch tonight, something cozy"
+ ]
+}

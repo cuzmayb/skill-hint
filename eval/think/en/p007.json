@@ -1,0 +1,74 @@
+{
+ "who": "Site reliability engineer in Dublin managing Kubernetes clusters; uses Claude for Terraform reviews, runbooks and postmortems",
+ "think": [
+  {
+   "name": "what-could-go-wrong",
+   "desc": "Walks through a change step by step and asks what breaks at each point, how bad it gets and how you would notice. Built for risky rollouts and big migrations."
+  },
+  {
+   "name": "options-ranker",
+   "desc": "Takes several candidate approaches, ranks them against your constraints and explains why the winner wins."
+  }
+ ],
+ "cases": [
+  {
+   "q": "tomorrow we're upgrading the prod EKS control plane from 1.28 to 1.30 in one go. i have a bad feeling about it",
+   "want": [
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "argo rollouts, flagger, or just plain deployments with a canary script? we have 40 services and 4 SREs",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "here's my terraform plan to move state to a new backend. walk through it and tell me where it falls over",
+   "want": [
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "i need to decide between self-hosting prometheus with thanos or paying for datadog. budget is tight and so is the team",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "I'm planning to delete the old node group at 5pm friday since traffic is low. thoughts?",
+   "want": [
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "got a job offer from a startup in berlin, visa support included, but it means leaving my on-call rotation team i like. i keep going round in circles",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "the runbook says restart the primary if replication lag passes 30s. what if that makes it worse? i dont trust it",
+   "want": [
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "guinness or a coffee after work lol",
+   "want": []
+  },
+  {
+   "q": "is it true that kubernetes removed dockershim in 1.24",
+   "want": []
+  },
+  {
+   "q": "what did you make of the match last night, ref was awful",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "guinness or a coffee after work lol",
+  "is it true that kubernetes removed dockershim in 1.24",
+  "what did you make of the match last night, ref was awful"
+ ]
+}

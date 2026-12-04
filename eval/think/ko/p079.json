@@ -1,0 +1,79 @@
+{
+ "who": "제조업체 구매 담당 7년차. 견적 비교표, 협력사 메일, 납기 관리",
+ "think": [
+  {
+   "name": "tradeoff-weigher",
+   "desc": "Compares vendors, quotes or options by cost, risk and fit, and states plainly what you give up with each choice."
+  },
+  {
+   "name": "challenge-my-plan",
+   "desc": "내가 세운 계획이나 결정에 대해 일부러 반대 입장에서 질문을 던져 허점을 찾게 해주는 스킬."
+  }
+ ],
+ "cases": [
+  {
+   "q": "A사 견적이 8% 싸지만 납기가 늘 늦었고 B사는 비싸도 안정적이에요. 이거 어떻게 정해야 할지 모르겠어요",
+   "want": [
+    "tradeoff-weigher"
+   ]
+  },
+  {
+   "q": "협력사를 한 곳으로 몰아주면 단가 협상이 쉬워진다고 생각하는데 내가 뭔가 위험을 간과하는 걸까",
+   "want": [
+    "challenge-my-plan",
+    "tradeoff-weigher"
+   ]
+  },
+  {
+   "q": "납기 지연 페널티 조항을 넣자고 했는데 협력사가 반발하면 어떻게 되는지 반대쪽 입장에서 말해줘",
+   "want": [
+    "challenge-my-plan"
+   ]
+  },
+  {
+   "q": "해외 업체로 돌리면 단가는 확 내려가는데 물류랑 품질이 불안해요. 이거 하는 게 맞을까요?",
+   "want": [
+    "tradeoff-weigher",
+    "challenge-my-plan"
+   ]
+  },
+  {
+   "q": "재고를 한 달치 더 쌓아둘지 JIT로 갈지 팀장이랑 의견이 달라. 내 쪽 논리에 구멍 있는지 봐줘",
+   "want": [
+    "challenge-my-plan",
+    "tradeoff-weigher"
+   ]
+  },
+  {
+   "q": "신규 협력사 후보 셋 비교표를 만들었는데 가중치를 내가 임의로 준 것 같아서 찜찜합니다",
+   "want": [
+    "tradeoff-weigher",
+    "challenge-my-plan"
+   ]
+  },
+  {
+   "q": "올해 단가 인상 요구를 그냥 받아줄까 버틸까. 버티다가 라인 멈추면 내 책임인데",
+   "want": [
+    "tradeoff-weigher",
+    "challenge-my-plan"
+   ]
+  },
+  {
+   "q": "메일 끝인사 '감사합니다' vs '수고하세요' 뭐가 나아?",
+   "want": []
+  },
+  {
+   "q": "원자재값 계속 오른다는 뉴스 나오는데 너는 이게 언제까지 갈 것 같아?",
+   "want": []
+  },
+  {
+   "q": "인코텀즈 FOB랑 CIF 차이가 운임 부담 주체 맞지?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "메일 끝인사 '감사합니다' vs '수고하세요' 뭐가 나아?",
+  "원자재값 계속 오른다는 뉴스 나오는데 너는 이게 언제까지 갈 것 같아?",
+  "인코텀즈 FOB랑 CIF 차이가 운임 부담 주체 맞지?"
+ ]
+}

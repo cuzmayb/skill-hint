@@ -1,0 +1,69 @@
+{
+ "who": "Actuary at an insurer in Toronto; uses Claude to document pricing models, explain results to non-technical staff and review R code",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "Surfaces the assumptions underneath a model, proposal or argument and tests which ones are carrying the conclusion."
+  },
+  {
+   "name": "fork-in-road",
+   "desc": "Helps you choose between competing paths by comparing outcomes, risks and reversibility, then recommends one."
+  },
+  {
+   "name": "opposing-counsel",
+   "desc": "Plays the sharpest critic of your position and argues the other side so you can see how well it survives."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my GLM pricing model shows a 6% rate increase is needed. management will push back hard. how solid is my case really",
+   "want": [
+    "assumption-audit",
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "i want to switch the team from R to Python for all pricing work. not sure if it's worth the disruption",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "we assume claim frequency will stay flat for the next 3 years. my boss believes it. i have a bad feeling",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "will present reserve strengthening to the CFO tomorrow. what would the toughest person in that room say to me",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "two job offers, one is a reinsurer with better pay and the other is staying here and heading to FCAS faster. help me decide",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "building the telematics model on only 18 months of data because that's all we have. fine or not?",
+   "want": [
+    "assumption-audit",
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "build in house or buy a vendor catastrophe model? both paths seem reasonable and my team is divided",
+   "want": [
+    "fork-in-road",
+    "opposing-counsel"
+   ]
+  }
+ ],
+ "nothing": [
+  "poutine or sushi for dinner",
+  "is it true Canada's life expectancy fell during covid?",
+  "what do you make of the Leafs' playoff run"
+ ]
+}

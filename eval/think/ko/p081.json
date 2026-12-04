@@ -1,0 +1,63 @@
+{
+ "who": "기계설계 엔지니어 20년차, 중공업. 도면 검토 체크리스트와 공차 계산 확인",
+ "think": [
+  {
+   "name": "redteam-my-plan",
+   "desc": "Attacks your plan from every angle to find where it breaks before you commit. Lists the likeliest failure points and the weakest assumptions."
+  },
+  {
+   "name": "tradeoff-matrix",
+   "desc": "Scores 2-5 options against criteria you choose and shows which one wins and how sensitive that result is to the weights."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 프레스 지그 설계 공차를 ±0.05로 잡았는데 솔직히 좀 불안하다. 내가 놓친 거 있을 것 같은데 한번 때려봐줘",
+   "want": [
+    "redteam-my-plan"
+   ]
+  },
+  {
+   "q": "베어링 하우징 재질 SM490 쓸지 SCM440 열처리 쓸지 계속 왔다갔다함. 단가는 전자가 싸고 납기는 후자가 빠르대. 어떻게 정하지",
+   "want": [
+    "tradeoff-matrix"
+   ]
+  },
+  {
+   "q": "내일 설계검토회의에서 이 도면 통과시킬 건데 나만 괜찮다고 생각하는 건가 싶네. 반박할 만한 거 다 말해봐",
+   "want": [
+    "redteam-my-plan"
+   ]
+  },
+  {
+   "q": "용접이냐 볼트 체결이냐. 현장 조립성이랑 피로수명 둘 다 신경 쓰이는데 비교해서 골라주라",
+   "want": [
+    "tradeoff-matrix"
+   ]
+  },
+  {
+   "q": "체크리스트를 20년째 그대로 쓰는데 이게 지금도 맞는 건지 모르겠다. 허점 좀 찾아줘",
+   "want": [
+    "redteam-my-plan"
+   ]
+  },
+  {
+   "q": "후배는 외주 가공 맡기자는데 나는 사내 가공이 낫다고 봄. 내 쪽 논리에 구멍 있나?",
+   "want": [
+    "redteam-my-plan",
+    "tradeoff-matrix"
+   ]
+  },
+  {
+   "q": "치수체인 계산했더니 누적공차가 0.3 나왔어요. 이대로 승인해도 되는지 확신이 안 서요",
+   "want": [
+    "redteam-my-plan"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 순대국 먹을까 김치찌개 먹을까",
+  "SM490이 SS400보다 항복강도 높은 거 맞아?",
+  "요즘 휴머노이드 로봇 뉴스 많이 나오던데 넌 어떻게 봐?"
+ ]
+}

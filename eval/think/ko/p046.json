@@ -1,0 +1,80 @@
+{
+ "who": "물리학 박사과정(응집물질). 논문 LaTeX 작성, 수치 계산 코드 검토",
+ "think": [
+  {
+   "name": "steelman-critic",
+   "desc": "Plays a rigorous reviewer who builds the strongest possible objection to your argument or approach."
+  },
+  {
+   "name": "parallel-minds",
+   "desc": "Spins up several independent reasoners to attack the same problem separately, then reconciles their answers."
+  },
+  {
+   "name": "결정-정리",
+   "desc": "여러 선택지 사이에서 기준을 세우고 점수를 매겨 결정을 돕습니다. 망설이는 문제에 적합합니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "시뮬레이션 결과가 너무 깔끔하게 나와서 오히려 내가 뭔가 잘못한 것 같은데, 리뷰어라면 뭘 찌를까",
+   "want": [
+    "steelman-critic"
+   ]
+  },
+  {
+   "q": "지도교수님이 시킨 방향으로 계속 갈지 내가 생각한 DMRG 쪽으로 바꿀지 모르겠어요",
+   "want": [
+    "결정-정리",
+    "parallel-minds"
+   ]
+  },
+  {
+   "q": "박사 끝나고 포닥 갈지 산업계 갈지 고민 중. 각각 다른 입장에서 얘기 들어보고 싶다",
+   "want": [
+    "parallel-minds",
+    "결정-정리"
+   ]
+  },
+  {
+   "q": "이 수치해석 스킴이 안정적이라고 믿고 있는데 반례 없을까",
+   "want": [
+    "steelman-critic"
+   ]
+  },
+  {
+   "q": "논문 초록에서 우리 결과가 새롭다고 주장하는 게 과한 거 같아서 걱정돼",
+   "want": [
+    "steelman-critic"
+   ]
+  },
+  {
+   "q": "LaTeX로 계속 쓸지 Overleaf로 옮길지 이거 은근 결정 못하겠음",
+   "want": [
+    "결정-정리"
+   ]
+  },
+  {
+   "q": "Python이랑 Julia 중에 이번 코드 뭘로 짤지 장단점 비교해서 골라줘",
+   "want": [
+    "결정-정리"
+   ]
+  },
+  {
+   "q": "페르미 준위에서 상태밀도가 0이면 절연체 맞지?",
+   "want": []
+  },
+  {
+   "q": "야식으로 라면 끓일까 말까",
+   "want": []
+  },
+  {
+   "q": "요즘 초전도체 관련 뉴스 어떻게 봐?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "페르미 준위에서 상태밀도가 0이면 절연체 맞지?",
+  "야식으로 라면 끓일까 말까",
+  "요즘 초전도체 관련 뉴스 어떻게 봐?"
+ ]
+}

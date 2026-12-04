@@ -1,0 +1,63 @@
+{
+ "who": "Solicitor in Leeds doing residential conveyancing; uses Claude to draft client letters and summarise title documents",
+ "think": [
+  {
+   "name": "adversary-mode",
+   "desc": "Acts as the other side and attacks your position, advice or draft from their angle. Shows where it is weakest."
+  },
+  {
+   "name": "choose-wisely",
+   "desc": "Structured help for a hard decision. Clarifies what matters, compares the realistic options and gives a reasoned recommendation."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to advise the buyer to proceed even though there's a restrictive covenant on the title that looks dodgy. i think it's unenforceable but how sure can i be",
+   "want": [
+    "adversary-mode"
+   ]
+  },
+  {
+   "q": "should i go part-time to spend more time with the kids or push for partnership first? my head is spinning",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "the seller's solicitor is saying the boundary dispute is nothing. i'm planning to take that at face value. what would they gain from saying that",
+   "want": [
+    "adversary-mode"
+   ]
+  },
+  {
+   "q": "thinking of setting up my own conveyancing firm in leeds. every time i think about it i flip",
+   "want": [
+    "choose-wisely",
+    "adversary-mode"
+   ]
+  },
+  {
+   "q": "my client wants to exchange before the mortgage offer arrives. i'm inclined to refuse but he's pushy. test my reasoning",
+   "want": [
+    "adversary-mode"
+   ]
+  },
+  {
+   "q": "fixed fee or hourly for conveyancing from next year? i can see good points on both",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "i'm about to send a letter telling a client the lender won't budge on the survey issue. how would the lender's panel manager pick at it",
+   "want": [
+    "adversary-mode"
+   ]
+  }
+ ],
+ "nothing": [
+  "pasty or soup for lunch",
+  "is it true stamp duty thresholds are changing in april?",
+  "what did you think of the last series of Line of Duty"
+ ]
+}

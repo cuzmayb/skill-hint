@@ -1,0 +1,77 @@
+{
+ "who": "드라마 시나리오 작가 지망생. 시놉시스 구조 점검과 대사 다듬기",
+ "think": [
+  {
+   "name": "devils-advocate-lite",
+   "desc": "Argues the opposite side of whatever you propose, politely but without mercy, so you can see how your idea holds up under pressure."
+  },
+  {
+   "name": "story:pre-mortem",
+   "desc": "작품이나 계획이 실패했다고 가정하고 그 원인을 거꾸로 추적해, 시작 전에 위험 요소를 찾아내는 스킬."
+  }
+ ],
+ "cases": [
+  {
+   "q": "시놉시스 2화에서 주인공이 비밀을 털어놓는 설정인데 너무 빨리 푸는 거 같기도 하고 아닌 것 같기도 하고...",
+   "want": [
+    "devils-advocate-lite",
+    "story:pre-mortem"
+   ]
+  },
+  {
+   "q": "공모전에 내려는 12부작 기획, 심사위원이 떨어뜨린다면 어떤 이유로 떨어뜨릴지 먼저 알고 싶어요",
+   "want": [
+    "story:pre-mortem"
+   ]
+  },
+  {
+   "q": "악역을 아예 없애고 갈등을 인물 내면으로만 끌고 가려는데 내 생각이 맞냐? 반대 의견 좀",
+   "want": [
+    "devils-advocate-lite"
+   ]
+  },
+  {
+   "q": "로맨스로 갈지 스릴러로 갈지 아직도 못 정했어. 둘 다 장단점 놓고 따져봐줘",
+   "want": [
+    "devils-advocate-lite"
+   ]
+  },
+  {
+   "q": "엔딩을 열린 결말로 하면 시청자들이 욕할까요? 제가 너무 제 취향대로만 가는 걸까요",
+   "want": [
+    "devils-advocate-lite",
+    "story:pre-mortem"
+   ]
+  },
+  {
+   "q": "작가반 수료하고 바로 회사 그만두고 집필에만 매달리려고 하는데 내 계획 어디가 허술해?",
+   "want": [
+    "story:pre-mortem",
+    "devils-advocate-lite"
+   ]
+  },
+  {
+   "q": "대사를 전부 짧게 끊는 스타일로 통일하려는데 이게 장점인지 단점인지 모르겠다",
+   "want": [
+    "devils-advocate-lite"
+   ]
+  },
+  {
+   "q": "주말에 볼 드라마 추천해줘, 가볍게 볼 수 있는 걸로",
+   "want": []
+  },
+  {
+   "q": "요즘 나온 그 사극 결말 논란 있던데 너는 어떻게 봤어?",
+   "want": []
+  },
+  {
+   "q": "신인 작가 등용문 중에 KBS 드라마 극본 공모 연 1회 맞나요?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "주말에 볼 드라마 추천해줘, 가볍게 볼 수 있는 걸로",
+  "요즘 나온 그 사극 결말 논란 있던데 너는 어떻게 봤어?",
+  "신인 작가 등용문 중에 KBS 드라마 극본 공모 연 1회 맞나요?"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "who": "Owner of a family bakery in Ontario, 52, learning as she goes; uses Claude for menus, social posts, supplier emails and scaling recipes",
+ "think": [
+  {
+   "name": "sounding-board",
+   "desc": "A thoughtful partner that asks probing questions and pushes back on your idea before you commit. Brings up risks and alternatives you may not have considered."
+  },
+  {
+   "name": "pick-between",
+   "desc": "Helps choose between two or more options by listing what each one gains and costs. Finishes with a plain recommendation."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to start selling to the grocery stores in town but i dont know if i can keep up with the baking. am i crazy?",
+   "want": [
+    "sounding-board"
+   ]
+  },
+  {
+   "q": "my daughter says i should stop doing the farmers market and only do online orders. i dont know what to do",
+   "want": [
+    "pick-between",
+    "sounding-board"
+   ]
+  },
+  {
+   "q": "new oven costs 14000. do i buy it or keep fixing the old one",
+   "want": [
+    "pick-between"
+   ]
+  },
+  {
+   "q": "im thinking about hiring my nephew full time. hes family. good idea?",
+   "want": [
+    "sounding-board"
+   ]
+  },
+  {
+   "q": "going to raise croissant prices by a dollar. everyone will hate it right",
+   "want": [
+    "sounding-board"
+   ]
+  },
+  {
+   "q": "should i open a second shop or stay small and make this one better, i can see both sides",
+   "want": [
+    "pick-between"
+   ]
+  },
+  {
+   "q": "i have a plan to start wedding cakes next spring, can you tell me what could go wrong",
+   "want": [
+    "sounding-board"
+   ]
+  }
+ ],
+ "nothing": [
+  "how many grams is a cup of flour",
+  "what should i make for the staff lunch friday",
+  "is it true you can freeze a sourdough starter?"
+ ]
+}

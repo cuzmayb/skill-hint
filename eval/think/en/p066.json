@@ -1,0 +1,62 @@
+{
+ "who": "Master's student in public health in Kumasi; uses Claude to learn SPSS, structure a dissertation and polish English",
+ "think": [
+  {
+   "name": "second-look",
+   "desc": "Takes your plan or draft and questions its assumptions one by one, flagging weaknesses and unstated risks."
+  },
+  {
+   "name": "many-hats-review",
+   "desc": "Runs the same question past several simulated experts with different backgrounds and reports where they agree and disagree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I plan to use a cross-sectional design for my dissertation on malaria bed net use because it is cheaper. My supervisor has not replied. Is this sound?",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "My sample will be 150 women from two health centres. I think it is enough. Please challenge me.",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "should i focus my dissertation on hypertension in urban Kumasi or on maternal health in rural districts? I like both and need to decide this week",
+   "want": [
+    "many-hats-review"
+   ]
+  },
+  {
+   "q": "I want to use chi-square for everything because I understand it best. Can you tell me where this will go wrong",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "I am deciding between a PhD offer abroad and working with the Ghana Health Service. How would an academic, a policymaker and my family see it?",
+   "want": [
+    "many-hats-review"
+   ]
+  },
+  {
+   "q": "I would like different opinions on whether to publish my findings first in a local journal or aim for an international one",
+   "want": [
+    "many-hats-review"
+   ]
+  },
+  {
+   "q": "My plan is to collect all the data in one month during the rainy season. I think it will be fine",
+   "want": [
+    "second-look"
+   ]
+  }
+ ],
+ "nothing": [
+  "what is a good jollof recipe for the weekend",
+  "Is it true that Ghana was the first country in sub-Saharan Africa to gain independence?",
+  "did you enjoy the Black Stars match last night? what do you think of the coach"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "who": "Children's book illustrator in Cape Town; uses Claude for query letters, story feedback and contracts explained in plain English",
+ "think": [
+  {
+   "name": "gut-check",
+   "desc": "Quickly checks whether a decision or idea holds up by asking pointed questions and flagging doubts. Handy when you feel unsure but can't say why."
+  },
+  {
+   "name": "voices-round-table",
+   "desc": "Convenes several distinct personas to respond to your question in turn, giving you a spread of opinions instead of a single answer."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to send my picture book to 40 agents in one weekend and see who bites. something feels off about that but idk what",
+   "want": [
+    "gut-check"
+   ]
+  },
+  {
+   "q": "my story has a grumpy hippo teaching kids about sharing. would a publisher, a parent and a five year old each love it or roll their eyes",
+   "want": [
+    "voices-round-table"
+   ]
+  },
+  {
+   "q": "thinking of self publishing instead of waiting on agents. my gut says go but i'm scared. help me think",
+   "want": [
+    "gut-check",
+    "voices-round-table"
+   ]
+  },
+  {
+   "q": "a small press offered me a contract with no advance and 50% of net. should i sign or is that a trap",
+   "want": [
+    "gut-check"
+   ]
+  },
+  {
+   "q": "i want to switch from watercolour to digital for all my work. what would an art director, a collector and another illustrator say",
+   "want": [
+    "voices-round-table"
+   ]
+  },
+  {
+   "q": "been working 8 months on one book and i keep thinking about dropping it for a new idea. sunk cost or genuinely smarter",
+   "want": [
+    "gut-check"
+   ]
+  },
+  {
+   "q": "i'm about to quote 3000 rand for a full 32 page book because i'm worried they'll say no if i charge more. thoughts?",
+   "want": [
+    "gut-check",
+    "voices-round-table"
+   ]
+  },
+  {
+   "q": "is it true that picture books should be 32 pages",
+   "want": []
+  },
+  {
+   "q": "what should i wear to the book fair, the green dress or the denim",
+   "want": []
+  },
+  {
+   "q": "did you like the little prince? i always found it kind of sad",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

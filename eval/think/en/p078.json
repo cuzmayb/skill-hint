@@ -1,0 +1,63 @@
+{
+ "who": "Procurement officer at a Malaysian electronics firm in Penang; uses Claude to compare quotes, draft tenders and negotiate emails",
+ "think": [
+  {
+   "name": "other-side-of-the-table",
+   "desc": "Plays the vendor, the CFO or a rival bidder and argues back against your position, so you can see how your case holds up under pressure."
+  },
+  {
+   "name": "scorecard-decide",
+   "desc": "Builds a weighted scoring of your options on cost, risk and quality, then explains why the top one wins."
+  }
+ ],
+ "cases": [
+  {
+   "q": "3 quotes for pcb assembly. A cheapest at 0.82, B is 0.91 with better yield history, C is 0.88 and near our plant. need to pick",
+   "want": [
+    "scorecard-decide"
+   ]
+  },
+  {
+   "q": "going to tell the supplier we walk unless they take 8% off. will it work or will they call my bluff",
+   "want": [
+    "other-side-of-the-table"
+   ]
+  },
+  {
+   "q": "my boss thinks we should consolidate to one capacitor vendor. i dont fully agree but i want to pressure test both sides",
+   "want": [
+    "other-side-of-the-table",
+    "scorecard-decide"
+   ]
+  },
+  {
+   "q": "im about to approve a 2 year contract with fixed pricing. how might the vendor use that against us",
+   "want": [
+    "other-side-of-the-table"
+   ]
+  },
+  {
+   "q": "should i go local with a vendor in Penang or import from Shenzhen to save cost",
+   "want": [
+    "scorecard-decide"
+   ]
+  },
+  {
+   "q": "presenting my tender evaluation criteria to the committee tomorrow. how will the cfo and the engineers push back",
+   "want": [
+    "other-side-of-the-table"
+   ]
+  },
+  {
+   "q": "got an offer from a competitor, 25% more pay but i'd lose my good team here. torn",
+   "want": [
+    "scorecard-decide"
+   ]
+  }
+ ],
+ "nothing": [
+  "nasi lemak or char kuey teow for lunch?",
+  "is it true that the ringgit is pegged to the usd",
+  "what do you think about the new iphone, worth the hype?"
+ ]
+}

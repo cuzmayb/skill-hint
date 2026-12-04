@@ -1,0 +1,71 @@
+{
+ "who": "ICU nurse in Phoenix, 11 years of experience; uses Claude to simplify patient education leaflets and prepare for certification exams",
+ "think": [
+  {
+   "name": "decision-matrix",
+   "desc": "Turns a choice into a table: you and Claude agree on the criteria, weight them, score every option and see the trade-offs side by side."
+  },
+  {
+   "name": "pre-mortem",
+   "desc": "Assumes your plan has already failed six months from now and works backward to list the most likely causes, so you can fix them early."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i have two job offers, one is a travel nurse contract in san diego paying a lot more and the other is a staff position at my current hospital with a new charge role. i honestly cant decide",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "i'm planning to take the CCRN exam in 6 weeks while working three 12s a week. what could go wrong with that",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "thinking about going back for my DNP vs just stacking certifications. cost, time, pay bump, burnout... help me sort out which actually wins",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "I want to start a unit-wide handout program for families but my manager is lukewarm. before i pitch it, how might this flop",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "my plan is to study only on my days off and skip the practice question banks until the last two weeks. does that hold up?",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "we're choosing between two new IV pump brands for the unit and im on the committee. one is cheaper, other has better alarms. how do I weigh this",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "moving to nights permanently for the differential. i've talked myself into it but not sure i've thought it through",
+   "want": [
+    "pre-mortem",
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "what should i make for dinner, chicken or pasta",
+   "want": []
+  },
+  {
+   "q": "is it true that the normal adult heart rate range is 60 to 100",
+   "want": []
+  },
+  {
+   "q": "do you think the new season of The Pitt is as good as the first one?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

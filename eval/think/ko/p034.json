@@ -1,0 +1,83 @@
+{
+ "who": "변호사 대형 로펌 소속 6년차. 판례 요약, 계약서 조항 검토, 의견서 초안",
+ "think": [
+  {
+   "name": "opposing-counsel",
+   "desc": "Argues the other side of your legal position as hard as a real adversary would, exposing the weakest points in your reasoning before they do."
+  },
+  {
+   "name": "panel-review:perspectives",
+   "desc": "Spawns several independent reviewers with different viewpoints to critique the same draft, then reports where they converge and diverge."
+  },
+  {
+   "name": "반론-점검",
+   "desc": "작성한 결론이나 계획에 반대되는 근거와 허점을 체계적으로 찾아서 알려줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "의견서에서 이 조항이 불공정약관에 해당하지 않는다고 결론 냈는데, 상대방 대리인이면 어떻게 반박할지 좀 보고 싶어",
+   "want": [
+    "opposing-counsel",
+    "반론-점검"
+   ]
+  },
+  {
+   "q": "지금 쓰는 서면 논리 전개가 괜찮은지 모르겠다. 파트너가 볼 때 제일 먼저 지적할 부분이 어딜까",
+   "want": [
+    "반론-점검",
+    "panel-review:perspectives"
+   ]
+  },
+  {
+   "q": "소 제기하자니 승산이 애매하고 조정으로 가자니 의뢰인이 불만일 것 같고, 어느 쪽이 나을지 판단이 안 서요",
+   "want": [
+    "panel-review:perspectives",
+    "반론-점검"
+   ]
+  },
+  {
+   "q": "판사, 상대방, 의뢰인 각자 입장에서 이 합의안이 어떻게 보일지 따로따로 한번 봐줘",
+   "want": [
+    "panel-review:perspectives",
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "계약서 면책 조항 이 정도 문구면 우리 의뢰인한테 충분히 유리하다고 생각하는데 내가 놓친 구멍 있을지 모르겠음",
+   "want": [
+    "opposing-counsel",
+    "반론-점검"
+   ]
+  },
+  {
+   "q": "이 판례를 선례로 인용해서 주장하려는데 상대가 구별 가능하다고 나오면 버틸 수 있을까요",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "로펌 계속 다닐지 인하우스로 옮길지 요즘 진짜 고민이야. 장단점 다 아는데도 결정이 안 돼",
+   "want": [
+    "panel-review:perspectives"
+   ]
+  },
+  {
+   "q": "민법 제750조가 불법행위 조항 맞지?",
+   "want": []
+  },
+  {
+   "q": "오늘 저녁 회식인데 뭐 입고 갈까 정장 vs 세미캐주얼",
+   "want": []
+  },
+  {
+   "q": "요즘 로펌 AI 도입한다는 기사 봤는데 넌 어떻게 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "민법 제750조가 불법행위 조항 맞지?",
+  "오늘 저녁 회식인데 뭐 입고 갈까 정장 vs 세미캐주얼",
+  "요즘 로펌 AI 도입한다는 기사 봤는데 넌 어떻게 생각해?"
+ ]
+}

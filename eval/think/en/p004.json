@@ -1,0 +1,70 @@
+{
+ "who": "Android developer in Bengaluru, 3 years of Kotlin at a food-delivery startup; uses Claude to explain legacy code and write unit tests",
+ "think": [
+  {
+   "name": "reality-check",
+   "desc": "Challenges your reasoning for blind spots and weak links, and tells you plainly where your thinking is shakiest. Use it when you want honesty over encouragement."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to rewrite the whole order tracking module in compose instead of fixing the bugs one by one. my manager is ok with it but is it really smart?",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "3 years at my startup, planning to ask for promotion to SDE-2 next month. do i actually have a case or am i fooling myself",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "i think i should learn Flutter now because everyone says kotlin multiplatform is not ready. is that a good plan for my career?",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "got an offer from a big MNC for 40% hike but boring work. my current job has equity that may be worth nothing. what do i do",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "i plan to convince my team to adopt hilt everywhere in the next sprint. anything wrong with this idea?",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "I decided to skip writing tests for the legacy checkout flow because it's too tangled. tell me if I'm being lazy",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "sir my plan is to do mba after 4 years of work and leave coding. be honest",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "biryani or dosa for dinner",
+   "want": []
+  },
+  {
+   "q": "is it true kotlin coroutines are not thread safe by default",
+   "want": []
+  },
+  {
+   "q": "did you watch the IPL final? what did you think of the last over",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "biryani or dosa for dinner",
+  "is it true kotlin coroutines are not thread safe by default",
+  "did you watch the IPL final? what did you think of the last over"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "who": "ML 엔지니어, 석사 졸업 3년차. 논문 구현과 학습 실험 정리, 평가 스크립트 작성",
+ "think": [
+  {
+   "name": "peer-review-sim",
+   "desc": "Simulates a tough reviewer 2 and a friendly reviewer to critique your experiment design or claims before submission."
+  },
+  {
+   "name": "council-of-experts",
+   "desc": "Asks several independent expert personas to weigh in on a question and then compares their answers."
+  },
+  {
+   "name": "결정도우미",
+   "desc": "선택지가 여러 개일 때 기준을 세우고 비교해서 결정을 내릴 수 있게 도와줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "어블레이션 결과 보니까 내 방법이 낫다고 주장해도 될 것 같은데, 리뷰어가 때리면 어디를 때릴지 모르겠다",
+   "want": [
+    "peer-review-sim"
+   ]
+  },
+  {
+   "q": "학습률 스케줄러를 cosine으로 갈지 linear로 갈지 확신이 없어서 여러 사람 의견 듣는 느낌으로 정리해줘",
+   "want": [
+    "council-of-experts",
+    "결정도우미"
+   ]
+  },
+  {
+   "q": "평가 지표를 F1만 쓰는 게 괜찮은지 의심스러워요",
+   "want": [
+    "peer-review-sim",
+    "council-of-experts"
+   ]
+  },
+  {
+   "q": "박사 진학할지 그냥 회사 계속 다닐지 3년째 고민중...",
+   "want": [
+    "결정도우미",
+    "council-of-experts"
+   ]
+  },
+  {
+   "q": "재현 실험이 논문 수치보다 2점 낮게 나왔는데 내 구현이 틀렸다고 단정하기엔 애매해. 내가 놓친 관점이 있을까?",
+   "want": [
+    "council-of-experts",
+    "peer-review-sim"
+   ]
+  },
+  {
+   "q": "데이터셋 분할을 랜덤으로 할지 시간 기준으로 할지 정해야 해요. 장단점 비교해서 골라주세요",
+   "want": [
+    "결정도우미"
+   ]
+  },
+  {
+   "q": "실험 노트 정리한 건데 결론이 너무 낙관적인가 싶어. 냉정하게 봐줘",
+   "want": [
+    "peer-review-sim"
+   ]
+  },
+  {
+   "q": "Adam이랑 AdamW 차이가 weight decay 처리 방식 맞지?",
+   "want": []
+  },
+  {
+   "q": "야식으로 라면 먹을까 말까",
+   "want": []
+  },
+  {
+   "q": "어제 나온 새 LLM 벤치마크 결과 어떻게 봐?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "Adam이랑 AdamW 차이가 weight decay 처리 방식 맞지?",
+  "야식으로 라면 먹을까 말까",
+  "어제 나온 새 LLM 벤치마크 결과 어떻게 봐?"
+ ]
+}

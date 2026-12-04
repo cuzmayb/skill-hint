@@ -1,0 +1,64 @@
+{
+ "who": "품질관리(QC) 담당자, 자동차 부품 공장. 부적합 보고서와 8D 리포트 작성",
+ "think": [
+  {
+   "name": "why-chain-challenger",
+   "desc": "Keeps asking why and challenges each answer in a causal chain so weak links in a root-cause story show up."
+  },
+  {
+   "name": "blindspot-check",
+   "desc": "내가 당연하게 깔고 있는 가정과 놓치고 있을 법한 부분을 짚어주는 점검 스킬."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 8D에서 원인을 작업자 실수로 적었는데 뭔가 찜찜해. 진짜 맞는지 파고들어줘",
+   "want": [
+    "why-chain-challenger"
+   ]
+  },
+  {
+   "q": "금형 마모가 원인이라고 결론 냈는데 고객사가 납득 안 할 것 같아요. 어디가 약한지 봐줘",
+   "want": [
+    "why-chain-challenger",
+    "blindspot-check"
+   ]
+  },
+  {
+   "q": "부적합 보고서 다 썼는데 내가 뭘 안 보고 있는지 모르겠다",
+   "want": [
+    "blindspot-check"
+   ]
+  },
+  {
+   "q": "재발방지책으로 교육 강화 적었는데 이거 그냥 때우는 거 같기도 하고",
+   "want": [
+    "why-chain-challenger"
+   ]
+  },
+  {
+   "q": "치수 불량이 협력사 소재 문제인지 우리 공정 문제인지 반반인데 어느 쪽으로 몰고 가야 할지 판단이 안 서",
+   "want": [
+    "why-chain-challenger",
+    "blindspot-check"
+   ]
+  },
+  {
+   "q": "검사 기준 바꾸자고 팀장님한테 올릴 건데 내가 빼먹은 리스크가 있을까요",
+   "want": [
+    "blindspot-check"
+   ]
+  },
+  {
+   "q": "원인 분석이 너무 쉽게 끝난 느낌임. 이거 틀렸을 확률 따져봐",
+   "want": [
+    "why-chain-challenger"
+   ]
+  }
+ ],
+ "nothing": [
+  "퇴근하고 뭐 볼까 넷플릭스 신작 추천 ㅋㅋ",
+  "Cpk 1.33 이상이면 양호하다는 게 맞아?",
+  "어제 나온 자동차 리콜 뉴스 어떻게 생각해"
+ ]
+}

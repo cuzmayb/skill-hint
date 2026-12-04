@@ -1,0 +1,62 @@
+{
+ "who": "광고 카피라이터 9년차. 슬로건 후보 다량 생성과 톤 조정",
+ "think": [
+  {
+   "name": "contrarian-take",
+   "desc": "Takes the opposite side of your creative direction and argues it properly, so you can see whether the idea survives."
+  },
+  {
+   "name": "jury-of-personas",
+   "desc": "Runs a draft past a handful of distinct reader personas, each reacting independently, then tallies where they agree and split."
+  }
+ ],
+ "cases": [
+  {
+   "q": "클라이언트가 이 슬로건 좋다는데 나는 영 찝찝. 어디가 문제인지 반대편에서 좀 봐줘",
+   "want": [
+    "contrarian-take"
+   ]
+  },
+  {
+   "q": "이 카피 20대, 50대 주부, 마케팅 팀장이 각각 읽으면 어떨지 보고 싶어",
+   "want": [
+    "jury-of-personas"
+   ]
+  },
+  {
+   "q": "A안은 감성이고 B안은 직설인데 둘 중에 못 정하겠다. 프레젠테이션이 내일인데",
+   "want": [
+    "jury-of-personas"
+   ]
+  },
+  {
+   "q": "내 컨셉이 너무 안전한 거 아닐까? 누가 와서 깔아뭉갠다면 어떤 얘기 할까",
+   "want": [
+    "contrarian-take"
+   ]
+  },
+  {
+   "q": "이 톤이 브랜드에 맞는지 확신이 없음. 여러 사람 의견 투표하는 느낌으로 좀",
+   "want": [
+    "jury-of-personas"
+   ]
+  },
+  {
+   "q": "캠페인 방향을 선배는 유머로 가자고 하고 팀장은 진정성으로 가자고 하는데 내가 판단이 안 서요",
+   "want": [
+    "jury-of-personas"
+   ]
+  },
+  {
+   "q": "이 광고 아이디어가 진짜 새로운 건지 아니면 어디서 본 건지 의심돼. 반박해줘",
+   "want": [
+    "contrarian-take"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹지 국밥?",
+  "요즘 화제인 광고 하나 있던데 넌 어떻게 생각해?",
+  "슬로건은 저작권 보호 대상이 아닌 게 맞아?"
+ ]
+}

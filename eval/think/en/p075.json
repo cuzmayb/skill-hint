@@ -1,0 +1,63 @@
+{
+ "who": "Technical recruiter in Gurugram; uses Claude to write job descriptions, screen resumes against criteria and craft outreach messages",
+ "think": [
+  {
+   "name": "challenge-me",
+   "desc": "Questions every assumption in your plan with sharp follow-ups and does not let vague answers slide. Good for pressure-testing before you act."
+  },
+  {
+   "name": "expert-roundtable",
+   "desc": "Convenes several imagined specialists who answer independently and then debate, ending with a combined recommendation."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client wants a senior java dev with 10 yrs exp, budget 18 lpa, 2 weeks. I think I can do it",
+   "want": [
+    "challenge-me"
+   ]
+  },
+  {
+   "q": "should i go for sourcing on linkedin only or also add github and referrals for this ML role",
+   "want": [
+    "expert-roundtable"
+   ]
+  },
+  {
+   "q": "my plan is to reject anyone without a tier 1 college degree to save time. ok?",
+   "want": [
+    "challenge-me"
+   ]
+  },
+  {
+   "q": "i want to leave agency recruiting and join an in-house team at a startup, family says stay. help me think",
+   "want": [
+    "challenge-me",
+    "expert-roundtable"
+   ]
+  },
+  {
+   "q": "what would a hiring manager, a candidate and an HR head each say about our 5 round interview process",
+   "want": [
+    "expert-roundtable"
+   ]
+  },
+  {
+   "q": "i plan to ghost candidates who dont respond within 24 hours. fine right?",
+   "want": [
+    "challenge-me"
+   ]
+  },
+  {
+   "q": "two offers on the table for the same candidate, either raise the salary or give a joining bonus. need other perspectives before i tell the client",
+   "want": [
+    "expert-roundtable"
+   ]
+  }
+ ],
+ "nothing": [
+  "what should i have for dinner, biryani or pizza",
+  "is it true that the IPL auction is in december",
+  "thoughts on the new Pushpa movie?"
+ ]
+}

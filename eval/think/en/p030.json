@@ -1,0 +1,63 @@
+{
+ "who": "Account manager at a logistics software firm in Singapore; uses Claude to summarise renewal risk and write QBR decks",
+ "think": [
+  {
+   "name": "roundtable",
+   "desc": "Convenes several differing voices, for example an optimist, a pessimist and a pragmatist, to discuss your question. Ends with a short summary of where they agree and what remains open."
+  },
+  {
+   "name": "poke-holes",
+   "desc": "Takes your plan or conclusion and questions it hard. Identifies gaps in the logic, missing evidence and risks you have downplayed."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my biggest account, a port operator, hasn't answered emails in 3 weeks and renewal is in 60 days. i keep telling my boss it's fine. is it fine",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "should we offer a 2 year renewal at a discount or keep the 1 year at full price for a customer that's been grumbling? my team has different views",
+   "want": [
+    "roundtable"
+   ]
+  },
+  {
+   "q": "i've marked 5 accounts as low risk in the qbr deck, but one of them just lost their main champion. can you challenge my ratings",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "I want to propose moving one customer to usage based pricing. Sales, finance and the customer would all see it differently. Walk me through that",
+   "want": [
+    "roundtable"
+   ]
+  },
+  {
+   "q": "thinking about asking for a transfer to the product team, but i'm good at account work and don't know if i'd be good at product. what to do",
+   "want": [
+    "roundtable",
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "i'm going to blame the churn on the new onboarding process in the qbr. data kind of supports it. anything wrong with that story",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "do we escalate to their cfo now or wait until after their year end? several people disagree",
+   "want": [
+    "roundtable"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that singapore has no income tax on capital gains",
+  "what should i order for lunch, chicken rice or laksa",
+  "what do you think of the new Avatar movie"
+ ]
+}

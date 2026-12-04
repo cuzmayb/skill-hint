@@ -1,0 +1,62 @@
+{
+ "who": "웹소설 작가 30대. 설정 정리, 캐릭터 일관성 확인, 연재 일정 관리",
+ "think": [
+  {
+   "name": "story-dissent",
+   "desc": "Critiques a creative decision from the point of view of a skeptical reader. Finds the twist that feels cheap, the motive that feels thin, the hole nobody mentioned."
+  },
+  {
+   "name": "branch-weigher",
+   "desc": "Weighs two or more story or career branches against each other: what you gain, what you lose, what you can't undo."
+  }
+ ],
+ "cases": [
+  {
+   "q": "주인공을 3부에서 죽일지 살릴지 계속 고민 중. 죽이면 임팩트는 큰데 독자 떠날까봐",
+   "want": [
+    "branch-weigher"
+   ]
+  },
+  {
+   "q": "이 반전이 독자한테 통할까? 너무 뻔한 거 같기도 하고 억지 같기도 해",
+   "want": [
+    "story-dissent"
+   ]
+  },
+  {
+   "q": "회귀물 설정에 이런 구멍 있을 수 있지? 독자 입장에서 까 봐줘",
+   "want": [
+    "story-dissent"
+   ]
+  },
+  {
+   "q": "연재 주 5회로 늘릴지 주 3회 유지할지 모르겠어요. 늘리면 조회수는 오를텐데 제 체력이..",
+   "want": [
+    "branch-weigher"
+   ]
+  },
+  {
+   "q": "신작 장르를 로판으로 갈아탈지 현판 계속 갈지... 시장은 로판이 좋다는데",
+   "want": [
+    "branch-weigher"
+   ]
+  },
+  {
+   "q": "나는 이 전개가 재밌는데 댓글 반응 생각하면 불안해. 안티 독자가 있다면 뭐라 할지 말해줘",
+   "want": [
+    "story-dissent"
+   ]
+  },
+  {
+   "q": "빌런 동기가 약하다는 말 들었는데 내가 보기엔 괜찮거든. 내가 맹점에 빠진 건가",
+   "want": [
+    "story-dissent"
+   ]
+  }
+ ],
+ "nothing": [
+  "저녁에 치킨 먹을까 말까",
+  "요즘 웹툰 원작 드라마 어때? 너는 어떻게 봤어",
+  "네이버 시리즈 연재 정산 비율이 7:3 맞아?"
+ ]
+}

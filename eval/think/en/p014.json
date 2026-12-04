@@ -1,0 +1,69 @@
+{
+ "who": "Solo indie hacker in Melbourne shipping a Next.js SaaS; uses Claude for everything from schema design to landing page copy and support replies",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagines your project has already failed a year from now and works backwards to explain why. Surfaces the likeliest causes while there is still time to act on them."
+  },
+  {
+   "name": "hat-swap",
+   "desc": "Re-reads a decision through several distinct viewpoints, such as customer, investor, competitor and your future self. Reports what each would say."
+  },
+  {
+   "name": "decision-journal",
+   "desc": "Walks you through a significant choice, recording your options, reasoning, expected outcome and confidence. Gives you something to check against later."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm about to raise my pricing from $19 to $39 for new signups. feels scary. if this blows up in 6 months what would the reason be",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "launching on product hunt next tuesday. i've been working on this for 8 months solo and want to know what's likely to go wrong before i hit the button",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "how would a paying customer see me adding an ai assistant to the app vs how would a competitor see it. i cant tell if its a gimmick",
+   "want": [
+    "hat-swap"
+   ]
+  },
+  {
+   "q": "ive been going back and forth on whether to go full time on this or keep the freelance retainer. i want to write down why i chose what i chose so i can look back later",
+   "want": [
+    "decision-journal"
+   ]
+  },
+  {
+   "q": "supabase or planetscale for the db, thinking about the next 2 years not just this week. i keep flipping",
+   "want": [
+    "hat-swap",
+    "decision-journal"
+   ]
+  },
+  {
+   "q": "should i kill the free plan? my gut says yes but i'm one person with no one to tell me im being stupid",
+   "want": [
+    "hat-swap",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "im considering rewriting the whole frontend in svelte because i hate my react code. be honest, how does this look from outside",
+   "want": [
+    "hat-swap",
+    "pre-mortem"
+   ]
+  }
+ ],
+ "nothing": [
+  "write a zod schema for a user with email and optional name",
+  "what should i have for breakfast, eggs or vegemite toast",
+  "is it true vercel serverless functions have a 10 second default timeout?"
+ ]
+}

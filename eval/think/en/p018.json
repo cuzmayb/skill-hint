@@ -1,0 +1,62 @@
+{
+ "who": "Motion designer in Montreal making explainer videos; uses Claude to write storyboards, voiceover scripts and After Effects expressions",
+ "think": [
+  {
+   "name": "reality-check",
+   "desc": "Tests whether a plan, estimate or timeline is realistic. Looks for optimistic assumptions and reports what is most likely to slip or break."
+  },
+  {
+   "name": "roundtable-of-experts",
+   "desc": "Convenes several imagined specialists with different backgrounds to weigh in on your question independently. Summarises where they converge and diverge."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client wants a 90 second explainer with 3d characters by the end of the month and i said yes. i think i can do it. can you tell me if i'm kidding myself",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "should this video open with the problem or with the product? what would a copywriter, an animator and a marketing person each say",
+   "want": [
+    "roundtable-of-experts"
+   ]
+  },
+  {
+   "q": "i quoted 3 weeks for a 60s explainer, with two revision rounds. does that hold up or am i too optimistic",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "thinking of going all in on after effects + cinema 4d instead of learning blender. my gut says it's fine but a few more opinions wouldn't hurt",
+   "want": [
+    "roundtable-of-experts"
+   ]
+  },
+  {
+   "q": "so the plan is to storyboard in one day, animate in 6, and leave 1 for export. be honest, what breaks first",
+   "want": [
+    "reality-check"
+   ]
+  },
+  {
+   "q": "i'm torn about moving to toronto for more studio work versus staying remote in montreal. what would different kinds of people say about it",
+   "want": [
+    "roundtable-of-experts"
+   ]
+  },
+  {
+   "q": "i want to take on two big clients at once so i can finally pay off my laptop. sounds good to me but i keep getting a nervous feeling",
+   "want": [
+    "reality-check"
+   ]
+  }
+ ],
+ "nothing": [
+  "write an after effects expression that wiggles position but only on x",
+  "poutine or a bagel for lunch",
+  "is it true that 24fps is the standard for film because of sound?"
+ ]
+}

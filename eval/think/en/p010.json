@@ -1,0 +1,75 @@
+{
+ "who": "Application security engineer in Austin; uses Claude to triage scanner findings, review pull requests for vulnerabilities and write remediation guidance",
+ "think": [
+  {
+   "name": "adversarial-review",
+   "desc": "Examines a plan or decision as someone who wants it to fail would, hunting for the weakest link and the cheapest way in."
+  },
+  {
+   "name": "second-pair-of-eyes",
+   "desc": "Gets several separate reviewers to evaluate the same plan independently and shows you where they disagree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm about to tell engineering the scanner's 'critical' on log4j in the internal batch tool is a false positive and we can close it. i'm 80% sure. how could i be wrong",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "my remediation plan is to put a WAF rule in front of the vulnerable endpoint instead of patching this sprint. would that hold up?",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "we can buy a commercial SAST tool, keep semgrep with custom rules, or hire another AppSec person. need to pick one for next year's budget",
+   "want": [
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "I rated this IDOR as medium but the product owner says high. before I reply i want a few independent takes on severity",
+   "want": [
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "planning to force-rotate all service account keys on monday morning with no heads up, because security. thoughts?",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "should i move from appsec into cloud security engineering? austin has openings but I like the code review side. torn",
+   "want": [
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "our threat model says attackers won't bother with the admin panel since it's behind VPN. does that reasoning survive an attacker's view?",
+   "want": [
+    "adversarial-review",
+    "second-pair-of-eyes"
+   ]
+  },
+  {
+   "q": "tacos or bbq tonight",
+   "want": []
+  },
+  {
+   "q": "is it true that jwt alg none is still exploitable in some libraries?",
+   "want": []
+  },
+  {
+   "q": "what's your take on that big data breach in the news this week",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "tacos or bbq tonight",
+  "is it true that jwt alg none is still exploitable in some libraries?",
+  "what's your take on that big data breach in the news this week"
+ ]
+}

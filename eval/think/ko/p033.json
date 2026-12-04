@@ -1,0 +1,83 @@
+{
+ "who": "스타트업 CFO, 시리즈B. 투자 유치 자료와 현금흐름 모델 검토",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagine the plan has already failed twelve months out, then work backwards to list the most likely causes and early warning signs."
+  },
+  {
+   "name": "board-of-advisors",
+   "desc": "Convenes several independent expert personas (investor, operator, skeptic, customer) to react to your plan separately, then synthesizes areas of agreement and conflict."
+  },
+  {
+   "name": "트레이드오프-매트릭스",
+   "desc": "선택지를 비용, 리스크, 속도, 되돌릴 수 있는지 기준으로 표로 비교해서 결정을 돕습니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "시리즈B 라운드에서 밸류 높게 받을지 아니면 좀 낮춰서라도 좋은 리드 투자자 데려올지 계속 머리가 복잡해",
+   "want": [
+    "트레이드오프-매트릭스",
+    "board-of-advisors"
+   ]
+  },
+  {
+   "q": "현금흐름 모델에서 매출 성장률 월 12%로 가정했는데 내가 봐도 좀 공격적인 거 같아. 이게 틀리면 어디서부터 무너질까",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "투자자 입장, 우리 팀 입장, 고객 입장에서 이 가격 인상안이 어떻게 보일지 각각 듣고 싶어요",
+   "want": [
+    "board-of-advisors"
+   ]
+  },
+  {
+   "q": "번레이트 줄이려고 인원 감축을 할지 마케팅비만 줄일지... 둘 다 하기 싫은데 런웨이가 14개월이라",
+   "want": [
+    "트레이드오프-매트릭스",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "IR 덱 올리기 전에 투자자들이 제일 먼저 찌를 만한 약점이 뭘지 미리 좀 알고 싶어",
+   "want": [
+    "board-of-advisors",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "해외 법인 먼저 세울지 국내에서 더 키울지 결정을 못 하겠다. 임원진 의견도 갈려서",
+   "want": [
+    "트레이드오프-매트릭스",
+    "board-of-advisors"
+   ]
+  },
+  {
+   "q": "브릿지 투자 받고 가는 게 맞을까요? 6개월 뒤에 라운드 안 닫히면 어떡하나 싶어서 잠이 안 와요",
+   "want": [
+    "pre-mortem",
+    "트레이드오프-매트릭스"
+   ]
+  },
+  {
+   "q": "SAFE랑 convertible note 차이가 뭐였지",
+   "want": []
+  },
+  {
+   "q": "넷플릭스 뭐 볼만한 거 있어? 오늘 좀 쉬고 싶음",
+   "want": []
+  },
+  {
+   "q": "요즘 AI 스타트업 투자 열기 식었다는 얘기 진짜야?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "SAFE랑 convertible note 차이가 뭐였지",
+  "넷플릭스 뭐 볼만한 거 있어? 오늘 좀 쉬고 싶음",
+  "요즘 AI 스타트업 투자 열기 식었다는 얘기 진짜야?"
+ ]
+}

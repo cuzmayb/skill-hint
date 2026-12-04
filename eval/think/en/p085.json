@@ -1,0 +1,63 @@
+{
+ "who": "Real estate agent in Dallas; uses Claude to write listings, follow-up texts and neighbourhood guides for buyers",
+ "think": [
+  {
+   "name": "gut-check",
+   "desc": "A quick second look at a decision before you commit. Flags the weakest assumption, the likely downside and one thing to verify first."
+  },
+  {
+   "name": "pros-cons-scorecard",
+   "desc": "Lays out the options with pros and cons and scores them against what matters to you. Handy when two choices both look decent."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client wants to list at 685k, comps say 640. i think i should push back but he's a big referral source. what do i do",
+   "want": [
+    "gut-check",
+    "pros-cons-scorecard"
+   ]
+  },
+  {
+   "q": "should i join a team at keller williams or stay solo, it's been eating at me for weeks",
+   "want": [
+    "pros-cons-scorecard"
+   ]
+  },
+  {
+   "q": "about to put 3k into facebook ads for the plano listing. dumb idea?",
+   "want": [
+    "gut-check"
+   ]
+  },
+  {
+   "q": "two buyers want the same house, one cash but lower, one financed but higher. which one do i tell the seller to take",
+   "want": [
+    "pros-cons-scorecard"
+   ]
+  },
+  {
+   "q": "thinking about dropping my commission to 2% to win more listings. smart or no",
+   "want": [
+    "gut-check"
+   ]
+  },
+  {
+   "q": "i think i should quit doing saturday open houses, they never work. am i wrong?",
+   "want": [
+    "gut-check"
+   ]
+  },
+  {
+   "q": "lease a downtown office or keep working from home, help me weigh it",
+   "want": [
+    "pros-cons-scorecard"
+   ]
+  }
+ ],
+ "nothing": [
+  "blue suit or grey one for the closing tomorrow",
+  "is it true texas has no state income tax",
+  "cowboys lost again lol, what do you think is wrong with them"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "who": "퍼포먼스 마케터 4년차, 광고 대행사. 광고 소재 문구 변형과 성과 리포트 해석",
+ "think": [
+  {
+   "name": "red-team-plan",
+   "desc": "Stress-test a plan or conclusion by arguing against it. Surfaces hidden assumptions, weak evidence, and failure modes before you commit."
+  },
+  {
+   "name": "second-opinions",
+   "desc": "Spin up several independent perspectives (analyst, skeptic, domain expert) on the same question and compare where they agree and disagree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 달 ROAS 올랐다고 소재 B가 이겼다고 리포트에 쓰려는데, 내가 너무 성급한 거 아닌가 싶어",
+   "want": [
+    "red-team-plan",
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "CPA 낮은 소재랑 CTR 높은 소재 중에 뭘 더 밀어야 할지 모르겠음. 각각 장단점 따져봐줘",
+   "want": [
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "클라이언트한테 예산 20% 올리자고 제안하려는데 반박당할 만한 포인트 미리 찔러봐줘",
+   "want": [
+    "red-team-plan"
+   ]
+  },
+  {
+   "q": "A/B 테스트 3일 돌리고 끝내도 될까요? 내 판단이 맞는지 자신이 없어요",
+   "want": [
+    "red-team-plan"
+   ]
+  },
+  {
+   "q": "팀장님은 감성 카피, 나는 혜택 직설 카피가 맞다고 보는데 다른 시각에서 좀 봐줘",
+   "want": [
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "성과 하락 원인을 크리에이티브 피로도로 결론냈는데 다른 가능성 놓친 거 없을까",
+   "want": [
+    "red-team-plan",
+    "second-opinions"
+   ]
+  },
+  {
+   "q": "리타게팅 비중 늘릴지 신규 유입 늘릴지 고민이야 ㅠㅠ 어느 쪽이 나을지 여러 관점으로 보고 싶어",
+   "want": [
+    "second-opinions"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹지 제육 vs 돈까스",
+  "CTR이 원래 1% 넘으면 좋은 거 맞아?",
+  "요즘 광고 규제 뉴스 어떻게 생각해?"
+ ]
+}

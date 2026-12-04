@@ -1,0 +1,72 @@
+{
+ "who": "Patent attorney in Delhi; uses Claude for prior art summaries, claim drafting ideas and responses to examination reports",
+ "think": [
+  {
+   "name": "adversary-brief",
+   "desc": "Takes the opposing side of any draft, argument or plan and attacks it the way a hostile reviewer would. Finishes by ranking which objections are serious and which are noise."
+  },
+  {
+   "name": "panel-of-views",
+   "desc": "Runs a question past several distinct personas that answer independently, then lays out where they agree and where they split. Useful before committing to a direction."
+  }
+ ],
+ "cases": [
+  {
+   "q": "about to file my response to the examiner arguing D1 doesn't teach the 'wherein' limitation. i think its solid but can you try to tear it apart before i send it",
+   "want": [
+    "adversary-brief"
+   ]
+  },
+  {
+   "q": "client wants to file in india first and then go PCT, i'm leaning towards PCT directly. i keep flip flopping. how would a cautious partner, a cost-focused client and an aggressive litigator each see it",
+   "want": [
+    "panel-of-views"
+   ]
+  },
+  {
+   "q": "i narrowed claim 1 to get past the 3(k) objection but now i worry i've given away all the commercial value. what am i missing",
+   "want": [
+    "adversary-brief",
+    "panel-of-views"
+   ]
+  },
+  {
+   "q": "should i take on this startup client who can't pay upfront? part of me says great long term relationship, part says i'll be chasing invoices for a year",
+   "want": [
+    "panel-of-views"
+   ]
+  },
+  {
+   "q": "I told my junior to redraft the independent claims as method claims instead of apparatus. think that was the right call or did i just make more work for nothing",
+   "want": [
+    "adversary-brief"
+   ]
+  },
+  {
+   "q": "need a gut check before i tell the client their invention is probably not patentable. who would disagree with me here and why",
+   "want": [
+    "adversary-brief",
+    "panel-of-views"
+   ]
+  },
+  {
+   "q": "planning to cite only two of the three prior art references in the response because the third is weak. convince me that's a bad idea",
+   "want": [
+    "adversary-brief"
+   ]
+  },
+  {
+   "q": "is it true that the patent term in india is 20 years from the filing date",
+   "want": []
+  },
+  {
+   "q": "biryani or a sandwich for lunch today",
+   "want": []
+  },
+  {
+   "q": "saw the new Dune trailer last night, did it look good to you?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

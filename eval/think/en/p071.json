@@ -1,0 +1,68 @@
+{
+ "who": "Aspiring screenwriter in Los Angeles working a day job as a production assistant; uses Claude for beat sheets, dialogue punch-ups and coverage-style feedback",
+ "think": [
+  {
+   "name": "contrarian-read",
+   "desc": "Takes the opposite side of your plan and argues it as hard as it can, then tells you which objections actually hold up. Useful when you are too close to your own idea to see its weak spots."
+  },
+  {
+   "name": "fork-in-road",
+   "desc": "Lays out the realistic paths for a tough choice, scores each against your stated priorities, and recommends one with reasons."
+  },
+  {
+   "name": "audience-lens",
+   "desc": "Runs your idea past several distinct viewpoints, such as a skeptic, a fan and a stakeholder, and reports where they agree and disagree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "so im thinking of quitting my PA job to write full time for 6 months. savings would cover it. tell me why this is dumb",
+   "want": [
+    "contrarian-read"
+   ]
+  },
+  {
+   "q": "i have two pilot ideas, a heist comedy and a quiet family drama about my grandma. which one should i spend the next year on",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "just finished act 2 of my script where the mentor dies at the midpoint. feels predictable but i cant tell if im being paranoid. how would different kinds of readers react to it?",
+   "want": [
+    "audience-lens"
+   ]
+  },
+  {
+   "q": "a showrunner offered me an assistant spot but it means leaving the lot i know and taking a pay cut. i keep going back and forth",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "everyone in my writers group loves my ending. i dont trust that. poke at it",
+   "want": [
+    "contrarian-read",
+    "audience-lens"
+   ]
+  },
+  {
+   "q": "should i enter the big fellowship with my current draft or wait and polish for another year? what would a reader, an exec and another writer each say",
+   "want": [
+    "audience-lens",
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "plan is to cold email 50 agents next week with just a logline. convince me otherwise or tell me im right",
+   "want": [
+    "contrarian-read"
+   ]
+  }
+ ],
+ "nothing": [
+  "what should i get for lunch, tacos or a salad",
+  "did ryan murphy really create like 20 shows or is that exaggerated",
+  "thoughts on the new season of the bear? felt kinda flat to me"
+ ]
+}

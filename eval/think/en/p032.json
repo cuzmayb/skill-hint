@@ -1,0 +1,64 @@
+{
+ "who": "Financial analyst at a UK retailer; uses Claude for variance commentary, Excel formulas and board pack narratives",
+ "think": [
+  {
+   "name": "decision-matrix",
+   "desc": "Turns a choice into a weighted comparison. Lays out the options, the criteria that matter and how each option scores, so trade-offs are visible."
+  },
+  {
+   "name": "contrarian",
+   "desc": "Takes the opposite side of whatever you propose and argues it as hard as it can. Handy for finding the objection you have not heard yet."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to tell the board the margin dip was all down to the warehouse strike. it's mostly true but is that the story i should tell?",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "two ways to rebuild the forecast model: patch the current workbook or start fresh in power query. both have costs and i can't decide",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "my director wants me to cut the capex ask by 15% to get it through. i think we should hold firm. am i missing something",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "got offers from two retailers, one pays more but the other has a clear route to head of FP&A. help me think it through",
+   "want": [
+    "decision-matrix",
+    "contrarian"
+   ]
+  },
+  {
+   "q": "i'm planning to present the variance commentary as bullet points only, no narrative, because nobody reads paragraphs. thoughts?",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "should we move to rolling forecasts instead of annual budgets? finance team is split and i have to give a recommendation by friday",
+   "want": [
+    "decision-matrix",
+    "contrarian"
+   ]
+  },
+  {
+   "q": "we could outsource the month end reporting pack, keep it in house, or half and half. how do i choose",
+   "want": [
+    "decision-matrix"
+   ]
+  }
+ ],
+ "nothing": [
+  "tea or coffee this afternoon, i can't be bothered to decide",
+  "is it true XLOOKUP isn't available in Excel 2016?",
+  "what's your take on the new Bake Off host?"
+ ]
+}

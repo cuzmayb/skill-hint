@@ -1,0 +1,77 @@
+{
+ "who": "에세이 작가 40대. 초고 퇴고와 출판사 제안서 작성",
+ "think": [
+  {
+   "name": "perspective-panel",
+   "desc": "Spin up several independent reader personas (editor, skeptic, target reader) who each critique your draft or plan separately, then compare where they agree and clash."
+  },
+  {
+   "name": "weak-link-hunter",
+   "desc": "계획이나 초안에서 가장 약한 고리를 찾아 반박해 주는 비판적 검토 스킬. 확정 전에 허점을 먼저 드러내고 싶을 때 쓴다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "출판사 제안서 첫 문단을 '아버지의 부엌' 이야기로 열려고 하는데, 솔직히 너무 뻔한 시작인가 싶어서 계속 망설여져",
+   "want": [
+    "weak-link-hunter",
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "이번 에세이집 목차를 시간순으로 갈지 주제별로 갈지 모르겠어요. 편집자라면 뭐라 할지, 독자라면 뭐라 할지 각각 듣고 싶어요",
+   "want": [
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "퇴고 세 번째인데 이 챕터 통째로 빼는 게 맞을까. 아깝다는 생각이 자꾸 든다",
+   "want": [
+    "weak-link-hunter",
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "제안서에 '40대 여성 독자'를 타깃으로 적었는데 이게 너무 좁은 건 아닌지 누가 좀 반박해줘",
+   "want": [
+    "weak-link-hunter"
+   ]
+  },
+  {
+   "q": "제목 후보 셋 중에 하나 골라야 하는데 다 마음에 들고 다 마음에 안 들어요. 입장 다른 사람들이 보면 어떻게 평가할까요",
+   "want": [
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "연재를 접고 바로 책으로 묶자는 내 계획, 구멍이 어디 있을지 같이 뒤져봐 줘",
+   "want": [
+    "weak-link-hunter"
+   ]
+  },
+  {
+   "q": "투고를 대형 출판사 한 곳에 먼저 할지 여러 군데 동시에 돌릴지, 이거 내가 너무 쉽게 결론 내리는 것 같아서 불안해",
+   "want": [
+    "weak-link-hunter",
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "오늘 점심 뭐 먹지 칼국수 vs 김밥",
+   "want": []
+  },
+  {
+   "q": "요즘 베스트셀러 에세이들 다 비슷비슷한 느낌인데 너는 어떻게 생각해?",
+   "want": []
+  },
+  {
+   "q": "'않다'랑 '아니다' 띄어쓰기 규칙 맞아? 형용사 뒤에 붙여 쓰는 거 아니었나",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 칼국수 vs 김밥",
+  "요즘 베스트셀러 에세이들 다 비슷비슷한 느낌인데 너는 어떻게 생각해?",
+  "'않다'랑 '아니다' 띄어쓰기 규칙 맞아? 형용사 뒤에 붙여 쓰는 거 아니었나"
+ ]
+}

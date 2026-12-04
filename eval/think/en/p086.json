@@ -1,0 +1,63 @@
+{
+ "who": "Property manager of 60 rental flats in Glasgow; uses Claude to draft tenant letters, maintenance triage and rent review notices",
+ "think": [
+  {
+   "name": "other-side",
+   "desc": "Takes the opposing party's position and argues it as strongly as possible. Shows how your plan looks to the person on the receiving end."
+  },
+  {
+   "name": "compare-paths",
+   "desc": "Lays out the realistic paths for a decision with costs, risks and likely outcomes side by side. Then recommends one and says what would change that."
+  }
+ ],
+ "cases": [
+  {
+   "q": "going to put rents up 8% across the whole Partick block. tenants will go mad. should i",
+   "want": [
+    "other-side",
+    "compare-paths"
+   ]
+  },
+  {
+   "q": "tenant is 3 months behind. i can serve notice or set up a payment plan. ugh, which",
+   "want": [
+    "compare-paths"
+   ]
+  },
+  {
+   "q": "how would the tenant see it if i don't fix the mould until the survey is done?",
+   "want": [
+    "other-side"
+   ]
+  },
+  {
+   "q": "replace the boilers in the 12 older flats now or wait until they pack in",
+   "want": [
+    "compare-paths"
+   ]
+  },
+  {
+   "q": "i'm not renewing mr kowalski's lease and my colleague says i'm being harsh. i think i'm right but who knows",
+   "want": [
+    "other-side"
+   ]
+  },
+  {
+   "q": "thinking of dropping the maintenance contractor for a cheaper firm. what do you think",
+   "want": [
+    "compare-paths"
+   ]
+  },
+  {
+   "q": "the owner wants me to cut the service charge. i think it's unwise but how's it going to look from his end",
+   "want": [
+    "other-side"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true all landlords in scotland have to be registered?",
+  "which tea is better, tetley or pg tips",
+  "what did you make of the scottish budget news"
+ ]
+}

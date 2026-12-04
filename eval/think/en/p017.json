@@ -1,0 +1,63 @@
+{
+ "who": "Freelance graphic designer in Bristol doing branding for cafes; uses Claude for naming ideas, client emails and brief summaries",
+ "think": [
+  {
+   "name": "counterpoint",
+   "desc": "Gives you the strongest honest case against the idea you are leaning toward. Helps you see weak spots before you commit."
+  },
+  {
+   "name": "choose-wisely",
+   "desc": "Helps you pick between several alternatives by clarifying what matters most, comparing the candidates and recommending one with reasons."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm about to quote a new cafe 800 quid for a full brand identity. feels too low but i also don't want to scare them off. thoughts?",
+   "want": [
+    "choose-wisely",
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "client keeps picking the third logo option which is honestly the weakest one. am i right to push back or should i just let them",
+   "want": [
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "i've got three name ideas for the new bakery: crumb & co, the daily loaf, flour power. which to pitch first",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "thinking about niching down to cafes only and turning down other work. i love the idea but surely there's a catch",
+   "want": [
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "should i go with a muted green palette or the bold terracotta for the roastery? i like both and the owner can't decide either",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "i'm planning to drop my hourly rate entirely and only do fixed packages. i've convinced myself this is brilliant, try and talk me out of it",
+   "want": [
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "do i rent a desk at the studio in bristol or keep working from my kitchen table? money is tight",
+   "want": [
+    "choose-wisely"
+   ]
+  }
+ ],
+ "nothing": [
+  "write a polite email asking a client to chase up their overdue invoice",
+  "tea or coffee right now?",
+  "is it true that serif fonts are easier to read in print"
+ ]
+}

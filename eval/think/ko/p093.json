@@ -1,0 +1,72 @@
+{
+ "who": "작곡가 겸 프로듀서. 가사 초안, 곡 구성 아이디어, 저작권 계약 검토",
+ "think": [
+  {
+   "name": "devils-advocate",
+   "desc": "Argues the opposite side of whatever you propose, as forcefully as it can, so you hear the best counter-case before acting."
+  },
+  {
+   "name": "다각도-검토",
+   "desc": "하나의 안건을 법률, 재정, 창작, 장기 커리어 같은 서로 다른 관점에서 따로 검토해 의견을 모아 줍니다."
+  },
+  {
+   "name": "decision-matrix",
+   "desc": "Scores competing options against criteria you pick and weights, then shows which option wins and how sensitive that result is."
+  }
+ ],
+ "cases": [
+  {
+   "q": "음원 유통사에서 저작권 양도 조건으로 선급금 먼저 준다는데 솔깃하긴 해. 근데 나중에 후회할 것 같은 느낌이 있어서",
+   "want": [
+    "devils-advocate",
+    "다각도-검토"
+   ]
+  },
+  {
+   "q": "새 앨범 트랙 순서를 타이틀곡 맨 앞에 둘지 중간에 둘지 정해야 하는데 친구들 의견도 갈려요",
+   "want": [
+    "decision-matrix",
+    "다각도-검토"
+   ]
+  },
+  {
+   "q": "인디로 계속 갈지 대형 기획사 프로듀서 팀 들어갈지 3년째 고민 중임. 이제 결정해야 할 것 같은데 내가 뭘 놓치고 있는지 모르겠어",
+   "want": [
+    "decision-matrix",
+    "다각도-검토",
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "이 곡 브릿지를 통째로 걷어내고 싶은데 내가 너무 과감한 건가요? 누가 말려줬으면 좋겠어요",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "공동작곡자한테 지분 50:50 제안하려고 하는데 내가 메인 멜로디 다 썼거든. 이게 맞는 판단인지 잘 모르겠다",
+   "want": [
+    "devils-advocate",
+    "다각도-검토"
+   ]
+  },
+  {
+   "q": "스튜디오 월세 계약을 2년으로 할지 1년으로 할지. 보증금 차이도 있고 앞으로 일이 어떻게 될지 몰라서 비교해보고 싶어요",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "가사에서 사회비판적인 구절 넣으면 방송 못 탈 수도 있는데 그래도 넣는 게 아티스트답다는 생각이거든. 이거 내 고집인가?",
+   "want": [
+    "devils-advocate",
+    "다각도-검토"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 냉면 vs 칼국수 아무거나 골라줘",
+  "어제 시상식에서 대상 받은 노래 어떻게 생각해?",
+  "저작권 보호기간이 사후 70년이라는 게 맞아?"
+ ]
+}

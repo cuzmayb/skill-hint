@@ -1,0 +1,82 @@
+{
+ "who": "생명과학 박사후연구원, 유전체학. 실험 프로토콜 정리와 R/Python 분석 스크립트",
+ "think": [
+  {
+   "name": "adversarial-review",
+   "desc": "Subjects your analysis plan or conclusion to hostile review to expose weak spots, confounders and overreach."
+  },
+  {
+   "name": "decision-fork",
+   "desc": "When you're stuck between paths, lays out each branch with its consequences and helps you pick one."
+  },
+  {
+   "name": "의견-모으기",
+   "desc": "같은 질문을 서로 다른 관점의 여러 에이전트에게 따로 물어보고 결과를 비교해 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 DEG 결과로 논문 쓰려는데 배치 효과 때문에 가짜일까봐 불안해요. 어디가 취약한지 찾아줘",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "계약직 포닥 계속할지 PI 트랙 준비할지 모르겠어요",
+   "want": [
+    "decision-fork",
+    "의견-모으기"
+   ]
+  },
+  {
+   "q": "scRNA-seq 말고 bulk로 돌려도 충분하지 않을까? 내 판단이 맞는지 다른 사람 시각으로 보고 싶음",
+   "want": [
+    "의견-모으기",
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "정규화 방법을 DESeq2로 할지 edgeR로 할지 계속 갈팡질팡",
+   "want": [
+    "decision-fork"
+   ]
+  },
+  {
+   "q": "프로토콜에서 이 단계 생략해도 된다고 내가 결론낸 게 위험한 건 아닌지 반박해줘",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "다른 랩으로 옮겨서 새 프로젝트 할지 지금 랩에서 끝까지 갈지 판단이 안 서",
+   "want": [
+    "decision-fork",
+    "의견-모으기"
+   ]
+  },
+  {
+   "q": "샘플 수 n=6인데 통계적으로 의미 주장해도 될까, 심사위원이 뭐라 할지 궁금",
+   "want": [
+    "adversarial-review",
+    "의견-모으기"
+   ]
+  },
+  {
+   "q": "GATK 최신 버전에서 HaplotypeCaller 옵션 바뀐 거 맞아?",
+   "want": []
+  },
+  {
+   "q": "점심 샐러드 먹을지 샌드위치 먹을지",
+   "want": []
+  },
+  {
+   "q": "요즘 AI가 단백질 구조 예측한다는 뉴스 어때 보여?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "GATK 최신 버전에서 HaplotypeCaller 옵션 바뀐 거 맞아?",
+  "점심 샐러드 먹을지 샌드위치 먹을지",
+  "요즘 AI가 단백질 구조 예측한다는 뉴스 어때 보여?"
+ ]
+}

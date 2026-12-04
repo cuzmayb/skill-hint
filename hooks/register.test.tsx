@@ -153,6 +153,12 @@ test('wondering aloud suggests nothing, a word asking for scrutiny does', async 
   expect(await ui.find({ type: 'Button', key: 'grilling' })).toBeFalsy()
   await edit('이 계획 허점 좀 따져봐')
   expect(await ui.find({ type: 'Button', key: 'grilling' })).toBeTruthy()
+  // Doubting one's own plan, in either language, with no topic word at all.
+  for (const q of ['이대로 가도 될까', 'does this make sense?']) {
+    await edit('점심 뭐 먹을까')
+    await edit(q)
+    expect(await ui.find({ type: 'Button', key: 'grilling' })).toBeTruthy()
+  }
   await ui.unmount()
 })
 

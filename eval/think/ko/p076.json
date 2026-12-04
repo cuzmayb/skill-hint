@@ -1,0 +1,86 @@
+{
+ "who": "IT 기업 인사팀장 14년차. 평가 제도 설계, 공고문 작성, 노무 이슈 질문",
+ "think": [
+  {
+   "name": "plan-stresstest",
+   "desc": "Subjects a policy, proposal or plan to adversarial questioning and edge cases, listing the ways it could fail in practice."
+  },
+  {
+   "name": "hr-lens:cross-examine",
+   "desc": "제도나 결정을 직원, 경영진, 노무사 등 서로 다른 이해관계자 입장에서 차례로 반박해 보는 스킬."
+  },
+  {
+   "name": "stakeholder-voices",
+   "desc": "Simulates the reactions of different stakeholders to a decision so you can see who pushes back and why before you announce it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "내년 평가 제도를 상대평가에서 절대평가로 바꾸려는데 팀장들이 반발할 것 같아서 걱정이에요",
+   "want": [
+    "stakeholder-voices",
+    "hr-lens:cross-examine",
+    "plan-stresstest"
+   ]
+  },
+  {
+   "q": "공고문에 '신입 가능'을 넣을지 말지가 계속 맘에 걸려. 지원자는 어떻게 받아들일까",
+   "want": [
+    "stakeholder-voices"
+   ]
+  },
+  {
+   "q": "재택 주 2회에서 주 3회로 늘리자는 안, 제가 놓친 구멍이 있는지 제대로 찔러봐 주세요",
+   "want": [
+    "plan-stresstest",
+    "hr-lens:cross-examine"
+   ]
+  },
+  {
+   "q": "저성과자 면담 프로세스를 새로 짜봤는데 노무적으로 문제 될 소지를 누가 반대 입장에서 따져줬으면 해",
+   "want": [
+    "hr-lens:cross-examine",
+    "plan-stresstest"
+   ]
+  },
+  {
+   "q": "보상 체계를 연봉 중심으로 갈지 성과급 비중을 늘릴지 두 안 사이에서 못 고르겠어요",
+   "want": [
+    "plan-stresstest",
+    "stakeholder-voices"
+   ]
+  },
+  {
+   "q": "대표님이 승진 기준을 근속연수로 하자는데 내 느낌엔 별로야. 내가 틀렸을 가능성도 보고 싶고",
+   "want": [
+    "hr-lens:cross-examine",
+    "stakeholder-voices",
+    "plan-stresstest"
+   ]
+  },
+  {
+   "q": "수습 기간 연장 제도 도입하는 거 시기가 이른가? 직원 입장, 회사 입장 다 따져봐줘",
+   "want": [
+    "stakeholder-voices",
+    "hr-lens:cross-examine"
+   ]
+  },
+  {
+   "q": "내일 팀 회식 장소 고깃집 괜찮을까",
+   "want": []
+  },
+  {
+   "q": "요즘 주 4일제 도입한 회사 늘었다는데 이거 어떻게 생각해?",
+   "want": []
+  },
+  {
+   "q": "연차 미사용 수당은 퇴직 시에도 지급해야 하는 게 맞나요?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "내일 팀 회식 장소 고깃집 괜찮을까",
+  "요즘 주 4일제 도입한 회사 늘었다는데 이거 어떻게 생각해?",
+  "연차 미사용 수당은 퇴직 시에도 지급해야 하는 게 맞나요?"
+ ]
+}

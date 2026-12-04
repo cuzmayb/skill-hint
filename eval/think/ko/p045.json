@@ -1,0 +1,81 @@
+{
+ "who": "물리치료사 재활병원 7년차. 운동 처방 설명자료와 보험 청구 문서 작성",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "Lists the hidden assumptions behind your plan and tests each one for weakness."
+  },
+  {
+   "name": "tradeoff-table",
+   "desc": "Helps you choose between competing options by building a clear comparison of costs, benefits and risks."
+  },
+  {
+   "name": "반대편-의견",
+   "desc": "내 결정에 일부러 반대하는 입장에서 이야기해 주고, 그 반론이 얼마나 타당한지 같이 따져 봅니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 환자 운동 처방 프로그램이 너무 빡센 거 같기도 하고 아닌 것 같기도 해서 확신이 없어요",
+   "want": [
+    "assumption-audit",
+    "반대편-의견"
+   ]
+  },
+  {
+   "q": "센터 이직할지 지금 재활병원 계속 다닐지 고민이야",
+   "want": [
+    "tradeoff-table",
+    "반대편-의견"
+   ]
+  },
+  {
+   "q": "보험 청구할 때 이 항목 삭감 안 당한다고 내가 믿고 있는 근거가 약한가? 점검 부탁",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "도수치료 쪽으로 전문성 키울지 신경계 재활 쪽으로 갈지 정해야 하는데 뭐가 더 나을까요",
+   "want": [
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "환자한테 설명자료 이렇게 쉽게 써도 되는지, 누가 딴지 걸어주면 좋겠네",
+   "want": [
+    "반대편-의견"
+   ]
+  },
+  {
+   "q": "어깨 회전근개 수술 후 재활 프로토콜 내가 순서를 이렇게 짠 게 맞을까. 숨은 전제가 뭔지 보고 싶음",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "대학원 진학할지 그냥 현장에서 경력 쌓을지 헷갈린다",
+   "want": [
+    "tradeoff-table",
+    "반대편-의견"
+   ]
+  },
+  {
+   "q": "무릎 인공관절 수술 후 몇 주부터 걷기 가능해?",
+   "want": []
+  },
+  {
+   "q": "오늘 퇴근길에 뭐 들으며 갈까",
+   "want": []
+  },
+  {
+   "q": "어제 그 야구 경기 결과 어떻게 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "무릎 인공관절 수술 후 몇 주부터 걷기 가능해?",
+  "오늘 퇴근길에 뭐 들으며 갈까",
+  "어제 그 야구 경기 결과 어떻게 생각해?"
+ ]
+}

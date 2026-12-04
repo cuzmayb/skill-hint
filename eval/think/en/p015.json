@@ -1,0 +1,65 @@
+{
+ "who": "WordPress and PHP agency developer in Cape Town; uses Claude to fix plugin conflicts, write WooCommerce snippets and explain issues to clients",
+ "think": [
+  {
+   "name": "sanity-check-plan",
+   "desc": "Reviews a plan before you act on it. Asks what could go wrong, what you have not considered and whether a simpler path exists."
+  },
+  {
+   "name": "other-side",
+   "desc": "Argues the opposite of whatever position you hold, as strongly as it honestly can. Helps you find out whether your view survives a serious opponent."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client wants us to move their 40k product woocommerce store to a new host this weekend. i think we can do it in one go but my gut is uneasy",
+   "want": [
+    "sanity-check-plan"
+   ]
+  },
+  {
+   "q": "i believe we should stop supporting php 7.4 sites entirely. my boss disagrees. what would he say to my face",
+   "want": [
+    "other-side"
+   ]
+  },
+  {
+   "q": "im going to tell the client the slow checkout is caused by their cheap hosting and not our plugin. am i sure about that? i'd rather someone argue against me first",
+   "want": [
+    "other-side",
+    "sanity-check-plan"
+   ]
+  },
+  {
+   "q": "plan is: update all 25 plugins on the live site tonight, test tomorrow. thoughts?",
+   "want": [
+    "sanity-check-plan"
+   ]
+  },
+  {
+   "q": "thinking of building our own booking plugin instead of paying for the premium one. i think it'll save money long term but im the only dev so",
+   "want": [
+    "sanity-check-plan",
+    "other-side"
+   ]
+  },
+  {
+   "q": "i keep saying we should charge clients monthly maintenance retainers rather than hourly. convince me im wrong",
+   "want": [
+    "other-side"
+   ]
+  },
+  {
+   "q": "we're about to switch the agency to a headless wordpress + next setup for every new client. smart or am i getting carried away?",
+   "want": [
+    "sanity-check-plan",
+    "other-side"
+   ]
+  }
+ ],
+ "nothing": [
+  "how do i add a custom field to the woocommerce checkout page",
+  "braai tonight or just order pizza, my fridge is empty",
+  "is it true that wordpress powers like 40% of the web"
+ ]
+}

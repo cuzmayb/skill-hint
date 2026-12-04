@@ -1,0 +1,63 @@
+{
+ "who": "Architect at a mid-size practice in Vancouver; uses Claude to summarise building codes, write design statements and planning submissions",
+ "think": [
+  {
+   "name": "crit-session",
+   "desc": "Plays a tough design critic who challenges your concept and the reasoning behind it. Asks the uncomfortable questions a jury or senior partner would."
+  },
+  {
+   "name": "perspectives",
+   "desc": "Looks at a problem through several distinct viewpoints, such as client, neighbour, regulator and builder. Reports what each would say and where they conflict."
+  }
+ ],
+ "cases": [
+  {
+   "q": "the design statement says the courtyard 'activates the street' but honestly i'm not sure it does. tear it apart",
+   "want": [
+    "crit-session"
+   ]
+  },
+  {
+   "q": "planning submission goes in friday. how will the neighbours on the north side react to the massing?",
+   "want": [
+    "perspectives"
+   ]
+  },
+  {
+   "q": "client wants a flat roof, i want a pitched one for the rain and snow load. am i being precious about it?",
+   "want": [
+    "crit-session",
+    "perspectives"
+   ]
+  },
+  {
+   "q": "wood frame or concrete podium for the 5 storey. both could work and i keep flipping. help me think it through",
+   "want": [
+    "perspectives"
+   ]
+  },
+  {
+   "q": "thinking about leaving the practice to go solo. everyone around me says it's crazy",
+   "want": [
+    "perspectives"
+   ]
+  },
+  {
+   "q": "i've stared at this egress scheme so long i can't see it anymore. is there a flaw?",
+   "want": [
+    "crit-session"
+   ]
+  },
+  {
+   "q": "my partner wants to bid on the school competition. i think we're overstretched. what would the case be on each side",
+   "want": [
+    "perspectives"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the minimum ceiling height for habitable rooms in the BC building code?",
+  "helvetica or something else for the cover page, just pick one lol",
+  "is that new documentary on gehry worth watching?"
+ ]
+}

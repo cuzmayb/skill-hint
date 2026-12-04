@@ -1,0 +1,74 @@
+{
+ "who": "Archaeologist at a UK commercial unit; uses Claude to write site reports, clean up context sheets data and draft planning documents",
+ "think": [
+  {
+   "name": "hole-finder",
+   "desc": "Reviews a proposal or plan for gaps, unstated assumptions and ways it could fail, and lists the questions someone hostile would ask."
+  },
+  {
+   "name": "options-ranker",
+   "desc": "Takes a handful of alternatives and ranks them against criteria you choose, explaining the ranking and the main sensitivity."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I'm going to recommend a watching brief only on the pipeline route instead of trial trenching. client will love it but is it defensible?",
+   "want": [
+    "hole-finder"
+   ]
+  },
+  {
+   "q": "We can either do open area excavation on the whole footprint or targeted strip-map-sample on the ditch. Budget is tight. Help me pick",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "the county archaeologist is going to read my WSI. what would she pick at",
+   "want": [
+    "hole-finder"
+   ]
+  },
+  {
+   "q": "i'm thinking of dating the roundhouse to the middle iron age based on three sherds. sounds thin to me, am i overreaching",
+   "want": [
+    "hole-finder"
+   ]
+  },
+  {
+   "q": "radiocarbon vs OSL vs relying on the pottery for this site, which should we spend on? limited budget",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "Should I leave the commercial unit and go for a PhD or stay? Pay is poor in both but in different ways, and I can't decide.",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "my site report phasing says the pits are earlier than the enclosure but the section drawing is a bit ambiguous. is my interpretation going to hold up?",
+   "want": [
+    "hole-finder"
+   ]
+  },
+  {
+   "q": "what's the usual abbreviation for context numbers in square brackets vs parentheses",
+   "want": []
+  },
+  {
+   "q": "is it true that Stonehenge bluestones came from Wales",
+   "want": []
+  },
+  {
+   "q": "pizza or curry for the team after the dig",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the usual abbreviation for context numbers in square brackets vs parentheses",
+  "is it true that Stonehenge bluestones came from Wales",
+  "pizza or curry for the team after the dig"
+ ]
+}

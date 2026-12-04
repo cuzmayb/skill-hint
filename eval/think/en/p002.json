@@ -1,0 +1,75 @@
+{
+ "who": "Freelance React/TypeScript front-end developer in Manchester, UK; uses Claude to scaffold components, debug CSS and write client estimates",
+ "think": [
+  {
+   "name": "opposing-counsel",
+   "desc": "Argues the other side of whatever you propose, as hard as a sharp opponent would. Good for stress-testing pitches, quotes and decisions before they reach a client."
+  },
+  {
+   "name": "fork-in-the-road",
+   "desc": "Helps you choose between two or more paths by clarifying your goals, the cost of each, and how reversible each choice is."
+  }
+ ],
+ "cases": [
+  {
+   "q": "im about to tell a client their whole app should move from CRA to Next. i think it's right but i'd like someone to try and talk me out of it",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "do i take the 6 month contract at a bank (steady, boring) or keep doing my own small client jobs? i honestly can't tell which is smarter",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "I quoted £4,800 for a dashboard rebuild. the client will say it's too much, what would their strongest objections be?",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "redux toolkit, zustand or just context for this app. team of two, will grow maybe. torn",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "thinking of dropping tailwind from my starter template and going back to css modules. convince me I'm wrong",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "should i raise my day rate to £450 next year? worried i'll lose my two best clients but also i'm underpaid",
+   "want": [
+    "fork-in-the-road",
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "I'm planning to rebuild my portfolio site from scratch in Astro over the weekend instead of finishing the client work. this is fine right?",
+   "want": [
+    "opposing-counsel"
+   ]
+  },
+  {
+   "q": "what should i watch tonight, something light",
+   "want": []
+  },
+  {
+   "q": "does flex gap work in safari 14 or not?",
+   "want": []
+  },
+  {
+   "q": "what did you think of the new Peaky Blinders film, worth the hype?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what should i watch tonight, something light",
+  "does flex gap work in safari 14 or not?",
+  "what did you think of the new Peaky Blinders film, worth the hype?"
+ ]
+}

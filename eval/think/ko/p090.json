@@ -1,0 +1,63 @@
+{
+ "who": "미용실 원장 50대. 예약 안내 문자, 리뷰 답글, 직원 근무표",
+ "think": [
+  {
+   "name": "reality-check-buddy",
+   "desc": "A blunt-but-friendly sanity check. Tells you if your plan holds up in everyday practice and names the one thing most likely to go wrong."
+  },
+  {
+   "name": "many-hats",
+   "desc": "한 가지 고민을 손님, 직원, 가게 주인 등 여러 모자를 바꿔 쓰며 각각의 시각으로 정리해준다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "노쇼 방지로 예약금 받으려는데 단골들이 싫어하지 않을까요. 내가 너무 앞서가는 건가",
+   "want": [
+    "reality-check-buddy",
+    "many-hats"
+   ]
+  },
+  {
+   "q": "직원 근무표를 주 5일 고정으로 바꿀까 하는데 직원들 입장에서 어떨지 모르겠네",
+   "want": [
+    "many-hats"
+   ]
+  },
+  {
+   "q": "가격 인상하고 싶은데 손님 떠날까봐 몇 달째 못 하고 있음. 이게 현실적으로 맞는 판단인지 좀",
+   "want": [
+    "reality-check-buddy"
+   ]
+  },
+  {
+   "q": "부정적인 리뷰에 답글 달 때 변명처럼 보일까봐 걱정이야. 손님이 읽으면 어떨지",
+   "want": [
+    "many-hats"
+   ]
+  },
+  {
+   "q": "원장 직접 시술 줄이고 경영만 할까 생각 중인데 현실성 있어?",
+   "want": [
+    "reality-check-buddy"
+   ]
+  },
+  {
+   "q": "신입 디자이너 한 명 키울까 경력자 뽑을까. 각자 입장이 달라서 복잡하네",
+   "want": [
+    "many-hats"
+   ]
+  },
+  {
+   "q": "50 넘어서 매장 확장하는 거 무리수일까요. 솔직하게 말해줘요",
+   "want": [
+    "reality-check-buddy"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 저녁 뭐 해먹지 된장찌개 끓일까",
+  "펌 하고 나서 3일 동안 머리 못 감는다는 거 진짜예요?",
+  "요즘 미용 업계 뉴스 보면 어떻게 생각해?"
+ ]
+}

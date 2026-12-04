@@ -1,0 +1,82 @@
+{
+ "who": "사회학 교수 50대. 질적 연구 코딩 보조와 논문 심사 의견서 초안",
+ "think": [
+  {
+   "name": "critical-friend",
+   "desc": "Acts as a candid colleague who questions your reasoning and flags blind spots without sugarcoating."
+  },
+  {
+   "name": "viewpoint-roundtable",
+   "desc": "Gathers independent viewpoints on a question, each from a distinct stance, and summarizes the disagreements."
+  },
+  {
+   "name": "선택-비교",
+   "desc": "갈림길에 선 결정을 기준별로 나눠 비교하고, 각 선택지의 위험을 짚어 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "인터뷰 코딩하면서 내가 '불안정 노동'이라는 범주로 너무 몰아가는 건 아닌지 의심이 들어요",
+   "want": [
+    "critical-friend"
+   ]
+  },
+  {
+   "q": "이 논문 심사에서 major revision 줄지 reject 줄지 아직도 망설여짐",
+   "want": [
+    "선택-비교",
+    "viewpoint-roundtable"
+   ]
+  },
+  {
+   "q": "내 심사 의견서 어조가 너무 세다 싶기도 하고 약하다 싶기도 한데, 저자나 편집자 입장에선 어떻게 읽힐지",
+   "want": [
+    "viewpoint-roundtable",
+    "critical-friend"
+   ]
+  },
+  {
+   "q": "연구년을 해외로 갈지 국내에서 보낼지 결정을 못하겠네",
+   "want": [
+    "선택-비교"
+   ]
+  },
+  {
+   "q": "새 연구 주제로 이주민 세대 갈등을 잡으려는데 내가 놓치고 있는 약점 좀 지적해줘",
+   "want": [
+    "critical-friend"
+   ]
+  },
+  {
+   "q": "학부 수업을 대면으로 유지할지 하이브리드로 바꿀지 학생, 동료, 학과장 시각으로 각각 궁금해",
+   "want": [
+    "viewpoint-roundtable",
+    "선택-비교"
+   ]
+  },
+  {
+   "q": "혼합방법 쓸지 순수 질적으로 갈지, 심사자가 뭐라 할지 모르겠음",
+   "want": [
+    "선택-비교",
+    "critical-friend"
+   ]
+  },
+  {
+   "q": "부르디외가 문화자본 개념 언제 처음 낸 거였지?",
+   "want": []
+  },
+  {
+   "q": "저녁에 비빔국수 해먹을까 칼국수 사먹을까",
+   "want": []
+  },
+  {
+   "q": "이번 주 화제인 저출생 대책 발표 어떻게 보세요?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "부르디외가 문화자본 개념 언제 처음 낸 거였지?",
+  "저녁에 비빔국수 해먹을까 칼국수 사먹을까",
+  "이번 주 화제인 저출생 대책 발표 어떻게 보세요?"
+ ]
+}

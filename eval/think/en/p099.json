@@ -1,0 +1,73 @@
+{
+ "who": "Homeschooling mother of three in Perth; uses Claude to plan units, create worksheets and manage the family budget",
+ "think": [
+  {
+   "name": "fork-in-road",
+   "desc": "Helps you choose between two or more paths by exploring what each would look like in practice, including the downsides you might skip over."
+  },
+  {
+   "name": "skeptic-in-residence",
+   "desc": "A resident doubter that questions your assumptions and plans, offering the pushback you would otherwise not get."
+  }
+ ],
+ "cases": [
+  {
+   "q": "thinking of switching all three kids to a structured online curriculum next year instead of making my own units. i'm tired but is that a mistake",
+   "want": [
+    "fork-in-road",
+    "skeptic-in-residence"
+   ]
+  },
+  {
+   "q": "i plan to cut our grocery budget by a third by going vegetarian midweek. will my husband and kids actually go along, what could go wrong",
+   "want": [
+    "skeptic-in-residence"
+   ]
+  },
+  {
+   "q": "private school for the eldest at 12 or keep homeschooling through high school. i keep flip flopping",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "i'm convinced a unit study on ancient egypt for all ages is the best plan for term 2. poke at it",
+   "want": [
+    "skeptic-in-residence"
+   ]
+  },
+  {
+   "q": "should we move to a cheaper suburb to afford a bigger house or stay near the co-op? help me see how each plays out",
+   "want": [
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "my sister says homeschool kids miss out on socialising. i don't want to believe her but maybe i should weigh it",
+   "want": [
+    "skeptic-in-residence",
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "i'm going to put 5k into a new piano for the middle one who is only a little interested. smart or silly",
+   "want": [
+    "skeptic-in-residence",
+    "fork-in-road"
+   ]
+  },
+  {
+   "q": "is it true that wa requires homeschoolers to register",
+   "want": []
+  },
+  {
+   "q": "pasta or stir fry tonight",
+   "want": []
+  },
+  {
+   "q": "what did you think of that new family movie everyone's talking about",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

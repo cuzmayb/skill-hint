@@ -1,0 +1,63 @@
+{
+ "who": "일간지 사회부 기자 5년차. 보도자료 요약, 취재 질문 준비, 기사 리드 다듬기",
+ "think": [
+  {
+   "name": "angle-stress-test",
+   "desc": "Challenges a story angle the way a skeptical editor would: what is the counter-narrative, what evidence is thin, what could be misread."
+  },
+  {
+   "name": "roundtable-sim",
+   "desc": "Simulates how several stakeholders (each with their own interests) would react to the same claim or story, side by side."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 기사 리드를 '정부가 숨겼다'로 가려는데 근거가 그만큼 되나? 데스크가 물으면 뭐라 할지 몰라서",
+   "want": [
+    "angle-stress-test"
+   ]
+  },
+  {
+   "q": "이번 건 피해자 쪽, 업체 쪽, 지자체 쪽 입장에서 각각 어떻게 읽힐지 보고 싶음",
+   "want": [
+    "roundtable-sim"
+   ]
+  },
+  {
+   "q": "취재원 한 명 말만 믿고 쓰는 건데 불안하다. 구멍 있으면 알려줘",
+   "want": [
+    "angle-stress-test"
+   ]
+  },
+  {
+   "q": "기획 아이템 반론 좀 부탁. 이거 독자가 왜 읽냐고 물으면 할 말이 없을 것 같아",
+   "want": [
+    "angle-stress-test"
+   ]
+  },
+  {
+   "q": "법안 관련 기사 쓰는데 여야, 업계, 시민단체 반응을 따로따로 시뮬레이션 해줘",
+   "want": [
+    "roundtable-sim"
+   ]
+  },
+  {
+   "q": "내 취재 방향이 한쪽으로 쏠린 건 아닌지 점검 좀. 다른 시각이 필요함",
+   "want": [
+    "roundtable-sim",
+    "angle-stress-test"
+   ]
+  },
+  {
+   "q": "이 제목 오해 소지 있나요? 비판할 만한 거 다 말해주세요",
+   "want": [
+    "angle-stress-test"
+   ]
+  }
+ ],
+ "nothing": [
+  "퇴근하고 맥주 한 잔 할까 말까 ㅋㅋ",
+  "요즘 나온 기자 나오는 드라마 어때? 너는 재밌게 봤어?",
+  "명예훼손은 사실을 말해도 성립하는 게 맞나요?"
+ ]
+}

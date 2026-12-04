@@ -1,0 +1,63 @@
+{
+ "who": "스마트스토어 운영자 20대. 상품 상세 페이지 문구와 고객 문의 답변",
+ "think": [
+  {
+   "name": "contrarian-voice",
+   "desc": "Plays the skeptic. Pushes back on your idea and points out what you may be fooling yourself about, without being rude."
+  },
+  {
+   "name": "options-ranker",
+   "desc": "Takes a short list of choices, asks what matters to you, and ranks them with a one-line reason each."
+  }
+ ],
+ "cases": [
+  {
+   "q": "쿠폰 걸고 최저가로 밀면 무조건 팔릴 거라고 생각하는데 내가 틀렸을까?",
+   "want": [
+    "contrarian-voice"
+   ]
+  },
+  {
+   "q": "상세페이지 A안은 감성, B안은 스펙 위주. 하나만 골라야 하는데 정리 좀",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "다음 달 신상품 3개 중에 뭐부터 올릴지 모르겠어요",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "광고비 월 100 쓰는 중인데 이게 맞는 건지 의심스러워. 반박해줘",
+   "want": [
+    "contrarian-voice"
+   ]
+  },
+  {
+   "q": "스마트스토어 말고 쿠팡도 입점할까? 지금도 벅찬데",
+   "want": [
+    "options-ranker",
+    "contrarian-voice"
+   ]
+  },
+  {
+   "q": "클레임 많은 고객한테 환불 해주는 게 나은지 버티는 게 나은지 판단이 안 서",
+   "want": [
+    "options-ranker"
+   ]
+  },
+  {
+   "q": "내가 너무 낙관적인 거 같아서 걱정임. 이 사업 접어야 하나 싶기도 하고 누가 쓴소리 좀",
+   "want": [
+    "contrarian-voice"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 편의점 도시락 먹을까 라면 먹을까",
+  "스마트스토어 수수료가 카테고리마다 다른 거 맞아?",
+  "요즘 숏폼 쇼핑 뉴스 많던데 넌 어떻게 생각함"
+ ]
+}

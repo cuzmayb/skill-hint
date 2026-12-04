@@ -1,0 +1,63 @@
+{
+ "who": "특수교사 6년차. 개별화교육계획(IEP) 문서 작성과 활동 자료 만들기",
+ "think": [
+  {
+   "name": "red-team-my-plan",
+   "desc": "Plays devil's advocate against your current plan. Surfaces hidden assumptions, risks and objections before you commit."
+  },
+  {
+   "name": "perspectives-panel",
+   "desc": "Runs several independent viewpoints (skeptic, optimist, pragmatist, affected party) on the same question and shows where they disagree."
+  }
+ ],
+ "cases": [
+  {
+   "q": "다음 주 상담에서 학부모한테 통합학급 시간 늘리자고 제안하려는데 내가 놓친 위험이 없을까? 반대쪽에서 한번 봐줘",
+   "want": [
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "이번 학기 IEP 목표를 읽기 중심으로 갈지 사회성 중심으로 갈지 계속 왔다갔다함.. 둘 다 일리가 있어서",
+   "want": [
+    "perspectives-panel"
+   ]
+  },
+  {
+   "q": "담임선생님은 일반학급 참여 늘리자는데 저는 좀 불안해요. 학부모, 담임, 아이 입장에서 각각 어떻게 볼지 궁금해요",
+   "want": [
+    "perspectives-panel"
+   ]
+  },
+  {
+   "q": "활동 자료를 전부 사진카드로 바꾸려고 하는데 내가 너무 낙관적인 거 아닐까요",
+   "want": [
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "내 계획 좀 부숴줘. 보조인력 없이 소그룹 수업 돌리는 거",
+   "want": [
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "민수 전환교육 계획 확정하기 전에 다른 시각 좀 듣고 싶어요. 나만 보면 한쪽으로 치우칠까봐",
+   "want": [
+    "perspectives-panel",
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "근데 이 방식이 진짜 맞는지 모르겠어. 6년 했는데도 확신이 없네 ㅠ",
+   "want": [
+    "red-team-my-plan"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심에 김밥 먹을까 샌드위치 먹을까",
+  "요즘 특수교사 처우 개선 얘기 나오던데 너는 어떻게 생각해?",
+  "IEP는 법적으로 매 학기 작성해야 하는 거 맞아?"
+ ]
+}

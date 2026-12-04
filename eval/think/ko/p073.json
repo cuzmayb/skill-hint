@@ -1,0 +1,77 @@
+{
+ "who": "영한 출판번역가 15년차. 번역 초벌 비교와 용어 통일 표 작성",
+ "think": [
+  {
+   "name": "options-matrix",
+   "desc": "Lays out competing options side by side, scores them against criteria you choose, and shows which one wins and why."
+  },
+  {
+   "name": "blind-spot-check",
+   "desc": "내가 놓치고 있는 전제나 사각지대를 짚어주는 점검 스킬. 이미 정했다고 느낄 때 다시 한번 의심해 보게 한다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "'agency'를 '주체성'으로 쭉 가야 할지 '행위 능력'으로 바꿀지 두 달째 고민 중. 한쪽으로 못 박기 전에 비교해 보고 싶어요",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "초벌 두 버전이 있는데 A는 원문에 충실하고 B는 읽히긴 하는데 좀 의역이에요. 어느 쪽으로 밀어야 할지 기준부터 세워줘",
+   "want": [
+    "options-matrix",
+    "blind-spot-check"
+   ]
+  },
+  {
+   "q": "용어 통일표를 책 끝에 부록으로 넣겠다는 내 생각, 혹시 내가 못 보는 문제가 있을까?",
+   "want": [
+    "blind-spot-check"
+   ]
+  },
+  {
+   "q": "이번 출판사가 제시한 번역료 조건이 괜찮은 건지 감이 안 와요. 지난번 두 곳이랑 같이 놓고 따져주세요",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "저자 문체가 너무 장황해서 문장을 쪼개고 있는데 이거 번역가가 해도 되는 선인지 모르겠어",
+   "want": [
+    "blind-spot-check"
+   ]
+  },
+  {
+   "q": "마감이 3주인데 이 책 맡으면 다른 건 다 거절해야 해서... 하는 게 맞을까요 말아야 할까요",
+   "want": [
+    "options-matrix",
+    "blind-spot-check"
+   ]
+  },
+  {
+   "q": "각주를 본문에 풀어 쓸지 그대로 각주로 둘지 정했는데, 내가 뭘 놓쳤나 싶어서 한번 봐줘",
+   "want": [
+    "blind-spot-check",
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "저녁에 뭐 입고 나갈까 검정 니트 vs 회색 셔츠",
+   "want": []
+  },
+  {
+   "q": "요즘 AI 번역 때문에 번역가 일 사라진다는 얘기 나오는데 넌 어떻게 생각해?",
+   "want": []
+  },
+  {
+   "q": "'콘텐츠'랑 '컨텐츠' 중에 표준어가 뭐였지?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "저녁에 뭐 입고 나갈까 검정 니트 vs 회색 셔츠",
+  "요즘 AI 번역 때문에 번역가 일 사라진다는 얘기 나오는데 넌 어떻게 생각해?",
+  "'콘텐츠'랑 '컨텐츠' 중에 표준어가 뭐였지?"
+ ]
+}

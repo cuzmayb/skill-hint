@@ -1,0 +1,84 @@
+{
+ "who": "모의해킹 전문가, 보안 컨설팅 회사 7년차. 취약점 보고서 초안과 코드 감사",
+ "think": [
+  {
+   "name": "adversary-view",
+   "desc": "Looks at your finding or plan from the opponent's or a skeptical reader's side to reveal weak evidence and overlooked angles."
+  },
+  {
+   "name": "의사결정-저울",
+   "desc": "여러 선택지의 이득과 위험을 저울질해서 어떤 걸 택할지 정리해 줍니다."
+  },
+  {
+   "name": "panel-review",
+   "desc": "Collects independent opinions from multiple reviewer personas and synthesizes consensus and dissent."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 취약점 심각도를 High로 줬는데 고객사가 Medium이라고 반박할 것 같아. 어디서 공격받을지 미리 알고 싶다",
+   "want": [
+    "adversary-view",
+    "panel-review"
+   ]
+  },
+  {
+   "q": "보고서 초안 결론이 너무 단정적인가 싶어서 불안합니다. 읽는 사람 입장에서 봐줄래요?",
+   "want": [
+    "adversary-view",
+    "panel-review"
+   ]
+  },
+  {
+   "q": "이번 프로젝트에서 자동화 스캐너 위주로 갈지 수동 점검 위주로 갈지 결정을 못 하겠어요",
+   "want": [
+    "의사결정-저울"
+   ]
+  },
+  {
+   "q": "코드 감사하다가 이게 진짜 익스플로잇 가능한 건지 내가 과대평가한 건 아닌지 모르겠음. 다른 시각들 좀",
+   "want": [
+    "panel-review",
+    "adversary-view"
+   ]
+  },
+  {
+   "q": "컨설팅 회사 계속 다닐지 인하우스 보안팀으로 갈지 마음이 반반이야",
+   "want": [
+    "의사결정-저울",
+    "panel-review"
+   ]
+  },
+  {
+   "q": "이 PoC를 고객한테 시연까지 할지 그냥 보고서에만 적을지 애매하네요",
+   "want": [
+    "의사결정-저울",
+    "adversary-view"
+   ]
+  },
+  {
+   "q": "재현 안 되는 취약점을 보고서에 넣어도 되는지 내 판단이 맞는지 확인받고 싶어",
+   "want": [
+    "adversary-view",
+    "panel-review"
+   ]
+  },
+  {
+   "q": "CVE-2021-44228이 Log4Shell 맞지?",
+   "want": []
+  },
+  {
+   "q": "저녁에 뭐 해먹지 파스타 vs 볶음밥",
+   "want": []
+  },
+  {
+   "q": "최근 대형 해킹 사고 뉴스 보셨어요? 어떻게 생각하세요",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "CVE-2021-44228이 Log4Shell 맞지?",
+  "저녁에 뭐 해먹지 파스타 vs 볶음밥",
+  "최근 대형 해킹 사고 뉴스 보셨어요? 어떻게 생각하세요"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "who": "Technical writer at a cloud company in Seattle; uses Claude to turn engineer notes into docs and to check docs against a style guide",
+ "think": [
+  {
+   "name": "scrutinize",
+   "desc": "Interrogates a proposal, naming its riskiest assumptions and the questions a skeptical reviewer would ask."
+  },
+  {
+   "name": "deliberate:multi-view",
+   "desc": "Runs several independent agents with different roles on the same question and merges their verdicts into one summary with the disagreements kept visible."
+  }
+ ],
+ "cases": [
+  {
+   "q": "proposing we move the whole docs site from Confluence to a docs-as-code setup in Git. my manager is lukewarm. what are the holes in my pitch",
+   "want": [
+    "scrutinize"
+   ]
+  },
+  {
+   "q": "should I rewrite the API reference from scratch or patch the existing one? I've flipped three times",
+   "want": [
+    "deliberate:multi-view"
+   ]
+  },
+  {
+   "q": "i'm about to tell engineering that they must review every doc PR before merge. I think it's fine",
+   "want": [
+    "scrutinize"
+   ]
+  },
+  {
+   "q": "how would an engineer, a support lead and a new customer each judge this restructure of the getting-started guide",
+   "want": [
+    "deliberate:multi-view"
+   ]
+  },
+  {
+   "q": "I think we should drop the tutorials and keep just reference docs. I'm pretty convinced",
+   "want": [
+    "scrutinize"
+   ]
+  },
+  {
+   "q": "got an offer from a startup for more money but less stability, vs staying here. want several takes on it",
+   "want": [
+    "deliberate:multi-view"
+   ]
+  },
+  {
+   "q": "planning to automate our release notes with an LLM and skip human review. thoughts on where it breaks",
+   "want": [
+    "scrutinize"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's a good rainy day activity in Seattle",
+  "is it true that the Oxford comma is required in Chicago style?",
+  "did you like Severance season 2?"
+ ]
+}

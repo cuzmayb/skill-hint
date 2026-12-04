@@ -1,0 +1,63 @@
+{
+ "who": "부동산 투자자 40대 직장인. 등기부등본 읽기와 수익률 계산",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Assume the investment failed a year from now and explain why. Surfaces the likeliest causes of failure before you buy."
+  },
+  {
+   "name": "bull-bear-debate",
+   "desc": "Two opposing agents argue for and against a decision, then a neutral judge summarizes who made the stronger case."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 오피스텔 사려고 하는데 등기부 보니 근저당이 좀 있어서 찝찝하다. 1년 뒤에 망했다면 왜 그랬을지 말해봐",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "상가 하나 살까 말까, 아내는 반대고 난 사고 싶음. 양쪽 입장에서 싸워봐줘",
+   "want": [
+    "bull-bear-debate"
+   ]
+  },
+  {
+   "q": "수익률 5.8% 나오는데 공실 두 달만 나도 의미 없어질 것 같아서 걱정이에요",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "대출 레버리지 크게 쓰고 들어가는 게 맞나 보수적으로 가는 게 맞나",
+   "want": [
+    "bull-bear-debate"
+   ]
+  },
+  {
+   "q": "지금 매도해서 갈아탈지 계속 들고 있을지 결정이 안 돼",
+   "want": [
+    "bull-bear-debate",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "계약금 넣기 전날인데 내가 너무 낙관하는 건 아닌지 누가 좀 말려줬으면",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "경매로 갈지 일반 매매로 갈지 양쪽 논리 다 들어보고 싶어",
+   "want": [
+    "bull-bear-debate"
+   ]
+  }
+ ],
+ "nothing": [
+  "퇴근길에 치킨 사 갈까 피자 사 갈까",
+  "등기부등본 갑구에 소유권 변동 나오는 거 맞아?",
+  "금리 인하 뉴스 나왔는데 넌 어떻게 생각해?"
+ ]
+}

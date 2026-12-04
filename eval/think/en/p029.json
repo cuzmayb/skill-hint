@@ -1,0 +1,63 @@
+{
+ "who": "Pre-sales solutions consultant in Gurgaon; uses Claude to turn customer requirements into architecture slides and demo scripts",
+ "think": [
+  {
+   "name": "adversarial-review",
+   "desc": "Plays a hostile reviewer who looks for flaws in your design, proposal or approach. Reports what they would attack first and how to answer it."
+  },
+  {
+   "name": "options-matrix",
+   "desc": "Lays out the candidate options in a table against the criteria that matter and scores them. Makes the trade-offs visible so you can defend the pick."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i've sketched the architecture for the customer's data pipeline. their architect is going to hate it i think. what will he go after",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "customer wants on-prem, we want to push them to saas, and a hybrid is possible too. need to recommend one in a deck by tomorrow",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "Demo script is done for a banking prospect. Before I run it, tell me where it could blow up in front of their CTO",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "kafka vs rabbitmq vs pub/sub for this integration, customer is on gcp but has legacy stuff. how do i pick",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "should i take the solutions architect role at a cloud vendor or stay in pre-sales where i am? pay is a bit higher but i'd lose the customer contact",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "I think our proposal for a 3 region deployment is overkill, but the customer asked for it. What's the weakest bit?",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "my manager says to skip the poc and go straight to a pilot. i'm uneasy about it, help me think straight",
+   "want": [
+    "adversarial-review",
+    "options-matrix"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that kubernetes is deprecated in docker",
+  "what's a good biryani place in gurgaon",
+  "who do you think will win the ipl this year"
+ ]
+}

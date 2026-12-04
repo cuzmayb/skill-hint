@@ -1,0 +1,80 @@
+{
+ "who": "증권사 리서치 애널리스트 5년차. 실적 보고서 요약과 업종 비교 표 작성",
+ "think": [
+  {
+   "name": "red-team-memo",
+   "desc": "Stress-tests an investment thesis or report conclusion by assembling the strongest bear case, hidden assumptions, and what evidence would prove you wrong."
+  },
+  {
+   "name": "valuation-lens:multi-view",
+   "desc": "Runs the same question through several independent analyst personas (value, growth, macro, short-seller) and compares where they disagree."
+  },
+  {
+   "name": "결정-저울",
+   "desc": "여러 선택지를 기준별로 가중치를 두고 비교해서, 어떤 안이 왜 나은지 정리해 줍니다. 결정이 안 날 때 쓰세요."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 반도체 업종 리포트에서 HBM 수혜 부각해서 비중확대 의견 내려는데, 내가 너무 낙관적으로 보는 건가 싶어서 불안하네",
+   "want": [
+    "red-team-memo"
+   ]
+  },
+  {
+   "q": "삼성전자랑 SK하이닉스 중에 이번 분기 커버리지 메인 종목을 뭘로 할지 모르겠어. 둘 다 장단이 있어서",
+   "want": [
+    "결정-저울",
+    "valuation-lens:multi-view"
+   ]
+  },
+  {
+   "q": "목표주가 12만원 잡았는데 PER 밴드 근거가 좀 약한 것 같음. 팀장님이 찔러볼 만한 데 미리 다 찾아줘",
+   "want": [
+    "red-team-memo"
+   ]
+  },
+  {
+   "q": "이 종목 숏 치는 사람 입장에서는 어떻게 볼지 궁금한데, 가치투자자나 성장주 투자자 시각도 같이 들어보고 싶어",
+   "want": [
+    "valuation-lens:multi-view"
+   ]
+  },
+  {
+   "q": "업종 비교표에 EV/EBITDA 말고 P/S도 넣을지 말지 계속 고민중... 넣으면 표가 너무 복잡해지는데 안 넣으면 적자 기업이 빠져서",
+   "want": [
+    "결정-저울"
+   ]
+  },
+  {
+   "q": "리서치센터 이직 제안이 두 군데 왔는데 하나는 연봉이 높고 하나는 커버 섹터가 마음에 들어요. 어떻게 해야 할지 모르겠습니다",
+   "want": [
+    "결정-저울"
+   ]
+  },
+  {
+   "q": "내 실적 추정치가 컨센서스보다 15% 높은데 이게 내가 뭔가 놓친 건지 아니면 시장이 틀린 건지 확신이 안 서",
+   "want": [
+    "red-team-memo",
+    "valuation-lens:multi-view"
+   ]
+  },
+  {
+   "q": "오늘 점심 뭐 먹지 김치찌개 vs 돈까스",
+   "want": []
+  },
+  {
+   "q": "어제 나온 한국은행 기준금리 동결 뉴스 어떻게 생각해?",
+   "want": []
+  },
+  {
+   "q": "영업이익률 계산할 때 영업이익을 매출액으로 나누는 거 맞지?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "오늘 점심 뭐 먹지 김치찌개 vs 돈까스",
+  "어제 나온 한국은행 기준금리 동결 뉴스 어떻게 생각해?",
+  "영업이익률 계산할 때 영업이익을 매출액으로 나누는 거 맞지?"
+ ]
+}

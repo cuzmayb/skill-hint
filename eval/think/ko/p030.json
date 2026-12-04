@@ -1,0 +1,69 @@
+{
+ "who": "세무사 개인 사무소 운영 60대. 세법 개정 요약과 고객 상담 자료 정리",
+ "think": [
+  {
+   "name": "반론-테스트",
+   "desc": "제가 세운 결론이나 안내 방향에 반론을 제기해서 근거가 약한 곳과 놓친 위험을 찾아주는 스킬입니다."
+  },
+  {
+   "name": "options-tradeoff",
+   "desc": "Lays out the trade-offs between choices for a hard decision, covering benefits, downsides, and when each one wins."
+  },
+  {
+   "name": "perspective-roundtable",
+   "desc": "Simulates a roundtable of different stakeholders discussing your question, then summarizes the main disagreements."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 고객한테 법인 전환을 권해도 될지 내 판단이 맞는지 영 자신이 없네요",
+   "want": [
+    "반론-테스트",
+    "options-tradeoff"
+   ]
+  },
+  {
+   "q": "개정세법 요약을 이렇게 정리했는데 고객이 따질 만한 구멍이 있을까요",
+   "want": [
+    "반론-테스트"
+   ]
+  },
+  {
+   "q": "증여를 지금 할지 상속까지 기다릴지 고객이 고민 중인데 저도 어느 쪽이 나은지 정리가 안 됩니다",
+   "want": [
+    "options-tradeoff",
+    "perspective-roundtable"
+   ]
+  },
+  {
+   "q": "간이과세 유지할지 일반과세로 갈지 의뢰인과 국세청과 제 입장에서 각각 어떻게 보일지 궁금해요",
+   "want": [
+    "perspective-roundtable"
+   ]
+  },
+  {
+   "q": "절세 방안 A로 안내하려는데 조사 나오면 문제될 수 있나 싶어 불안하네요",
+   "want": [
+    "반론-테스트",
+    "perspective-roundtable"
+   ]
+  },
+  {
+   "q": "사무소 직원 한 명 더 뽑을지 그냥 제가 더 일할지 결정을 못 하겠어요",
+   "want": [
+    "options-tradeoff"
+   ]
+  },
+  {
+   "q": "고객 상담 자료에 쓴 결론이 너무 낙관적인 것 같은데 어디가 약한지 봐주세요",
+   "want": [
+    "반론-테스트"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 설렁탕 먹을까 비빔밥 먹을까",
+  "종합소득세 신고 기한이 5월 말인 거 맞죠?",
+  "요즘 상속세 개편 논의 어떻게 생각하세요?"
+ ]
+}

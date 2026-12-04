@@ -1,0 +1,71 @@
+{
+ "who": "Medical student in Accra; uses Claude to quiz on pharmacology, explain pathways and make revision schedules",
+ "think": [
+  {
+   "name": "many-minds",
+   "desc": "Asks several independent expert voices the same question and compares their answers, so you can see consensus and disagreement before choosing."
+  },
+  {
+   "name": "poke-the-plan",
+   "desc": "Finds the weakest points in a study plan, schedule or strategy by testing it against realistic problems before you rely on it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my revision plan for finals is to finish pharmacology first then do the rest in the last month. i think it's good",
+   "want": [
+    "poke-the-plan"
+   ]
+  },
+  {
+   "q": "i dont know whether to do my elective in korle bu or abroad. my friends all say different things",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "should i study with a group or alone? some people say groups waste time and others say its the only way",
+   "want": [
+    "many-minds",
+    "poke-the-plan"
+   ]
+  },
+  {
+   "q": "planning to memorize all the drug names with flashcards and skip the mechanisms until later, is that ok",
+   "want": [
+    "poke-the-plan"
+   ]
+  },
+  {
+   "q": "specialising in surgery or paeds? i like both and my lecturers all push their own field",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "i'm thinking of dropping the group chat study sessions and doing only past questions. worried I might regret it",
+   "want": [
+    "poke-the-plan"
+   ]
+  },
+  {
+   "q": "i want to take a year off between 4th and 5th year for research. what would a supervisor, my parents and a classmate each tell me",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "jollof or waakye for lunch",
+   "want": []
+  },
+  {
+   "q": "is it true that warfarin is metabolised by CYP2C9",
+   "want": []
+  },
+  {
+   "q": "what do you think about the Ghana match last week, was the ref fair?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

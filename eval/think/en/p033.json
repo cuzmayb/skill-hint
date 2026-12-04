@@ -1,0 +1,65 @@
+{
+ "who": "Bookkeeper in Adelaide serving tradespeople on Xero; uses Claude to categorise odd transactions and write plain-English summaries for clients",
+ "think": [
+  {
+   "name": "tradeoff-scales",
+   "desc": "Weighs competing options side by side, spelling out what you gain and give up with each. Ends with a clear lean rather than a vague list."
+  },
+  {
+   "name": "second-guesser",
+   "desc": "Challenges a plan or decision you have already half made. Asks the awkward questions and points out what could go wrong."
+  }
+ ],
+ "cases": [
+  {
+   "q": "thinking about charging my tradie clients a flat monthly fee instead of hourly. my gut says yes but idk",
+   "want": [
+    "second-guesser",
+    "tradeoff-scales"
+   ]
+  },
+  {
+   "q": "bloke wants me to put his ute fuel and his holiday under the same job cost code and says it's fine. i reckon i'll just say no, anything i'm missing?",
+   "want": [
+    "second-guesser"
+   ]
+  },
+  {
+   "q": "xero or move everyone to myob? half my clients are already on one and the other half love the other",
+   "want": [
+    "tradeoff-scales"
+   ]
+  },
+  {
+   "q": "im going to drop my two biggest headache clients even though theyre 30% of my income. smart or stupid",
+   "want": [
+    "second-guesser",
+    "tradeoff-scales"
+   ]
+  },
+  {
+   "q": "should i hire a part-timer in Adelaide or outsource the data entry overseas? ive gone round in circles all week",
+   "want": [
+    "tradeoff-scales"
+   ]
+  },
+  {
+   "q": "i'm about to send a client a summary telling him his business is basically broke. think I should soften it or be blunt?",
+   "want": [
+    "second-guesser"
+   ]
+  },
+  {
+   "q": "considering getting my BAS agent registration sorted vs just staying a bookkeeper under someone else's. which makes more sense long term",
+   "want": [
+    "tradeoff-scales",
+    "second-guesser"
+   ]
+  }
+ ],
+ "nothing": [
+  "pies or fish and chips tonight",
+  "is it true the ATO lets you claim work boots every year?",
+  "did you reckon the cricket was any good last night"
+ ]
+}

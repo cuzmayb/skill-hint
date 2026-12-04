@@ -1,0 +1,78 @@
+{
+ "who": "반도체 공정 엔지니어 6년차. 불량 데이터 분석과 장비 매뉴얼 해석",
+ "think": [
+  {
+   "name": "hypothesis-challenger",
+   "desc": "Takes your root-cause hypothesis and tries to break it: lists alternative explanations, confounders and the evidence that would disprove it."
+  },
+  {
+   "name": "review-board",
+   "desc": "여러 분야 전문가가 각자 독립적으로 분석안을 검토하고 의견을 낸 뒤, 합치는 부분과 갈리는 부분을 정리해 주는 스킬."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 로트 불량이 챔버 압력 drift 때문이라고 결론 냈는데 다른 원인 놓친 건 아닌지 자꾸 불안해요",
+   "want": [
+    "hypothesis-challenger"
+   ]
+  },
+  {
+   "q": "불량률이 장비 B에서만 높게 나오는데 장비 문제인지 레시피 문제인지 아직 확신이 안 서",
+   "want": [
+    "hypothesis-challenger",
+    "review-board"
+   ]
+  },
+  {
+   "q": "분석 결과를 팀 미팅에서 발표하기 전에 장비 쪽, 공정 쪽, 품질 쪽 시각으로 각각 점검받고 싶어요",
+   "want": [
+    "review-board"
+   ]
+  },
+  {
+   "q": "PM 주기를 2주에서 3주로 늘리자는 제안 올릴 건데 윗분들이 어디를 찌를지 미리 알고 싶다",
+   "want": [
+    "review-board",
+    "hypothesis-challenger"
+   ]
+  },
+  {
+   "q": "데이터상 상관은 있는데 인과라고 볼 수 있을지 모르겠다. 내가 과해석한 건가?",
+   "want": [
+    "hypothesis-challenger"
+   ]
+  },
+  {
+   "q": "세정 시간을 줄여서 수율 올리자는 내 아이디어, 어디가 위험한지 반대로 파고들어줘",
+   "want": [
+    "hypothesis-challenger",
+    "review-board"
+   ]
+  },
+  {
+   "q": "벤더 매뉴얼은 A라고 하는데 선배는 B로 쓰래요. 두 해석 중에 어느 쪽을 믿어야 할지 모르겠어요",
+   "want": [
+    "review-board",
+    "hypothesis-challenger"
+   ]
+  },
+  {
+   "q": "점심에 구내식당 갈까 밖에서 먹을까",
+   "want": []
+  },
+  {
+   "q": "삼성이랑 TSMC 파운드리 경쟁 요즘 어때 보여? 네 생각이 궁금해",
+   "want": []
+  },
+  {
+   "q": "ALD가 CVD보다 step coverage 좋은 거 맞지?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심에 구내식당 갈까 밖에서 먹을까",
+  "삼성이랑 TSMC 파운드리 경쟁 요즘 어때 보여? 네 생각이 궁금해",
+  "ALD가 CVD보다 step coverage 좋은 거 맞지?"
+ ]
+}

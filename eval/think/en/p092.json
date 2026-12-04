@@ -1,0 +1,71 @@
+{
+ "who": "Independent podcaster in Brooklyn hosting an interview show; uses Claude to prep guest research, produce show notes and pull quotes",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagines your project has already failed and works backwards to find the most likely reasons. Great for catching risks before you launch or commit."
+  },
+  {
+   "name": "option-matrix",
+   "desc": "Builds a weighted comparison of your options against the criteria you care about, so you can see which choice actually wins."
+  }
+ ],
+ "cases": [
+  {
+   "q": "im about to book a huge name for episode 100 and put everything into promoting it. feels like a sure win but i want someone to imagine how it blows up",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "two networks pitched me. one gives money upfront but takes ad control, other is just distribution. cant decide, help me compare",
+   "want": [
+    "option-matrix"
+   ]
+  },
+  {
+   "q": "i want to go from weekly to twice a week starting january. what are all the ways this could fall apart",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "video podcast vs audio only vs both. i keep going back and forth every week",
+   "want": [
+    "option-matrix"
+   ]
+  },
+  {
+   "q": "thinking about dropping my day job in march to do the show full time, i have 8 months of runway. talk me out of it or into it",
+   "want": [
+    "pre-mortem",
+    "option-matrix"
+   ]
+  },
+  {
+   "q": "patreon, substack, or a plain membership on my own site? need to pick one and stop dithering",
+   "want": [
+    "option-matrix"
+   ]
+  },
+  {
+   "q": "i'm planning a live show in a 400 seat venue in brooklyn, ticket price $35. what am i not seeing",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "is it true that apple podcasts changed how it counts downloads",
+   "want": []
+  },
+  {
+   "q": "lunch spot near the studio, thai or tacos",
+   "want": []
+  },
+  {
+   "q": "did you think the last season of that true crime doc was any good",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

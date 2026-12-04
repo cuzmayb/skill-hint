@@ -1,0 +1,75 @@
+{
+ "who": "15년차 백엔드 개발자(Java/Spring), 금융권 대규모 시스템. 코드 리뷰와 장애 원인 분석에 주로 씀",
+ "think": [
+  {
+   "name": "red-team-review",
+   "desc": "Stress-tests a plan or design by attacking it: lists failure modes, hidden assumptions, and the strongest objections before you commit. Use when you want a hostile but constructive second look."
+  },
+  {
+   "name": "decision-matrix",
+   "desc": "Weighs competing options against explicit criteria and produces a scored comparison. Helps when you are stuck between two or more reasonable choices."
+  }
+ ],
+ "cases": [
+  {
+   "q": "장애 재발방지책으로 배치 재시도 로직 넣기로 했는데 이거 진짜 맞는 방향인지 모르겠다. 허점 좀 찔러봐줘",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "레거시 모놀리스에서 결제 모듈만 먼저 떼어낼지, 전체를 점진적으로 쪼갤지 고민임. 둘 다 일리가 있어서 결정이 안 돼",
+   "want": [
+    "decision-matrix",
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "팀장님께 올릴 DB 샤딩 도입안 썼는데 내가 놓친 반론이 뭐가 있을까요",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "Kafka로 갈지 그냥 DB 폴링 유지할지 기준 세워서 비교해줘",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "이번 포스트모템에서 근본 원인을 커넥션 풀 고갈로 결론냈는데 내가 너무 쉽게 단정한 건 아닌지 불안하네",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "신입이 올린 PR인데 트랜잭션 경계를 서비스 레이어로 올리자는 의견이야. 나는 반대인데 내 생각이 편견인지 반대 입장에서 좀 말해줘",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "이직 오퍼 두 개 받았는데 하나는 연봉 높은 핀테크 스타트업, 하나는 안정적인 대형 증권사. 어디 가야 할지 정리 좀 해줘",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "점심 뭐 먹지 국밥 vs 돈까스",
+   "want": []
+  },
+  {
+   "q": "오늘 나온 금리 인하 뉴스 어떻게 생각해?",
+   "want": []
+  },
+  {
+   "q": "Java 21에서 가상 스레드 정식 기능 된 거 맞지?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹지 국밥 vs 돈까스",
+  "오늘 나온 금리 인하 뉴스 어떻게 생각해?",
+  "Java 21에서 가상 스레드 정식 기능 된 거 맞지?"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "who": "Second-year computer science undergraduate in Kolkata; uses Claude to understand algorithms, debug assignments and prepare for coding interviews",
+ "think": [
+  {
+   "name": "devils-advocate",
+   "desc": "Argues the opposite side of whatever you propose, as forcefully as it can, so you see the strongest objections before you commit."
+  },
+  {
+   "name": "fork-in-the-road",
+   "desc": "Helps you choose between two or more paths by clarifying your criteria, comparing costs and benefits, and surfacing what you might regret."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i have to pick between doing an open source thing this summer or grinding leetcode for placements. both feel important idk",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "im planning to rewrite my dbms project in rust so it stands out to recruiters. my friend says dumb idea. convince me im wrong or right",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "should i take the elective on machine learning or the one on compilers next sem, which one is better for getting a job at a product company vs research",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "I decided to skip dsa for a month and just build projects. tell me why this is a bad idea",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "my plan is to start interview prep 6 months before placements, 2 problems a day. does this hold up or am i fooling myself",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "mca vs ms abroad vs job after btech, my parents want job, i dont know. help me think this through",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "Everyone in my hostel says python is enough for interviews and c++ is a waste of time. I believe them but want the counterargument",
+   "want": [
+    "devils-advocate"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's a quick dinner with eggs and rice",
+  "is it true that python is slower than C?",
+  "did you like the last episode of Panchayat?"
+ ]
+}

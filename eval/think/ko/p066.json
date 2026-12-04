@@ -1,0 +1,62 @@
+{
+ "who": "취업 준비생 20대 후반. 자기소개서 첨삭, 모의 면접, 직무 조사",
+ "think": [
+  {
+   "name": "choice-clarifier",
+   "desc": "어떤 쪽을 고를지 막막할 때 내가 중요하게 여기는 기준을 먼저 뽑고, 선택지를 그 기준으로 비교해 줍니다."
+  },
+  {
+   "name": "poke-holes",
+   "desc": "Finds the weak spots in your plan, pitch or story by questioning it the way a skeptical reviewer would."
+  }
+ ],
+ "cases": [
+  {
+   "q": "A사는 연봉 높은데 야근 많다고 하고 B사는 연봉 낮은데 워라밸 좋대. 어디 가야할지 모르겠어요",
+   "want": [
+    "choice-clarifier"
+   ]
+  },
+  {
+   "q": "나 지금 이 직무 지원하는 게 맞는지 확신이 안 서",
+   "want": [
+    "choice-clarifier"
+   ]
+  },
+  {
+   "q": "자소서 지원동기 방향이 이게 최선인지 약점 좀 콕콕 찔러줘",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "대기업 계속 도전하다가 중견 가는 게 맞을까요. 부모님은 계속 하라고 하시고",
+   "want": [
+    "choice-clarifier"
+   ]
+  },
+  {
+   "q": "면접 때 공백기를 이렇게 설명할 건데 면접관이 보면 어떨까? 반박해봐",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "내 취준 전략 전체가 잘못된 건 아닌지 모르겠다. 냉정하게 봐줘",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "합격한 곳 입사 포기하고 더 가고 싶은 곳 기다릴지... 머리 터질 것 같아",
+   "want": [
+    "choice-clarifier"
+   ]
+  }
+ ],
+ "nothing": [
+  "면접 보고 나서 치킨 먹을까 피자 먹을까",
+  "요즘 청년 고용 뉴스 어떻게 보세요?",
+  "수습기간엔 퇴직금 안 나오는 게 맞아?"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "who": "임베디드 펌웨어 개발자(C, 자동차 ECU) 12년차. 데이터시트 읽기와 레지스터 설정 확인",
+ "think": [
+  {
+   "name": "failure-mode-interrogator",
+   "desc": "Systematically interrogates a design for failure modes, edge conditions, and unverified assumptions, in the spirit of FMEA."
+  },
+  {
+   "name": "선택비교",
+   "desc": "여러 대안을 같은 기준으로 비교하고 장단점을 정리해 결정을 돕습니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "워치독 타임아웃을 100ms로 잡았는데 이게 최악 조건에서도 안전한지 자신이 없다",
+   "want": [
+    "failure-mode-interrogator"
+   ]
+  },
+  {
+   "q": "CAN 통신에서 인터럽트로 받을지 폴링으로 받을지 정해야 해. 둘 다 장단점이 있어서",
+   "want": [
+    "선택비교",
+    "failure-mode-interrogator"
+   ]
+  },
+  {
+   "q": "레지스터 초기화 순서를 이렇게 짰는데 놓친 케이스가 있을지 따져봐줘",
+   "want": [
+    "failure-mode-interrogator"
+   ]
+  },
+  {
+   "q": "MCU를 지금 거에서 상위 모델로 올릴지 비용 때문에 그대로 갈지 고민이야",
+   "want": [
+    "선택비교"
+   ]
+  },
+  {
+   "q": "안전 요구사항 대응으로 이중화 로직 넣는 설계 리뷰 앞두고 있는데 내가 틀렸을 만한 곳이 어딜까",
+   "want": [
+    "failure-mode-interrogator"
+   ]
+  },
+  {
+   "q": "AUTOSAR 도입을 우리 팀에 제안하려는데 찬반을 정리해서 보고 싶음",
+   "want": [
+    "선택비교"
+   ]
+  },
+  {
+   "q": "12년차인데 요즘 자율주행 쪽으로 넘어갈지 지금 분야에 남을지 모르겠네",
+   "want": [
+    "선택비교"
+   ]
+  },
+  {
+   "q": "이 데이터시트에서 ADC 분해능이 12비트라고 되어 있는 거 맞아?",
+   "want": []
+  },
+  {
+   "q": "오늘 점심은 구내식당 갈까 밖에 나갈까",
+   "want": []
+  },
+  {
+   "q": "전기차 시장 둔화 뉴스에 대해 어떻게 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "이 데이터시트에서 ADC 분해능이 12비트라고 되어 있는 거 맞아?",
+  "오늘 점심은 구내식당 갈까 밖에 나갈까",
+  "전기차 시장 둔화 뉴스에 대해 어떻게 생각해?"
+ ]
+}

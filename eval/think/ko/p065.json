@@ -1,0 +1,63 @@
+{
+ "who": "문과 대학생(정치외교학). 리포트 구조 잡기와 발표 자료 준비",
+ "think": [
+  {
+   "name": "counterargument-gen",
+   "desc": "Generates the strongest opposing arguments to your thesis and the hardest questions an examiner might ask."
+  },
+  {
+   "name": "multi-lens",
+   "desc": "하나의 주제를 서로 다른 시각에서 독립적으로 바라보게 해주는 스킬입니다. 입장별로 따로 분석한 뒤 어디서 갈리는지 비교해 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "리포트 주장이 '미중 갈등은 투키디데스 함정이다'인데 반론이 약한 것 같아. 제일 센 반대 논리 뭐야?",
+   "want": [
+    "counterargument-gen"
+   ]
+  },
+  {
+   "q": "이 사안 교수님이 어떻게 볼지, 학회 사람들은 어떻게 볼지, 시민단체는 또 어떻게 볼지 각각 알고 싶음",
+   "want": [
+    "multi-lens"
+   ]
+  },
+  {
+   "q": "내 논지에 구멍 없나? 교수님한테 깨질까봐 무서워서",
+   "want": [
+    "counterargument-gen"
+   ]
+  },
+  {
+   "q": "발표 때 질문 받으면 뭐라고 하지? 예상 공격 질문 뽑아줘",
+   "want": [
+    "counterargument-gen"
+   ]
+  },
+  {
+   "q": "난민 문제 보고서 쓰는데 내 입장이 너무 한쪽으로 치우친 것 같음. 다른 쪽 얘기도 듣고 싶어",
+   "want": [
+    "multi-lens",
+    "counterargument-gen"
+   ]
+  },
+  {
+   "q": "EU 탈퇴 사례를 분석하려는데 나 혼자 보면 편향될 거 같아서 여러 입장에서 좀 봐줘",
+   "want": [
+    "multi-lens"
+   ]
+  },
+  {
+   "q": "제 주장 반대편에서 보면 어때요? 제가 약한 부분 알려주세요",
+   "want": [
+    "counterargument-gen"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 저녁 뭐 먹지 라면 어때",
+  "요즘 국회 돌아가는 거 보면 너는 어떻게 생각해?",
+  "UN 안보리 상임이사국이 5개국 맞죠?"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "who": "부트캠프 수료 6개월차 비전공 신입 개발자. 에러 메시지 해석과 개념 학습에 의존",
+ "think": [
+  {
+   "name": "rubber-duck-challenger",
+   "desc": "Asks probing questions about your approach instead of giving answers, so you notice the flaw yourself. Good for beginners stuck on a design choice."
+  },
+  {
+   "name": "두-가지-길",
+   "desc": "갈림길에서 각 선택지의 장단점과 나중에 후회할 가능성을 나란히 보여줍니다. 커리어나 학습 방향처럼 정답이 없는 고민에 씁니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이직 준비를 계속 공부만 하다 지원할지 지금 바로 이력서 넣을지 모르겠어요. 6개월차인데 너무 이른가요",
+   "want": [
+    "두-가지-길"
+   ]
+  },
+  {
+   "q": "리액트 계속 팔지 백엔드 쪽으로 넘어갈지 고민이에요. 둘 다 해보니 재밌긴 한데",
+   "want": [
+    "두-가지-길"
+   ]
+  },
+  {
+   "q": "제 프로젝트 구조가 이게 맞는지 모르겠어요. 컴포넌트를 이렇게 다 한 파일에 넣어도 되나? 제가 뭘 잘못 생각하는지 짚어주세요",
+   "want": [
+    "rubber-duck-challenger"
+   ]
+  },
+  {
+   "q": "포트폴리오에 클론코딩만 3개 넣었는데 이대로 내도 된다고 생각하는데 아닐까요?",
+   "want": [
+    "rubber-duck-challenger",
+    "두-가지-길"
+   ]
+  },
+  {
+   "q": "상태관리를 redux로 할지 context로 할지 하나씩 장단점 비교해서 보고 싶어요",
+   "want": [
+    "두-가지-길"
+   ]
+  },
+  {
+   "q": "에러가 안 나는데 내가 짠 로직이 맞는지 확신이 없어. 답 알려주지 말고 질문으로 힌트 줘",
+   "want": [
+    "rubber-duck-challenger"
+   ]
+  },
+  {
+   "q": "알고리즘 공부를 매일 1시간 할지 주말에 몰아서 할지 갈려요",
+   "want": [
+    "두-가지-길"
+   ]
+  },
+  {
+   "q": "TypeError: Cannot read properties of undefined 이거 무슨 뜻이에요",
+   "want": []
+  },
+  {
+   "q": "오늘 점심 김밥 먹을까 라면 먹을까 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "useEffect 두 번 실행되는 게 strict mode 때문이라는 거 맞아요?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

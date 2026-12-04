@@ -1,0 +1,62 @@
+{
+ "who": "Electrical engineer in Bangalore designing PCBs; uses Claude to read datasheets, check schematic logic and write test plans",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "Lists every assumption hidden in a design or plan and tests which ones are weakest, so surprises show up before they cost you."
+  },
+  {
+   "name": "choose-wisely",
+   "desc": "Compares candidate options against your requirements and constraints, shows the trade-offs, and recommends one."
+  }
+ ],
+ "cases": [
+  {
+   "q": "going to send the board to fab tomorrow. i checked the schematic twice but i want someone to question the decisions i made",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "buck converter ic: TPS62130 vs a cheaper chinese one. need to pick one",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "i assumed the ldo has enough headroom at 3.3v in the worst case. any reason that'd be wrong, and what else did i take for granted",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "should i use a 4 layer or 6 layer stackup for this stm32 + rf board",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "my test plan only covers nominal conditions, i think thats enough for the first spin. convince me otherwise",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "got offers from a startup in Bangalore and a big semicon company in Hyderabad. cant decide",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "my lead says the layout is fine without splitting the ground pour near the adc. i think the same. could we both be wrong?",
+   "want": [
+    "assumption-audit"
+   ]
+  }
+ ],
+ "nothing": [
+  "what should i order, dosa or idli",
+  "is it true that FR4 has a Tg around 130 to 140C",
+  "did you watch the RCB match, what do you think?"
+ ]
+}

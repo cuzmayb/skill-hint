@@ -1,0 +1,65 @@
+{
+ "who": "요리 인스타 인플루언서 30대. 레시피 글, 협찬 제안 답장, 캡션 작성",
+ "think": [
+  {
+   "name": "second-guess",
+   "desc": "Takes any decision or plan you describe and challenges it point by point, asking what could go wrong and what you might be missing."
+  },
+  {
+   "name": "trade-off-table",
+   "desc": "선택지가 둘 이상일 때 각각의 장단점, 비용, 위험을 같은 기준으로 비교해서 어느 쪽이 맞는지 판단을 돕습니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "협찬 제안 왔는데 제품이 솔직히 내 스타일이 아니에요. 돈은 꽤 주는데 팔로워들이 눈치챌까봐 걱정돼서 답장 못 쓰고 있어요ㅠ",
+   "want": [
+    "second-guess",
+    "trade-off-table"
+   ]
+  },
+  {
+   "q": "레시피 영상 릴스로만 갈까 블로그 글도 계속 쓸까. 시간은 한정돼 있는데 둘 다 하자니 지칠 것 같고",
+   "want": [
+    "trade-off-table"
+   ]
+  },
+  {
+   "q": "이번에 올린 캡션 너무 광고 같지 않았나? 내가 지금 잘하고 있는 건지 모르겠다",
+   "want": [
+    "second-guess"
+   ]
+  },
+  {
+   "q": "밀키트 브랜드랑 1년 계약하자는데 독점 조건이 붙어있어. 하면 안정적일 것 같긴 한데 뭔가 찜찜해",
+   "want": [
+    "second-guess",
+    "trade-off-table"
+   ]
+  },
+  {
+   "q": "팔로워 3만 됐을 때 쿠킹클래스 오픈하면 잘될 거라고 생각하는데 내 생각 맞아?? 냉정하게 말해줘",
+   "want": [
+    "second-guess"
+   ]
+  },
+  {
+   "q": "유료 레시피북 전자책으로 낼지 아니면 그냥 무료로 풀어서 팔로워 늘릴지 고민 중입니다. 수익 vs 성장 이런 느낌인데 어느 쪽이 나을까요",
+   "want": [
+    "trade-off-table",
+    "second-guess"
+   ]
+  },
+  {
+   "q": "인스타 올리는 시간대를 아침으로 바꿔볼까 하는데 지금 저녁에 반응 좋은 거 버리는 거 아닌가 싶어서 불안",
+   "want": [
+    "second-guess"
+   ]
+  }
+ ],
+ "nothing": [
+  "내일 입을 원피스 흰색이 나을까 베이지가 나을까",
+  "마스터셰프 코리아 새 시즌 재밌다던데 너는 어떻게 봤어?",
+  "올리브오일 가열하면 발암물질 나온다는 게 진짜야?"
+ ]
+}

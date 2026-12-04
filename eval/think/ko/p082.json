@@ -1,0 +1,62 @@
+{
+ "who": "PCB 회로 설계자 8년차. 부품 데이터시트 비교와 노이즈 문제 추적",
+ "think": [
+  {
+   "name": "peer-review-panel",
+   "desc": "Spawns several independent reviewer personas to critique a design or choice, then compares where they disagree."
+  },
+  {
+   "name": "criteria-ranker",
+   "desc": "고민되는 선택지를 기준별로 점수 매겨서 비교하고, 어떤 기준에 따라 순위가 바뀌는지 알려준다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "LDO 두 개 후보인데 노이즈 낮은 건 비싸고 싼 건 PSRR이 애매함. 뭘로 갈지 모르겠다",
+   "want": [
+    "criteria-ranker"
+   ]
+  },
+  {
+   "q": "ADC 앞단 필터를 이렇게 짰는데 다른 설계자들이 보면 뭐라고 할까? 여러 시선으로 봐줘",
+   "want": [
+    "peer-review-panel"
+   ]
+  },
+  {
+   "q": "그라운드 분할해서 아날로그/디지털 나눴는데 이게 오히려 노이즈 원인일 수도 있겠지?? 내 판단 믿어도 되나",
+   "want": [
+    "peer-review-panel"
+   ]
+  },
+  {
+   "q": "MCU를 STM32G4로 할지 RP2350으로 할지 정해야 하는데 가격, 툴체인, 재고 다 얽혀 있어요",
+   "want": [
+    "criteria-ranker"
+   ]
+  },
+  {
+   "q": "양산 직전인데 이 레이아웃으로 가도 되는지 혼자 판단하기 무섭다",
+   "want": [
+    "peer-review-panel"
+   ]
+  },
+  {
+   "q": "스위칭 주파수 올리느냐 인덕터 키우느냐, 둘 중 뭐가 나은지 한 번 따져봐줘",
+   "want": [
+    "criteria-ranker"
+   ]
+  },
+  {
+   "q": "리비전 B에서 EMI 잡았다고 생각하는데 내가 착각하는 거면 어쩌지. 반대 의견 좀",
+   "want": [
+    "peer-review-panel"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 저녁 치킨이랑 족발 중에 뭐 시킬까",
+  "0402 저항 정격전력이 1/16W 맞나?",
+  "요즘 반도체 수출 규제 기사 봤는데 어떻게 생각해?"
+ ]
+}

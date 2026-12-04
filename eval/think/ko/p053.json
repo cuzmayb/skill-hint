@@ -1,0 +1,63 @@
+{
+ "who": "경제학 박사과정. 계량경제 코드(Stata, Python) 디버깅과 논문 문헌 정리",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Assume the plan has already failed, then work backwards to list the most likely reasons. Good for project plans, research designs, and launches."
+  },
+  {
+   "name": "decision-matrix",
+   "desc": "Turns a hard choice into weighted criteria and scores each option side by side, so tradeoffs are visible instead of felt."
+  }
+ ],
+ "cases": [
+  {
+   "q": "내년 졸업논문을 패널 데이터로 갈지 자연실험으로 갈지 고민이에요. 각각 뭐가 좋고 나쁜지 기준 잡아서 비교해 주실 수 있나요",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "식별 전략 세웠는데 심사 때 터질 만한 지점이 어딜까. 망한다고 치고 거꾸로 생각해보자",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "데이터 수집에 석 달 쓰기로 했는데 이거 잘못되면 졸업이 밀려서 무서움",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "Stata 계속 쓸지 Python으로 완전히 갈아탈지 정해야 하는데 각 쪽 장단 따져서 점수 같은 걸로 보고 싶어",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "교수님이 이 IV가 외생적이라고 믿기 어렵다고 하셨어요. 제가 놓친 게 뭘지 최악의 시나리오부터 생각해 보고 싶습니다",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "박사 후 진로가 학계, 연구소, 민간 이렇게 세 갈래인데 뭘 기준으로 골라야 할지부터 막막해",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "학회 투고를 이번 시즌에 할지 다음으로 미룰지, 지금 상태로 내면 어떻게 될지 같이 생각해봐줘요",
+   "want": [
+    "pre-mortem",
+    "decision-matrix"
+   ]
+  }
+ ],
+ "nothing": [
+  "저녁 치킨 시킬까 말까",
+  "regress 결과에서 R-squared가 높으면 무조건 좋은 모델이라는 말 사실이야?",
+  "이번 금리 인하 뉴스 어떻게 봐?"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "who": "SRE/DevOps 엔지니어 10년차, 쿠버네티스와 Terraform. 인프라 코드 리뷰와 포스트모템 작성",
+ "think": [
+  {
+   "name": "blast-radius-check",
+   "desc": "Before you ship a change, asks what could go wrong, who is affected, and whether you can roll back. Built for infra and ops decisions."
+  },
+  {
+   "name": "contrarian",
+   "desc": "Takes the opposite side of whatever you propose and argues it as strongly as possible."
+  }
+ ],
+ "cases": [
+  {
+   "q": "프로덕션 클러스터 노드풀 교체를 이번 주말에 하려는데 내가 놓친 위험이 있을까",
+   "want": [
+    "blast-radius-check"
+   ]
+  },
+  {
+   "q": "Terraform 모듈 구조를 환경별로 나눌지 하나로 통합할지, 내 생각은 통합인데 반대 입장 좀 세워봐",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "포스트모템에서 원인을 설정 변경 실수로 적었는데 사람 탓으로 끝내는 게 맞나 싶어서 다른 시각이 필요해",
+   "want": [
+    "contrarian",
+    "blast-radius-check"
+   ]
+  },
+  {
+   "q": "서비스 메시 도입하자는 제안서 쓰고 있는데 약점이 뭘지 미리 알고 싶음",
+   "want": [
+    "contrarian",
+    "blast-radius-check"
+   ]
+  },
+  {
+   "q": "카나리 없이 바로 전체 롤아웃 해도 될까? 시간이 없어서 그냥 가고 싶은데",
+   "want": [
+    "blast-radius-check",
+    "contrarian"
+   ]
+  },
+  {
+   "q": "온콜 로테이션을 주 단위에서 격주로 바꾸자고 팀에 말하려는데 반발이 뭐가 나올지 궁금해요",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "10년 했는데 매니저로 갈지 계속 IC로 갈지 요즘 계속 생각 중입니다",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "kubectl rollout undo 하면 직전 리비전으로 돌아가는 거 맞죠?",
+   "want": []
+  },
+  {
+   "q": "오늘 점심 뭐 먹을지 추천 좀",
+   "want": []
+  },
+  {
+   "q": "클라우드 대규모 장애 뉴스 나왔던데 어떻게 생각해요?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "kubectl rollout undo 하면 직전 리비전으로 돌아가는 거 맞죠?",
+  "오늘 점심 뭐 먹을지 추천 좀",
+  "클라우드 대규모 장애 뉴스 나왔던데 어떻게 생각해요?"
+ ]
+}

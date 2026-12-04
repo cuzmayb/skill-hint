@@ -1,0 +1,79 @@
+{
+ "who": "Primary school teacher in Birmingham, UK; uses Claude for topic plans, parent newsletters and report card comments",
+ "think": [
+  {
+   "name": "second-look",
+   "desc": "Takes a decision or plan and looks at it again from fresh angles, pointing out risks, blind spots and alternatives you may have missed."
+  },
+  {
+   "name": "voices",
+   "desc": "Brings in a handful of different viewpoints (for example a sceptic, an optimist and a practical person) on your question so you hear more than your own opinion."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I'm thinking of getting rid of reading levels and just letting the Year 3s pick any book. will the parents kick off?",
+   "want": [
+    "second-look",
+    "voices"
+   ]
+  },
+  {
+   "q": "need to decide whether to tell a parent straight that her son is well behind or soften it in the report. I keep changing my mind",
+   "want": [
+    "voices",
+    "second-look"
+   ]
+  },
+  {
+   "q": "planning a trip to the Black Country Living Museum for my class, I think it's a great idea but can you see anything I've missed?",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "my head wants me to start a homework club after school. i'm already shattered. what would other teachers say",
+   "want": [
+    "voices"
+   ]
+  },
+  {
+   "q": "I've put in my topic plan that we'll do the Romans for 10 weeks. Is that too long?",
+   "want": [
+    "second-look",
+    "voices"
+   ]
+  },
+  {
+   "q": "Should I move up to Year 5 next year or stay in Year 2? Honestly, I like both.",
+   "want": [
+    "voices",
+    "second-look"
+   ]
+  },
+  {
+   "q": "thinking of banning phones... sorry, banning the class reward chart and using praise only. Is that wise?",
+   "want": [
+    "second-look",
+    "voices"
+   ]
+  },
+  {
+   "q": "can you rewrite this newsletter paragraph to sound friendlier",
+   "want": []
+  },
+  {
+   "q": "is it true that children need 10 hours of sleep at age 7?",
+   "want": []
+  },
+  {
+   "q": "jacket potato or sandwich for lunch",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "can you rewrite this newsletter paragraph to sound friendlier",
+  "is it true that children need 10 hours of sleep at age 7?",
+  "jacket potato or sandwich for lunch"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "who": "Paralegal at a Houston litigation firm; uses Claude to summarise depositions, build chronologies and draft discovery requests",
+ "think": [
+  {
+   "name": "weak-spots",
+   "desc": "Reviews a plan, argument or draft and points out where it is most likely to fall apart, ranked by seriousness."
+  },
+  {
+   "name": "many-minds",
+   "desc": "Collects distinct independent perspectives on the same problem, then compares them so you can see the range of reasonable views."
+  }
+ ],
+ "cases": [
+  {
+   "q": "supervising attorney wants me to ask for 60 RFPs in the first round. i think that invites a fight over burden. am i wrong",
+   "want": [
+    "weak-spots",
+    "many-minds"
+   ]
+  },
+  {
+   "q": "i built the chronology around the date of the email but the witness says the call came first. how bad is my theory if i'm wrong",
+   "want": [
+    "weak-spots"
+   ]
+  },
+  {
+   "q": "stay at litigation firm and push for the attorney track or go to law school full time? ugh",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "planning to flag the privilege issue to the partner on a friday evening vs wait until monday. which is the less bad call",
+   "want": [
+    "many-minds",
+    "weak-spots"
+   ]
+  },
+  {
+   "q": "what would the partner, opposing counsel, and the judge each think about my draft motion to compel",
+   "want": [
+    "many-minds",
+    "weak-spots"
+   ]
+  },
+  {
+   "q": "my plan is to summarize each depo by topic instead of page-line. what could go wrong with that",
+   "want": [
+    "weak-spots"
+   ]
+  },
+  {
+   "q": "i have two job offers, one at a big firm in dallas and one staying in houston at a smaller shop. how should i see it from different angles",
+   "want": [
+    "many-minds"
+   ]
+  }
+ ],
+ "nothing": [
+  "tacos or bbq tonight",
+  "is it true the discovery deadline can be extended by agreement in texas?",
+  "did you watch the Astros game, what do you think of the bullpen"
+ ]
+}

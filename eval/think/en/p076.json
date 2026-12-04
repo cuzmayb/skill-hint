@@ -1,0 +1,63 @@
+{
+ "who": "Supply chain planner at a Midwest US manufacturer; uses Claude to explain forecasting methods, clean up spreadsheets and write S&OP summaries",
+ "think": [
+  {
+   "name": "red-flag-review",
+   "desc": "Scans a plan for warning signs, weak data and optimistic assumptions before you commit, and ranks the red flags by how much they could hurt."
+  },
+  {
+   "name": "scenario-weigh",
+   "desc": "Compares best, worst and likely outcomes of each option with rough odds, so you can choose when the future is uncertain."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to cut safety stock by 30% across the board next quarter to free up cash. sound ok?",
+   "want": [
+    "red-flag-review"
+   ]
+  },
+  {
+   "q": "should we dual source the resin or stay with the single vendor that's been reliable. tariffs might change",
+   "want": [
+    "scenario-weigh"
+   ]
+  },
+  {
+   "q": "my forecast shows 12% growth but sales says 20. i don't want to just average them",
+   "want": [
+    "scenario-weigh",
+    "red-flag-review"
+   ]
+  },
+  {
+   "q": "gonna propose moving from monthly to weekly S&OP cycles. before i pitch it, where's the weak spot",
+   "want": [
+    "red-flag-review"
+   ]
+  },
+  {
+   "q": "do we build inventory ahead of the possible port strike or not",
+   "want": [
+    "scenario-weigh"
+   ]
+  },
+  {
+   "q": "i got an offer from a bigger company in Columbus but it means leaving my team. keep going back and forth",
+   "want": [
+    "scenario-weigh"
+   ]
+  },
+  {
+   "q": "i trust my exponential smoothing model more than the ML thing the analytics team built. am I just biased?",
+   "want": [
+    "red-flag-review"
+   ]
+  }
+ ],
+ "nothing": [
+  "what should I make for dinner, chili or tacos",
+  "is it true that the bullwhip effect was first named at P&G",
+  "did you see the packers game, what do you make of that coach's call"
+ ]
+}

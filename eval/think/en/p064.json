@@ -1,0 +1,62 @@
+{
+ "who": "Law student in Sydney; uses Claude to outline cases, quiz on contract law and critique moot arguments",
+ "think": [
+  {
+   "name": "steelman-opposite",
+   "desc": "Builds the strongest possible case against your position and tests it for gaps, so you meet the best counterargument before anyone else does."
+  },
+  {
+   "name": "chambers-panel",
+   "desc": "Simulates a bench of advisers with differing viewpoints who each review your position independently, then compares their conclusions."
+  }
+ ],
+ "cases": [
+  {
+   "q": "My moot submission argues the exclusion clause is unenforceable on the basis of unconscionability. I think it's tight. What's the best response the respondent could mount?",
+   "want": [
+    "steelman-opposite"
+   ]
+  },
+  {
+   "q": "Should I take the clerkship at a mid-tier firm or hold out for a Big Six summer clerk offer? I've got until Friday.",
+   "want": [
+    "chambers-panel"
+   ]
+  },
+  {
+   "q": "I'm leaning towards writing my honours thesis on promissory estoppel but a few people think it's overdone. How would a supervisor, a practitioner and an examiner each see it?",
+   "want": [
+    "chambers-panel"
+   ]
+  },
+  {
+   "q": "I intend to argue consideration was past in my problem question answer. Where might a marker disagree?",
+   "want": [
+    "steelman-opposite"
+   ]
+  },
+  {
+   "q": "Is it a mistake to specialise in IP early? Keen to hear competing views before I choose electives.",
+   "want": [
+    "chambers-panel"
+   ]
+  },
+  {
+   "q": "Here's my plan for the contracts exam: memorise the key cases and skip the policy reasoning. Convince me that's wrong.",
+   "want": [
+    "steelman-opposite"
+   ]
+  },
+  {
+   "q": "I'm quite sure the court would find a breach here. Tear that apart if you can.",
+   "want": [
+    "steelman-opposite"
+   ]
+  }
+ ],
+ "nothing": [
+  "What should I wear to the law society networking night, blazer or just a shirt?",
+  "Is it true that Donoghue v Stevenson involved a snail?",
+  "What did you think of Suits, is it worth rewatching?"
+ ]
+}

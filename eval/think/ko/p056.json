@@ -1,0 +1,63 @@
+{
+ "who": "언어학 석사과정. 코퍼스 분석 스크립트와 이론 개념 비교",
+ "think": [
+  {
+   "name": "counterpoint",
+   "desc": "Generates the best counterarguments to a claim or analysis you are about to commit to, ranked by how damaging they are."
+  },
+  {
+   "name": "weigh-it:options",
+   "desc": "Lays out two or more options with pros, cons, and what each one costs you, then helps you choose."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이 코퍼스에서 빈도 차이가 나니까 이 구문이 문법화된 거라고 쓰려는데 내가 너무 앞서가는 건가",
+   "want": [
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "석사논문 주제를 구문문법으로 할지 생성문법 쪽으로 할지 정말 모르겠어요. 비교해서 정리해 주세요",
+   "want": [
+    "weigh-it:options"
+   ]
+  },
+  {
+   "q": "형태소 분석기를 Mecab으로 갈지 Kiwi로 갈지 결정해야 하는데 각각 어떤 대가를 치르는지 알고 싶음",
+   "want": [
+    "weigh-it:options"
+   ]
+  },
+  {
+   "q": "지도교수님이 내 가설을 마음에 안 들어 하시는데 어디가 약한지 내가 먼저 알고 싶어요",
+   "want": [
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "학회 발표 때 비판받을 만한 질문 예상해서 던져봐 줘",
+   "want": [
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "코퍼스를 직접 만들지 기존 걸 쓸지 고민이야. 만들면 시간 많이 들고 쓰면 한계가 있고",
+   "want": [
+    "weigh-it:options",
+    "counterpoint"
+   ]
+  },
+  {
+   "q": "박사 진학하면 어디가 나을지, 아예 취업이 나을지 머리가 복잡해요",
+   "want": [
+    "weigh-it:options"
+   ]
+  }
+ ],
+ "nothing": [
+  "저녁에 뭐 볼까 넷플릭스 추천 좀",
+  "'어이없다'랑 '어처구니없다' 같은 말이야?",
+  "요즘 신조어 '갓생' 이런 거 어떻게 생각해?"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "who": "한국사 연구자. 사료 번역과 연표 정리, 선행연구 목록 만들기",
+ "think": [
+  {
+   "name": "thesis-redteam",
+   "desc": "Attacks your argument the way a hostile reviewer would. Finds weak evidence, unstated assumptions, and alternative readings before you commit to a position."
+  },
+  {
+   "name": "multi-lens:panel",
+   "desc": "Runs the same question past several independent personas and returns where they agree and disagree, so you see viewpoints you would not have raised yourself."
+  }
+ ],
+ "cases": [
+  {
+   "q": "논문 1장에서 임진왜란 직전 조선 조정의 정보 판단 실패를 핵심 주장으로 잡았는데, 내가 사료를 골라 쓴 건 아닌지 불안해. 반박 들어올 만한 데를 짚어줘",
+   "want": [
+    "thesis-redteam"
+   ]
+  },
+  {
+   "q": "연표를 연도순으로 짤지 주제별로 짤지 계속 왔다갔다 해요. 심사위원이 각각 어떻게 볼지 여러 시각에서 얘기해 주세요",
+   "want": [
+    "multi-lens:panel"
+   ]
+  },
+  {
+   "q": "선행연구 정리하다 보니 내 가설이 기존 통설이랑 거의 정면충돌이야. 이거 밀고 가도 되는 건지 모르겠음",
+   "want": [
+    "thesis-redteam",
+    "multi-lens:panel"
+   ]
+  },
+  {
+   "q": "실록 기사 하나만 근거로 이 인물의 관직 이동을 단정했는데 너무 과감한가요?",
+   "want": [
+    "thesis-redteam"
+   ]
+  },
+  {
+   "q": "학술대회 발표를 번역 사료 중심으로 할지 해석 중심으로 할지 정해야 하는데, 청중이 누구냐에 따라 달라질 것 같고 감이 안 와요. 다른 분들이라면 어떻게 할지 궁금합니다",
+   "want": [
+    "multi-lens:panel"
+   ]
+  },
+  {
+   "q": "지도교수는 이 주제 좋다는데 나는 영 확신이 없어. 내가 놓친 약점이 있을 것 같은데 같이 찾아봐줘",
+   "want": [
+    "thesis-redteam"
+   ]
+  },
+  {
+   "q": "박사 올라가기 전에 학위 주제를 지금 걸로 갈지 완전히 바꿀지 고민이에요. 각 입장에서 따져봐 주세요",
+   "want": [
+    "multi-lens:panel",
+    "thesis-redteam"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 뭐 먹지 순댓국 vs 칼국수",
+  "이 한문 구절 '불가불' 이 '어쩔 수 없이' 맞아?",
+  "요즘 사극 고증 논란 있던데 너 생각은 어때"
+ ]
+}

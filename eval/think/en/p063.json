@@ -1,0 +1,62 @@
+{
+ "who": "16-year-old GCSE student in Leicester; uses Claude to explain maths and chemistry and to build revision timetables",
+ "think": [
+  {
+   "name": "pros-cons-plus",
+   "desc": "Weighs your choices by listing pros, cons and hidden costs for each, then gives you a plain recommendation."
+  },
+  {
+   "name": "pushback",
+   "desc": "Challenges your plan with tough questions and points out the weak spots before you commit to it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "im thinking of dropping history to get more time for maths and chem. is that stupid",
+   "want": [
+    "pros-cons-plus"
+   ]
+  },
+  {
+   "q": "my revision timetable is 6 hours a day on weekends and i think its perfect. tell me whats wrong with it",
+   "want": [
+    "pushback"
+   ]
+  },
+  {
+   "q": "should i do triple science or combined, teacher says triple is hard but my mum says do it",
+   "want": [
+    "pros-cons-plus"
+   ]
+  },
+  {
+   "q": "i reckon i can leave all my chemistry revision till the last 2 weeks cos i learn fast. thoughts??",
+   "want": [
+    "pushback"
+   ]
+  },
+  {
+   "q": "sixth form college or stay at my school for sixth form? both have good points, cant choose",
+   "want": [
+    "pros-cons-plus"
+   ]
+  },
+  {
+   "q": "my plan is just to do past papers only and skip making notes, everyone says notes are a waste of time",
+   "want": [
+    "pushback"
+   ]
+  },
+  {
+   "q": "gonna do all my revision at night after 10pm bc im more awake. bad idea?",
+   "want": [
+    "pushback"
+   ]
+  }
+ ],
+ "nothing": [
+  "what trainers should i get, white or black",
+  "is it true that you only use 10% of your brain",
+  "did you think the new Stranger Things ending was good"
+ ]
+}

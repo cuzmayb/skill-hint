@@ -1,0 +1,76 @@
+{
+ "who": "Embedded firmware engineer in Munich writing C for motor controllers; uses Claude to read datasheets and explain register maps and RTOS bugs",
+ "think": [
+  {
+   "name": "review-board",
+   "desc": "Convenes a set of independent reviewers with different specialties to examine your design, then collates their agreements and disagreements."
+  },
+  {
+   "name": "kill-the-idea",
+   "desc": "Tries hard to demolish your proposal. If the idea survives the attack you can trust it more; if not, you find out early."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to move our field-oriented control loop from the main ISR to a dedicated timer interrupt with DMA. before i spend two weeks, can you try to prove it's a bad idea?",
+   "want": [
+    "kill-the-idea"
+   ]
+  },
+  {
+   "q": "our safety, hardware and software guys all have different views on whether we need a second watchdog. can you lay out each side?",
+   "want": [
+    "review-board"
+   ]
+  },
+  {
+   "q": "FreeRTOS or bare-metal super loop for the new motor controller? i've done bare metal for years and might just be stubborn",
+   "want": [
+    "review-board",
+    "kill-the-idea"
+   ]
+  },
+  {
+   "q": "I plan to skip the bootloader on this board and flash over SWD in production. seems fine to me",
+   "want": [
+    "kill-the-idea"
+   ]
+  },
+  {
+   "q": "should i stay at my company in munich for the pension and stability or join the automotive startup? different people tell me different things",
+   "want": [
+    "review-board"
+   ]
+  },
+  {
+   "q": "ich habe ein Design fuer den current sensing frontend, i think it's good. what would a skeptical analog engineer say?",
+   "want": [
+    "review-board",
+    "kill-the-idea"
+   ]
+  },
+  {
+   "q": "I'm 90% sure the glitch is a stack overflow in the idle task, so I'm going to just double the stack and move on. ok?",
+   "want": [
+    "kill-the-idea"
+   ]
+  },
+  {
+   "q": "bretzel or doener for lunch",
+   "want": []
+  },
+  {
+   "q": "is it true that the STM32G4 has a CORDIC accelerator?",
+   "want": []
+  },
+  {
+   "q": "what do you think about the new formula 1 regulations, any good?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "bretzel or doener for lunch",
+  "is it true that the STM32G4 has a CORDIC accelerator?",
+  "what do you think about the new formula 1 regulations, any good?"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "who": "iOS developer in Toronto building a fitness app in Swift; uses Claude for SwiftUI questions, App Store copy and crash log triage",
+ "think": [
+  {
+   "name": "sage:panel-of-experts",
+   "desc": "Simulates several independent specialists, such as product, engineering and marketing, who each give a separate view. Then summarizes where they agree and where they split."
+  },
+  {
+   "name": "assumption-audit",
+   "desc": "Lists the assumptions hiding inside your plan and tests each one, flagging the ones you are leaning on without evidence."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I'm thinking of making the whole app subscription-only and killing the free tier. what would a growth person, a dev and a user each say?",
+   "want": [
+    "sage:panel-of-experts"
+   ]
+  },
+  {
+   "q": "my plan is to launch on the App Store in january because people make fitness resolutions. what am I taking for granted here?",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "swiftdata or stay on core data for the new workout log? I need more than my own opinion on this",
+   "want": [
+    "sage:panel-of-experts"
+   ]
+  },
+  {
+   "q": "I believe users want social features like leaderboards, so I'm spending the next two months on it. is my thinking solid?",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "should I price at 7.99 or 4.99 a month? I keep going back and forth",
+   "want": [
+    "sage:panel-of-experts"
+   ]
+  },
+  {
+   "q": "going to rewrite the onboarding flow because i think people drop off there. havent actually looked at the analytics tho",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "I want to quit my job in toronto and go full time on the app. i need to hear this from multiple angles, not just yes you can do it",
+   "want": [
+    "sage:panel-of-experts",
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "which emoji should I use for the app's push notification, flame or muscle",
+   "want": []
+  },
+  {
+   "q": "is it true that Apple takes 15% for small businesses?",
+   "want": []
+  },
+  {
+   "q": "thoughts on the new iphone's action button, gimmick or not?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "which emoji should I use for the app's push notification, flame or muscle",
+  "is it true that Apple takes 15% for small businesses?",
+  "thoughts on the new iphone's action button, gimmick or not?"
+ ]
+}

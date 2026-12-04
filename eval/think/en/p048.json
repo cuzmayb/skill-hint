@@ -1,0 +1,71 @@
+{
+ "who": "Biochemistry PhD student in Boston; uses Claude for protocol troubleshooting, literature summaries and thesis chapter edits",
+ "think": [
+  {
+   "name": "reviewer-2",
+   "desc": "Plays the harshest plausible peer reviewer on a design, claim or draft, listing every objection and the control experiment each one would demand."
+  },
+  {
+   "name": "tradeoff-table",
+   "desc": "Lays out the competing options in a structured comparison across cost, time, risk and payoff, then flags which factor should decide it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my western keeps showing a band at the wrong size and i've decided it's just a degradation product. is that lazy of me",
+   "want": [
+    "reviewer-2"
+   ]
+  },
+  {
+   "q": "advisor wants me to switch to the CRISPR approach but i've got 8 months of work on the knockdown system. no idea what to do",
+   "want": [
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "chapter 3 argues that the enzyme is rate limiting based on one kinetics experiment, 3 replicates. will my committee buy it",
+   "want": [
+    "reviewer-2"
+   ]
+  },
+  {
+   "q": "deciding between a postdoc in industry-adjacent lab vs academic lab vs going straight to biotech. i feel stuck",
+   "want": [
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "thinking about skipping the loading control on this blot because the sample amounts were measured by BCA. fine right?",
+   "want": [
+    "reviewer-2"
+   ]
+  },
+  {
+   "q": "buy the commercial kit for 1200 or keep making the buffers myself? it takes me a day each time",
+   "want": [
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "i'm about to submit my first paper with a mechanism figure that's mostly inference. tell me where it falls apart and whether i should delay for more data",
+   "want": [
+    "reviewer-2",
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "what should i get from the dining hall tonight",
+   "want": []
+  },
+  {
+   "q": "is it true that ethanol precipitation works better with sodium acetate than ammonium acetate for DNA",
+   "want": []
+  },
+  {
+   "q": "did you watch the red sox game, what did you make of the bullpen decision?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

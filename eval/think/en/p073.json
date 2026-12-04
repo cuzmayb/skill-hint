@@ -1,0 +1,62 @@
+{
+ "who": "Localization manager at a mobile game company in Warsaw; uses Claude to review translations, write glossaries and QA string files",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagine the plan has already failed and work backwards to find the most likely causes. Ranks them and suggests safeguards before you commit."
+  },
+  {
+   "name": "options-matrix",
+   "desc": "Builds a weighted comparison table of alternatives against criteria you choose and shows which option wins and why."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we're about to ship the Japanese and Korean versions same day as the global launch. my gut says it's fine",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "vendor A is cheaper but slower, vendor B has better gamer-savvy linguists but costs 40% more. which one for our next 12 languages",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "our plan is to switch the casual games to machine translation with light review. could this blow up on us?",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "should I hire two in-house linguists in Warsaw or keep using freelancers? we're at about 800k words per quarter",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "im presenting my TMS migration plan to the cto tomorrow and he will tear it apart. help me get there first",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "we have 3 candidates for the lead QA role and I like all of them for different reasons",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "we've decided to drop Turkish and Arabic to save budget. what's the downside I'm not seeing",
+   "want": [
+    "pre-mortem"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that Polish has 7 cases",
+  "lunch ideas near Nowy Swiat?",
+  "what do you think of the new Zelda trailer"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "who": "Medieval historian in Toronto; uses Claude to transcribe and translate Latin passages, organise archive notes and tighten article drafts",
+ "think": [
+  {
+   "name": "counter-argument-engine",
+   "desc": "Generates the strongest objections a skeptical specialist would raise against a thesis, with the evidence each would point to."
+  },
+  {
+   "name": "roundtable-of-experts",
+   "desc": "Simulates a discussion among several differently trained experts who respond to the same problem, then reports the points of consensus and conflict."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my article argues that the cartulary was compiled in the 1130s rather than the 1150s based mostly on the script. i'm fairly attached to this. where will reviewers go after me",
+   "want": [
+    "counter-argument-engine"
+   ]
+  },
+  {
+   "q": "do i write the book as a single monograph on the bishop's household or break it up into three journal articles first? i can't tell which is smarter for tenure",
+   "want": [
+    "roundtable-of-experts"
+   ]
+  },
+  {
+   "q": "i keep reading this charter as a forgery but my colleague says its just a clerical copy. how would a palaeographer, a diplomatist and a legal historian each see it",
+   "want": [
+    "roundtable-of-experts"
+   ]
+  },
+  {
+   "q": "I want to claim the monastery had no connection to the revolt at all. is that overreaching given the sources",
+   "want": [
+    "counter-argument-engine"
+   ]
+  },
+  {
+   "q": "should i spend my sabbatical in the vatican archives or in a smaller regional archive in france with barely any finding aids? gut says france but...",
+   "want": [
+    "roundtable-of-experts"
+   ]
+  },
+  {
+   "q": "thesis of my next chapter is that the chronicler invented the siege entirely. try to dismantle it",
+   "want": [
+    "counter-argument-engine"
+   ]
+  },
+  {
+   "q": "do I take the visiting fellowship in oxford, or stay put and finish the edition? both can't happen. what do i not see",
+   "want": [
+    "roundtable-of-experts",
+    "counter-argument-engine"
+   ]
+  },
+  {
+   "q": "what's a nice wine to go with lamb tonight",
+   "want": []
+  },
+  {
+   "q": "is it true that carolingian minuscule was developed at corbie",
+   "want": []
+  },
+  {
+   "q": "did you think the new Name of the Rose style series was faithful to the book?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

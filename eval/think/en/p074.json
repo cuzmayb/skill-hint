@@ -1,0 +1,69 @@
+{
+ "who": "HR generalist at a 200-person firm in Dublin; uses Claude to draft policies, handle sensitive employee emails and plan onboarding",
+ "think": [
+  {
+   "name": "blindspot-scan",
+   "desc": "Looks over a policy, message or decision for what you may have missed: legal exposure, unintended effects and awkward questions people will ask."
+  },
+  {
+   "name": "tradeoff-table",
+   "desc": "Sets out what you gain and give up with each option in a simple table, then suggests which trade you can live with."
+  },
+  {
+   "name": "voices-in-the-room",
+   "desc": "Answers a situation as several people affected by it would, such as the employee, the manager, legal counsel and the company, so you see it from every side."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we want everyone back in office 4 days a week from march. i think its fine, comms plan is ready",
+   "want": [
+    "blindspot-scan"
+   ]
+  },
+  {
+   "q": "an employee asked to work from Spain for 3 months. ceo says yes, I have a bad feeling about it",
+   "want": [
+    "blindspot-scan",
+    "voices-in-the-room"
+   ]
+  },
+  {
+   "q": "do we give the retention bonus to the top 10 or spread it across the team? either way someone will be upset",
+   "want": [
+    "tradeoff-table",
+    "voices-in-the-room"
+   ]
+  },
+  {
+   "q": "about to send a restructuring email to the sales team. how will it land with the people who stay vs the people who go",
+   "want": [
+    "voices-in-the-room"
+   ]
+  },
+  {
+   "q": "im torn between promoting Aoife from within or hiring externally for the L&D lead",
+   "want": [
+    "tradeoff-table"
+   ]
+  },
+  {
+   "q": "drafted a new sick leave policy with more days after 2 years. am I missing something before it goes to the board?",
+   "want": [
+    "blindspot-scan"
+   ]
+  },
+  {
+   "q": "a manager wants to put a long serving employee on a PIP. i think its unfair but i dont want to just push back without thinking through every angle",
+   "want": [
+    "voices-in-the-room",
+    "blindspot-scan"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's a good name for our staff newsletter",
+  "is it true that in Ireland you get 4 weeks of statutory annual leave",
+  "what do you make of the latest love island drama"
+ ]
+}

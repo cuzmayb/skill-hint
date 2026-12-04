@@ -1,0 +1,76 @@
+{
+ "who": "기업 법무팀 사내변호사 4년차. 개인정보보호 규정 검토와 계약 리스크 체크",
+ "think": [
+  {
+   "name": "risk-tribunal",
+   "desc": "Puts a plan or contract position on trial: independent reviewers argue for and against, then a judge persona weighs the risks and issues a ruling."
+  },
+  {
+   "name": "steelman",
+   "desc": "Builds the strongest possible version of the opposing view so you can test whether your own position still holds."
+  },
+  {
+   "name": "선택지-정리",
+   "desc": "복잡한 선택지들을 기준별로 나란히 비교하고, 각각의 리스크와 되돌리기 쉬운 정도를 정리해 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 개인정보 처리방침 개정안에서 제3자 제공 동의를 포괄적으로 받으려는데, 이거 감사나 규제기관에서 걸릴 만한 부분 한번 세게 짚어줘",
+   "want": [
+    "risk-tribunal",
+    "steelman"
+   ]
+  },
+  {
+   "q": "영업팀은 이 계약 조건 그대로 가자고 하고 나는 위험하다고 보는데, 내가 너무 보수적인 건지 헷갈려요",
+   "want": [
+    "steelman",
+    "risk-tribunal"
+   ]
+  },
+  {
+   "q": "해외 클라우드 서버에 개인정보 이전하는 거 동의 방식을 개별로 할지 처리방침 고지로 갈음할지 정해야 돼. 각각 장단점이 뭐야",
+   "want": [
+    "선택지-정리"
+   ]
+  },
+  {
+   "q": "위탁업체 계약서에 손해배상 한도 넣을지 말지 협상 중인데 상대가 강하게 나와서 어디까지 양보해도 될지 판단이 안 서요",
+   "want": [
+    "선택지-정리",
+    "risk-tribunal"
+   ]
+  },
+  {
+   "q": "CPO한테 보고할 리스크 의견서 초안 썼는데 반대 입장에서 보면 어떨지 궁금함",
+   "want": [
+    "steelman",
+    "risk-tribunal"
+   ]
+  },
+  {
+   "q": "사내변호사로 계속 크자니 외부 로펌 가는 게 더 나을지 고민이 되네요. 4년차라 이쯤에서 정해야 할 것 같아서",
+   "want": [
+    "선택지-정리"
+   ]
+  },
+  {
+   "q": "이 조항 위반하면 과태료 얼마였죠? 개인정보보호법 기준으로",
+   "want": []
+  },
+  {
+   "q": "퇴근하고 헬스 갈까 그냥 집 갈까 ㅋㅋ",
+   "want": []
+  },
+  {
+   "q": "요즘 개인정보 유출 사고 많이 나던데 이거 어떻게 보세요",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "이 조항 위반하면 과태료 얼마였죠? 개인정보보호법 기준으로",
+  "퇴근하고 헬스 갈까 그냥 집 갈까 ㅋㅋ",
+  "요즘 개인정보 유출 사고 많이 나던데 이거 어떻게 보세요"
+ ]
+}

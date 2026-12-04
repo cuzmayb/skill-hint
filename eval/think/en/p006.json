@@ -1,0 +1,75 @@
+{
+ "who": "ML engineer in Hyderabad training PyTorch recommendation models; uses Claude to read papers, fix training loops and draft experiment reports",
+ "think": [
+  {
+   "name": "skeptic-mode",
+   "desc": "Takes a claim, plan or result and looks for ways it could be wrong. Raises counterexamples, confounders and overlooked alternatives."
+  },
+  {
+   "name": "many-minds",
+   "desc": "Gathers distinct viewpoints from differently minded advisors on the same question and reports where they converge and clash."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my new two-tower model gets +4% recall on offline eval and I'm ready to tell the team it's a big win. am I missing something?",
+   "want": [
+    "skeptic-mode"
+   ]
+  },
+  {
+   "q": "should i go for a phd at iit or stay in industry as ML engineer? parents say one thing, my manager another",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "i think the improvement is from the new loss function and not from the extra data we added at the same time. convince me or break this",
+   "want": [
+    "skeptic-mode"
+   ]
+  },
+  {
+   "q": "we can ship the ranking model with a transformer or keep the gbdt. can i hear a researcher, an infra person and a pm argue it out?",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "writing in my report that popularity bias dropped after the change. is that claim actually supported by my ablation table?",
+   "want": [
+    "skeptic-mode"
+   ]
+  },
+  {
+   "q": "going to spend 3 weeks building a feature store instead of improving the model. is this the right call or am i procrastinating",
+   "want": [
+    "skeptic-mode",
+    "many-minds"
+   ]
+  },
+  {
+   "q": "torn between publishing the paper first or shipping the product first, different people on my team want different things",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "tea or coffee, its 4pm",
+   "want": []
+  },
+  {
+   "q": "is it true adam with weight decay is the same as AdamW",
+   "want": []
+  },
+  {
+   "q": "what do you think about the latest chess tournament drama",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "tea or coffee, its 4pm",
+  "is it true adam with weight decay is the same as AdamW",
+  "what do you think about the latest chess tournament drama"
+ ]
+}

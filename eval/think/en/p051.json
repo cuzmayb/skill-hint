@@ -1,0 +1,75 @@
+{
+ "who": "Field linguist in Canberra documenting Aboriginal languages; uses Claude for glossing help, corpus queries and consent form wording",
+ "think": [
+  {
+   "name": "red-team-my-plan",
+   "desc": "Takes a plan you have already drafted and attacks it from every side. Finds hidden assumptions, failure modes and weak spots, then reports what holds up and what does not."
+  },
+  {
+   "name": "fork-in-the-road",
+   "desc": "Lays out two or more options side by side and scores them against the criteria that matter to you. Helps you commit when each choice has real costs."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm planning to record all the elicitation sessions on my phone and get consent verbally on the recording rather than a signed form. elders prefer it. can you poke holes in that before i commit",
+   "want": [
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "torn between using ELAN and FLEx as the main hub for the corpus. ELAN is what i know but FLEx does the lexicon side better. which way would you go and what do i lose either way",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "My gloss scheme treats the suffix as a case marker but a colleague says it's really a postposition. I've built three chapters on my reading. am I about to embarrass myself?",
+   "want": [
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "two community members want the dictionary app to go public, one doesn't. i need to decide whether to publish with restricted entries or hold off a year. help me think it through",
+   "want": [
+    "fork-in-the-road",
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "I've decided to write my grant around the verb morphology instead of the kinship terms. feels right but I don't totally trust my gut. anything I'm not seeing?",
+   "want": [
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "should i move to the community for six months or do three shorter trips? funding covers either",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "my plan is to archive everything with PARADISEC and nothing anywhere else. tell me where that falls over",
+   "want": [
+    "red-team-my-plan"
+   ]
+  },
+  {
+   "q": "what's the gloss abbreviation for ergative in the Leipzig rules",
+   "want": []
+  },
+  {
+   "q": "is it true that Australia had over 250 Aboriginal languages before colonisation?",
+   "want": []
+  },
+  {
+   "q": "flat white or long black this arvo?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the gloss abbreviation for ergative in the Leipzig rules",
+  "is it true that Australia had over 250 Aboriginal languages before colonisation?",
+  "flat white or long black this arvo?"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "who": "Sales development rep at a SaaS company in Denver, 24 years old; uses Claude to research accounts and personalise cold emails",
+ "think": [
+  {
+   "name": "decision-coach",
+   "desc": "Walks you through a tough decision with questions about your goals, constraints and fears. Compares the realistic options and helps you land on one."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i have 2 job offers, one at a bigger saas co as an sdr and one at a tiny startup as a first sales hire. i don't know what to do",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "should i keep sending 8 touch sequences or cut to 4? my manager likes long ones but replies seem to drop off",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "been an sdr for 14 months and wondering if i should push for AE now or wait till i hit quota 3 quarters in a row. thoughts?",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "im thinking of messaging ceos directly instead of the vp level people. everyone says it's a bad move but it seems to get replies",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "my friend wants me to move to austin and join his startup. denver is fine tho. no idea",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "should i go for the mba or just keep grinding in sales? i'm 24 and kinda lost",
+   "want": [
+    "decision-coach"
+   ]
+  },
+  {
+   "q": "I could spend my evenings learning sql or practicing cold calls. which is worth more for my career?",
+   "want": [
+    "decision-coach"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that tuesday is the best day to send cold emails",
+  "what should i get for lunch, burrito or ramen",
+  "did you see the broncos game, was that a bad call"
+ ]
+}

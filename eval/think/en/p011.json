@@ -1,0 +1,63 @@
+{
+ "who": "Bootcamp graduate in Lagos with a first full-stack job in Node and React; uses Claude as a patient tutor and for explaining error messages",
+ "think": [
+  {
+   "name": "second-look",
+   "desc": "Takes a plan you are about to commit to and tries to break it. Lists the assumptions it rests on, the ways it could fail, and what you would regret not checking."
+  },
+  {
+   "name": "fork-in-the-road",
+   "desc": "Helps you choose between two or more options. Sets out the criteria that matter to you, scores each option against them, and says which one wins and why."
+  }
+ ],
+ "cases": [
+  {
+   "q": "so my lead said i should learn typescript properly but i also feel like i should go deeper in react first. i keep going back and forth, which one first?",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "i want to propose we move our api from express to nestjs at work. i think its a good idea but im the newest person on the team lol. what are all the ways this could go badly",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "should i take the offer from the fintech startup or stay where i am? the pay is more but they're like 6 people total and idk if they'll last",
+   "want": [
+    "fork-in-the-road",
+    "second-look"
+   ]
+  },
+  {
+   "q": "my plan is to build a mern trello clone for my portfolio and put it at the top of my cv. someone tell me if this is a dumb plan",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "my teammate wants redux, another one wants context api and i just want zustand. how do we even decide this without a fight",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "im thinking of quitting my job in 6 months to freelance full time. i have about 3 months savings. poke holes pls",
+   "want": [
+    "second-look"
+   ]
+  },
+  {
+   "q": "do i learn docker now or wait till im more comfortable with node? honestly dont know what makes sense",
+   "want": [
+    "fork-in-the-road"
+   ]
+  }
+ ],
+ "nothing": [
+  "why is my useEffect running twice in dev",
+  "jollof or fried rice for dinner tonight, just pick one",
+  "is it true javascript was written in 10 days?"
+ ]
+}

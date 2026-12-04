@@ -1,0 +1,75 @@
+{
+ "who": "iOS 앱 개발자(Swift) 6년차, 핀테크. 리팩터링과 앱스토어 심사 대응에 활용",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagines the project has already failed and works backward to find why. Use before committing to a refactor, launch, or migration."
+  },
+  {
+   "name": "trade-off-compass",
+   "desc": "Compares options side by side across cost, risk, time, and reversibility so you can pick with confidence."
+  }
+ ],
+ "cases": [
+  {
+   "q": "뷰모델 구조를 통째로 갈아엎는 리팩터링 들어가려는데 한 달 뒤에 망했다고 가정하면 뭐 때문일까",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "UIKit 코드베이스에 SwiftUI를 점진적으로 섞을지 아예 새로 짤지 정해야 하는데 뭐가 나을까",
+   "want": [
+    "trade-off-compass"
+   ]
+  },
+  {
+   "q": "앱스토어 심사 리젝 맞을 때마다 소명하는 게 나은지 그냥 고쳐서 재제출하는 게 나은지 헷갈려",
+   "want": [
+    "trade-off-compass"
+   ]
+  },
+  {
+   "q": "다음 주 릴리즈에 결제 SDK 업데이트 같이 넣으려고 하는데 불안함. 어디서 터질 수 있을지 같이 생각해봐줘",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "Core Data 버리고 SwiftData로 마이그레이션 하자는 얘기가 나왔는데 나는 아직 이르다고 보거든. 내 판단이 맞는지 점검해줘",
+   "want": [
+    "pre-mortem",
+    "trade-off-compass"
+   ]
+  },
+  {
+   "q": "혼자 진행하던 사이드 프로젝트를 접을지 계속할지 모르겠어요. 회사일도 바빠서",
+   "want": [
+    "trade-off-compass"
+   ]
+  },
+  {
+   "q": "신규 로그인 플로우 배포 전에 놓친 게 없는지 한번 뒤집어서 생각해보고 싶어요",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "Swift에서 struct는 값 타입 맞지?",
+   "want": []
+  },
+  {
+   "q": "주말에 볼 넷플릭스 추천해줘",
+   "want": []
+  },
+  {
+   "q": "애플 새로 나온 맥북 발표 어떻게 봤어?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "Swift에서 struct는 값 타입 맞지?",
+  "주말에 볼 넷플릭스 추천해줘",
+  "애플 새로 나온 맥북 발표 어떻게 봤어?"
+ ]
+}

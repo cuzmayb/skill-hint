@@ -1,0 +1,62 @@
+{
+ "who": "공대 3학년(전기전자). 회로 과제 질문, 프로그래밍 과제, 인턴 지원서",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "Lists the assumptions hiding inside a design or plan and challenges each one, noting what would break if it were wrong."
+  },
+  {
+   "name": "choose-wisely:decide",
+   "desc": "A structured helper for hard either-or choices. Clarifies criteria, compares the options, and flags risks and regrets."
+  }
+ ],
+ "cases": [
+  {
+   "q": "인턴 두 군데 붙었는데 하나는 대기업 반도체 공정, 하나는 스타트업 임베디드야. 어디 가야할지 모르겠다",
+   "want": [
+    "choose-wisely:decide"
+   ]
+  },
+  {
+   "q": "졸업프로젝트 설계가 ADC 10bit면 충분하다는 가정으로 가는데 이거 틀릴 수 있는 부분 짚어줘",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "대학원 갈까 취업할까... 맨날 이 고민",
+   "want": [
+    "choose-wisely:decide"
+   ]
+  },
+  {
+   "q": "내 회로 설계 접근이 맞는지 의심됨. 반박해줄 사람 없나",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "이번 학기 전공 5개 듣는 계획인데 무리일까요? 냉정하게 말해주세요",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "프로젝트용으로 STM32로 할지 ESP32로 할지.. 나 혼자는 못 고르겠음",
+   "want": [
+    "choose-wisely:decide"
+   ]
+  },
+  {
+   "q": "자소서에 이 프로젝트를 메인으로 쓰려는데 면접관이 보면 뭐라고 할지 불안해서",
+   "want": [
+    "assumption-audit"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 학식 먹을까 편의점 갈까",
+  "옴의 법칙에서 전압 = 전류 x 저항 맞지?",
+  "요즘 반도체 뉴스 많던데 넌 어떻게 보냐"
+ ]
+}

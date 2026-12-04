@@ -1,0 +1,64 @@
+{
+ "who": "First-year investment banking analyst in Boston; uses Claude to summarise filings, check model logic and tidy pitchbook text",
+ "think": [
+  {
+   "name": "poke-holes",
+   "desc": "Looks for flaws, gaps and unstated assumptions in an argument or plan. Reports the most damaging problems first."
+  },
+  {
+   "name": "boardroom-voices",
+   "desc": "Simulates a panel of differently minded advisors who each weigh in separately before a summary of agreement and conflict."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my MD wants the pitch to say the target is undervalued by 30%. i built the comps and honestly i'm not sure the set holds up. how do i know",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "i got two summer analyst return offers, one at a boutique and one at a bulge bracket. what do each of the people in my life say, like my dad, my VP, my girlfriend",
+   "want": [
+    "boardroom-voices"
+   ]
+  },
+  {
+   "q": "i'm thinking of quitting after year one to go to a hedge fund. everyone says it's a bad idea but i have a good reason. tear it apart",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "model says IRR 24% with 5.5x exit multiple, i set the exit multiple equal to entry. is this assumption fine or not",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "do i flag the error in the senior associate's model or fix it quietly? this could go bad either way",
+   "want": [
+    "boardroom-voices",
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "mba now vs 3 more years in banking. i have no idea how to choose",
+   "want": [
+    "boardroom-voices"
+   ]
+  },
+  {
+   "q": "my plan is to go all in on one deal sector and become the semis guy. is that smart or career limiting?",
+   "want": [
+    "poke-holes",
+    "boardroom-voices"
+   ]
+  }
+ ],
+ "nothing": [
+  "chipotle or sweetgreen for dinner",
+  "is it true the S&P 500 has never been down 5 years in a row?",
+  "what did you think of Succession's finale"
+ ]
+}

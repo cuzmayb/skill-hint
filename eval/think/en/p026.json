@@ -1,0 +1,64 @@
+{
+ "who": "PR consultant in London handling tech clients; uses Claude for press releases, journalist pitch lists and media monitoring summaries",
+ "think": [
+  {
+   "name": "stakeholder-lens",
+   "desc": "Looks at a decision or announcement through the eyes of each affected group. Predicts how each would react and where the friction will be."
+  },
+  {
+   "name": "counterargument-engine",
+   "desc": "Builds the strongest case against your position so you can find the weak points. Argues the other side until you either defend your view or change it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my client is a fintech about to announce layoffs alongside a funding round. i think we lead with the funding. how will journalists, staff and investors each read it",
+   "want": [
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "I'm advising the CEO to say no to a Sunday Times interview because of the angle. He wants to do it. Give me the best case against my advice",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "embargoed exclusive with one outlet or a wide release? torn. the client's ceo prefers the wide option",
+   "want": [
+    "stakeholder-lens",
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "we want to respond to a data breach rumour by staying silent. i reckon it's the safest. someone argue me out of it",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "how would customers, regulators and the competitor react if our client publicly admitted the product is delayed",
+   "want": [
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "thinking of dropping the pitch list from 80 to 15 hand picked reporters. feels right but is it",
+   "want": [
+    "counterargument-engine"
+   ]
+  },
+  {
+   "q": "do i take the in-house comms job at a bank or stay in consultancy? my friends all say stay and i half agree",
+   "want": [
+    "stakeholder-lens",
+    "counterargument-engine"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that journalists hate being pitched on mondays",
+  "remind me what a lobby brief is",
+  "what did you make of the BBC's coverage last night"
+ ]
+}

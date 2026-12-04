@@ -1,0 +1,71 @@
+{
+ "who": "Public librarian in Minneapolis; uses Claude to design programming, write grant applications and answer tricky reference questions",
+ "think": [
+  {
+   "name": "pressure-test",
+   "desc": "Puts an idea under strain by asking tough questions and probing for failure points, so you find out if it holds before you act."
+  },
+  {
+   "name": "decision-matrix",
+   "desc": "Helps you pick between options by scoring each one against weighted criteria and showing the result."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to start a teen makerspace on a tiny budget and run it entirely with volunteers. be honest, will that work",
+   "want": [
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "two grant opportunities, one for early literacy and one for digital skills, only have time to write one. which to go for",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "thinking of ending our late night hours to save on staff. i think it's the right call but where could it go wrong",
+   "want": [
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "our branch can afford either a bookmobile or a new self checkout system. need to choose and cant tell",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "my boss is excited about a drag queen story hour and i want to do it but i worry. should i push ahead",
+   "want": [
+    "pressure-test",
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "i want to remove the fines entirely. my gut says yes, test that for me",
+   "want": [
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "three program ideas for summer: coding club, seed library, or a senior tech help desk. how do i choose",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "is it true that libraries can't share patron checkout records",
+   "want": []
+  },
+  {
+   "q": "coffee or tea this afternoon",
+   "want": []
+  },
+  {
+   "q": "did you think that new bestseller about the librarian was good",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

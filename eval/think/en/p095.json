@@ -1,0 +1,73 @@
+{
+ "who": "Pastor of a mid-sized church in Tennessee; uses Claude to outline sermons from passages, write newsletters and organise small group guides",
+ "think": [
+  {
+   "name": "wisdom-circle",
+   "desc": "Gathers a handful of differently minded advisors to weigh in on a decision and shows where they converge and clash. Helpful for choices that affect many people."
+  },
+  {
+   "name": "blind-spot-finder",
+   "desc": "Looks over your plan and points out what you may be overlooking, from risks to people your choice will affect."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm thinking about moving our sunday service to 10am and adding a second one. some folks will be upset. what am i missing",
+   "want": [
+    "blind-spot-finder"
+   ]
+  },
+  {
+   "q": "the board wants to put 80k into a new sound system, my youth leader wants it for a mission trip instead. how would each side see this",
+   "want": [
+    "wisdom-circle"
+   ]
+  },
+  {
+   "q": "i plan to preach on money for 4 weeks straight in the fall, think it's bold and needed. anything that could backfire",
+   "want": [
+    "blind-spot-finder"
+   ]
+  },
+  {
+   "q": "a longtime member wants to lead worship but there's been some history. i don't know how to decide, who would see it how",
+   "want": [
+    "wisdom-circle",
+    "blind-spot-finder"
+   ]
+  },
+  {
+   "q": "should we start a livestream or would that empty the pews? every deacon has a different opinion",
+   "want": [
+    "wisdom-circle"
+   ]
+  },
+  {
+   "q": "i want to ask the congregation to commit to tithing 10% for a year. i feel good about it but need someone to push on it",
+   "want": [
+    "blind-spot-finder",
+    "wisdom-circle"
+   ]
+  },
+  {
+   "q": "thinking about taking a 3 month sabbatical next spring. leave the church in the hands of the associate. wise or reckless?",
+   "want": [
+    "blind-spot-finder",
+    "wisdom-circle"
+   ]
+  },
+  {
+   "q": "is it true that the book of ruth was written by samuel",
+   "want": []
+  },
+  {
+   "q": "what's a good casserole for the potluck, chicken or beef",
+   "want": []
+  },
+  {
+   "q": "did you see that news story about the megachurch scandal, what do you make of it",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

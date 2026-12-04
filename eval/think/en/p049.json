@@ -1,0 +1,71 @@
+{
+ "who": "Astrophysics postdoc in Cambridge, UK; uses Claude to debug Python analysis code and draft grant and paper sections",
+ "think": [
+  {
+   "name": "contrarian-mode",
+   "desc": "Argues against whatever position you currently hold, as forcefully as the evidence allows, so you find out whether it survives."
+  },
+  {
+   "name": "advisory-circle",
+   "desc": "Convenes a small imagined board of mentors with different priorities, has each respond on their own, and summarises where their advice conflicts."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i think the excess in my lightcurve residuals is a real signal and not systematics from the detrending. been staring at it for weeks and i might be fooling myself",
+   "want": [
+    "contrarian-mode"
+   ]
+  },
+  {
+   "q": "two fellowship offers, one in munich with a big collaboration and one at a small group in chile with telescope access. need other perspectives",
+   "want": [
+    "advisory-circle"
+   ]
+  },
+  {
+   "q": "my plan for the grant is to propose the ambitious survey and leave out the safer pilot. reviewers will probably like bold, right?",
+   "want": [
+    "contrarian-mode",
+    "advisory-circle"
+   ]
+  },
+  {
+   "q": "should I spend the next 3 months rewriting my pipeline in jax or just live with the slow numpy version and publish",
+   "want": [
+    "advisory-circle"
+   ]
+  },
+  {
+   "q": "i've decided to put the cosmology result in the abstract without the caveat about the prior. thoughts?",
+   "want": [
+    "contrarian-mode"
+   ]
+  },
+  {
+   "q": "i'm leaning toward leaving academia after this postdoc but i dont trust my own mood right now",
+   "want": [
+    "advisory-circle"
+   ]
+  },
+  {
+   "q": "I believe our model beats the standard one, the chi-squared says so. try to knock that down",
+   "want": [
+    "contrarian-mode"
+   ]
+  },
+  {
+   "q": "which pub for friday, the eagle or the maypole",
+   "want": []
+  },
+  {
+   "q": "is it true that the hubble tension is still unresolved",
+   "want": []
+  },
+  {
+   "q": "what do you reckon of the latest doctor who, worth watching?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

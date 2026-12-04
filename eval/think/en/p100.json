@@ -1,0 +1,71 @@
+{
+ "who": "Retired civil engineer, 72, in Cornwall, learning Claude by himself; uses it for family history research, garden planning and letters to the council",
+ "think": [
+  {
+   "name": "other-side-of-it",
+   "desc": "Argues the opposite position to the one you hold, fairly and in full, so you can see whether your view survives."
+  },
+  {
+   "name": "second-opinion-panel",
+   "desc": "Offers several independent opinions on a question and summarises the range, to help with decisions you're unsure about."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i've written to the council about the hedge dispute and i'm sure i'm in the right. what would they say back",
+   "want": [
+    "other-side-of-it"
+   ]
+  },
+  {
+   "q": "thinking of selling the allotment and putting the money towards a new greenhouse. what would the wife, the bank manager and my son each say",
+   "want": [
+    "second-opinion-panel"
+   ]
+  },
+  {
+   "q": "my cousin insists our great grandfather came from ireland. i say wales. i'm certain, argue the other case so i can see if i'm daft",
+   "want": [
+    "other-side-of-it"
+   ]
+  },
+  {
+   "q": "should i dig up the front lawn for a vegetable plot or leave it. i've been going back and forth for weeks",
+   "want": [
+    "second-opinion-panel"
+   ]
+  },
+  {
+   "q": "i'm planning to object to the housing application next door in strong terms. do you reckon it's wise or will it make enemies",
+   "want": [
+    "other-side-of-it",
+    "second-opinion-panel"
+   ]
+  },
+  {
+   "q": "not sure whether to pay for the full ancestry dna test or just keep digging in the parish records. different people would tell me different things",
+   "want": [
+    "second-opinion-panel"
+   ]
+  },
+  {
+   "q": "i believe the old railway line should be turned into a footpath. someone must have a good reason against it, what is it",
+   "want": [
+    "other-side-of-it"
+   ]
+  },
+  {
+   "q": "is it true that parish records before 1837 are held at the county record office",
+   "want": []
+  },
+  {
+   "q": "shall i plant runner beans or peas first",
+   "want": []
+  },
+  {
+   "q": "did you enjoy that gardeners world episode on roses",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

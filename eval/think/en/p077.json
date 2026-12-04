@@ -1,0 +1,68 @@
+{
+ "who": "Warehouse manager in Johannesburg, not technical; uses Claude to write shift procedures, safety toolbox talks and supplier follow-ups",
+ "think": [
+  {
+   "name": "honest-second-look",
+   "desc": "Gives you a straight second opinion on a decision and points out the ways it could go wrong, in plain language."
+  },
+  {
+   "name": "weigh-it-up",
+   "desc": "Lists the real advantages and drawbacks of each choice and helps you pick the one that fits your situation."
+  },
+  {
+   "name": "different-eyes",
+   "desc": "Shows how a decision looks from the point of view of several people involved, so nothing surprises you later."
+  }
+ ],
+ "cases": [
+  {
+   "q": "im thinking of moving shift start from 6 to 5am so the trucks dont queue. the guys will hate it but i think its right. am i missing anything",
+   "want": [
+    "honest-second-look"
+   ]
+  },
+  {
+   "q": "two forklift suppliers quoted, one is cheaper but their service guys are far away. which one do i take",
+   "want": [
+    "weigh-it-up"
+   ]
+  },
+  {
+   "q": "boss wants me to cut the overtime. my plan is to just stop it on friday. good idea?",
+   "want": [
+    "honest-second-look"
+   ]
+  },
+  {
+   "q": "do i hire 3 more temps for december or pay the permanent guys overtime? need to think it thru",
+   "want": [
+    "weigh-it-up"
+   ]
+  },
+  {
+   "q": "my supervisor Thabo wants to move to days but then nights are short. i dont know what to do",
+   "want": [
+    "weigh-it-up",
+    "different-eyes"
+   ]
+  },
+  {
+   "q": "im going to write up a worker who was late 3 times. tell me if im being too harsh or not",
+   "want": [
+    "honest-second-look",
+    "different-eyes"
+   ]
+  },
+  {
+   "q": "we are putting cameras on the warehouse floor. what would the staff, the union rep and the owner each think about it",
+   "want": [
+    "different-eyes"
+   ]
+  }
+ ],
+ "nothing": [
+  "what meat should i buy for the braai this weekend",
+  "is it true that diesel price drops tomorrow",
+  "what do you think of the springboks selection this week"
+ ]
+}

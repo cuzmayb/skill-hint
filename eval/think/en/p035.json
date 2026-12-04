@@ -1,0 +1,64 @@
+{
+ "who": "Chartered accountant in Chennai specialising in GST and income tax; uses Claude to interpret notifications and draft replies to tax notices",
+ "think": [
+  {
+   "name": "sanity-check-plan",
+   "desc": "Reviews a proposed course of action for risks, blind spots and weak reasoning before you go ahead with it."
+  },
+  {
+   "name": "perspective-spread",
+   "desc": "Gives you several independent takes on a dilemma from different standpoints, then notes where they converge and clash."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client got a notice for ITC mismatch. i want to just pay the demand and file nothing else to close it quickly. should i?",
+   "want": [
+    "sanity-check-plan"
+   ]
+  },
+  {
+   "q": "my idea is to advise this client to split the business into two proprietorships to stay under the GST threshold. will this hold up if officers look closely",
+   "want": [
+    "sanity-check-plan"
+   ]
+  },
+  {
+   "q": "i keep thinking whether to take on 40 new GST clients at low fees or stay with my 25 good ones. what are the angles",
+   "want": [
+    "perspective-spread"
+   ]
+  },
+  {
+   "q": "how would the assessing officer, the client, and a senior CA each look at my draft reply to this 148 notice?",
+   "want": [
+    "perspective-spread",
+    "sanity-check-plan"
+   ]
+  },
+  {
+   "q": "i was planning to claim full depreciation on the new machinery in one year. a colleague says i'm being aggressive. who's right",
+   "want": [
+    "sanity-check-plan",
+    "perspective-spread"
+   ]
+  },
+  {
+   "q": "stay in chennai and keep building the practice, or move to bangalore where more corporate clients are. i cannot decide, family also has opinions",
+   "want": [
+    "perspective-spread"
+   ]
+  },
+  {
+   "q": "will it be ok if i just tell the client to ignore the first notice and respond only if a second one comes",
+   "want": [
+    "sanity-check-plan"
+   ]
+  }
+ ],
+ "nothing": [
+  "idli or dosa for breakfast tomorrow",
+  "is it true the due date for GSTR-3B is the 20th every month?",
+  "did you like the new Rajinikanth movie"
+ ]
+}

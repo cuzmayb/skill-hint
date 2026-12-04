@@ -1,0 +1,68 @@
+{
+ "who": "MBA student in Philadelphia; uses Claude for case prep, recruiting emails and summarising reading packs",
+ "think": [
+  {
+   "name": "premortem",
+   "desc": "Assumes your plan has already failed and works backward to find why, ranking the most likely causes so you can fix them first."
+  },
+  {
+   "name": "boardroom-voices",
+   "desc": "Spins up several role-based advisors (a CFO, a skeptic, a customer, an operator) to give independent takes, then synthesizes where they agree and differ."
+  },
+  {
+   "name": "weigh-it",
+   "desc": "A structured way to decide between options: pin down what matters, score each option against it, and see which one holds up."
+  }
+ ],
+ "cases": [
+  {
+   "q": "got two offers, consulting at a big firm vs product role at a series B. comp is close. i keep flip flopping",
+   "want": [
+    "weigh-it",
+    "boardroom-voices"
+   ]
+  },
+  {
+   "q": "my case team's recommendation is to enter the Brazil market through a JV. i think it's good but we present Thursday, what are we not seeing",
+   "want": [
+    "premortem"
+   ]
+  },
+  {
+   "q": "im about to cold email a partner at Bain for a coffee chat, plan is to name drop three people i know there. does this approach hold up",
+   "want": [
+    "premortem"
+   ]
+  },
+  {
+   "q": "how would a CFO, a head of sales and a skeptical investor each react to our pricing proposal",
+   "want": [
+    "boardroom-voices"
+   ]
+  },
+  {
+   "q": "should I do the startup treks class or the private equity club's case comp this spring? can't do both",
+   "want": [
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "our group project plan is split by section and merge the night before. feels fine but I'm wondering",
+   "want": [
+    "premortem"
+   ]
+  },
+  {
+   "q": "I'm thinking of putting my loans toward a part-time exec role instead of full-time recruiting. different perspectives would help",
+   "want": [
+    "boardroom-voices",
+    "weigh-it"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's a good cheesesteak spot near campus",
+  "is it true that Wharton was the first business school in the US?",
+  "did you watch Succession, was the finale satisfying?"
+ ]
+}

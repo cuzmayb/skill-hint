@@ -1,0 +1,62 @@
+{
+ "who": "Freelance copywriter in Cape Town writing for SaaS companies; uses Claude for headline options, tone matching and client brief intake",
+ "think": [
+  {
+   "name": "choose-wisely",
+   "desc": "A structured decision helper that clarifies your goals, compares the options on the table, and ends with a clear recommendation."
+  },
+  {
+   "name": "poke-holes",
+   "desc": "Examines your idea for flaws, hidden assumptions and failure modes, and tells you plainly what could go wrong."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client wants me to cut my rate by 20% for a 12 month retainer. kinda tempted, cash flow's been bad. should i",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "pitching a saas client on dropping their blog entirely and going all in on case studies. my gut says it's right, but what could go wrong",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "taking on a 3rd retainer client would put me at max capacity. torn between that and raising rates with the two I have",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "my plan is to niche down to fintech only. i feel good about it but wanna hear why it might blow up",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "should i move to joburg for better clients or stay in cape town and keep going remote",
+   "want": [
+    "choose-wisely"
+   ]
+  },
+  {
+   "q": "going to tell a client their brief is wrong and rewrite the whole positioning. risky?",
+   "want": [
+    "poke-holes"
+   ]
+  },
+  {
+   "q": "freelance platform or direct outreach for finding new clients? been going round in circles",
+   "want": [
+    "choose-wisely"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's a good coffee spot in Woodstock",
+  "is it true that long headlines get fewer clicks?",
+  "thoughts on the new Dune movie?"
+ ]
+}

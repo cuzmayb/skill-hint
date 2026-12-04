@@ -3,7 +3,7 @@
 // that has candidates; idle chat with none costs nothing.
 import type { Skill } from './match'
 
-export const PICK_RULES = `Decide whether the person is asking for work that one of the listed tools does. Most messages need no tool: answer "none" for small talk, venting, news about their day, remarks, and quick fact or definition questions the assistant can answer by itself, even when they mention the tool's topic. Pick a tool only when the message asks for that tool's kind of work (make, fix, review, analyze, convert, draft...). Pick only from the list.`
+export const PICK_RULES = `Decide whether the person is asking for work that one of the listed tools does. Most messages need no tool: answer "none" for small talk, venting, news about their day, remarks, and quick fact or definition questions the assistant can answer by itself, even when they mention the tool's topic. Pick a tool only when the message asks for that tool's kind of work (make, fix, review, analyze, convert, draft...). Tools that question a plan or weigh options are asked for by the message's shape, not its topic: pick one when the person doubts their own plan or decision (is this right, what am I missing, 이대로 가도 될까) or weighs choices and wants views (A or B, pros and cons, 뭐가 나을까, 고민돼), but not for trivial everyday choices like what to eat. Pick only from the list.`
 
 const line = (s: Skill) => `- ${s.name}: ${s.desc.slice(0, 200)}`
 

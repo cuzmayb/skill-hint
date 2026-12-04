@@ -1,0 +1,72 @@
+{
+ "who": "UK civil servant in a policy team at a government department; uses Claude to summarise consultation responses and draft briefing notes",
+ "think": [
+  {
+   "name": "red-team-review",
+   "desc": "Plays a hostile critic against a draft recommendation or policy, finding the weakest points before a real audience does."
+  },
+  {
+   "name": "stakeholder-lens",
+   "desc": "Looks at a proposal through the eyes of each affected group and reports how each would likely react."
+  }
+ ],
+ "cases": [
+  {
+   "q": "drafting advice for the minister to recommend a phased rollout rather than a single date. i think it's solid. where would it get torn apart",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "we're weighing three options for the consultation response, how would industry, charities and local councils each take them",
+   "want": [
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "my submission recommends scrapping the existing licensing fee. the deputy director will probably hate it. help me find the holes before she does",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "option b looks cheapest but i can't tell who it hurts. who'd be unhappy",
+   "want": [
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "i'm confident the evidence supports option 2, though the treasury will push back. what's the strongest counterargument they'd make",
+   "want": [
+    "red-team-review",
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "thinking of proposing a pilot in only two regions to save money. fair or unfair to the rest, and could it be attacked",
+   "want": [
+    "stakeholder-lens",
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "should i flag the data gap to the minister in the note or leave it to the annex? either feels risky",
+   "want": [
+    "red-team-review"
+   ]
+  },
+  {
+   "q": "is it true that the consultation closes after twelve weeks by convention",
+   "want": []
+  },
+  {
+   "q": "sandwich or soup for lunch today",
+   "want": []
+  },
+  {
+   "q": "did you watch the latest episode of the crown, any good",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

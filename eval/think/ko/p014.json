@@ -1,0 +1,79 @@
+{
+ "who": "QA 자동화 엔지니어 6년차, Playwright와 Python. 테스트 시나리오 작성과 플레이키 테스트 추적",
+ "think": [
+  {
+   "name": "assumption-breaker",
+   "desc": "Lists the hidden assumptions behind a plan or test strategy and tests each one for weakness."
+  },
+  {
+   "name": "perspective-roundtable",
+   "desc": "Runs several independent viewpoints (dev, QA, ops, product) on the same question and compares where they disagree."
+  },
+  {
+   "name": "반대로-생각하기",
+   "desc": "내 결론의 반대편 입장에서 가장 강한 논거를 만들어 줍니다. 한쪽으로 쏠린 판단을 점검할 때 씁니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "플레이키 테스트가 대기 시간 문제라고 단정했는데 사실 다른 원인이 있을 수도 있겠지? 내 가정이 뭔지 뽑아봐 줘",
+   "want": [
+    "assumption-breaker"
+   ]
+  },
+  {
+   "q": "E2E를 전부 병렬로 돌리는 걸로 정했거든. 개발팀은 좋아할 텐데 인프라 쪽이나 PM은 뭐라 할지 궁금해요",
+   "want": [
+    "perspective-roundtable"
+   ]
+  },
+  {
+   "q": "회귀 테스트 스위트를 줄이자는 제안을 내가 해야 하는데, 반대하는 사람 입장에서 가장 센 반박이 뭘지 알고 싶음",
+   "want": [
+    "반대로-생각하기",
+    "perspective-roundtable"
+   ]
+  },
+  {
+   "q": "UI 테스트를 Playwright에서 API 테스트 중심으로 옮기는 게 맞나 싶어요. 제가 놓치는 게 있을까요",
+   "want": [
+    "assumption-breaker",
+    "반대로-생각하기"
+   ]
+  },
+  {
+   "q": "커버리지 80% 넘으면 충분하다고 팀에 말하려는데 이게 허점 있는 논리 같아서 불안하다",
+   "want": [
+    "assumption-breaker",
+    "반대로-생각하기"
+   ]
+  },
+  {
+   "q": "릴리스 전 수동 QA 하루를 없애자는 안이 있는데 찬반 입장 다 들어보고 결정하고 싶어요",
+   "want": [
+    "perspective-roundtable",
+    "반대로-생각하기"
+   ]
+  },
+  {
+   "q": "CI에서 실패하면 자동 재시도 3번 걸어두는 걸로 정했는데 이거 괜찮은 판단일까?",
+   "want": [
+    "assumption-breaker",
+    "반대로-생각하기"
+   ]
+  },
+  {
+   "q": "page.wait_for_selector랑 expect의 auto-wait 차이가 뭐야",
+   "want": []
+  },
+  {
+   "q": "점심에 샐러드 먹을까 국밥 먹을까",
+   "want": []
+  },
+  {
+   "q": "Playwright가 Cypress보다 빠르다는 얘기 진짜야?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

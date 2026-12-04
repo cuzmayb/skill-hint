@@ -1,0 +1,71 @@
+{
+ "who": "Grant writer for an environmental nonprofit in Nairobi; uses Claude to adapt proposals to funder guidelines and build logframes",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "Lists the hidden assumptions behind a plan or proposal and tests each one for weakness. Use before you commit resources or submit work."
+  },
+  {
+   "name": "scenario-fork",
+   "desc": "Sets out the plausible futures for a decision and shows how each option performs under each, so you can pick the choice that holds up."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we're about to submit a 3 year reforestation proposal that assumes the county keeps its current nursery partner. reviewers may poke at that, what else is shaky",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "should we apply for the big eu grant with strict reporting or three smaller local ones. depends on funding next year though, hard to say",
+   "want": [
+    "scenario-fork"
+   ]
+  },
+  {
+   "q": "my director wants me to promise 50,000 hectares restored in the logframe. i think it's too bold but i'm not sure how to argue",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "if the long rains fail again or the donor cuts the budget by a third, which of our two project designs is safer",
+   "want": [
+    "scenario-fork"
+   ]
+  },
+  {
+   "q": "we want to hire a full time m&e officer instead of using consultants. am i right or is there a catch",
+   "want": [
+    "assumption-audit",
+    "scenario-fork"
+   ]
+  },
+  {
+   "q": "plan is to build all our community outreach on one chief's endorsement. seems fine to me. thoughts?",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "i can write one big concept note or three smaller ones this month. which is the better bet over the next year",
+   "want": [
+    "scenario-fork"
+   ]
+  },
+  {
+   "q": "is it true that the green climate fund requires cofinancing",
+   "want": []
+  },
+  {
+   "q": "what should i get for lunch at the office, ugali or chapati",
+   "want": []
+  },
+  {
+   "q": "did the cop summit news this week surprise you",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

@@ -1,0 +1,68 @@
+{
+ "who": "CRM 마케터, 쇼핑 플랫폼. 고객 세그먼트 분석 쿼리와 푸시 문구 A/B 테스트 설계",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "List every assumption behind an analysis or experiment design and test which ones are shaky before you act on the results."
+  },
+  {
+   "name": "option-weigher",
+   "desc": "Compare competing options side by side across criteria, costs, and risks, then recommend one with reasons."
+  },
+  {
+   "name": "반대의견",
+   "desc": "내 계획에 일부러 반대 입장을 세워 가장 센 반박을 들려주는 스킬. 확신이 너무 클 때 쓰세요."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이탈 고객 세그먼트를 최근 30일 미구매로 정의했는데 이게 맞는 기준인지 확신이 안 서",
+   "want": [
+    "assumption-audit",
+    "반대의견"
+   ]
+  },
+  {
+   "q": "푸시 A/B 테스트 표본이 각 5천인데 이걸로 결론 내려도 되나 불안해요",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "쿠폰 푸시로 갈지 신상품 알림으로 갈지 이번 주 안에 정해야 하는데 비교 좀",
+   "want": [
+    "option-weigher"
+   ]
+  },
+  {
+   "q": "쿼리 결과 보니까 VIP 재구매율이 높아서 VIP에 집중하자고 하려는데 반박 들어올 것 같음",
+   "want": [
+    "반대의견",
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "세그먼트를 RFM으로 나눌지 행동 기반으로 나눌지 모르겠어요. 뭐가 나을까요",
+   "want": [
+    "option-weigher"
+   ]
+  },
+  {
+   "q": "실험 설계 끝냈는데 뭔가 빠진 느낌이야 ㅋㅋ 내가 당연하게 깔고 간 가정이 뭐가 있을까",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "푸시 발송 시간대를 밤 9시로 바꾸자는 제안, 내가 너무 낙관적인가 싶어서 반대로 한번 말해줘봐",
+   "want": [
+    "반대의견"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 김치찌개 어때",
+  "SQL에서 LEFT JOIN이랑 INNER JOIN 차이 맞게 알고 있는 거 맞지?",
+  "최근 쿠팡 개인정보 이슈 어떻게 보세요?"
+ ]
+}

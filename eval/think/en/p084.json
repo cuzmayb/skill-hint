@@ -1,0 +1,64 @@
+{
+ "who": "Urban planner for a council in Queensland; uses Claude to summarise public consultation responses and draft policy reports",
+ "think": [
+  {
+   "name": "stakeholder-lens",
+   "desc": "Runs a proposal past each group it affects, voicing each one separately. Exposes objections, winners, losers and blind spots you would not see from your own seat."
+  },
+  {
+   "name": "pressure-test",
+   "desc": "Argues hard against a draft recommendation to find where it is weakest. Gives you the strongest objections before the people you are presenting to raise them."
+  }
+ ],
+ "cases": [
+  {
+   "q": "recommending we rezone the old cannery site for medium density. feels right to me but the consultation was lopsided. what am i not seeing",
+   "want": [
+    "stakeholder-lens",
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "how would residents, developers and the green groups each read this parking policy?",
+   "want": [
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "councillors are going to shred my short term rental report on thursday. where is it weakest",
+   "want": [
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "i'm about 90% sure the community wants the bike lane but the loudest voices are against it. should i trust my read",
+   "want": [
+    "stakeholder-lens",
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "deciding whether to recommend a staged or all-at-once rollout of the flood overlay changes. i can argue either way and that worries me",
+   "want": [
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "my manager wants me to soften the building heights recommendation. i don't want to cave if i'm right but maybe i'm not",
+   "want": [
+    "pressure-test"
+   ]
+  },
+  {
+   "q": "who would end up worse off if we closed the main street to cars on saturdays?",
+   "want": [
+    "stakeholder-lens"
+   ]
+  }
+ ],
+ "nothing": [
+  "good flat white near the office? something not too far",
+  "is it true queensland doesn't do daylight saving?",
+  "what's your take on the olympics stadium argument in the news"
+ ]
+}

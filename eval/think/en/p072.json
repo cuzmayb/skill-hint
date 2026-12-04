@@ -1,0 +1,64 @@
+{
+ "who": "Freelance translator in Valencia working Spanish to English on legal and tourism texts; uses Claude for terminology lists and second-opinion drafts",
+ "think": [
+  {
+   "name": "thinkpartners:poke-holes",
+   "desc": "Reviews a plan or draft decision for gaps, hidden assumptions and failure points, then lists them by severity so you know what to fix first."
+  },
+  {
+   "name": "many-minds",
+   "desc": "Simulates several independent experts answering the same question separately, then compares their conclusions and flags where they split."
+  }
+ ],
+ "cases": [
+  {
+   "q": "thinking of raising my per-word rate 20% for all existing clients in january. will i lose them?",
+   "want": [
+    "thinkpartners:poke-holes"
+   ]
+  },
+  {
+   "q": "a client wants me to translate a contract and also certify it. im not a sworn translator. i could just do it and say nothing. what do you reckon",
+   "want": [
+    "thinkpartners:poke-holes",
+    "many-minds"
+   ]
+  },
+  {
+   "q": "should i specialise only in legal or keep the tourism work too, its half my income and boring but steady",
+   "want": [
+    "many-minds",
+    "thinkpartners:poke-holes"
+   ]
+  },
+  {
+   "q": "how would a lawyer, a fellow translator and a client each see me leaving my agency to go direct?",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "I'm about to send my final bid to a big hotel chain for 3 years of website copy at a flat fee. Please find anything I might regret.",
+   "want": [
+    "thinkpartners:poke-holes"
+   ]
+  },
+  {
+   "q": "I can't decide whether to move to Lisbon next year or stay in Valencia, would love a few different takes",
+   "want": [
+    "many-minds"
+   ]
+  },
+  {
+   "q": "im planning to run everything through machine translation and post-edit to double my output. tell me where this goes wrong",
+   "want": [
+    "thinkpartners:poke-holes"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that 'embarazada' doesn't mean embarrassed",
+  "what should i cook tonight with chickpeas",
+  "did you like the last season of money heist"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "who": "Special education teacher in Winnipeg; uses Claude to adapt materials, draft IEP goals and write communication with parents",
+ "think": [
+  {
+   "name": "second-opinion-panel",
+   "desc": "Convenes several independent perspectives (a practitioner, a skeptic, an affected stakeholder) to review your plan separately, then reports where they agree and where they clash."
+  },
+  {
+   "name": "red-team-lite",
+   "desc": "Stress-tests a plan by hunting for its weakest assumptions and likeliest failure points, then suggests fixes."
+  },
+  {
+   "name": "tradeoff-matrix",
+   "desc": "Lays options side by side against criteria you choose, scores each one, and shows what you give up with every pick."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I'm thinking of moving my grade 4 student with ASD from the resource room to full inclusion next term. his mom is on board but I keep waking up at 3am worried I'm missing something. poke holes in it",
+   "want": [
+    "red-team-lite"
+   ]
+  },
+  {
+   "q": "can you look at my IEP goal draft for Jaden and tell me where it would fall apart in practice? i think it's solid but i've been staring at it too long",
+   "want": [
+    "red-team-lite"
+   ]
+  },
+  {
+   "q": "I have to decide whether to push for a one-on-one EA for a student or ask for more training for the whole classroom team. admin has money for only one. how would a behaviour specialist, a parent, and the principal each see this?",
+   "want": [
+    "second-opinion-panel"
+   ]
+  },
+  {
+   "q": "torn between visual schedules on the wall vs on-desk strips for my kids with attention issues. both seem good. help me weigh them up",
+   "want": [
+    "tradeoff-matrix"
+   ]
+  },
+  {
+   "q": "parent meeting tomorrow. I'm planning to tell the dad straight that his son isn't ready for the regular math group. what could go wrong with saying it this way",
+   "want": [
+    "red-team-lite"
+   ]
+  },
+  {
+   "q": "should I switch my whole class to the new assistive reading app or keep the paper decodables? I need to hear different angles before I commit the budget",
+   "want": [
+    "second-opinion-panel",
+    "tradeoff-matrix"
+   ]
+  },
+  {
+   "q": "Everyone on my team says holding Maya back a year is the right thing, which makes me nervous. what would the other side say?",
+   "want": [
+    "second-opinion-panel",
+    "red-team-lite"
+   ]
+  }
+ ],
+ "nothing": [
+  "what should I make for lunch tomorrow, I'm sick of sandwiches",
+  "is it true that the Winnipeg Jets have never won a Stanley Cup?",
+  "just watched the new season of Heartstopper, did you think the ending worked?"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "who": "2년차 프론트엔드 개발자(React/TypeScript), 스타트업. 컴포넌트 작성과 버그 수정 위주",
+ "think": [
+  {
+   "name": "devils-advocate",
+   "desc": "Argues the opposite side of your plan to expose weak spots. Great for sanity-checking technical decisions before you build."
+  },
+  {
+   "name": "multi-perspective",
+   "desc": "Runs your question past several independent viewpoints (e.g. user, maintainer, skeptic) and summarizes where they agree and disagree."
+  },
+  {
+   "name": "고민정리",
+   "desc": "여러 선택지 사이에서 고민될 때 장단점과 기준을 정리해서 결정을 도와줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "상태관리를 Redux에서 Zustand로 갈아탈까 하는데 괜히 일 키우는 건가 싶어요",
+   "want": [
+    "devils-advocate",
+    "고민정리"
+   ]
+  },
+  {
+   "q": "우리 팀 선배는 전부 any 쓰지 말라는데 마감 때문에 몇 군데 쓰고 싶거든요. 다른 사람들은 어떻게 볼지 궁금해요",
+   "want": [
+    "multi-perspective"
+   ]
+  },
+  {
+   "q": "컴포넌트를 하나로 크게 만들지 잘게 쪼갤지 계속 왔다갔다 해요 ㅠㅠ",
+   "want": [
+    "고민정리",
+    "multi-perspective"
+   ]
+  },
+  {
+   "q": "CSS-in-JS 계속 쓰는 게 맞을까요? 제가 이미 정해놓고 확인받고 싶은 느낌인데 반박 좀 해주세요",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "이 폼 검증을 서버에서만 할지 클라이언트도 같이 할지 모르겠음",
+   "want": [
+    "고민정리"
+   ]
+  },
+  {
+   "q": "대표님이 갑자기 Next.js로 전부 옮기자고 하셨는데 개발자 입장, 기획자 입장, 대표 입장에서 각각 어떨지 알고싶어요",
+   "want": [
+    "multi-perspective",
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "이번 달에 이직 준비 시작할지 1년 더 버틸지... 주니어라 판단이 안 서네요",
+   "want": [
+    "고민정리",
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "useEffect 의존성 배열에 빈 배열 넣으면 마운트 때만 실행되는 거 맞아요?",
+   "want": []
+  },
+  {
+   "q": "오늘 저녁 치킨 시킬까 피자 시킬까",
+   "want": []
+  },
+  {
+   "q": "어제 개발자 컨퍼런스 키노트 봤는데 어땠던 것 같아?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "useEffect 의존성 배열에 빈 배열 넣으면 마운트 때만 실행되는 거 맞아요?",
+  "오늘 저녁 치킨 시킬까 피자 시킬까",
+  "어제 개발자 컨퍼런스 키노트 봤는데 어땠던 것 같아?"
+ ]
+}

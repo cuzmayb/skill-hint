@@ -1,0 +1,63 @@
+{
+ "who": "Brand manager at a packaged-goods company in Mumbai; uses Claude for market research summaries, campaign briefs and agency feedback",
+ "think": [
+  {
+   "name": "perspective-panel",
+   "desc": "Brings several distinct viewpoints, such as consumer, retailer, competitor and regulator, to bear on a question. Each answers on its own before a summary shows where they agree and differ."
+  },
+  {
+   "name": "assumption-audit",
+   "desc": "Pulls out the unstated assumptions behind a plan or brief and tests each one for evidence. Marks which ones the plan depends on most."
+  }
+ ],
+ "cases": [
+  {
+   "q": "We are planning to launch a premium variant of our biscuit brand in tier 2 cities. Management thinks the demand is there. How do we know we aren't fooling ourselves?",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "the agency has presented 3 campaign routes, a festival-led one, a cricket one and a mom-centric one. i like all three. need help choosing",
+   "want": [
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "would a kirana owner, a gen z shopper and our distributor all react the same way to a price hike of 2 rupees? i doubt it, want to see how each would take it",
+   "want": [
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "my brief for the new snack range is done, can you check what it takes for granted before i share it with the agency",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "sales wants to cut pack size and keep the price, marketing wants to keep the pack and raise price. whats the right call",
+   "want": [
+    "perspective-panel"
+   ]
+  },
+  {
+   "q": "I'm convinced that regional language ads will work better in the south. Everyone nods in meetings. What am I missing?",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "should we spend the budget on a big tv campaign or on influencers + quick commerce partnerships? my director has asked for a recommendation tomorrow",
+   "want": [
+    "perspective-panel",
+    "assumption-audit"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the population of Pune",
+  "is it true that coconut oil is bad for you",
+  "which is the better movie, Dune or Dune Part Two"
+ ]
+}

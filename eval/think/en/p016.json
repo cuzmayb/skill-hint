@@ -1,0 +1,63 @@
+{
+ "who": "Senior UX designer at a US health-tech company; uses Claude to synthesise user interview notes, write microcopy and draft design critiques",
+ "think": [
+  {
+   "name": "blindspot-finder",
+   "desc": "Examines your reasoning or research conclusions for what you may be overlooking. Points out biases, missing evidence and alternative explanations."
+  },
+  {
+   "name": "many-voices",
+   "desc": "Gathers a handful of independent perspectives on a question and reports each separately before comparing them. Useful when you suspect you are too close to the problem."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i just finished synthesising 12 patient interviews and the story i'm telling is that people hate the medication reminders. i'm worried i'm only seeing what i expected. what am i not seeing",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "the PM wants to cut the onboarding flow from 6 screens to 2. how would a nurse, a patient over 70, an engineer and a compliance person each react?",
+   "want": [
+    "many-voices"
+   ]
+  },
+  {
+   "q": "we're deciding between a guided wizard and a single dashboard for the new patient portal. i prefer the wizard but i know i'm biased from our last project",
+   "want": [
+    "blindspot-finder",
+    "many-voices"
+   ]
+  },
+  {
+   "q": "my critique of the redesign is quite harsh. before i send it i want to know if im being unfair or missing context",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "stakeholders keep disagreeing about whether to show lab results immediately or after clinician review. can you lay out how each camp sees it so i can walk into the meeting prepared",
+   "want": [
+    "many-voices"
+   ]
+  },
+  {
+   "q": "n=8 usability test, 6 people struggled with the insurance step. im ready to call it a major problem. is that reasonable or am i overreaching",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "i'm leaning toward leaving for a smaller startup. want to hear what a mentor, a skeptic and my future self would each say",
+   "want": [
+    "many-voices"
+   ]
+  }
+ ],
+ "nothing": [
+  "write microcopy for an empty state when there are no appointments",
+  "what should i wear to the offsite, jeans or the nicer pants",
+  "is it true that button text should be sentence case?"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "who": "Interior designer in Perth; uses Claude to write client proposals, supplier emails and mood board descriptions",
+ "think": [
+  {
+   "name": "what-could-go-wrong",
+   "desc": "Looks at a proposal or upcoming commitment and lists the risks, hidden costs and failure points. Suggests how to guard against the most serious ones."
+  },
+  {
+   "name": "option-scorer",
+   "desc": "Scores competing options against the criteria you give it, weighted by importance. Shows the totals and explains close calls."
+  }
+ ],
+ "cases": [
+  {
+   "q": "client in cottesloe wants to knock through two walls and i've told her it'll take 8 weeks. builder says 6. i trust him but something's bugging me",
+   "want": [
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "three sofa options for the living room: the linen one is prettiest, the leather lasts longest, the velvet is cheapest. client is dithering. help me pick",
+   "want": [
+    "option-scorer"
+   ]
+  },
+  {
+   "q": "im about to place a big order of custom joinery with a new supplier who wants 50% upfront. should i be nervous",
+   "want": [
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "do i take on the big hotel lobby job or keep doing residential? the hotel pays more but i'd have to hire someone",
+   "want": [
+    "option-scorer",
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "i'm planning to promise this client a finished kitchen before christmas. is that a smart thing to promise",
+   "want": [
+    "what-could-go-wrong"
+   ]
+  },
+  {
+   "q": "marble, quartz or porcelain for the island bench? she wants it to look luxe but has two kids and a dog",
+   "want": [
+    "option-scorer"
+   ]
+  },
+  {
+   "q": "thinking of dropping fixed fees and charging a percentage of the project instead. not sure i've thought it through",
+   "want": [
+    "what-could-go-wrong",
+    "option-scorer"
+   ]
+  }
+ ],
+ "nothing": [
+  "write a friendly email to a supplier asking when my order will ship",
+  "flat white or iced latte, its 35 degrees out",
+  "is it true that dark colours make a small room look smaller?"
+ ]
+}

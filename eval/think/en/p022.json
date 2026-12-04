@@ -1,0 +1,63 @@
+{
+ "who": "Performance marketer in Chicago managing paid social budgets; uses Claude to analyse campaign exports, write ad variants and weekly reports",
+ "think": [
+  {
+   "name": "budget-bet-check",
+   "desc": "Challenges a spending or strategy decision by asking what would have to be true for it to pay off. Flags the assumptions most likely to be wrong and suggests a cheap way to test them."
+  },
+  {
+   "name": "panel-of-skeptics",
+   "desc": "Simulates several experts with different priorities, such as a finance lead, a creative director and a data analyst. Each reviews your idea separately, then the results are compared."
+  }
+ ],
+ "cases": [
+  {
+   "q": "thinking of moving 40% of our meta budget to tiktok next month. cpa looks better there but only on like 2 weeks of data",
+   "want": [
+    "budget-bet-check"
+   ]
+  },
+  {
+   "q": "my client's cmo wants to kill all prospecting and go full retargeting because roas looks amazing. i'm not sold but can't articulate why",
+   "want": [
+    "budget-bet-check",
+    "panel-of-skeptics"
+   ]
+  },
+  {
+   "q": "Before I send this Q1 media plan to the VP I'd like to hear how finance, creative and a data person would each tear into it",
+   "want": [
+    "panel-of-skeptics"
+   ]
+  },
+  {
+   "q": "we're about to cut our best performing ad set because frequency is high. am i being dumb?",
+   "want": [
+    "budget-bet-check"
+   ]
+  },
+  {
+   "q": "I can either hire a second analyst or buy a tool like Triple Whale. Budget only covers one. Not sure how to weigh it.",
+   "want": [
+    "budget-bet-check"
+   ]
+  },
+  {
+   "q": "pitching a big creative refresh to the client, all ugc style. what would a skeptical brand person say about it",
+   "want": [
+    "panel-of-skeptics"
+   ]
+  },
+  {
+   "q": "i want to scale the winning campaign 3x overnight. everyone says dont but the numbers look so good",
+   "want": [
+    "budget-bet-check"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true that iOS 14 killed facebook pixel tracking completely?",
+  "what should i get for dinner, tacos or pizza",
+  "what do you think about the Bulls trade rumours"
+ ]
+}

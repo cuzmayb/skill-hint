@@ -1,0 +1,62 @@
+{
+ "who": "Civil engineer in Leeds reviewing drainage designs; uses Claude to summarise standards, write calculation notes and tidy site reports",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Assumes your plan has already failed, then works backward to list the most likely causes and early warning signs. Good for finding holes before you commit."
+  },
+  {
+   "name": "expert-panel",
+   "desc": "Runs the same question past several independent expert personas, each answering separately. Then compares where they agree and where they clash."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm about to sign off a drainage design using a 1 in 100 plus 40% climate allowance but the client wants 30%. i keep thinking i'm right but can't tell if i'm just being stubborn",
+   "want": [
+    "expert-panel"
+   ]
+  },
+  {
+   "q": "we're proposing an attenuation tank under the car park instead of oversized pipes. what could make this go badly wrong in two years?",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "two options for the culvert replacement, open cut or slip lining. open cut is cheaper upfront but the road closure is a nightmare. honestly torn",
+   "want": [
+    "expert-panel"
+   ]
+  },
+  {
+   "q": "my boss thinks my calc note is bulletproof. i reckon there's a hole in it somewhere but i can't see it. help me find it",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "how would a lead local flood authority officer, a contractor and the water company each see this scheme? i only see it from my side",
+   "want": [
+    "expert-panel"
+   ]
+  },
+  {
+   "q": "consultancy job offer next month vs staying at the council for the chartership route. been going round in circles for a week",
+   "want": [
+    "expert-panel"
+   ]
+  },
+  {
+   "q": "plan is to push the sewer adoption submission through before christmas. sounds fine to me but poke holes in it",
+   "want": [
+    "pre-mortem"
+   ]
+  }
+ ],
+ "nothing": [
+  "is it true SuDS are mandatory on all new developments in england now?",
+  "pie or a sandwich for lunch, i can't be bothered thinking",
+  "did you see the leeds result last night? what did you make of the manager's subs"
+ ]
+}

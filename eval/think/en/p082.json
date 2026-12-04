@@ -1,0 +1,62 @@
+{
+ "who": "Quality engineer at a pharmaceutical plant in New Jersey; uses Claude to draft deviation reports, SOP revisions and CAPA summaries",
+ "think": [
+  {
+   "name": "assumption-audit",
+   "desc": "Surfaces the hidden assumptions behind a conclusion or plan and checks which ones are actually backed by evidence. Flags the ones that are carrying the most weight."
+  },
+  {
+   "name": "options-matrix",
+   "desc": "Scores competing options against weighted criteria so a hard choice can be compared side by side. Ends with a ranked recommendation and what would change it."
+  }
+ ],
+ "cases": [
+  {
+   "q": "my root cause for the tablet weight deviation is operator error. our QA director says that's too easy. am i missing something?",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "two ways to close this CAPA: retrain everyone or change the press tooling. tooling is pricey but might actually fix it. which way would you go?",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "i wrote the SOP revision on the basis that the new filter lot behaves the same as the old one. should i just trust that",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "need to choose between two LIMS vendors, one cheaper, one with a much better audit trail. help me decide properly",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "got an offer from a biotech startup in Boston, 20% more pay but way less stable than here. can't decide",
+   "want": [
+    "options-matrix"
+   ]
+  },
+  {
+   "q": "i'm convinced the recurring particulates came from the gasket supplier change. convince me i'm wrong",
+   "want": [
+    "assumption-audit"
+   ]
+  },
+  {
+   "q": "we want to extend the hold time by 12 hours based on a single validation batch. is that reasonable or are we kidding ourselves",
+   "want": [
+    "assumption-audit"
+   ]
+  }
+ ],
+ "nothing": [
+  "name ideas for the plant's monthly safety newsletter? something short",
+  "is it true 21 CFR Part 11 requires audit trails on all electronic records?",
+  "anything good on tv tonight, finished severance"
+ ]
+}

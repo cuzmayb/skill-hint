@@ -1,0 +1,63 @@
+{
+ "who": "Industrial designer in Pune working on consumer appliances; uses Claude for material research, patent summaries and design rationale write-ups",
+ "think": [
+  {
+   "name": "adversarial-review",
+   "desc": "Plays a determined critic of your design rationale or engineering plan. Searches for flaws, unsupported claims and cheaper alternatives, and reports the strongest objections."
+  },
+  {
+   "name": "perspectives-panel",
+   "desc": "Runs a question past several viewpoints at once, such as manufacturing, user, cost and regulator. Reports what each concludes and where they clash."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i've decided the new mixer grinder housing should be glass-filled nylon instead of abs. i've written the rationale, can you tear it apart before i present to my director",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "how would the tooling vendor, the service team and a first-time home cook each judge a detachable jar lid design?",
+   "want": [
+    "perspectives-panel"
+   ]
+  },
+  {
+   "q": "my plan is to cut bom cost by 12 percent by swapping the motor supplier. everyone seems happy but im uneasy that no one has pushed back",
+   "want": [
+    "adversarial-review",
+    "perspectives-panel"
+   ]
+  },
+  {
+   "q": "we're stuck between a touch panel and physical knobs for the new induction cooktop. marketing says one thing, manufacturing another, users probably a third",
+   "want": [
+    "perspectives-panel"
+   ]
+  },
+  {
+   "q": "i think the patent landscape lets us file on the hinge mechanism. i'm fairly confident but a wrong call here is expensive. challenge me",
+   "want": [
+    "adversarial-review"
+   ]
+  },
+  {
+   "q": "should i go for matte powder coat or anodised finish for the premium line, thinking about durability, cost in india, and how it feels in the hand",
+   "want": [
+    "perspectives-panel"
+   ]
+  },
+  {
+   "q": "im proposing we skip the second prototype round to hit the diwali launch. what's the case against that",
+   "want": [
+    "adversarial-review"
+   ]
+  }
+ ],
+ "nothing": [
+  "summarise this patent abstract in two sentences",
+  "idli or dosa for breakfast, i'm just hungry",
+  "is it true that polypropylene is food safe up to 100 degrees?"
+ ]
+}

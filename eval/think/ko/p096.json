@@ -1,0 +1,72 @@
+{
+ "who": "비영리단체 사무국장. 후원자 보고서, 보조금 신청서, 자원봉사자 공지",
+ "think": [
+  {
+   "name": "pre-mortem",
+   "desc": "Imagine the plan has already failed, then work backward to find why. Use it before submitting proposals, launching programs, or committing budgets."
+  },
+  {
+   "name": "의사결정-저울",
+   "desc": "여러 선택지를 기준별로 나눠 무게를 달아보고, 어느 쪽이 더 나은지 이유와 함께 보여줍니다."
+  },
+  {
+   "name": "stakeholder-lens",
+   "desc": "Looks at one decision through the eyes of each affected party (donors, staff, volunteers, beneficiaries) and reports where their interests collide."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 보조금 신청서에 목표 수혜자를 2천 명으로 적었는데 좀 욕심 낸 것 같아서 불안해요. 떨어지면 어쩌죠",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "후원자 보고서를 성과 숫자 위주로 쓸지 수혜자 이야기 위주로 쓸지 정해야 하는데, 이사님은 숫자 좋아하시고 후원자분들은 이야기 좋아하셔서",
+   "want": [
+    "stakeholder-lens",
+    "의사결정-저울"
+   ]
+  },
+  {
+   "q": "사무실 이전하자는 얘기가 나왔는데 임대료는 줄지만 접근성이 나빠져요. 어떻게 해야 할지 모르겠어요",
+   "want": [
+    "의사결정-저울",
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "자원봉사자 정기 모임을 월 1회에서 격주로 늘리려는데 부담 줄까봐 걱정입니다. 내가 뭘 놓치고 있나?",
+   "want": [
+    "stakeholder-lens",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "대기업 CSR 지원을 받으면 안정적이긴 한데 우리 활동 방향에 간섭할까봐 찜찜해요. 받는 게 맞을까요?",
+   "want": [
+    "stakeholder-lens",
+    "pre-mortem",
+    "의사결정-저울"
+   ]
+  },
+  {
+   "q": "내년 신규 사업 두 개 중에 하나만 할 수 있는데 청소년 멘토링이랑 노인 돌봄 중에 골라야 돼요. 예산은 비슷해요",
+   "want": [
+    "의사결정-저울",
+    "stakeholder-lens"
+   ]
+  },
+  {
+   "q": "연말 후원의 밤 행사를 크게 열 계획인데 준비해놓고 사람이 안 오면 어쩌나 하는 생각이 계속 들어요",
+   "want": [
+    "pre-mortem"
+   ]
+  }
+ ],
+ "nothing": [
+  "오늘 점심 회의 때 도시락 시킬까 샌드위치 시킬까",
+  "최근 뉴스에 나온 기부금 논란 어떻게 생각해?",
+  "기부금 영수증은 5월까지만 발급 가능하다는 게 사실이에요?"
+ ]
+}

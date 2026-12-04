@@ -1,0 +1,75 @@
+{
+ "who": "Data engineer in Sydney running Spark and Airflow pipelines; uses Claude to debug DAGs, optimise SQL and document data models",
+ "think": [
+  {
+   "name": "fresh-eyes",
+   "desc": "Spins up several independent reviewers who look at your problem without seeing each other's work, then compares their conclusions. Handy when you want unbiased second takes."
+  },
+  {
+   "name": "weigh-it",
+   "desc": "Turns a hard either-or into a weighted comparison. Names the criteria, scores each option and points out the deciding factor."
+  }
+ ],
+ "cases": [
+  {
+   "q": "we're debating whether to move our airflow jobs to dagster. i've been in the weeds too long and can't see it clearly, give me a few different takes",
+   "want": [
+    "fresh-eyes"
+   ]
+  },
+  {
+   "q": "delta lake vs iceberg for the new lakehouse. we're on AWS, 6 engineers, mostly spark. need to pick this week",
+   "want": [
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "I designed a star schema for the sales marts and i'm fairly happy with it but would like people who didn't build it to tear into it",
+   "want": [
+    "fresh-eyes"
+   ]
+  },
+  {
+   "q": "should i partition by date or by customer_id for this 2TB table, i've argued both sides in my head for an hour",
+   "want": [
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "my boss wants to replace nightly batch with streaming. i think it's overkill but maybe i'm just resisting change. thoughts from different angles?",
+   "want": [
+    "fresh-eyes",
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "job in sydney with a bank or a remote role at a us startup at 3am meetings. which one wins?",
+   "want": [
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "here's my plan for backfilling 3 years of events. i want opinions from someone who thinks it'll blow up, someone who thinks it's wasteful, and a neutral one",
+   "want": [
+    "fresh-eyes"
+   ]
+  },
+  {
+   "q": "flat white or long black this morning?",
+   "want": []
+  },
+  {
+   "q": "is it true spark 4 drops support for Java 8?",
+   "want": []
+  },
+  {
+   "q": "what do you reckon about the cricket test last night, bad declaration?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "flat white or long black this morning?",
+  "is it true spark 4 drops support for Java 8?",
+  "what do you reckon about the cricket test last night, bad declaration?"
+ ]
+}

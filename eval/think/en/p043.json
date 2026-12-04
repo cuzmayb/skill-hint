@@ -1,0 +1,71 @@
+{
+ "who": "NHS GP in Glasgow; uses Claude to draft referral letters, summarise guidelines and tidy consultation notes",
+ "think": [
+  {
+   "name": "fork-in-the-road",
+   "desc": "For when you are stuck between two or three paths. Surfaces the hidden assumptions behind each, and what it costs you if you pick wrong either way."
+  },
+  {
+   "name": "sceptic",
+   "desc": "Challenges a conclusion you have already reached by asking what evidence would overturn it and where your reasoning leans on habit rather than data."
+  }
+ ],
+ "cases": [
+  {
+   "q": "I've been offered a partnership at my practice but i've also been eyeing a salaried locum role in the highlands. can't make up my mind",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "i'm fairly sure this patient's fatigue is just low mood and have been planning to hold off on bloods. am i being lazy?",
+   "want": [
+    "sceptic"
+   ]
+  },
+  {
+   "q": "we're thinking of moving to a 15 minute appointment model for follow ups. my instinct is it'll work but i'd like someone to push on it",
+   "want": [
+    "sceptic"
+   ]
+  },
+  {
+   "q": "should i cut to 4 days a week? money is tight but i'm exhausted. i keep going round in circles",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "I decided not to refer this 58 year old with the intermittent dysphagia urgently as its been stable for years. talk me out of it or tell me I'm right",
+   "want": [
+    "sceptic"
+   ]
+  },
+  {
+   "q": "choosing between doing a diploma in dermatology and one in palliative care. both appeal for different reasons",
+   "want": [
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "my practice manager wants to push all repeat prescription requests online only. i think it's a good idea but suspect there's a catch i'm not seeing",
+   "want": [
+    "sceptic",
+    "fork-in-the-road"
+   ]
+  },
+  {
+   "q": "tea or coffee this afternoon",
+   "want": []
+  },
+  {
+   "q": "is it true that nice guidelines recommend against routine antibiotics for most sore throats",
+   "want": []
+  },
+  {
+   "q": "what did you make of the latest series of Shetland?",
+   "want": []
+  }
+ ],
+ "nothing": []
+}

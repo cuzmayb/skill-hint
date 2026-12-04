@@ -1,0 +1,65 @@
+{
+ "who": "해외영업 담당(중소 제조업체) 9년차. 영어 바이어 메일 작성과 무역 서류 확인",
+ "think": [
+  {
+   "name": "critical-review",
+   "desc": "Critically reviews a plan, message, or decision: flags risks, unstated assumptions, and weaker points, then suggests what to double-check."
+  },
+  {
+   "name": "views-panel",
+   "desc": "Generates several distinct viewpoints (e.g. supplier, buyer, legal, finance) on a question so you can weigh them before deciding."
+  }
+ ],
+ "cases": [
+  {
+   "q": "바이어가 단가 5% 내려달라는데 받아야 할지 거절해야 할지 모르겠어요",
+   "want": [
+    "views-panel",
+    "critical-review"
+   ]
+  },
+  {
+   "q": "이번 계약서 결제조건 T/T 30%로 가자고 제안하려는데 내가 위험을 과소평가하는 건 아닌지",
+   "want": [
+    "critical-review"
+   ]
+  },
+  {
+   "q": "신규 바이어한테 샘플 무료로 보내는 게 맞나? 사장님은 보내라는데 나는 찝찝해",
+   "want": [
+    "critical-review",
+    "views-panel"
+   ]
+  },
+  {
+   "q": "선적 일정이 늦어지는 걸 바이어한테 미리 알릴지 그냥 최대한 맞춰볼지 고민 중",
+   "want": [
+    "views-panel"
+   ]
+  },
+  {
+   "q": "독점 대리점 계약을 줘도 될지 우리 입장이랑 상대 입장이랑 법무 쪽에서 어떻게 볼까",
+   "want": [
+    "views-panel"
+   ]
+  },
+  {
+   "q": "L/C 조건 이렇게 확인했는데 내가 놓친 거 있을까? 불안함",
+   "want": [
+    "critical-review"
+   ]
+  },
+  {
+   "q": "동남아 신시장 진출하자는 내 기획, 윗분들이 반대할 이유를 미리 알고 싶어",
+   "want": [
+    "critical-review",
+    "views-panel"
+   ]
+  }
+ ],
+ "nothing": [
+  "점심 때 뭐 먹지 쌀국수 어때",
+  "FOB랑 CIF 차이가 운임 누가 내느냐인 거 맞지?",
+  "요즘 환율 뉴스 어떻게 생각해?"
+ ]
+}

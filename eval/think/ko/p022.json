@@ -1,0 +1,69 @@
+{
+ "who": "브랜드 마케팅 팀장 12년차, 화장품 회사. 캠페인 기획서와 보도자료 검토",
+ "think": [
+  {
+   "name": "devils-advocate",
+   "desc": "Plays the opposing side against your proposal, listing the strongest objections a skeptical executive, customer, or critic would raise."
+  },
+  {
+   "name": "decision-matrix",
+   "desc": "여러 선택지를 기준별로 점수화해 비교하고, 가중치에 따라 어떤 안이 나은지 정리해주는 의사결정 스킬."
+  },
+  {
+   "name": "pre-mortem",
+   "desc": "Imagine the project has already failed, then work backwards to find the likely causes so you can fix them now."
+  }
+ ],
+ "cases": [
+  {
+   "q": "이번 캠페인 기획서 내일 임원 보고인데 어디서 터질지 모르겠어. 반대 입장에서 좀 공격해줘",
+   "want": [
+    "devils-advocate",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "모델을 유명 배우로 갈지 신인 인플루언서로 갈지 계속 흔들려요. 기준 세워서 비교해주세요",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "신제품 론칭 3개월 뒤에 망했다고 치면 이유가 뭘까?",
+   "want": [
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "보도자료 헤드라인 A안 B안 C안 중에 고르기 어렵네. 뭘 기준으로 골라야 할지부터 막막함",
+   "want": [
+    "decision-matrix"
+   ]
+  },
+  {
+   "q": "우리 팀이 다 좋다고 하는 컨셉인데 오히려 불안해. 놓친 약점 있을까",
+   "want": [
+    "devils-advocate",
+    "pre-mortem"
+   ]
+  },
+  {
+   "q": "예산 3억으로 TV 대신 숏폼 집중하자는 안 올리려는데 윗선에서 뭐라 할지 미리 알고 싶어",
+   "want": [
+    "devils-advocate"
+   ]
+  },
+  {
+   "q": "국내 오프라인 팝업이냐 올리브영 입점 프로모션이냐, 두 개 중에 하나만 해야 해. 결정 도와줘",
+   "want": [
+    "decision-matrix",
+    "devils-advocate"
+   ]
+  }
+ ],
+ "nothing": [
+  "내일 입을 셔츠 흰색 파란색 고민이네",
+  "보도자료에서 '~에 따르면' 앞에 쉼표 찍어야 돼?",
+  "요즘 화제인 그 뷰티 예능 어때 보여?"
+ ]
+}

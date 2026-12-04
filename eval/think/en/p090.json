@@ -1,0 +1,64 @@
+{
+ "who": "Restaurant owner in Mombasa; uses Claude to plan menus, compute food costs and write staff rosters and ads",
+ "think": [
+  {
+   "name": "decision-kit:trade-offs",
+   "desc": "Breaks a hard choice into what you gain and give up with each option, including cost, time and risk. Ends with a recommendation and the condition that would flip it."
+  },
+  {
+   "name": "decision-kit:contrarian",
+   "desc": "Deliberately argues against whatever you are leaning toward, as forcefully as it can. Useful when everyone around you agrees and you suspect you are missing something."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to cut the menu down to 12 dishes to reduce waste but some regulars will complain. is it the right call",
+   "want": [
+    "decision-kit:trade-offs",
+    "decision-kit:contrarian"
+   ]
+  },
+  {
+   "q": "fish supplier is 15% cheaper but deliveries are unreliable. which one do i stay with",
+   "want": [
+    "decision-kit:trade-offs"
+   ]
+  },
+  {
+   "q": "i plan to open for breakfast too, im sure it will bring in the hotel guests",
+   "want": [
+    "decision-kit:contrarian"
+   ]
+  },
+  {
+   "q": "generator or solar inverter for the kitchen? power cuts are costing me money every week",
+   "want": [
+    "decision-kit:trade-offs"
+   ]
+  },
+  {
+   "q": "my manager says charge tourists more than locals. i feel it's ok but argue against me",
+   "want": [
+    "decision-kit:contrarian"
+   ]
+  },
+  {
+   "q": "buy a second restaurant in nyali or renovate this one. i keep going back and forth",
+   "want": [
+    "decision-kit:trade-offs"
+   ]
+  },
+  {
+   "q": "i think i should fire my head chef, he's very good but arrogant. be honest with me",
+   "want": [
+    "decision-kit:contrarian",
+    "decision-kit:trade-offs"
+   ]
+  }
+ ],
+ "nothing": [
+  "what's the formula for food cost percentage",
+  "how do i say welcome in swahili for the new sign",
+  "what should i cook for the family on sunday"
+ ]
+}

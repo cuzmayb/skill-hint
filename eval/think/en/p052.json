@@ -1,0 +1,81 @@
+{
+ "who": "Development economist in Delhi; uses Claude to write Stata and R code, check regression specs and summarise working papers",
+ "think": [
+  {
+   "name": "econ-referee",
+   "desc": "Acts as a skeptical second reviewer for your empirical or policy design. Challenges identification, assumptions and alternative explanations before you commit."
+  },
+  {
+   "name": "pros-cons-matrix",
+   "desc": "Builds a weighted comparison of competing options with explicit criteria and trade-offs, so a close call can be settled transparently."
+  },
+  {
+   "name": "many-minds",
+   "desc": "Simulates several independent experts reviewing the same question and reports where they agree and where they split."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i'm running diff-in-diff on the rollout of the cash transfer across districts, staggered timing. I think TWFE is fine here. am i kidding myself?",
+   "want": [
+    "econ-referee",
+    "many-minds"
+   ]
+  },
+  {
+   "q": "Two job offers: a postdoc at a Delhi think tank vs a lectureship at a smaller university abroad. Pay is better abroad but research freedom is better here. Need to choose by Friday.",
+   "want": [
+    "pros-cons-matrix"
+   ]
+  },
+  {
+   "q": "my instrument is rainfall shocks for farm income. I'm fairly convinced exclusion holds. what would a hostile referee say",
+   "want": [
+    "econ-referee"
+   ]
+  },
+  {
+   "q": "stata or R for the whole project? my coauthors use stata but i like R for the maps and the plots. idk",
+   "want": [
+    "pros-cons-matrix"
+   ]
+  },
+  {
+   "q": "I want a few different takes on whether to cluster at village or district level before I rerun everything",
+   "want": [
+    "many-minds",
+    "econ-referee"
+   ]
+  },
+  {
+   "q": "I've got a plan to drop the 2020 survey wave because of covid noise. seems reasonable to me but poke at it",
+   "want": [
+    "econ-referee",
+    "many-minds"
+   ]
+  },
+  {
+   "q": "should I pre-register the RCT with AEA or just OSF? deciding today and honestly the pros and cons feel equal",
+   "want": [
+    "pros-cons-matrix"
+   ]
+  },
+  {
+   "q": "what does the -xtreg, fe- command do differently from -areg-",
+   "want": []
+  },
+  {
+   "q": "is it true india's gdp growth was around 8% last year",
+   "want": []
+  },
+  {
+   "q": "what should i cook tonight, dal or paneer",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what does the -xtreg, fe- command do differently from -areg-",
+  "is it true india's gdp growth was around 8% last year",
+  "what should i cook tonight, dal or paneer"
+ ]
+}

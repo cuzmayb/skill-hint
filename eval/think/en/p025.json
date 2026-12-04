@@ -1,0 +1,58 @@
+{
+ "who": "Social media manager for a small agency in Calgary; uses Claude to plan content calendars, write captions and reply to comments in brand voice",
+ "think": [
+  {
+   "name": "blindspot-finder",
+   "desc": "Reviews a plan or piece of content from angles you might have missed. Points out risks, overlooked audiences and likely objections."
+  }
+ ],
+ "cases": [
+  {
+   "q": "going to post a funny reply to a customer complaint for our client's bakery. think it's hilarious but is it a bad idea?",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "my client wants to jump on a trending meme for their law firm's page. everyone in the agency loves it. anyone see a problem",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "planning a month long giveaway where people tag 3 friends. can you find what could go sideways before i pitch it",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "Should we drop instagram reels and go all in on tiktok for the outdoor gear client? I feel torn and I'd like someone to argue the other side",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "we're going to switch the brand voice from friendly to edgy. the owner is on board. what would the audience think?",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "i think posting 3x a day will grow the page faster. my coworker says it will burn people out. who's right",
+   "want": [
+    "blindspot-finder"
+   ]
+  },
+  {
+   "q": "thinking about quitting the agency to do social for local businesses on my own. what am i not seeing",
+   "want": [
+    "blindspot-finder"
+   ]
+  }
+ ],
+ "nothing": [
+  "write a caption for a photo of a latte with a heart on it",
+  "is it true that hashtags don't work on instagram anymore?",
+  "what did you think of the new Taylor Swift album"
+ ]
+}

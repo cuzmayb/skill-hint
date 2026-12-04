@@ -1,0 +1,75 @@
+{
+ "who": "Philosophy lecturer in Edinburgh; uses Claude as a sparring partner for arguments and to mark-check essay structure",
+ "think": [
+  {
+   "name": "steelman-opponent",
+   "desc": "Builds the strongest possible version of the view you disagree with, then lets it attack your position. Useful for testing arguments before you publish or teach them."
+  },
+  {
+   "name": "decision-weigh",
+   "desc": "Structured comparison for a hard choice: lists options, criteria, risks and regrets, then recommends one with reasoning."
+  }
+ ],
+ "cases": [
+  {
+   "q": "here's my argument that moral luck undermines desert. i think the premise 2 is airtight. try to break it",
+   "want": [
+    "steelman-opponent"
+   ]
+  },
+  {
+   "q": "i keep thinking my objection to Parfit is decisive but i suspect I'm just not understanding him properly. what would he say back?",
+   "want": [
+    "steelman-opponent"
+   ]
+  },
+  {
+   "q": "Two papers half written, one on epistemic injustice and one on personal identity. Only time to finish one before the deadline. Which do I back?",
+   "want": [
+    "decision-weigh"
+   ]
+  },
+  {
+   "q": "I'm about to tell my second years that compatibilism is obviously correct. Is that fair or am I just riding my hobby horse?",
+   "want": [
+    "steelman-opponent"
+   ]
+  },
+  {
+   "q": "stay in Edinburgh on a fixed-term contract or take the permanent job in a dull town further north. I can't make up my mind",
+   "want": [
+    "decision-weigh"
+   ]
+  },
+  {
+   "q": "Give me the best case against the view that free will requires alternative possibilities, so I can see if my lecture handles it.",
+   "want": [
+    "steelman-opponent"
+   ]
+  },
+  {
+   "q": "thinking of dropping Mill from the ethics module for more non-western material. weigh it up for me",
+   "want": [
+    "decision-weigh",
+    "steelman-opponent"
+   ]
+  },
+  {
+   "q": "what's the difference between modus tollens and denying the antecedent, quick one",
+   "want": []
+  },
+  {
+   "q": "did Wittgenstein really give away his inheritance?",
+   "want": []
+  },
+  {
+   "q": "tea or coffee before the 9am seminar",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what's the difference between modus tollens and denying the antecedent, quick one",
+  "did Wittgenstein really give away his inheritance?",
+  "tea or coffee before the 9am seminar"
+ ]
+}

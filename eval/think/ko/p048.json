@@ -1,0 +1,82 @@
+{
+ "who": "화학 연구원, 기업 부설연구소 11년차. 문헌 조사와 실험 결과 보고서 작성",
+ "think": [
+  {
+   "name": "contrarian",
+   "desc": "Takes the opposite side of whatever you propose, forcing you to defend or revise your reasoning."
+  },
+  {
+   "name": "weigh-it",
+   "desc": "A structured way to weigh several options against criteria you care about, ending in a clear recommendation."
+  },
+  {
+   "name": "여러-시선",
+   "desc": "한 가지 문제를 연구자, 관리자, 고객 등 여러 입장에서 독립적으로 검토하게 한 뒤 종합해 줍니다."
+  }
+ ],
+ "cases": [
+  {
+   "q": "실험 결과 보고서에서 수율 개선이 촉매 때문이라고 결론 냈는데 다른 설명 가능성은 없을까",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "팀장 달 거냐 연구원으로 남을 거냐 11년차에 아직도 결정을 못 했어요",
+   "want": [
+    "weigh-it",
+    "여러-시선"
+   ]
+  },
+  {
+   "q": "새 용매로 바꾸는 안을 내일 팀 회의에서 올리려는데 임원이 어떻게 반응할지, 동료는 어떨지 궁금",
+   "want": [
+    "여러-시선",
+    "contrarian"
+   ]
+  },
+  {
+   "q": "경쟁사 특허 피해서 합성 경로 A로 갈지 B로 갈지 정리 좀 해줘",
+   "want": [
+    "weigh-it"
+   ]
+  },
+  {
+   "q": "이번 스케일업 계획이 너무 낙관적이라는 느낌이 드는데 내가 틀린 것 같으면 지적해줘",
+   "want": [
+    "contrarian"
+   ]
+  },
+  {
+   "q": "이직 오퍼 두 군데 받았는데 연봉이랑 연구 자율성이 상충해서 비교가 안 되네",
+   "want": [
+    "weigh-it",
+    "여러-시선"
+   ]
+  },
+  {
+   "q": "문헌 조사 결과로는 이 경로가 최선인데 내가 편향된 자료만 본 건 아닌지 의심스러움",
+   "want": [
+    "contrarian",
+    "여러-시선"
+   ]
+  },
+  {
+   "q": "에탄올 끓는점 78도 맞나?",
+   "want": []
+  },
+  {
+   "q": "오늘 회식 메뉴 삼겹살 아니면 회?",
+   "want": []
+  },
+  {
+   "q": "배터리 신소재 뉴스 나온 거 어떻게 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "에탄올 끓는점 78도 맞나?",
+  "오늘 회식 메뉴 삼겹살 아니면 회?",
+  "배터리 신소재 뉴스 나온 거 어떻게 생각해?"
+ ]
+}

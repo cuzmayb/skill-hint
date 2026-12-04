@@ -1,0 +1,75 @@
+{
+ "who": "Gameplay programmer at a small UK studio using Unity and C#; uses Claude for shader help, design docs and patch notes",
+ "think": [
+  {
+   "name": "contrarian:devils-lens",
+   "desc": "Takes the opposite stance on your idea and defends it convincingly, so you can see the weakest parts of your own reasoning."
+  },
+  {
+   "name": "gut-vs-data",
+   "desc": "Separates what you feel from what you can show, then weighs both when you have to choose between design directions or plans."
+  }
+ ],
+ "cases": [
+  {
+   "q": "i want to add a stamina system to our platformer. my designer thinks it will annoy players. i think it adds depth. someone argue against me properly",
+   "want": [
+    "contrarian:devils-lens"
+   ]
+  },
+  {
+   "q": "we have 3 months left. polish the combat or add the boss rush mode? my gut says boss rush but the playtest notes say combat feels floaty",
+   "want": [
+    "gut-vs-data"
+   ]
+  },
+  {
+   "q": "planning to move our whole game from built-in render pipeline to URP two weeks before release, no big deal right",
+   "want": [
+    "contrarian:devils-lens"
+   ]
+  },
+  {
+   "q": "do i go for a steam early access launch or wait for a full release? studio is 5 people and money is short",
+   "want": [
+    "gut-vs-data"
+   ]
+  },
+  {
+   "q": "I think the procedurally generated levels are better than hand-made ones. tear that apart",
+   "want": [
+    "contrarian:devils-lens"
+   ]
+  },
+  {
+   "q": "offered a job at a big studio, 20% more pay but I'd work on one tiny feature for years. my small studio is chaotic but I do everything",
+   "want": [
+    "gut-vs-data"
+   ]
+  },
+  {
+   "q": "we're about to cut co-op from the game to hit the date. everyone's tired and agrees but im wondering if we're just panicking",
+   "want": [
+    "contrarian:devils-lens",
+    "gut-vs-data"
+   ]
+  },
+  {
+   "q": "what should i play after finishing hades 2",
+   "want": []
+  },
+  {
+   "q": "is it true Unity charges per install now?",
+   "want": []
+  },
+  {
+   "q": "thoughts on that new zelda trailer? looks decent imo",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "what should i play after finishing hades 2",
+  "is it true Unity charges per install now?",
+  "thoughts on that new zelda trailer? looks decent imo"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "who": "의대 본과 3학년. 족보 정리, 질환 개념 요약, 실습 발표 준비",
+ "think": [
+  {
+   "name": "challenge-my-take",
+   "desc": "Pushes back on your reasoning and conclusions one step at a time, asking the questions a skeptical reviewer would ask."
+  },
+  {
+   "name": "options-compare",
+   "desc": "Lays out two or more options side by side with pros, cons, and a recommendation so you can decide faster."
+  },
+  {
+   "name": "multi-perspective",
+   "desc": "Runs the same problem through several independent viewpoints and reports where they converge."
+  }
+ ],
+ "cases": [
+  {
+   "q": "내일 실습 발표에서 이 환자 진단을 심부전으로 잡았는데 내가 놓친 감별진단이 있을까봐 무서워",
+   "want": [
+    "challenge-my-take"
+   ]
+  },
+  {
+   "q": "내과 갈지 영상의학과 갈지 아직도 모르겠다 ㅠㅠ 본과 3 되니까 더 헷갈려",
+   "want": [
+    "options-compare",
+    "multi-perspective"
+   ]
+  },
+  {
+   "q": "족보 암기 위주로 가는 게 맞나 아니면 교과서 정독이 낫나. 시험 한 달 남았는데",
+   "want": [
+    "options-compare",
+    "challenge-my-take"
+   ]
+  },
+  {
+   "q": "스터디 그룹 계속 할까 혼자 할까 고민임",
+   "want": [
+    "options-compare"
+   ]
+  },
+  {
+   "q": "내 요약 노트 구조가 맞는지 모르겠어요. 교수님, 동기, 선배가 보면 각각 뭐라 할까요",
+   "want": [
+    "multi-perspective"
+   ]
+  },
+  {
+   "q": "이 질환 기전 설명 내가 이해한 게 맞는지 반박해봐 틀린 데 있으면 알려줘",
+   "want": [
+    "challenge-my-take"
+   ]
+  },
+  {
+   "q": "방학에 해외 엘렉티브 갈지 국내 병원 실습 더 할지 비교해줘",
+   "want": [
+    "options-compare",
+    "multi-perspective"
+   ]
+  },
+  {
+   "q": "DKA에서 칼륨 보충 먼저 하는 거 맞아?",
+   "want": []
+  },
+  {
+   "q": "밤샘했으니까 오늘 편의점 도시락이랑 라면 중에 뭐가 낫냐",
+   "want": []
+  },
+  {
+   "q": "요즘 유행하는 의학드라마 현실이랑 얼마나 다르다고 생각해?",
+   "want": []
+  }
+ ],
+ "nothing": [
+  "DKA에서 칼륨 보충 먼저 하는 거 맞아?",
+  "밤샘했으니까 오늘 편의점 도시락이랑 라면 중에 뭐가 낫냐",
+  "요즘 유행하는 의학드라마 현실이랑 얼마나 다르다고 생각해?"
+ ]
+}

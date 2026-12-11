@@ -401,7 +401,13 @@ test('after a send, the small model picks one candidate and the pane marks it', 
 
   await $.prompt.submit({ text: 'vercel에 앱 올려줘', wait: false, origin: { kind: 'composer' } })
   const ui = await $.ui.mount({ ...PANE, surface: 'desktop' })
-  expect(await ui.find({ type: 'Text', text: /fits this prompt/ })).toBeTruthy()
+  // The send does not wait for the pick, so look until it lands in the pane.
+  let mark
+  for (let i = 0; i < 100 && !mark; i++) {
+    mark = await ui.find({ type: 'Text', text: /fits this prompt/ })
+    if (!mark) await new Promise(r => setTimeout(r, 10))
+  }
+  expect(mark).toBeTruthy()
   expect(asked.filter(p => p.startsWith('Decide'))).toHaveLength(1)
   await ui.unmount()
 
